@@ -1,5 +1,5 @@
 //! The Learn panel's tutorials, studioMID Illustration's own short lessons, grouped by skill. The text is
-//! English data: the panel shows it as written in every interface language.
+//! English data, shown through the interface language's catalog (studioMID added Korean).
 
 /// One step of a tutorial: what to do, and the tool it chooses or the command it runs, if any.
 pub struct Step {
@@ -17,14 +17,19 @@ impl Step {
     /// names no tool or has no bracketed name.
     pub fn tool_name(&self) -> Option<(&'static str, &'static str, &'static str)> {
         self.tool?;
-        let (before, rest) = self.text.split_once('[')?;
+        let (before, rest) = self.shown().split_once('[')?;
         let (name, after) = rest.split_once(']')?;
         Some((before, name, after))
     }
 
     /// The text as it reads, without the brackets around the tool's name.
     pub fn plain(&self) -> String {
-        self.text.replace(['[', ']'], "")
+        self.shown().replace(['[', ']'], "")
+    }
+
+    /// The step in the interface language (studioMID: the Korean catalog translates the lessons).
+    pub fn shown(&self) -> &'static str {
+        crate::i18n::t(self.text)
     }
 }
 

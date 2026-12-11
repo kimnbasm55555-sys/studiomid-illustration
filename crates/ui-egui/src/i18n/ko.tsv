@@ -10686,3 +10686,677 @@ breakText	Glyphs	글리프
 	Edit Original with:	원본 편집 앱:
 file-filter	Applications	응용 프로그램
 	Contact Studio MID	Studio MID에 문의하기
+
+# studioMID Illustration: strings the upstream Korean catalog lacked, and the Learn panel's lessons.
+	Choose Size, Rotation or Stacking Order.	크기, 회전, 쌓는 순서 중 하나를 고르세요.
+	The selection has no key object.	선택 항목에 기준 개체가 없습니다.
+	Tick Width or Height.	폭이나 높이에 체크하세요.
+	Show Affected Artwork	해당 아트웍 보기
+	Release In:	풀 대상:
+	Nothing is selected.	선택한 것이 없습니다.
+	Tick at least one kind of container.	묶음 종류를 하나 이상 체크하세요.
+	Release All Containers	모든 묶음 풀기
+	Values	값
+	Swatch:	견본:
+	Randomize Fill Colors	칠 색상 무작위로 바꾸기
+	Targets:	맞춤 표시:
+	Inset:	안쪽 여백:
+	Ink:	잉크:
+	Spot Ink Names	별색 잉크 이름
+	File Name and Date	파일 이름과 날짜
+	Type Size:	글자 크기:
+	Place:	위치:
+	Create Screen Print Marks	실크인쇄 표시 만들기
+	Tick a target or a line of text.	맞춤 표시나 글 한 줄을 체크하세요.
+	The opening artboard was deleted. Reopen this dialog to continue.	처음 연 아트보드가 삭제되었습니다. 계속하려면 이 창을 다시 여세요.
+	Artboards:	아트보드:
+	Active Artboard	현재 아트보드
+	Current Fill	현재 칠
+	Layer:	레이어:
+	Name the layer.	레이어 이름을 입력하세요.
+	Use at most 255 characters for the layer name.	레이어 이름은 255자 이내로 입력하세요.
+	The layer holds a clipping mask.	레이어에 클리핑 마스크가 있습니다.
+	There is no current fill.	현재 칠이 없습니다.
+	Flood Fill Artboards	아트보드 전체 칠하기
+	Issues	문제
+	Select Affected Objects	해당 개체 선택
+	Copy Finding	점검 결과 복사
+	Copied finding	점검 결과를 복사했습니다
+	Fold line roles	접는 선 역할
+	Circle Center	원 중심
+	Circle Radii Lines	원 반지름 선
+	Snap Tolerance	물리기 허용 범위
+	Snap When Smart Guides Are Off	스마트 안내선이 꺼져 있어도 물리기
+	Coincidence	겹침
+	Tangents:	접선:
+	Connect tangents	접선 잇기
+	Keep Ends of Selected Segments	선택한 선분의 끝점 유지
+	Edit Points Only	점만 편집
+	Sample Text:	예시 문구:
+	Font Names Containing:	글꼴 이름에 포함된 말:
+	Every Style	모든 스타일
+	Label Each Font	글꼴마다 이름 붙이기
+	Margin:	여백:
+	Add Artboards When Full	꽉 차면 아트보드 추가
+	Create Font Sheet	글꼴 견본표 만들기
+	Type a sample text.	예시 문구를 입력하세요.
+	Step:	간격:
+	Number to Last Text	마지막 문자까지 번호 매기기
+	Remove Unused Texts	쓰지 않는 문자 삭제
+	Shuffle Numbers	번호 섞기
+	Zeros	0 채우기
+	Leading Zeros	앞자리 0
+	Fixed Number of Digits	자릿수 고정
+	Digits:	자릿수:
+	Trailing Zeros	뒷자리 0
+	Make Numbers Sequence	연속 번호 만들기
+	Open a document to convert lengths.	길이를 바꾸려면 문서를 여세요.
+	Scroll	스크롤
+	Character Alternates	대체 글자
+	Custom size and units	원하는 크기와 단위
+	Action	액션
+	Selection widgets	선택 도구 모음
+	Shape widgets	모양 도구 모음
+	Status Bar	상태 표시줄
+	Zoom Presets	확대 비율
+	Documents	문서
+	Isolation mode	격리 모드
+	Isolation path	격리 경로
+	Open-source vector illustration in pure Rust.	오픈 소스 벡터 일러스트레이션 프로그램입니다.
+	Rename Button	버튼 이름 바꾸기
+	Label:	이름:
+	Rename Button…	버튼 이름 바꾸기…
+	Remove from Toolbar	도구 막대에서 빼기
+	Remove Command	명령 빼기
+	Add Command	명령 추가
+	Search Commands	명령 찾기
+	Type to find a command	찾을 명령을 입력하세요
+	No matching commands	맞는 명령이 없습니다
+	Reference Point:	기준점:
+	Artboard Options can only change the document where it was opened.	아트보드 옵션은 처음 연 문서에서만 바꿀 수 있습니다.
+	This artboard was removed.	이 아트보드는 삭제되었습니다.
+	Return to the original drawing to apply Blend Options.	블렌드 옵션을 적용하려면 원래 문서로 돌아가세요.
+	Return to the original drawing to make the blend.	블렌드를 만들려면 원래 문서로 돌아가세요.
+	Select at least two objects to blend.	블렌드할 개체를 두 개 이상 선택하세요.
+	Steps	단계
+	Finish the current edit before applying Blend Options.	블렌드 옵션을 적용하기 전에 지금 하는 편집을 마치세요.
+	Select the original blends before applying these options.	이 옵션을 적용하기 전에 원래 블렌드를 선택하세요.
+	Deselect any selected blends before applying the options for new blends.	새 블렌드 옵션을 적용하기 전에 선택한 블렌드를 해제하세요.
+	Rotation relative to	회전 기준
+	Hue Jitter	색조 흔들림
+	Saturation Jitter	채도 흔들림
+	Brightness Jitter	명도 흔들림
+	Width: Maximum	폭: 최대
+	Width: Mode	폭: 방식
+	Start	시작
+	End	끝
+	Scale: Maximum	비율: 최대
+	Scale: Mode	비율: 방식
+	Tiles	타일
+	Key Color	기준 색상
+	Return to the original drawing to edit its brush	브러시를 편집하려면 원래 문서로 돌아가세요
+	Bullets and Numbering can only change the document where it was opened.	글머리 기호와 번호는 처음 연 문서에서만 바꿀 수 있습니다.
+	Finish the active edit before applying Bullets and Numbering.	글머리 기호와 번호를 적용하기 전에 지금 하는 편집을 마치세요.
+	This adjustment can only apply to the document where it was opened.	이 조정은 처음 연 문서에만 적용할 수 있습니다.
+	Reopen the color adjustment after reverting the drawing	문서를 되돌린 뒤에는 색상 조정을 다시 여세요
+	Variations:	변형:
+	Variations	변형
+	The active document changed while the Color Picker was open	색상 선택 창이 열려 있는 동안 현재 문서가 바뀌었습니다
+	The gradient changed while the Color Picker was open. Reopen this dialog to continue.	색상 선택 창이 열려 있는 동안 그레이디언트가 바뀌었습니다. 계속하려면 이 창을 다시 여세요.
+	The swatch could not be kept because another swatch has its name and color.	같은 이름과 색상의 견본이 이미 있어 이 견본을 저장하지 못했습니다.
+	The Recolor Artwork rows changed while the Color Picker was open	색상 선택 창이 열려 있는 동안 아트웍 색상 재지정 목록이 바뀌었습니다
+	Composite Font	합성 글꼴
+	Character Set	문자 집합
+	Characters	문자
+	Composite Fonts can only change the document where it was opened.	합성 글꼴은 처음 연 문서에서만 바꿀 수 있습니다.
+	Sample	예시
+	Snap Tolerance:	물리기 허용 범위:
+	Speed (cm/s):	속도(cm/s):
+	Speed:	속도:
+	Machine:	기계:
+	Tool Condition:	칼날 상태:
+	Force:	압력:
+	Acceleration:	가속도:
+	Blade Offset (mm):	칼날 오프셋(mm):
+	Blade Depth:	칼날 깊이:
+	Passes:	반복 횟수:
+	Overcut (mm):	오버컷(mm):
+	Layout	배치
+	Place By:	배치 기준:
+	X (mm):	X(mm):
+	Y (mm):	Y(mm):
+	Y places the cut down from the media's top edge. HP-GL writes Y up from the media's bottom edge when Media Length is set, else from the cut's bottom edge, so without Media Length Y does not move the cut in the file.	Y는 용지 위쪽 끝에서 아래로 잰 거리입니다. HP-GL은 용지 길이가 있으면 용지 아래쪽 끝에서, 없으면 재단물 아래쪽 끝에서 위로 Y를 쓰므로, 용지 길이가 없으면 Y를 바꿔도 파일 속 재단 위치는 그대로입니다.
+	Y places the cut down from the media's top edge. CAMM-GL III writes Y up from the cut's bottom edge, so Y does not move the cut in the file: the cut starts at the origin set on the machine.	Y는 용지 위쪽 끝에서 아래로 잰 거리입니다. CAMM-GL III는 재단물 아래쪽 끝에서 위로 Y를 쓰므로 Y를 바꿔도 파일 속 재단 위치는 그대로이고, 재단은 기계에서 정한 원점에서 시작합니다.
+	Distance from the media's top edge.	용지 위쪽 끝에서 잰 거리입니다.
+	Scale (%):	비율(%):
+	Mirror Horizontally	좌우 뒤집기
+	Mirror Vertically	상하 뒤집기
+	Copies per Row:	한 줄에 넣을 개수:
+	Spacing (mm):	간격(mm):
+	Media Width (mm):	용지 폭(mm):
+	Media Length (mm):	용지 길이(mm):
+	Cutter for This Machine	이 기계에 맞는 커팅기
+	Connection	연결
+	Connection:	연결:
+	Cutter:	커팅기:
+	Serial Port:	시리얼 포트:
+	Speed (bits per second):	속도(초당 비트):
+	Address:	주소:
+	File or Device:	파일 또는 장치:
+	Export Cut File	재단 파일 내보내기
+	Dry Run	시험 실행
+	Send	보내기
+	Sending to a cutter needs the desktop app: export the cut file instead.	커팅기로 바로 보내려면 데스크톱 프로그램이 필요합니다. 대신 재단 파일을 내보내세요.
+	Cancel Send	보내기 취소
+	Cut order, by start point in mm: {starts}.	재단 순서(시작점, mm): {starts}.
+	{n} more paths follow.	패스 {n}개가 더 있습니다.
+	Toolpaths on the media	용지 위 칼날 경로
+	Paths: {paths}. Cut: {cut} mm. Travel: {travel} mm. About {minutes} min at {speed} mm/s.	패스: {paths}개. 재단: {cut}mm. 이동: {travel}mm. {speed}mm/s로 약 {minutes}분.
+	Media: {width} × {length} mm.	용지: {width} × {length}mm.
+	Media: {width} mm wide.	용지: 폭 {width}mm.
+	No media size: the preview shows the cut's own box.	용지 크기가 없어 재단물 크기로 미리 보여 줍니다.
+	These machine settings have not been checked on the machine itself.	이 기계 설정은 실제 기계에서 확인하지 않았습니다.
+	Dry run: {lines} commands, {bytes} bytes. Nothing was sent.	시험 실행: 명령 {lines}개, {bytes}바이트. 아무것도 보내지 않았습니다.
+	… {n} more lines	… {n}줄 더 있음
+	Program	프로그램
+	Sending to a cutter is experimental: it has not been tried on a machine yet.	커팅기로 보내기는 시험 기능이며 아직 실제 기계에서 써 보지 않았습니다.
+	Waiting for the cutter to be ready…	커팅기가 준비되기를 기다리는 중…
+	Waiting for the cutter to find the registration marks…	커팅기가 맞춤 표시를 찾기를 기다리는 중…
+	Sending: {sent} of {total} bytes.	보내는 중: {total}바이트 중 {sent}바이트.
+	Closing the connection…	연결을 닫는 중…
+	Opening the connection…	연결하는 중…
+	Wrote {bytes} bytes to {file}.	{file}에 {bytes}바이트를 썼습니다.
+	Sent {bytes} bytes to the cutter.	커팅기로 {bytes}바이트를 보냈습니다.
+	The cutter may have received part of the job before the send failed and may still cut what it received.	보내기가 실패하기 전에 커팅기가 일부를 받았을 수 있으며, 받은 부분은 그대로 재단할 수 있습니다.
+	At least {sent} of {total} bytes had gone out before the send failed; the cutter may still cut what it received.	보내기가 실패하기 전에 {total}바이트 중 적어도 {sent}바이트가 나갔습니다. 커팅기는 받은 부분을 그대로 재단할 수 있습니다.
+	Units & Scale	단위와 비율
+	Dimension Lines	치수선
+	Extension Lines	보조선
+	Dimension Text	치수 문자
+	Arrow Style	화살표 모양
+	Font Style	글꼴 스타일
+	Dimension Type	치수 종류
+	Document Setup can only change the document where it was opened.	문서 설정은 처음 연 문서에서만 바꿀 수 있습니다.
+	Reopen Document Setup after reverting the drawing.	문서를 되돌린 뒤에는 문서 설정을 다시 여세요.
+	Grid Colors: {number}	격자 색상: {number}
+	Superscript Size:	위 첨자 크기:
+	Superscript Position:	위 첨자 위치:
+	Subscript Size:	아래 첨자 크기:
+	Subscript Position:	아래 첨자 위치:
+	Tones	톤
+	Unit	단위
+	External References	외부 참조
+	Names no file	파일 이름이 없음
+	Not found: {path}	찾을 수 없음: {path}
+	Locate…	찾기…
+	DXF and DWG Drawings	DXF와 DWG 도면
+	Always Export Group as Block Reference	그룹은 항상 블록 참조로 내보내기
+	DWG Options	DWG 옵션
+	Adjustments	조정
+	Return to the original drawing to apply these effects	이 효과를 적용하려면 원래 문서로 돌아가세요
+	The Effect Gallery is closed	효과 갤러리가 닫혔습니다
+	Finish the current edit before applying the effects	효과를 적용하기 전에 지금 하는 편집을 마치세요
+	Return to the original drawing to apply the envelope	둘러싸기를 적용하려면 원래 문서로 돌아가세요
+	Return to the original drawing to expand the artwork	아트웍을 확장하려면 원래 문서로 돌아가세요
+	Open Export As from the drawing you want to export	내보낼 문서에서 다른 이름으로 내보내기를 여세요
+	Return to the original drawing to export it	내보내려면 원래 문서로 돌아가세요
+	The active document changed. Review the export selection and try again.	현재 문서가 바뀌었습니다. 내보낼 항목을 확인하고 다시 해 보세요.
+	Return to the original drawing to continue	계속하려면 원래 문서로 돌아가세요
+	No window to show the dialog in.	창을 띄울 곳이 없습니다.
+	No plug-in failed to load	불러오지 못한 플러그인이 없습니다
+	{count} more	{count}개 더
+	Plug-ins that didn't load: {count}	불러오지 못한 플러그인: {count}개
+	Retry All	모두 다시 시도
+	{file}: {error}	{file}: {error}
+	Plug-ins loaded on retry: {loaded} of {count}	다시 시도해서 불러온 플러그인: {count}개 중 {loaded}개
+	File Info can only change the document it was opened for.	파일 정보는 처음 연 문서에서만 바꿀 수 있습니다.
+	Reopen File Info after reverting the drawing	문서를 되돌린 뒤에는 파일 정보를 다시 여세요
+	XMP metadata templates	XMP 메타데이터 서식
+	Choose how to merge the template first.	먼저 서식을 합칠 방법을 고르세요.
+	The metadata template is larger than 8 MB.	메타데이터 서식이 8MB보다 큽니다.
+	Return to the original drawing to place or edit the flare	플레어를 넣거나 편집하려면 원래 문서로 돌아가세요
+	Finish the current edit before drawing the flare	플레어를 그리기 전에 지금 하는 편집을 마치세요
+	Return to the original drawing to flatten its transparency	투명도를 병합하려면 원래 문서로 돌아가세요
+	[Custom]	[사용자 정의]
+	Fidelity	정확도
+	Tip	끝
+	Smoothness:	매끄러움:
+	Eyedropper: click the art to sample the point's colour	스포이드: 아트웍을 클릭해 그 점의 색상을 가져옵니다
+	Color Picker...	색상 선택...
+	Color mode	색상 모드
+	Cell Value	셀 값
+	Number of Decimals	소수점 자릿수
+	This graph design belongs to the document that opened the dialog.	이 그래프 디자인은 창을 연 문서에 속해 있습니다.
+	Designs	디자인
+	Column Type	막대 방식
+	Each Design Represents	디자인 하나의 값
+	For Fractions	나머지 값 처리
+	Prefix	앞에 붙일 말
+	This graphic style belongs to the document that opened the dialog.	이 그래픽 스타일은 창을 연 문서에 속해 있습니다.
+	Return to the original drawing to apply Vector Halftone	벡터 망점을 적용하려면 원래 문서로 돌아가세요
+	Pen color	펜 색상
+	This dialog was opened in a different document.	이 창은 다른 문서에서 열었습니다.
+	Page preview	페이지 미리 보기
+	Return to the original drawing to convert its images	이미지를 변환하려면 원래 문서로 돌아가세요
+	Reopen Convert to Indexed Color after reverting the drawing	문서를 되돌린 뒤에는 인덱스 색상으로 변환을 다시 여세요
+	Reduction	색상 줄이기
+	Open a drawing to convert its images	이미지를 변환하려면 문서를 여세요
+	Finish the current edit before converting its images	이미지를 변환하기 전에 지금 하는 편집을 마치세요
+	Linked files	연결된 파일
+	No JavaScript files linked	연결된 JavaScript 파일이 없습니다
+	To link a script here, enter its URL.	스크립트를 연결하려면 주소를 입력하세요.
+	Word Spacing	단어 간격
+	Letter Spacing	글자 간격
+	Glyph Scaling	글리프 비율
+	Add to	추가할 곳
+	Layer Options can only change the document it was opened for.	레이어 옵션은 처음 연 문서에서만 바꿀 수 있습니다.
+	Paint Stops At	칠이 멈추는 곳
+	Gap Preview Color	틈 미리 보기 색상
+	Return to the original drawing to make the brush	브러시를 만들려면 원래 문서로 돌아가세요
+	Create this color group in the document that opened the dialog.	이 색상 그룹은 창을 연 문서에서 만드세요.
+	Manage Profiles	프로필 관리
+	No Color	색상 없음
+	Pixel	픽셀
+	Artboard Layout	아트보드 배치
+	NEW DOCUMENT PROFILES	새 문서 프로필
+	The profile's file is a link or a folder, so new documents get the default settings	프로필 파일이 바로 가기나 폴더여서 새 문서는 기본 설정으로 만들어집니다
+	There is no window to show New Document in.	새 문서 창을 띄울 곳이 없습니다.
+	Return to the original drawing to create this swatch	이 견본을 만들려면 원래 문서로 돌아가세요
+	Return to the original drawing to create the mosaic.	모자이크를 만들려면 원래 문서로 돌아가세요.
+	Reopen Create Object Mosaic after Undo, Redo or a canceled edit.	실행 취소, 다시 실행, 편집 취소 뒤에는 개체 모자이크 만들기를 다시 여세요.
+	Select the original image to create the mosaic.	모자이크를 만들려면 원래 이미지를 선택하세요.
+	Preview is paused. Return to the document this dialog was opened for.	미리 보기가 멈췄습니다. 이 창을 연 문서로 돌아가세요.
+	Folder Name	폴더 이름
+	Package can only save and collect the document where it was opened.	패키지는 처음 연 문서만 저장하고 모을 수 있습니다.
+	Split Into Grid can only change the document where it was opened.	격자로 나누기는 처음 연 문서에서만 바꿀 수 있습니다.
+	Finish the active edit before applying Split Into Grid.	격자로 나누기를 적용하기 전에 지금 하는 편집을 마치세요.
+	Return to the document where this dialog opened.	이 창을 연 문서로 돌아가세요.
+	Finish the active edit before confirming.	확인하기 전에 지금 하는 편집을 마치세요.
+	The path dialog is closed.	패스 창이 닫혔습니다.
+	Return to the opening drawing, or reopen this dialog after File Revert.	처음 연 문서로 돌아가거나, 되돌리기를 했다면 이 창을 다시 여세요.
+	The Split Into Grid dialog is closed.	격자로 나누기 창이 닫혔습니다.
+	Define Grid can only change the document where it was opened.	격자 정의는 처음 연 문서에서만 바꿀 수 있습니다.
+	Automatic Plane Positioning	평면 자동 위치 지정
+	Anchor Point of Perspective Artwork	원근 아트웍의 기준점
+	Intersection of Gridlines	격자선이 만나는 점
+	Perspective Plane Options can only change the document where it was opened.	원근 평면 옵션은 처음 연 문서에서만 바꿀 수 있습니다.
+	The perspective plane is missing	원근 평면이 없습니다
+	Placement Options can only change the document where it was opened.	배치 옵션은 처음 연 문서에서만 바꿀 수 있습니다.
+	Reopen Placement Options after Undo, Redo or a canceled edit.	실행 취소, 다시 실행, 편집 취소 뒤에는 배치 옵션을 다시 여세요.
+	The drawing was closed while its export options were open	내보내기 옵션이 열려 있는 동안 문서가 닫혔습니다
+	The drawing was reverted while its export options were open	내보내기 옵션이 열려 있는 동안 문서가 되돌려졌습니다
+	Dither Amount:	디더 양:
+	Transparency Dither:	투명도 디더:
+	Transparency Dither Amount:	투명도 디더 양:
+	Send PDF directly (bypass driver)	PDF를 프린터로 바로 보내기(드라이버 거치지 않음)
+	Writes the print-ready PDF to the printer's TCP/IP RAW port, for PCL-only drivers that change the custom page size.	인쇄용 PDF를 프린터의 TCP/IP RAW 포트로 바로 보냅니다. 사용자 정의 용지 크기를 바꿔 버리는 PCL 전용 드라이버에 씁니다.
+	Finding printers. PDF File and Done are available.	프린터를 찾는 중입니다. PDF 파일과 완료는 지금 쓸 수 있습니다.
+	Return to the original drawing to print it	인쇄하려면 원래 문서로 돌아가세요
+	Printers are ready. Selected printer: {printer}.	프린터가 준비되었습니다. 선택한 프린터: {printer}.
+	Placement	배치
+	The Print Tiling tool placed the pages (uncheck to place them with the placement again)	인쇄 타일링 도구로 페이지를 배치했습니다(체크를 풀면 배치 설정대로 다시 놓습니다)
+	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	시뮬레이션은 겹쳐찍기를 겹쳐찍기 미리 보기처럼 인쇄하고, 색 분판은 항상 겹쳐찍기를 유지합니다. 사전 설정은 인쇄 전에 투명도를 병합합니다(PostScript 파일은 항상 병합합니다).
+	Trim Marks	재단선 표시
+	Registration Marks	맞춤 표시
+	Color Bars	컬러 바
+	Page Information	페이지 정보
+	Printer's Marks Type:	인쇄 표시 종류:
+	Trim Mark Weight:	재단선 두께:
+	lpi	lpi
+	The drawing dragged from was reverted.	끌어온 문서가 되돌려졌습니다.
+	There is no window to show Proof Setup in.	교정 설정 창을 띄울 곳이 없습니다.
+	Add Around Object	개체 둘레에 추가
+	Reopen Rearrange Artboards after reverting the drawing	문서를 되돌린 뒤에는 아트보드 재정렬을 다시 여세요
+	Rearrange Artboards can only change the document where it was opened.	아트보드 재정렬은 처음 연 문서에서만 바꿀 수 있습니다.
+	An artboard selected when the dialog opened was removed.	창을 열 때 선택했던 아트보드가 삭제되었습니다.
+	Recolored without linking to swatches that are gone: {names}	없어진 견본과 연결하지 않고 색상을 바꿨습니다: {names}
+	Pick from Swatches	견본에서 고르기
+	Limit to Library	라이브러리로 제한
+	Color Groups	색상 그룹
+	Harmony Rules	조화 규칙
+	Color display	색상 표시
+	New Color	새 색상
+	Open the original drawing to continue with Recolor with Preset.	사전 설정으로 색상 바꾸기를 계속하려면 원래 문서를 여세요.
+	Relink can only change links in the document where it was opened.	다시 연결은 처음 연 문서의 연결만 바꿀 수 있습니다.
+	The artboards being renamed could not be found.	이름을 바꾸려는 아트보드를 찾을 수 없습니다.
+	The document was reverted. Reopen the dialog to rename artboards.	문서가 되돌려졌습니다. 아트보드 이름을 바꾸려면 창을 다시 여세요.
+	One of the artboards being renamed no longer exists.	이름을 바꾸려는 아트보드 중 하나가 없어졌습니다.
+	Light Settings	조명 설정
+	The last launch of studioMID Illustration stopped while these plug-ins were loading. Any one of them, or none, may be what stopped it.	지난번 studioMID Illustration이 아래 플러그인을 불러오다 멈췄습니다. 이 중 하나가 원인일 수도 있고, 아닐 수도 있습니다.
+	Disable Listed Plug-ins and Continue	목록의 플러그인을 끄고 계속하기
+	Return to the original drawing to save its library	라이브러리를 저장하려면 원래 문서로 돌아가세요
+	Type is written as glyph outlines, which need no fonts.	문자를 글리프 윤곽선으로 저장하므로 글꼴이 없어도 됩니다.
+	The document was reverted. Reopen the dialog to edit saved names.	문서가 되돌려졌습니다. 저장한 이름을 편집하려면 창을 다시 여세요.
+	Saved names can only be edited in the document this dialog was opened for.	저장한 이름은 이 창을 연 문서에서만 편집할 수 있습니다.
+	The script reports an error.	스크립트에서 오류가 났습니다.
+	Picked files	고른 파일
+	Included files not listed: {count}	목록에 없는 포함 파일: {count}개
+	The script asks to print these jobs. Its changes to the documents are kept whether or not you print.	스크립트가 이 작업들을 인쇄하려고 합니다. 인쇄하든 안 하든 스크립트가 문서에 한 변경은 남습니다.
+	Value	값
+	Gap Length	틈 길이
+	Pick Color From	색상 가져올 곳
+	Open a document before drawing a shape	모양을 그리기 전에 문서를 여세요
+	The shape click document is missing	모양을 그리려고 클릭한 문서가 없습니다
+	Switch back to the document where you clicked to draw the shape	모양을 그리려고 클릭한 문서로 돌아가세요
+	The document where you clicked to draw the shape has closed	모양을 그리려고 클릭한 문서가 닫혔습니다
+	The shape click position is missing	모양을 그릴 클릭 위치가 없습니다
+	The slice selection changed while the dialog was open.	창이 열려 있는 동안 선택한 분할 영역이 바뀌었습니다.
+	Return to the original drawing to replace its punctuation	문장 부호를 바꾸려면 원래 문서로 돌아가세요
+	Horizontal Gap	가로 간격
+	Vertical Gap	세로 간격
+	Fill the Artboard	아트보드 채우기
+	Rotate 180°	180° 회전
+	Every Other Column	한 열 건너
+	Every Other Row	한 행 건너
+	Step and Repeat	단계와 반복
+	Return to the original drawing to edit its SVG filters	SVG 필터를 편집하려면 원래 문서로 돌아가세요
+	Reopen Apply SVG Filter after reverting the drawing	문서를 되돌린 뒤에는 SVG 필터 적용을 다시 여세요
+	Select an SVG filter	SVG 필터를 고르세요
+	Write each artboard, or the bounds of all art when off	아트보드마다 저장합니다. 끄면 전체 아트웍 범위로 저장합니다
+	The document has no artboards	문서에 아트보드가 없습니다
+	Code	코드
+	Return to the original drawing to edit this swatch	이 견본을 편집하려면 원래 문서로 돌아가세요
+	Finish the current edit before changing this swatch	이 견본을 바꾸기 전에 지금 하는 편집을 마치세요
+	Hex Color	16진수 색상
+	This symbol belongs to the document that opened the dialog.	이 심볼은 창을 연 문서에 속해 있습니다.
+	The selected artwork changed. Restore the selection to continue.	선택한 아트웍이 바뀌었습니다. 계속하려면 선택을 되돌리세요.
+	Return to the original drawing to change its symbol set density	심볼 세트 밀도를 바꾸려면 원래 문서로 돌아가세요
+	Reopen Symbolism Tools Options after reverting the drawing	문서를 되돌린 뒤에는 심볼 도구 옵션을 다시 여세요
+	Tate-chu-yoko Settings can only change the document where it was opened.	세로쓰기 속 가로쓰기 설정은 처음 연 문서에서만 바꿀 수 있습니다.
+	Select the original artwork to export it, or reopen Text Export Options.	내보내려면 원래 아트웍을 선택하거나 텍스트 내보내기 옵션을 다시 여세요.
+	Platform	플랫폼
+	Return to the original drawing to apply the effect	효과를 적용하려면 원래 문서로 돌아가세요
+	Finish the current edit before applying the effect	효과를 적용하기 전에 지금 하는 편집을 마치세요
+	Art box	아트 상자
+	Symbol	심볼
+	Map Art surface	아트 입힐 면
+	Materials	재질
+	Graphics map onto the Plane, Extrude, Revolve and Inflate object types.	그래픽은 평면, 돌출, 회전, 부풀리기 개체에 입힐 수 있습니다.
+	The selected objects have different graphics.	선택한 개체들의 그래픽이 서로 다릅니다.
+	Mapped graphics	입힌 그래픽
+	Pick a graphic above to map it onto the object.	위에서 그래픽을 골라 개체에 입히세요.
+	Face	면
+	Mapped graphic	입힌 그래픽
+	Remove Graphic	그래픽 빼기
+	Roughness	거칠기
+	Metallic	금속성
+	Select a 3D object to map the graphic onto it.	그래픽을 입힐 3D 개체를 선택하세요.
+	Add art with Add as Single Graphic, or drop art here.	단일 그래픽으로 추가를 누르거나 아트웍을 여기에 끌어다 놓으세요.
+	Add as Single Graphic	단일 그래픽으로 추가
+	Snap Where the Arc Continues a Path	호가 패스에 이어지는 곳에 물리기
+	Join to Open Path Ends	열린 패스 끝에 잇기
+	Return to the original drawing to apply the transform	변형을 적용하려면 원래 문서로 돌아가세요
+	Scale mode	비율 방식
+	no window	창 없음
+	These changes belong to the document this dialog was opened for.	이 변경은 이 창을 연 문서에 적용됩니다.
+	Variation	변형
+	Warichu Settings can only change the document where it was opened.	와리추(두 줄 넣기) 설정은 처음 연 문서에서만 바꿀 수 있습니다.
+	Side 1	1쪽
+	Side 2	2쪽
+	Total Width	전체 폭
+	The document was reverted. Reopen Width Point Edit.	문서가 되돌려졌습니다. 폭 점 편집을 다시 여세요.
+	The drawing was reverted while its file dialog was open	파일 창이 열려 있는 동안 문서가 되돌려졌습니다
+	The selection changed. Run Export Selection again.	선택이 바뀌었습니다. 선택 항목 내보내기를 다시 실행하세요.
+	Run on its own when the selection, a document or a layer changes	선택, 문서, 레이어가 바뀌면 저절로 실행
+	Show a panel of its own in Window › Plug-ins	윈도우 › 플러그인에 자체 패널 표시
+	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.	언어 팩은 영어 말고 다른 언어의 맞춤법 검사와 하이픈 넣기를 더합니다. 다른 Craft 앱과 함께 씁니다.
+	Language packs can't be installed in the browser yet: only English is spell-checked here.	브라우저에서는 아직 언어 팩을 설치할 수 없어 여기서는 영어만 맞춤법을 검사합니다.
+	Spelling and hyphenation	맞춤법과 하이픈 넣기
+	Couldn't get the list of Language packs: {error}	언어 팩 목록을 가져오지 못했습니다: {error}
+	There is no Language pack for {language} yet.	{language} 언어 팩은 아직 없습니다.
+	Couldn't install the {language} Language pack: {error}	{language} 언어 팩을 설치하지 못했습니다: {error}
+	The {language} Language pack is installed.	{language} 언어 팩을 설치했습니다.
+	The {language} Language pack is removed.	{language} 언어 팩을 삭제했습니다.
+	Couldn't remove the {language} Language pack: {error}	{language} 언어 팩을 삭제하지 못했습니다: {error}
+	Installing… {percent}%	설치하는 중… {percent}%
+	Language packs aren't available: there is no font store folder for this user.	이 사용자에게 글꼴 저장 폴더가 없어 언어 팩을 쓸 수 없습니다.
+	Downloading is off. Install or Refresh List turns it on, for every Craft app.	내려받기가 꺼져 있습니다. 설치나 목록 새로 고침을 누르면 모든 Craft 앱에서 켜집니다.
+	Packs come from a test list: {source}	시험용 목록에서 팩을 가져옵니다: {source}
+	Refresh List	목록 새로 고침
+	Getting the list of languages…	언어 목록을 가져오는 중…
+	Installed	설치됨
+	No Language packs are installed.	설치한 언어 팩이 없습니다.
+	Available	설치 가능
+	The list of Language packs hasn't been fetched yet: Refresh List gets it.	언어 팩 목록을 아직 가져오지 않았습니다. 목록 새로 고침을 누르세요.
+	Install	설치
+	{language} spelling and hyphenation need a Language pack.	{language} 맞춤법 검사와 하이픈 넣기에는 언어 팩이 필요합니다.
+	Apply {filter}	{filter} 적용
+	Reading the file…	파일을 읽는 중…
+	not an application	프로그램이 아님
+	Top Left Corner	왼쪽 위 모서리
+	Top Right Corner	오른쪽 위 모서리
+	Bottom Right Corner	오른쪽 아래 모서리
+	Bottom Left Corner	왼쪽 아래 모서리
+	Corner options	모서리 옵션
+	Rounding	둥글리기
+	A linked color swatch can only be applied in its own document.	연결된 색상 견본은 그 견본이 있는 문서에서만 쓸 수 있습니다.
+	Stroke: click to edit the gradient, Shift-click for the color mixer	선: 클릭하면 그레이디언트 편집, Shift+클릭하면 색상 혼합기
+	Fill: click to edit the gradient, Shift-click for the color mixer	칠: 클릭하면 그레이디언트 편집, Shift+클릭하면 색상 혼합기
+	Select an action to play	실행할 액션을 고르세요
+	Align To	정렬 기준
+	Duplicate Items	항목 복제
+	Delete Items	항목 삭제
+	Duplicate Stroke	선 복제
+	Delete Stroke	선 삭제
+	Duplicate Fill	칠 복제
+	Delete Fill	칠 삭제
+	Hide Stroke	선 숨기기
+	Show Stroke	선 보이기
+	Hide Fill	칠 숨기기
+	Show Fill	칠 보이기
+	Duplicate Effects	효과 복제
+	Delete Effects	효과 삭제
+	Delete Effect	효과 삭제
+	Hide Effect	효과 숨기기
+	Show Effect	효과 보이기
+	Edit Effect…	효과 편집…
+	{row} swatch	{row} 견본
+	Characters fill swatch	문자 칠 견본
+	Click to choose a swatch	클릭해서 견본 고르기
+	Export {count} Assets…	자산 {count}개 내보내기…
+	Remove {count} Assets	자산 {count}개 빼기
+	Export Asset…	자산 내보내기…
+	Select Artwork on Canvas	캔버스에서 아트웍 선택
+	Apply a saved preset first	먼저 저장한 사전 설정을 적용하세요
+	Distance:	거리:
+	Duplicate Brushes	브러시 복제
+	Delete Brushes	브러시 삭제
+	The selected text changed. Restore the selection to continue.	선택한 문자가 바뀌었습니다. 계속하려면 선택을 되돌리세요.
+	Add This Color to Swatches	이 색상을 견본에 추가
+	Save Color Group to Swatches	색상 그룹을 견본에 저장
+	RGB	RGB
+	HSB	HSB
+	Harmony wheel	조화 색상환
+	Theme colors	테마 색상
+	Hex	16진수
+	Hex with Alpha	16진수(투명도 포함)
+	CSS rgb()	CSS rgb()
+	CSS hsl()	CSS hsl()
+	CSS oklch()	CSS oklch()
+	CMYK Values	CMYK 값
+	Copy Color As	색상 복사 형식
+	Document colors	문서 색상
+	Color vision preview	색각 미리 보기
+	Closest Passing Color	기준을 통과하는 가장 가까운 색상
+	Offline Image Trace styles, made on this computer	이 컴퓨터에서 만든 오프라인 이미지 추적 스타일
+	Styles	스타일
+	Offline styles do not use prompts	오프라인 스타일은 프롬프트를 쓰지 않습니다
+	Making the Concept to Vector styles	컨셉을 벡터로 스타일을 만드는 중
+	Generate	생성
+	The preview leaves out part of this style	미리 보기에는 이 스타일의 일부가 빠져 있습니다
+	Insert Selected	선택 항목 넣기
+	Notes	메모
+	CSS code	CSS 코드
+	(No artwork selected)	(선택한 아트웍 없음)
+	Overprints	겹쳐찍기
+	Flattener options	병합 옵션
+	Insert Glyph	글리프 넣기
+	Apply Alternate	대체 글자 적용
+	The stop was changed by another edit. No stop is selected.	다른 편집으로 정지점이 바뀌어 선택한 정지점이 없습니다.
+	Another edit was canceled. The stop is selected again.	다른 편집이 취소되어 정지점을 다시 선택했습니다.
+	Spread	퍼짐
+	Gradient Fill	그레이디언트 칠
+	Show Presets	사전 설정 보이기
+	Hide Presets	사전 설정 숨기기
+	Save Gradient Preset…	그레이디언트 사전 설정 저장…
+	Delete Gradient Preset	그레이디언트 사전 설정 삭제
+	No gradient to save	저장할 그레이디언트가 없습니다
+	Create New Document from Current State	현재 상태로 새 문서 만들기
+	Step to This State	이 상태로 가기
+	That history state is no longer available.	그 작업 내역 상태는 더 이상 없습니다.
+	Preset	사전 설정
+	Eyedropper: click the source image to sample the ignored color	스포이드: 원본 이미지를 클릭해 무시할 색상을 가져옵니다
+	Tracing Settings	추적 설정
+	Target appearance: targeted, additional appearance or transparency	대상 모양새: 지정됨, 추가 모양새나 투명도 있음
+	Target appearance: targeted, basic appearance	대상 모양새: 지정됨, 기본 모양새
+	Target appearance: not targeted, additional appearance or transparency	대상 모양새: 지정 안 됨, 추가 모양새나 투명도 있음
+	Target appearance: not targeted, basic appearance	대상 모양새: 지정 안 됨, 기본 모양새
+	Target {row}	{row} 대상 지정
+	Select art of {row}	{row}의 아트웍 선택
+	Select Art of Highlighted Rows	강조한 행의 아트웍 선택
+	There is no window to show the dialog in	창을 띄울 곳이 없습니다
+	No library is open	열린 라이브러리가 없습니다
+	No matching images	맞는 이미지가 없습니다
+	Copy Location	위치 복사
+	Show Missing Links	없는 연결 보기
+	Turn Off	끄기
+	Turn On	켜기
+	Text Overflow	넘치는 문자
+	Image Resolution	이미지 해상도
+	Missing font; fallback will be used	글꼴이 없어 대체 글꼴을 씁니다
+	Missing font style; closest style will be used	글꼴 스타일이 없어 가장 비슷한 스타일을 씁니다
+	Text past the frame will be left out	틀 밖으로 넘친 문자는 빠집니다
+	Linked file is missing	연결된 파일이 없습니다
+	Linked file changed; update it before delivery	연결된 파일이 바뀌었습니다. 넘기기 전에 업데이트하세요
+	Image resolution is below the minimum	이미지 해상도가 최소 기준보다 낮습니다
+	Some affected artwork could not be selected. Unlock it or its artboard, or leave isolation mode, then try again.	해당 아트웍 일부를 선택하지 못했습니다. 아트웍이나 아트보드 잠금을 풀거나 격리 모드에서 나온 뒤 다시 해 보세요.
+	Passed	통과
+	Needs attention	확인 필요
+	Not checked	검사 안 함
+	Preflight Options	출력 전 점검 옵션
+	Minimum PPI:	최소 PPI:
+	Active Artboard Only	현재 아트보드만
+	Recheck	다시 점검
+	Open a document to check it before delivery.	넘기기 전에 점검하려면 문서를 여세요.
+	Production Preflight	출력 전 점검
+	Preflight updates when the edit finishes.	편집이 끝나면 점검 결과가 바뀝니다.
+	Preflight could not complete	점검을 마치지 못했습니다
+	Findings	점검 결과
+	Select and Zoom	선택하고 확대
+	Resolution inside resource art or placed documents is not checked.	리소스 아트웍이나 가져온 문서 안의 해상도는 점검하지 않습니다.
+	Checks update after edits. Linked files are rechecked every two seconds.	편집 뒤에 점검 결과가 바뀝니다. 연결된 파일은 2초마다 다시 점검합니다.
+	These checks do not certify an exported file.	이 점검이 내보낸 파일을 보증하지는 않습니다.
+	Open a document to see its properties.	속성을 보려면 문서를 여세요.
+	Word Gap	단어 간격
+	Line Gap	줄 간격
+	Pivot	회전축
+	Matching fonts	맞는 글꼴
+	Apply Font	글꼴 적용
+	Copy Line	줄 복사
+	Hide Plate	판 숨기기
+	Show Plate	판 보이기
+	Show Only This Plate	이 판만 보이기
+	Loading color profiles requires a desktop file picker.	색상 프로필을 불러오려면 데스크톱 파일 선택 창이 필요합니다.
+	Relative Colorimetric	상대 색도계
+	Absolute Colorimetric	절대 색도계
+	Profile	프로필
+	Variable Width Profile: {profile}	가변 폭 프로필: {profile}
+	Do you want to reset profiles?	프로필을 초기화할까요?
+	Lens	렌즈
+	Events	이벤트
+	Remove Event	이벤트 빼기
+	Removed SVG event {event}	SVG 이벤트 {event}을(를) 뺐습니다
+	Finish the active edit first.	먼저 지금 하는 편집을 마치세요.
+	Object type	개체 종류
+	Replace the selected 3D objects with the edges of their faces, as stroked paths.	선택한 3D 개체를 면의 모서리 선(선 패스)으로 바꿉니다.
+	Expand as Wireframes	와이어프레임으로 확장
+	Rendered	렌더링
+	Low Quality	낮은 품질
+	Medium Quality	보통 품질
+	High Quality	높은 품질
+	Raster Settings…	래스터 설정…
+	Graphic handles	그래픽 핸들
+	Resolution (ppi):	해상도(ppi):
+	Raster Settings	래스터 설정
+	Return to the original drawing to change its raster settings.	래스터 설정을 바꾸려면 원래 문서로 돌아가세요.
+	The document was reverted. Reopen this dialog to continue.	문서가 되돌려졌습니다. 계속하려면 이 창을 다시 여세요.
+	Reopen Raster Settings after Undo, Redo or a canceled edit.	실행 취소, 다시 실행, 편집 취소 뒤에는 래스터 설정을 다시 여세요.
+	The objects were changed, deleted or locked. Reopen Raster Settings to continue.	개체가 바뀌거나 삭제되거나 잠겼습니다. 계속하려면 래스터 설정을 다시 여세요.
+	Vertical Shear	세로 기울이기
+	Star Properties:	별 속성:
+	Line Length	선 길이
+	Line Angle	선 각도
+	Pie Start Angle	부채꼴 시작 각도
+	Pie End Angle	부채꼴 끝 각도
+	Side Length	변 길이
+	Sides	변 개수
+	Opacity mask thumbnails	불투명 마스크 미리 보기
+	Blend Mode	혼합 모드
+	A data set needs a name	데이터 세트에 이름이 필요합니다
+	Return to the original drawing to place the file	파일을 가져오려면 원래 문서로 돌아가세요
+	Concept to Vector	컨셉을 벡터로
+	Let AI agents use this window	AI 에이전트가 이 창을 쓰도록 허용
+	spelling dictionary hyphenation language download install remove	맞춤법 사전 하이픈 언어 내려받기 설치 삭제
+	Reset All Warning Dialogs	모든 경고 창 다시 보이기
+	Agents can't change the agent settings: the person sets them in Preferences › AI Integrations.	에이전트는 에이전트 설정을 바꿀 수 없습니다. 사람이 환경 설정 › AI 연동에서 정합니다.
+	The agent settings were changed while automation used this window, so they were put back: only the person at the keyboard can change them. Close Preferences and open it again to change them.	자동화가 이 창을 쓰는 동안 에이전트 설정이 바뀌어 원래대로 돌렸습니다. 설정은 직접 키보드 앞에 있는 사람만 바꿀 수 있습니다. 바꾸려면 환경 설정을 닫았다가 다시 여세요.
+	in	in
+	Reading the installed fonts…	설치된 글꼴을 읽는 중…
+	Keyboard Shortcuts	단축키
+	From Center	중심에서
+	Ignore Fill Areas	칠 영역 무시
+	Crop Box	자르기 상자
+	Tracing the colors…	색상을 추적하는 중…
+	Preparing the image…	이미지를 준비하는 중…
+	studioMID Illustration Updates	studioMID Illustration 업데이트
+	Update check is not supported in the web browser.	웹 브라우저에서는 업데이트 확인을 할 수 없습니다.
+	Best of studioMID Illustration	studioMID Illustration 기본기
+	Draw and color a shape	모양 그리고 색 칠하기
+	Combine shapes into one	여러 모양을 하나로 합치기
+	Add a headline	제목 글자 넣기
+	Draw and build	그리고 만들기
+	Draw paths with the Pen	펜으로 패스 그리기
+	Draw smooth curves	매끄러운 곡선 그리기
+	Sketch with the Pencil	연필로 스케치하기
+	Apply color	색 입히기
+	Fill and stroke	칠과 선
+	Add a gradient	그레이디언트 넣기
+	Copy colors from other art	다른 그림의 색 가져오기
+	Set type	글자 넣기
+	Flow text into a shape	모양 안에 글 채우기
+	Type along a path	패스를 따라 글 쓰기
+	Turn type into shapes	글자를 모양으로 바꾸기
+	Choose Type › Create Outlines to turn its letters into paths.	문자 › 윤곽선 만들기를 골라 글자를 패스로 바꾸세요.
+	Choose the [Area Type tool] and click the rectangle's edge.	[영역 문자 도구]를 고르고 사각형 테두리를 클릭하세요.
+	Choose the [Curvature tool].	[곡률 도구]를 고르세요.
+	Choose the [Direct Selection tool] and drag a point to reshape the curve.	[직접 선택 도구]를 고르고 점을 끌어 곡선 모양을 바꾸세요.
+	Choose the [Ellipse tool] and draw two circles that overlap.	[원 도구]를 고르고 서로 겹치는 원 두 개를 그리세요.
+	Choose the [Eyedropper tool] and click the art whose colors you want.	[스포이드 도구]를 고르고 가져올 색이 있는 그림을 클릭하세요.
+	Choose the [Gradient tool] and click the object to give it a gradient.	[그레이디언트 도구]를 고르고 개체를 클릭해 그레이디언트를 넣으세요.
+	Choose the [Pen tool].	[펜 도구]를 고르세요.
+	Choose the [Pencil tool].	[연필 도구]를 고르세요.
+	Choose the [Rectangle tool] in the toolbar.	도구 막대에서 [사각형 도구]를 고르세요.
+	Choose the [Selection tool] and drag across both circles to select them.	[선택 도구]를 고르고 두 원을 가로질러 끌어서 함께 선택하세요.
+	Choose the [Shape Builder tool] and drag across the parts you want to merge.	[모양 빌더 도구]를 고르고 합칠 부분을 가로질러 끄세요.
+	Choose the [Smooth tool] and drag along the line to even it out.	[매끄럽게 도구]를 고르고 선을 따라 끌어 고르게 다듬으세요.
+	Choose the [Type on a Path tool] and click the path.	[패스 상의 문자 도구]를 고르고 패스를 클릭하세요.
+	Choose the [Type tool] and click on the artboard.	[문자 도구]를 고르고 아트보드를 클릭하세요.
+	Click the Fill box under the tools, then pick a color in the Color panel.	도구 아래의 칠 상자를 클릭한 뒤 색상 패널에서 색을 고르세요.
+	Click the Stroke box under the tools, then click another swatch to color the outline.	도구 아래의 선 상자를 클릭한 뒤 다른 견본을 클릭해 테두리 색을 정하세요.
+	Click the double arrow beside the boxes to swap the fill and the stroke.	상자 옆의 양쪽 화살표를 클릭하면 칠과 선이 서로 바뀝니다.
+	Click the first point again to close the shape, or press Enter to leave it open.	첫 점을 다시 클릭하면 모양이 닫히고, Enter를 누르면 열린 채로 끝납니다.
+	Click to place corner points, or drag to pull out a curve.	클릭하면 모서리 점이 찍히고, 끌면 곡선이 나옵니다.
+	Click to place points: the path bends smoothly through each one.	클릭해서 점을 찍으면 패스가 점마다 매끄럽게 휘어집니다.
+	Drag across the object to set the gradient's direction and length.	개체를 가로질러 끌어 그레이디언트의 방향과 길이를 정하세요.
+	Drag on the artboard to draw a rectangle.	아트보드에서 끌어 사각형을 그리세요.
+	Drag to draw a freehand line.	끌어서 자유롭게 선을 그리세요.
+	Draw a curved path with the [Pen tool].	[펜 도구]로 곡선 패스를 그리세요.
+	Draw a rectangle for the text to fill with the [Rectangle tool].	[사각형 도구]로 글이 채워질 사각형을 그리세요.
+	Pick a font and a size in the Character panel.	문자 패널에서 글꼴과 크기를 고르세요.
+	Select a text object with the [Selection tool].	[선택 도구]로 문자 개체를 선택하세요.
+	Select an object with the [Selection tool].	[선택 도구]로 개체를 선택하세요.
+	Select the object to color with the [Selection tool].	[선택 도구]로 색을 칠할 개체를 선택하세요.
+	Type a few words, then press Escape to finish.	몇 단어를 입력하고 Esc를 눌러 마치세요.
+	Type or paste your text: it wraps inside the shape.	글을 입력하거나 붙여 넣으면 모양 안에서 줄이 바뀝니다.
+	Type your text: it follows the path.	글을 입력하면 패스를 따라 놓입니다.
+	With the rectangle still selected, click a color in the Swatches panel to fill it.	사각형을 선택한 채로 견본 패널에서 색을 클릭해 칠하세요.

@@ -176,8 +176,8 @@ fn tutorial_hits() -> Vec<(HelpEntry, Hit)> {
             let hit = Hit {
                 kind: "tutorial",
                 id: tutorial.id.into(),
-                label: tutorial.title.into(),
-                path: vec![skill.title.into()],
+                label: tl!(tutorial.title).into(),
+                path: vec![tl!(skill.title).into()],
                 shortcut: String::new(),
                 english_label: tutorial.title.into(),
                 english_path: vec![skill.title.into()],

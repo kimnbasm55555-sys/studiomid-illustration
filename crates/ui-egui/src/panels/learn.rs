@@ -166,7 +166,7 @@ fn skill_list(app: &mut VectorcraftApp, ui: &mut Ui) {
         let Some((skill, ring)) = rings.iter().find(|(s, _)| s.id == *key) else { return row };
         let count = format!("{}/{}", ring.done, ring.total);
         let named = format!("{} {count}", tl!("Finished"));
-        opens(ListRow::new(skill.title).icon(IconSpec::glyph(ring)).trailing_named(count, named))
+        opens(ListRow::new(tl!(skill.title)).icon(IconSpec::glyph(ring)).trailing_named(count, named))
     });
     let pick = picked(out.events);
     let reset = !app.ui.learn_progress.is_empty() && clicked(&Button::new(tl!("Reset progress")).show(ui));
@@ -179,17 +179,17 @@ fn skill_list(app: &mut VectorcraftApp, ui: &mut Ui) {
 
 /// A skill's title and its tutorials, each finished one with a check mark.
 fn tutorial_list(app: &mut VectorcraftApp, ui: &mut Ui, skill: &'static catalog::Skill) {
-    Text::new(skill.title).role(TypeRole::BodyStrong).show(ui);
+    Text::new(tl!(skill.title)).role(TypeRole::BodyStrong).show(ui);
     let progress = &app.ui.learn_progress;
     let keys: Vec<&'static str> = skill.tutorials.iter().map(|t| t.id).collect();
     let checks: Vec<(&'static catalog::Tutorial, TutorialCheck)> =
         skill.tutorials.iter().map(|t| (t, TutorialCheck(progress.is_finished(t.id)))).collect();
     let source = keyed(&keys, |key: &&'static str| *key);
-    let out = List::new(skill.title).select(SelectMode::Single).show_items(ui, &source, &mut |key, _| {
+    let out = List::new(tl!(skill.title)).select(SelectMode::Single).show_items(ui, &source, &mut |key, _| {
         let row = ListRow::new(*key);
         let Some((tutorial, check)) = checks.iter().find(|(t, _)| t.id == *key) else { return row };
-        let row = ListRow::new(tutorial.title).icon(IconSpec::glyph(check));
-        opens(if check.0 { row.accessible_name(format!("{}, {}", tutorial.title, tl!("Finished"))) } else { row })
+        let row = ListRow::new(tl!(tutorial.title)).icon(IconSpec::glyph(check));
+        opens(if check.0 { row.accessible_name(format!("{}, {}", tl!(tutorial.title), tl!("Finished"))) } else { row })
     });
     if let Some(id) = picked(out.events) {
         run(app, "learn.show", json!({ "tutorial": id }));
@@ -201,7 +201,7 @@ fn tutorial_list(app: &mut VectorcraftApp, ui: &mut Ui, skill: &'static catalog:
 /// (`learn.markStep`). The tool's name in a step is a link that shows where the tool is
 /// (`learn.locateTool`).
 fn steps(app: &mut VectorcraftApp, ui: &mut Ui, tutorial: &'static catalog::Tutorial) {
-    Text::new(tutorial.title).role(TypeRole::BodyStrong).show(ui);
+    Text::new(tl!(tutorial.title)).role(TypeRole::BodyStrong).show(ui);
     let markable = app.ui.learn_practice.opened.contains(&tutorial.id) && !app.ui.learn_progress.is_finished(tutorial.id);
     let mut locate = None;
     let mut marked = None;
@@ -245,7 +245,7 @@ pub(crate) fn step_text(ui: &mut Ui, step: &catalog::Step) -> bool {
             clicked(&Link::new(name).in_sentence(before, after).tooltip(tl!("Show where this tool is")).show(ui))
         }
         _ => {
-            Text::new(step.text).show(ui);
+            Text::new(step.shown()).show(ui);
             false
         }
     }
