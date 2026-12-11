@@ -27,9 +27,18 @@ jobs:
         run: |
           curl -sL https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-unknown-linux-gnu.tar.gz | tar xz
           sudo mv trunk /usr/local/bin/
+      # 한글 등 웹에서 쓰는 글꼴 (공식 빌드와 같은 커밋). 한국어 화면은 이 글꼴(NanumGothic)이 있어야 켜짐
+      - uses: actions/checkout@v4
+        with:
+          repository: storytold/craft-fonts
+          ref: 16bbfc3d451fad51971ca3f2a28c1e69e279b67c
+          path: craft-fonts
+          lfs: true
       - name: 웹 빌드
         working-directory: apps/vectorcraft-web
-        run: trunk build --release
+        env:
+          CRAFT_FONTS_DIR: ${{ github.workspace }}/craft-fonts
+        run: trunk build --release && ls -la ../../dist/web ../../dist/web/fonts 2>/dev/null | head -40
       - name: 크기 줄이기 (이름표 떼기, 압축본 만들기)
         run: |
           cd dist/web
