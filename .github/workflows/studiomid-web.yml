@@ -6,6 +6,8 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  pages: write
+  id-token: write
 concurrency:
   group: web-build
   cancel-in-progress: true
@@ -20,6 +22,7 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           cache-targets: true
+          cache-on-failure: true
       - name: trunk
         run: |
           curl -sL https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-unknown-linux-gnu.tar.gz | tar xz
@@ -27,13 +30,22 @@ jobs:
       - name: 웹 빌드
         working-directory: apps/vectorcraft-web
         run: trunk build --release
-      - name: web-dist 브랜치에 올리기
+      - name: 크기 줄이기 (이름표 떼기, 압축본 만들기)
         run: |
           cd dist/web
           rm -rf .stage .trunk-lock
-          git init -q -b web-dist
-          git config user.name "studioMID build"
-          git config user.email "build@studiomid.local"
-          git add -A
-          git commit -qm "web build ${GITHUB_SHA::7}"
-          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" web-dist
+          python3 ../../packaging/studiomid/strip_wasm.py *.wasm
+          for f in *.wasm; do brotli -k -q 11 "$f" || true; gzip -k -9 "$f"; done
+          ls -la
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist/web
+  pages:
+    needs: web
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
