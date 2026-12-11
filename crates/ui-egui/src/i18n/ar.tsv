@@ -7616,7 +7616,7 @@ imageTrace	Outline	مخطط تفصيلي
 @msg	params must be an object or null	يجب أن تكون params كائنًا أو null
 @msg	parent must be a layer or group id	يجب أن يكون parent معرّف طبقة أو مجموعة
 	Parse Color	تحليل اللون
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC) + VectorCraft.	جزء من ArtCraft. MIT OR Apache-2.0. الخطوط: Source Sans 3، Inter، JetBrains Mono (OFL). الأيقونات: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	جزء من ArtCraft. MIT OR Apache-2.0. الخطوط: Source Sans 3، Inter، JetBrains Mono (OFL). الأيقونات: Lucide (ISC) + studioMID Illustration.
 @msg	part of the program isn't valid PostScript text	جزء من البرنامج ليس نص PostScript صالحًا
 	Partial Cut Line	خط قص جزئي
 @msg	parts of the drawing nested too deeply, or past the import limits, were left out	تم استبعاد أجزاء من الرسم متداخلة بعمق شديد أو تتجاوز حدود الاستيراد

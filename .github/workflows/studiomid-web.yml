@@ -34,6 +34,7 @@ jobs:
         run: |
           cd dist/web
           rm -rf .stage .trunk-lock
+          mkdir -p licenses && cp ../../LICENSE-MIT ../../LICENSE-APACHE ../../NOTICE ../../ASSETS.md licenses/ && cp ../../assets/icons/LICENSE-*.txt ../../assets/fonts/OFL-*.txt licenses/ 2>/dev/null || true
           python3 ../../packaging/studiomid/strip_wasm.py *.wasm
           for f in *.wasm; do brotli -k -q 11 "$f" || true; gzip -k -9 "$f"; done
           ls -la
