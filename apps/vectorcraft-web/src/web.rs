@@ -248,7 +248,8 @@ fn detect_language() {
         tags.extend(navigator.language());
     }
     i18n::set_system_locales(tags.as_slice());
-    if let Some(el) = element(LOADING_ID) {
+    // 로고와 이름은 그대로 두고 '불러오는 중' 줄만 그 나라 말로 바꿈
+    if let Some(el) = element("vectorcraft_loading_text") {
         el.set_text_content(Some(i18n::message(i18n::system_lang(), "Loading studioMID Illustration…").as_str()));
     }
 }

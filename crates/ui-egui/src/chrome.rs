@@ -101,8 +101,11 @@ fn leading(ui: &mut Ui, app: &mut VectorcraftApp) {
         let image = || (*brand::image()).clone();
         Picture::new(tl!("studioMID Illustration"), brand::BRAND_KEY, &image).show(ui);
         // 로고 옆에 제품 이름 글자
-        ui.label(egui::RichText::new("studioMID Illustration").strong());
-        ui.label(egui::RichText::new("Beta").small().weak());
+        // 바 높이 가운데에 맞춰 글자를 놓음
+        ui.allocate_ui_with_layout(egui::vec2(0.0, ui.available_height()), egui::Layout::left_to_right(egui::Align::Center), |ui| {
+            ui.add(egui::Label::new(egui::RichText::new("studioMID Illustration").strong()).selectable(false));
+            ui.add(egui::Label::new(egui::RichText::new("Beta").small().weak()).selectable(false));
+        });
     }
     let mut home = menus::home_showing(app);
     let before = home;
