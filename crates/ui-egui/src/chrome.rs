@@ -99,6 +99,9 @@ fn leading(ui: &mut Ui, app: &mut VectorcraftApp) {
     if !matches!(WindowHost::of(ui.ctx()).frame(), Frame::Native) {
         let image = || (*brand::image()).clone();
         Picture::new(tl!("studioMID Illustration"), brand::BRAND_KEY, &image).show(ui);
+        // 로고 옆에 제품 이름 글자
+        ui.label(egui::RichText::new("studioMID Illustration").strong());
+        ui.label(egui::RichText::new("Beta").small().weak());
     }
     let mut home = menus::home_showing(app);
     let before = home;

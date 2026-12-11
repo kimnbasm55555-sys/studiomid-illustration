@@ -31,11 +31,14 @@
       height: calc(100% - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
       display: block; touch-action: none; }
     #vectorcraft_loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
-      color: #b8b8b8; font: 14px system-ui, sans-serif; pointer-events: none; }
+      gap: 14px; color: #b8b8b8; font: 14px system-ui, sans-serif; pointer-events: none; }
+    #vectorcraft_loading .wm { color: #f2f2f2; font-size: 22px; letter-spacing: .01em; }
+    #vectorcraft_loading .wm b { color: #e3242b; font-weight: 700; }
+    #vectorcraft_loading .wm span { font-size: 12px; color: #b8b8b8; vertical-align: super; }
   </style>
 </head>
 <body>
   <canvas id="vectorcraft_canvas"></canvas>
-  <div id="vectorcraft_loading">studioMID Illustration Beta 불러오는 중&hellip;</div>
+  <div id="vectorcraft_loading"><img src="icons/ai.storyteller.vectorcraft.svg" alt="" width="72" height="72"><div class="wm"><b>studioMID</b> Illustration <span>Beta</span></div><div class="ld">불러오는 중&hellip;</div></div>
 </body>
 </html>

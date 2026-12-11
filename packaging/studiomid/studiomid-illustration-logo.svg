@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- studioMID Illustration: MID의 ㄴ자 블록에서 빠져나온 조각이 펜촉이 됨 -->
+  <defs><clipPath id="t"><rect width="512" height="512" rx="112"/></clipPath></defs>
+  <g clip-path="url(#t)">
+    <rect width="512" height="512" fill="#ffffff"/>
+    <path d="M92 168 H212 V316 H336 V424 H92 Z" fill="#b81119"/>
+    <g transform="translate(318 196) rotate(42)">
+      <path d="M-62 -96 H62 V-18 C62 26 28 62 0 118 C-28 62 -62 26 -62 -18 Z" fill="#b81119"/>
+      <path d="M0 -96 H62 V-18 C62 26 28 62 0 118 Z" fill="#7d0b12"/>
+      <rect x="-62" y="-96" width="124" height="22" fill="#e3242b"/>
+      <path d="M0 4 V118" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="0" cy="-2" r="15" fill="#ffffff"/>
+    </g>
+  </g>
+</svg>
