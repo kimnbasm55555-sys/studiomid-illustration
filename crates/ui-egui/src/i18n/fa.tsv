@@ -527,8 +527,8 @@ swatch	Aqua	آکوا
 	Art Optimized	بهینه برای طرح
 	Art Ribbons	نوارهای طرح
 	Art using a deleted global swatch keeps its colour.	طرحی که از نمونه‌رنگ سراسری حذف‌شده استفاده می‌کند رنگ خود را حفظ می‌کند.
-	ArtCraft Website	وبگاه ArtCraft
-	ArtCraft website	وبگاه ArtCraft
+	studioMID Website	وبگاه ArtCraft
+	studioMID website	وبگاه ArtCraft
 	Artboard	بوم هنری
 	Artboard Guides with Cmd/Ctrl + Ruler Drag	راهنماهای بوم هنری با Cmd/Ctrl + کشیدن خط‌کش
 	Artboard Name	نام بوم هنری
@@ -3227,7 +3227,6 @@ mark-style	Japanese	ژاپنی
 	Join Point Text	پیوستن متن نقطه‌ای
 	Join Tool	ابزار پیوستن
 	Join our Discord	به Discord ما بپیوندید
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	به انجمن ArtCraft در Discord بپیوندید (discord.gg/artcraft)
 	Join the lines of each paragraph	پیوستن خطوط هر پاراگراف
 @msg	Join: a subpath went missing	پیوستن: یک زیرمسیر گم شد
 	Joins	اتصال‌ها
@@ -7192,7 +7191,7 @@ font-technology	Variable	متغیر
 	studioMID Illustration Generic CMYK (SWOP-like)	studioMID Illustration CMYK عمومی (شبیه SWOP)
 	studioMID Illustration Help…	راهنمای studioMID Illustration…
 	studioMID Illustration Swatches (.vcswatches)	نمونه‌رنگ‌های studioMID Illustration (.vcswatches)
-file-filter	VectorCraft Template	قالب VectorCraft
+file-filter	studioMID Illustration Template	قالب VectorCraft
 	studioMID Illustration Title Bar on Every Desktop	نوار عنوان studioMID Illustration در همهٔ میزکارها
 	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration CMYK بدون روکش (FOGRA52)
 	studioMID Illustration Updates	به‌روزرسانی‌های studioMID Illustration
@@ -7204,7 +7203,7 @@ file-filter	VectorCraft Template	قالب VectorCraft
 @msg	studioMID Illustration failed to start: {e}	studioMID Illustration راه‌اندازی نشد: {e}
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	فایل‌ها و قالب‌های studioMID Illustration به‌صورت فشرده ذخیره می‌شوند تا کوچک‌تر باشند، مگر اینکه ذخیره‌سازی چیز دیگری تعیین کند؛ ذخیره‌ها برای نسخه‌هایی که نمی‌توانند فایل‌های فشرده را باز کنند فشرده‌نشده می‌مانند.
 	studioMID Illustration is in Safe Mode: no plug-ins load or run until it starts normally.	studioMID Illustration در حالت امن است: تا وقتی به‌طور عادی راه‌اندازی نشود، هیچ افزونه‌ای بارگذاری یا اجرا نمی‌شود.
-	Source code (VectorCraft)	studioMID Illustration در GitHub
+	Source code	studioMID Illustration در GitHub
 	studioMID Illustration Beta	studioMID Illustration در getartcraft.com
 	studioMID Illustration read this script without running it.	studioMID Illustration این اسکریپت را بدون اجرا کردن آن خواند.
 @msg	studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	studioMID Illustration حداکثر {ASE_MAX_ENTRIES} رنگ و گروه را از یک فایل تبادل نمونه‌رنگ می‌خواند و این کتابخانه {entries} مورد دارد

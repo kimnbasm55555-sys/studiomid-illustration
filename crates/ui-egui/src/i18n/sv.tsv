@@ -254,8 +254,8 @@ font-technology	Variable	Variabla
 	Artboard {number}	Rityta {number}
 	Artboard:	Rityta:
 	Artboards	Ritytor
-	ArtCraft Website	ArtCrafts webbplats
-	ArtCraft website	ArtCrafts webbplats
+	studioMID Website	ArtCrafts webbplats
+	studioMID website	ArtCrafts webbplats
 	Artwork Colors	Färger i grafiken
 	As Multiple Assets	Som flera resurser
 	As Single Asset	Som en enda resurs
@@ -1944,7 +1944,6 @@ font-technology	Variable	Variabla
 	Join	Foga samman
 	Join Our Discord	Gå med i vår Discord
 	Join our Discord	Gå med i vår Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Gå med i ArtCraft-gemenskapen på Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Foga samman raderna i varje stycke
 	Join Tool	Sammanfogningsverktyg
 	Justification…	Justering…
@@ -4517,7 +4516,7 @@ digits	Malayalam	Malayalam
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration avslutades inte normalt förra gången. De här dokumenten hade osparade ändringar:
 	studioMID Illustration Help…	VectorCraft-hjälp…
 	studioMID Illustration Beta	studioMID Illustration på getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration på GitHub
+	Source code	studioMID Illustration på GitHub
 	Vectors	Vektorer
 	Version {version} — open-source vector illustration in pure Rust.	Version {version} – vektorillustration med öppen källkod i ren Rust.
 	Version:	Version:
@@ -6913,7 +6912,7 @@ file-filter	Export presets	Exportförinställningar
 file-filter	SVG Compressed	SVG komprimerad
 file-filter	Swatch libraries	Färgrutebibliotek
 file-filter	Templates	Mallar
-file-filter	VectorCraft Template	VectorCraft-mall
+file-filter	studioMID Illustration Template	VectorCraft-mall
 gradient-kind	Radial	Radiell
 mark-style	Japanese	Japanska
 theme	Appearance	Utseende

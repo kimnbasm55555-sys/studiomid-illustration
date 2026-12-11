@@ -25,7 +25,7 @@ pub fn specs() -> Vec<CommandSpec> {
         cmd!(query "help.discord", "Contact Studio MID", ["Help"], None, "{} → {url} the Studio MID contact page", always, |_, _| url(DISCORD_URL.into())),
         cmd!(query "help.website", "studioMID Website", ["Help"], None, "{} → {url}", always, |_, _| url(WEBSITE_URL.into())),
         cmd!(query "help.appPage", "studioMID Illustration Beta", ["Help"], None, "{} → {url} this app's page", always, |_, _| url(app_page_url())),
-        cmd!(query "help.github", "Source code (VectorCraft)", ["Help"], None, "{} → {url} source code, issues and releases", always, |_, _| url(github_url())),
+        cmd!(query "help.github", "Source code", ["Help"], None, "{} → {url} source code, issues and releases", always, |_, _| url(github_url())),
         cmd!(query "help.links", "Links", [], None, "{} → {discord, website, appPage, github}", always, |_, _| {
             Ok(json!({ "discord": DISCORD_URL, "website": WEBSITE_URL, "appPage": app_page_url(), "github": github_url() }))
         }),

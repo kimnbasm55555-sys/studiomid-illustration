@@ -251,8 +251,8 @@ antiAlias	Sharp	Nítido
 	Arrange: Bring to Front	Organizar: Trazer para Frente
 	Arrowheads:	Pontas de Seta:
 	Art using a deleted global swatch keeps its colour.	A arte que usa uma amostra global excluída mantém sua cor.
-	ArtCraft Website	Site do ArtCraft
-	ArtCraft website	Site do ArtCraft
+	studioMID Website	Site do ArtCraft
+	studioMID website	Site do ArtCraft
 	Artboard Options	Opções de Mesa de Trabalho
 	Artboard Options…	Opções de Mesa de Trabalho…
 	Artboard Tool	Ferramenta Mesa de Trabalho
@@ -1728,7 +1728,6 @@ antiAlias	Sharp	Nítido
 	Join Our Discord	Junte-se ao nosso Discord
 	Join Tool	Ferramenta Unir
 	Join our Discord	Junte-se ao nosso Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Junte-se à comunidade do ArtCraft no Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Junte as linhas de cada parágrafo
 	Justification…	Justificação…
 	Keep Formatting	Manter Formatação
@@ -3772,7 +3771,7 @@ digits	Malayalam	Malaiala
 	Vector illustration — fast, open, scriptable.	Ilustração vetorial — rápida, aberta, scriptável.
 	studioMID Illustration Help…	Ajuda do studioMID Illustration…
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	O studioMID Illustration não fechou normalmente da última vez. Estes documentos tinham alterações não salvas:
-	Source code (VectorCraft)	studioMID Illustration no GitHub
+	Source code	studioMID Illustration no GitHub
 	studioMID Illustration Beta	studioMID Illustration em getartcraft.com
 	Vectors	Vetores
 	Version {version} — open-source vector illustration in pure Rust.	Versão {version} — ilustração vetorial de código aberto em Rust puro.
@@ -6709,7 +6708,7 @@ file-filter	Preferences	Preferências
 file-filter	Export presets	Predefinições de exportação
 file-filter	SVG Compressed	SVG Compactado
 file-filter	PDF-compatible .ai	.ai compatível com PDF
-file-filter	VectorCraft Template	Modelo do VectorCraft
+file-filter	studioMID Illustration Template	Modelo do VectorCraft
 file-filter	Templates	Modelos
 diagnostics	render	renderização
 diagnostics	ui	interface

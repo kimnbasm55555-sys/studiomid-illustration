@@ -981,9 +981,9 @@
 	Save Swatch Library…	Uložit knihovnu vzorníku…
 	Symbol Libraries	Knihovny symbolů
 	Help	Nápověda
-	ArtCraft Website	Web ArtCraft
+	studioMID Website	Web ArtCraft
 	studioMID Illustration Beta	studioMID Illustration na getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration na GitHubu
+	Source code	studioMID Illustration na GitHubu
 	Search Commands…	Hledat příkazy…
 	studioMID Illustration Help…	Nápověda studioMID Illustration…
 	Auto Color	Automatická barva
@@ -4747,10 +4747,9 @@ effect	Regular	Pravidelný
 	Recent Files	Nedávné soubory
 	Vector illustration — fast, open, scriptable.	Vektorová ilustrace — rychlá, otevřená, skriptovatelná.
 	Welcome to studioMID Illustration	Vítejte ve VectorCraftu
-	ArtCraft website	Web ArtCraft
+	studioMID website	Web ArtCraft
 	Discord	Discord
 	Join our Discord	Připojit se k našemu Discordu
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Připojte se ke komunitě ArtCraft na Discordu (discord.gg/artcraft)
 	Source code on GitHub	Zdrojový kód na GitHubu
 	All Tools	Všechny nástroje
 	Draw	Kresba
@@ -6833,7 +6832,7 @@ file-filter	Preferences	Předvolby
 file-filter	Export presets	Přednastavení exportu
 file-filter	SVG Compressed	Komprimované SVG
 file-filter	PDF-compatible .ai	.ai kompatibilní s PDF
-file-filter	VectorCraft Template	Šablona VectorCraft
+file-filter	studioMID Illustration Template	Šablona VectorCraft
 file-filter	Templates	Šablony
 diagnostics	render	vykreslení
 diagnostics	ui	rozhraní

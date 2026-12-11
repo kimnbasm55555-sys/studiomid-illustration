@@ -249,8 +249,8 @@ font-technology	Variable	Değişken
 	Artboard {number}	Çalışma yüzeyi {number}
 	Artboard:	Çalışma yüzeyi:
 	Artboards	Çalışma Yüzeyleri
-	ArtCraft Website	ArtCraft Web Sitesi
-	ArtCraft website	ArtCraft web sitesi
+	studioMID Website	ArtCraft Web Sitesi
+	studioMID website	ArtCraft web sitesi
 	Artwork Colors	Sanat Eseri Renkleri
 	As Multiple Assets	Çoklu Varlıklar Olarak
 	As Single Asset	Tek Varlık Olarak
@@ -1823,7 +1823,6 @@ font-technology	Variable	Değişken
 	Join	Katıl
 	Join Our Discord	Discord'umuza Katılın
 	Join our Discord	Discord'umuza katılın
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Discord'daki ArtCraft topluluğuna katılın (discord.gg/artcraft)
 	Join the lines of each paragraph	Her paragrafın satırlarını birleştirin
 	Join Tool	Birleştirme Aracı
 	Justification…	İki Yana Yaslama…
@@ -4367,7 +4366,7 @@ digits	Malayalam	Malayalam
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration geçen sefer normal şekilde kapanmamıştı. Bu belgelerde kaydedilmemiş değişiklikler vardı:
 	studioMID Illustration Help…	studioMID Illustration Yardımı…
 	studioMID Illustration Beta	Getartcraft.com'da studioMID Illustration
-	Source code (VectorCraft)	GitHub'da studioMID Illustration
+	Source code	GitHub'da studioMID Illustration
 	Vectors	Vektörler
 	Version {version} — open-source vector illustration in pure Rust.	Sürüm {version} — saf Rust'ta açık kaynaklı vektör çizimi.
 	Version:	Sürüm:
@@ -6755,7 +6754,7 @@ file-filter	SVG Compressed	Sıkıştırılmış SVG
 file-filter	Swatch libraries	Renk örneği kitaplıkları
 file-filter	Templates	Şablonlar
 file-filter	Tracing presets	İzleme önayarları
-file-filter	VectorCraft Template	VectorCraft Şablonu
+file-filter	studioMID Illustration Template	VectorCraft Şablonu
 gradient-kind	Radial	Radyal
 mark-style	Japanese	Japon
 theme	Appearance	Görünüm

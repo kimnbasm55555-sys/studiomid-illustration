@@ -266,8 +266,8 @@ font-technology	Variable	Variabili
 	Artboard {number}	Tavola da disegno {number}
 	Artboard:	Tavola da disegno:
 	Artboards	Tavole da disegno
-	ArtCraft Website	Sito web di ArtCraft
-	ArtCraft website	Sito web di ArtCraft
+	studioMID Website	Sito web di ArtCraft
+	studioMID website	Sito web di ArtCraft
 	Artwork Colors	Colori della grafica
 	As Multiple Assets	Come più risorse
 	As Single Asset	Come risorsa unica
@@ -1507,7 +1507,7 @@ file-filter	Preferences	Preferenze
 file-filter	Export presets	Predefiniti di esportazione
 file-filter	SVG Compressed	SVG compresso
 file-filter	PDF-compatible .ai	.ai compatibile con PDF
-file-filter	VectorCraft Template	Modello VectorCraft
+file-filter	studioMID Illustration Template	Modello VectorCraft
 file-filter	Templates	Modelli
 	Flattener Preview	Anteprima appiattimento
 	Flip Across	Capovolgi trasversalmente
@@ -2043,7 +2043,6 @@ file-filter	Templates	Modelli
 	Join	Unisci
 	Join Our Discord	Unisciti al nostro Discord
 	Join our Discord	Unisciti al nostro Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Unisciti alla comunità di ArtCraft su Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Unisci le righe di ogni paragrafo
 	Join Tool	Strumento Unisci
 	Justification…	Giustificazione…
@@ -4666,7 +4665,7 @@ digits	Malayalam	Malayalam
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration non si è chiuso correttamente l'ultima volta. Questi documenti avevano modifiche non salvate:
 	studioMID Illustration Help…	Aiuto di studioMID Illustration…
 	studioMID Illustration Beta	studioMID Illustration su getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration su GitHub
+	Source code	studioMID Illustration su GitHub
 	Vectors	Vettori
 	Version {version} — open-source vector illustration in pure Rust.	Versione {version} — illustrazione vettoriale open source in puro Rust.
 	Version:	Versione:

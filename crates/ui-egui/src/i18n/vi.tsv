@@ -291,8 +291,8 @@ font-technology	Variable	Biến thiên
 	Artboard:	Bảng vẽ:
 	Artboards	Các bảng vẽ
 	Artboards: {n}	Bảng vẽ: {n}
-	ArtCraft Website	Trang web ArtCraft
-	ArtCraft website	Trang web ArtCraft
+	studioMID Website	Trang web ArtCraft
+	studioMID website	Trang web ArtCraft
 	Artistic	Nghệ thuật
 	Artwork Colors	Màu sắc tác phẩm
 	As Multiple Assets	Thành nhiều asset
@@ -1723,7 +1723,7 @@ file-filter	Preferences	Tùy chọn
 file-filter	Export presets	Cài đặt sẵn xuất
 file-filter	SVG Compressed	SVG nén
 file-filter	PDF-compatible .ai	.ai tương thích PDF
-file-filter	VectorCraft Template	Mẫu VectorCraft
+file-filter	studioMID Illustration Template	Mẫu VectorCraft
 file-filter	Templates	Mẫu
 	Flattener Preview	Xem trước làm phẳng
 	Flip	Lật
@@ -2354,7 +2354,6 @@ digits	Hindi	Hindi
 	Join	Nối
 	Join Our Discord	Tham gia Discord
 	Join our Discord	Tham gia Discord của chúng tôi
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Tham gia cộng đồng ArtCraft trên Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Nối các dòng trong mỗi đoạn văn
 	Join Tool	Công cụ Nối
 	Joins	Kiểu nối
@@ -5061,7 +5060,7 @@ mark-style	Japanese	Kiểu Nhật
 	studioMID Illustration documents: one locked object, updated when the file changes.	Tài liệu studioMID Illustration: một đối tượng bị khóa, cập nhật khi tệp thay đổi.
 	studioMID Illustration Help…	Trợ giúp studioMID Illustration…
 	studioMID Illustration Beta	studioMID Illustration trên getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration trên GitHub
+	Source code	studioMID Illustration trên GitHub
 	Vectors	Vector
 	Version	Phiên bản
 	Version {version} — open-source vector illustration in pure Rust.	Phiên bản {version} — minh họa vector mã nguồn mở bằng Rust thuần túy.

@@ -1035,9 +1035,9 @@ digits	Malayalam	マラヤーラム数字
 	Save Swatch Library…	スウォッチライブラリを保存…
 	Symbol Libraries	シンボルライブラリ
 	Help	ヘルプ
-	ArtCraft Website	ArtCraft の Web サイト
+	studioMID Website	ArtCraft の Web サイト
 	studioMID Illustration Beta	getartcraft.com の studioMID Illustration
-	Source code (VectorCraft)	GitHub の studioMID Illustration
+	Source code	GitHub の studioMID Illustration
 	Search Commands…	コマンドを検索…
 	studioMID Illustration Help…	studioMID Illustration ヘルプ…
 	Preview	プレビュー
@@ -1269,7 +1269,7 @@ antiAlias	Sharp	シャープ
 	Arrange: Bring to Front	重ね順: 最前面へ
 	Arrowheads:	矢印:
 	Art using a deleted global swatch keeps its colour.	削除したグローバルスウォッチを使っているアートは、そのカラーを保持します。
-	ArtCraft website	ArtCraft の Web サイト
+	studioMID website	ArtCraft の Web サイト
 	Artboard Options	アートボードオプション
 	Artboard Options…	アートボードオプション…
 	Artboard Tool	アートボードツール
@@ -2356,7 +2356,6 @@ antiAlias	Sharp	シャープ
 	Italian	イタリア語
 	Join Tool	結合ツール
 	Join our Discord	Discord に参加
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Discord で ArtCraft コミュニティに参加 (discord.gg/artcraft)
 	Join the lines of each paragraph	段落内の行を連結
 	Justification…	文字組み…
 	Keep Formatting	書式を保持
@@ -4373,7 +4372,7 @@ file-filter	Preferences	環境設定
 file-filter	Export presets	書き出しプリセット
 file-filter	SVG Compressed	SVG 圧縮
 file-filter	PDF-compatible .ai	PDF 互換の .ai
-file-filter	VectorCraft Template	VectorCraft テンプレート
+file-filter	studioMID Illustration Template	VectorCraft テンプレート
 file-filter	Templates	テンプレート
 	Focal Fill	焦点の塗り
 	Focal Stroke	焦点の線

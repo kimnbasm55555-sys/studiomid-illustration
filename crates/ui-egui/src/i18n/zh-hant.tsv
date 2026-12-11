@@ -224,8 +224,8 @@ font-technology	Variable	可變
 	Artboard {number}	工作區域 {number}
 	Artboard:	工作區域：
 	Artboards	工作區域
-	ArtCraft Website	ArtCraft 網站
-	ArtCraft website	ArtCraft 網站
+	studioMID Website	ArtCraft 網站
+	studioMID website	ArtCraft 網站
 	Artwork Colors	圖稿顏色
 	As Multiple Assets	作為多個資產
 	As Single Asset	作為單一資產
@@ -1471,7 +1471,7 @@ file-filter	Preferences	偏好設定
 file-filter	Export presets	轉存預設集
 file-filter	SVG Compressed	壓縮 SVG
 file-filter	PDF-compatible .ai	PDF 相容 .ai
-file-filter	VectorCraft Template	VectorCraft 範本
+file-filter	studioMID Illustration Template	VectorCraft 範本
 file-filter	Templates	範本
 	Flattener Preview	平面化預視
 	Flip Across	跨軸翻轉
@@ -2007,7 +2007,6 @@ file-filter	Templates	範本
 	Join	連接
 	Join Our Discord	加入我們的 Discord
 	Join our Discord	加入我們的 Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	加入 Discord 上的 ArtCraft 社群 (discord.gg/artcraft)
 	Join the lines of each paragraph	合併每個段落的各行
 	Join Tool	連接工具
 	Justification…	對齊設定…
@@ -5999,7 +5998,7 @@ variable-list-end	{0}, {1}	{0}和{1}
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration 上次未正常結束。下列文件有未儲存的變更：
 	studioMID Illustration Help…	studioMID Illustration 說明…
 	studioMID Illustration Beta	getartcraft.com 上的 studioMID Illustration
-	Source code (VectorCraft)	GitHub 上的 studioMID Illustration
+	Source code	GitHub 上的 studioMID Illustration
 	Vectors	向量
 	Version {version} — open-source vector illustration in pure Rust.	版本 {version} — 以純 Rust 打造的開放原始碼向量插畫軟體。
 	Version:	版本：

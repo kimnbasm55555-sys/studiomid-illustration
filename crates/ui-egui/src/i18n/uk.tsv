@@ -260,8 +260,8 @@ font-technology	Variable	Варіативні
 	Artboard {number}	Монтажна область {number}
 	Artboard:	Монтажна область:
 	Artboards	Монтажні області
-	ArtCraft Website	Веб-сайт ArtCraft
-	ArtCraft website	Веб-сайт ArtCraft
+	studioMID Website	Веб-сайт ArtCraft
+	studioMID website	Веб-сайт ArtCraft
 	Artwork Colors	Кольори малюнка
 	As Multiple Assets	Як кілька ресурсів
 	As Single Asset	Як один ресурс
@@ -1501,7 +1501,7 @@ file-filter	Preferences	Налаштування
 file-filter	Export presets	Набори параметрів експорту
 file-filter	SVG Compressed	Стиснутий SVG
 file-filter	PDF-compatible .ai	.ai, сумісний з PDF
-file-filter	VectorCraft Template	Шаблон VectorCraft
+file-filter	studioMID Illustration Template	Шаблон VectorCraft
 file-filter	Templates	Шаблони
 	Flattener Preview	Попередній перегляд зведення
 	Flip Across	Відобразити поперек
@@ -2037,7 +2037,6 @@ file-filter	Templates	Шаблони
 	Join	З’єднати
 	Join Our Discord	Приєднуйтесь до нашого Discord
 	Join our Discord	Приєднуйтесь до нашого Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Приєднуйтесь до спільноти ArtCraft Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Поєднувати рядки кожного абзацу
 	Join Tool	Інструмент «З’єднання»
 	Justification…	Вирівнювання за шириною…
@@ -4659,7 +4658,7 @@ effect	Points	Точки
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration не завершився нормально минулого разу. У цих документах були незбережені зміни:
 	studioMID Illustration Help…	Довідка studioMID Illustration…
 	studioMID Illustration Beta	studioMID Illustration на getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration на GitHub
+	Source code	studioMID Illustration на GitHub
 	Vectors	Вектори
 	Version {version} — open-source vector illustration in pure Rust.	Версія {version} — векторне малювання з відкритим кодом, написане на Rust.
 	Version:	Версія:

@@ -262,8 +262,8 @@ font-technology	Variable	Вариативные
 	Artboard {number}	Монтажная область {number}
 	Artboard:	Монтажная область:
 	Artboards	Монтажные области
-	ArtCraft Website	Веб-сайт ArtCraft
-	ArtCraft website	Веб-сайт ArtCraft
+	studioMID Website	Веб-сайт ArtCraft
+	studioMID website	Веб-сайт ArtCraft
 	Artwork Colors	Цвета рисунка
 	As Multiple Assets	Как несколько ресурсов
 	As Single Asset	Как один ресурс
@@ -1492,7 +1492,7 @@ file-filter	Preferences	Настройки
 file-filter	Export presets	Наборы настроек экспорта
 file-filter	SVG Compressed	Сжатый SVG
 file-filter	PDF-compatible .ai	.ai, совместимый с PDF
-file-filter	VectorCraft Template	Шаблон VectorCraft
+file-filter	studioMID Illustration Template	Шаблон VectorCraft
 file-filter	Templates	Шаблоны
 	Flattener Preview	Предварительный просмотр объединения
 	Flip Across	Отразить поперёк
@@ -2028,7 +2028,6 @@ file-filter	Templates	Шаблоны
 	Join	Соединить
 	Join Our Discord	Присоединяйтесь к нашему Discord
 	Join our Discord	Присоединяйтесь к нашему Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Присоединяйтесь к сообществу ArtCraft в Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Соединять строки каждого абзаца
 	Join Tool	Инструмент «Соединение»
 	Justification…	Выключка…
@@ -4642,7 +4641,7 @@ digits	Malayalam	Малаялам
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration не завершился нормально в прошлый раз. В этих документах были несохранённые изменения:
 	studioMID Illustration Help…	Справка studioMID Illustration…
 	studioMID Illustration Beta	studioMID Illustration на getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration на GitHub
+	Source code	studioMID Illustration на GitHub
 	Vectors	Векторы
 	Version {version} — open-source vector illustration in pure Rust.	Версия {version} — векторная иллюстрация с открытым исходным кодом на чистом Rust.
 	Version:	Версия:

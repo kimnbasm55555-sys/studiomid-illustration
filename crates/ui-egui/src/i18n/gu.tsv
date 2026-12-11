@@ -312,8 +312,8 @@
 	Art Brush Options	આર્ટ બ્રશ વિકલ્પો
 	Art Ribbons	આર્ટ રિબન
 	Art using a deleted global swatch keeps its colour.	કાઢી નાખેલો ગ્લોબલ સ્વેચ વાપરતી આર્ટ પોતાનો રંગ જાળવે છે.
-	ArtCraft Website	ArtCraft વેબસાઇટ
-	ArtCraft website	ArtCraft વેબસાઇટ
+	studioMID Website	ArtCraft વેબસાઇટ
+	studioMID website	ArtCraft વેબસાઇટ
 	Artboard	આર્ટબોર્ડ
 	Artboard Guides with Cmd/Ctrl + Ruler Drag	Cmd/Ctrl + રૂલર ખેંચીને આર્ટબોર્ડ ગાઇડ
 	Artboard Options	આર્ટબોર્ડ વિકલ્પો
@@ -2022,7 +2022,6 @@
 	Join Point Text	જોઇન્ટ પોઇન્ટ ટેક્સ્ટ
 	Join Tool	જોઇન ટૂલ
 	Join our Discord	અમારા Discord માં જોડાઓ
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Discord (discord.gg/artcraft) પર ArtCraft સમુદાયમાં જોડાઓ
 	Join the lines of each paragraph	દરેક ફકરાની લાઇનો જોડો
 	Justification	જસ્ટિફિકેશન
 	Justification…	જસ્ટિફિકેશન…
@@ -4719,7 +4718,7 @@ arrowhead	Feather	પીંછું
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	છેલ્લી વખત studioMID Illustration સામાન્ય રીતે બંધ થયું નહોતું. આ દસ્તાવેજોમાં સાચવ્યા વગરના ફેરફારો હતા:
 	studioMID Illustration documents: one locked object, updated when the file changes.	studioMID Illustration દસ્તાવેજો: એક લૉક ઑબ્જેક્ટ, ફાઇલ બદલાય ત્યારે અપડેટ થાય છે.
 	studioMID Illustration is in Safe Mode: no plug-ins load or run until it starts normally.	studioMID Illustration સેફ મોડમાં છે: સામાન્ય રીતે શરૂ ન થાય ત્યાં સુધી કોઈ પ્લગ-ઇન લોડ કે ચાલતા નથી.
-	Source code (VectorCraft)	GitHub પર studioMID Illustration
+	Source code	GitHub પર studioMID Illustration
 	studioMID Illustration Beta	getartcraft.com પર studioMID Illustration
 	studioMID Illustration read this script without running it.	studioMID Illustration એ સ્ક્રિપ્ટ ચલાવ્યા વગર વાંચી.
 	studioMID Illustration {release} and later (version {n})	studioMID Illustration {release} અને પછીનાં (સંસ્કરણ {n})
@@ -5320,7 +5319,7 @@ file-filter	SVG Compressed	સંકુચિત SVG
 file-filter	Swatch libraries	સ્વેચ લાઇબ્રેરીઓ
 file-filter	Templates	ટેમ્પ્લેટ્સ
 file-filter	Tracing presets	ટ્રેસિંગ પ્રીસેટ્સ
-file-filter	VectorCraft Template	VectorCraft ટેમ્પ્લેટ
+file-filter	studioMID Illustration Template	VectorCraft ટેમ્પ્લેટ
 gradient-kind	Radial	રેડિયલ
 lighting	Light	લાઇટ
 mark-style	Japanese	જાપાનીઝ

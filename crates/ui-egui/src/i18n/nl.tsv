@@ -1643,9 +1643,9 @@ liquify-list-end	{0}, {1}	{0} en {1}
 	Save Swatch Library…	Staalenbibliotheek opslaan…
 	Symbol Libraries	Symboolbibliotheken
 	Help	Help
-	ArtCraft Website	ArtCraft-website
+	studioMID Website	ArtCraft-website
 	studioMID Illustration Beta	studioMID Illustration op getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration op GitHub
+	Source code	studioMID Illustration op GitHub
 	Search Commands…	Opdrachten zoeken…
 	studioMID Illustration Help…	VectorCraft-help…
 	Auto Color	Automatische kleur
@@ -5171,10 +5171,9 @@ effect	Regular	Regelmatig
 	Recent Files	Recente bestanden
 	Vector illustration — fast, open, scriptable.	Vectorillustratie — snel, open, scriptbaar.
 	Welcome to studioMID Illustration	Welkom bij studioMID Illustration
-	ArtCraft website	Website van ArtCraft
+	studioMID website	Website van ArtCraft
 	Discord	Discord
 	Join our Discord	Word lid van onze Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Word lid van de ArtCraft-community op Discord (discord.gg/artcraft)
 	Source code on GitHub	Broncode op GitHub
 	All Tools	Alle gereedschappen
 	Draw	Tekenen
@@ -8694,7 +8693,7 @@ file-filter	Preferences	Voorkeuren
 file-filter	Export presets	Exportvoorinstellingen
 file-filter	SVG Compressed	Gecomprimeerde SVG
 file-filter	PDF-compatible .ai	PDF-compatibel .ai
-file-filter	VectorCraft Template	VectorCraft-sjabloon
+file-filter	studioMID Illustration Template	VectorCraft-sjabloon
 file-filter	Templates	Sjablonen
 diagnostics	render	render
 diagnostics	ui	ui

@@ -3109,9 +3109,9 @@
 	Save Swatch Library…	ფერის ნიმუშების ბიბლიოთეკის შენახვა…
 	Symbol Libraries	სიმბოლოების ბიბლიოთეკები
 	Help	დახმარება
-	ArtCraft Website	ArtCraft-ის ვებსაიტი
+	studioMID Website	ArtCraft-ის ვებსაიტი
 	studioMID Illustration Beta	studioMID Illustration getartcraft.com-ზე
-	Source code (VectorCraft)	studioMID Illustration GitHub-ზე
+	Source code	studioMID Illustration GitHub-ზე
 	Search Commands…	ბრძანებების ძიება…
 	studioMID Illustration Help…	VectorCraft-ის დახმარება…
 	Automatic	ავტომატური
@@ -6484,10 +6484,9 @@ effect	Regular	ჩვეულებრივი
 	Recent Files	ბოლოს გახსნილი ფაილები
 	Vector illustration — fast, open, scriptable.	ვექტორული ილუსტრაცია — სწრაფი, ღია, სკრიპტებით მართვადი.
 	Welcome to studioMID Illustration	კეთილი იყოს თქვენი მობრძანება VectorCraft-ში
-	ArtCraft website	ArtCraft-ის ვებსაიტი
+	studioMID website	ArtCraft-ის ვებსაიტი
 	Discord	Discord
 	Join our Discord	შემოგვიერთდით Discord-ზე
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	შემოუერთდით ArtCraft-ის საზოგადოებას Discord-ზე (discord.gg/artcraft)
 	Source code on GitHub	საწყისი კოდი GitHub-ზე
 	All Tools	ყველა ხელსაწყო
 	Draw	ხატვა
@@ -8360,7 +8359,7 @@ file-filter	Preferences	პარამეტრები
 file-filter	Export presets	ექსპორტის პრესეტები
 file-filter	SVG Compressed	შეკუმშული SVG
 file-filter	PDF-compatible .ai	PDF-თან თავსებადი .ai
-file-filter	VectorCraft Template	VectorCraft-ის შაბლონი
+file-filter	studioMID Illustration Template	VectorCraft-ის შაბლონი
 file-filter	Templates	შაბლონები
 diagnostics	render	რენდერი
 diagnostics	ui	ინტერფეისი

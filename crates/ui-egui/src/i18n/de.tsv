@@ -241,8 +241,8 @@ font-technology	Variable	Variabel
 	Artboard {number}	Zeichenfläche {number}
 	Artboard:	Zeichenfläche:
 	Artboards	Zeichenflächen
-	ArtCraft Website	ArtCraft-Website
-	ArtCraft website	ArtCraft-Website
+	studioMID Website	ArtCraft-Website
+	studioMID website	ArtCraft-Website
 	Artwork Colors	Farben der Grafik
 	As Multiple Assets	Als mehrere Assets
 	As Single Asset	Als einzelnes Asset
@@ -1470,7 +1470,7 @@ file-filter	Preferences	Voreinstellungen
 file-filter	Export presets	Exportvorgaben
 file-filter	SVG Compressed	SVG komprimiert
 file-filter	PDF-compatible .ai	PDF-kompatible .ai
-file-filter	VectorCraft Template	VectorCraft-Vorlage
+file-filter	studioMID Illustration Template	VectorCraft-Vorlage
 file-filter	Templates	Vorlagen
 	Flattener Preview	Reduzierungsvorschau
 	Flip Across	Quer spiegeln
@@ -2003,7 +2003,6 @@ file-filter	Templates	Vorlagen
 	Join	Zusammenfügen
 	Join Our Discord	Unserem Discord beitreten
 	Join our Discord	Unserem Discord beitreten
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Treten Sie der ArtCraft-Community auf Discord bei (discord.gg/artcraft)
 	Join the lines of each paragraph	Die Zeilen jedes Absatzes verbinden
 	Join Tool	Zusammenfügen-Werkzeug
 	Justification…	Abstände…
@@ -4528,7 +4527,7 @@ effect	Points	Punkte
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration wurde beim letzten Mal nicht normal beendet. Diese Dokumente hatten ungespeicherte Änderungen:
 	studioMID Illustration Help…	VectorCraft-Hilfe…
 	studioMID Illustration Beta	studioMID Illustration auf getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration auf GitHub
+	Source code	studioMID Illustration auf GitHub
 	Vectors	Vektoren
 	Version {version} — open-source vector illustration in pure Rust.	Version {version} – Open-Source-Vektorillustration in reinem Rust.
 	Version:	Version:

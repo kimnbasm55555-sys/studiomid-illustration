@@ -360,8 +360,8 @@ font-technology	Variable	Változó
 	Artboard:	Rajztábla:
 	Artboards	Rajztáblák
 	Artboards: {n}	Rajztáblák: {n}
-	ArtCraft Website	Az ArtCraft webhelye
-	ArtCraft website	Az ArtCraft webhelye
+	studioMID Website	Az ArtCraft webhelye
+	studioMID website	Az ArtCraft webhelye
 	Artwork Colors	Grafika színei
 	As Multiple Assets	Több elemként
 	As Single Asset	Egy elemként
@@ -1811,7 +1811,7 @@ file-filter	Preferences	Beállítások
 file-filter	Export presets	Exportálási előbeállítások
 file-filter	SVG Compressed	Tömörített SVG
 file-filter	PDF-compatible .ai	PDF-kompatibilis .ai
-file-filter	VectorCraft Template	VectorCraft-sablon
+file-filter	studioMID Illustration Template	VectorCraft-sablon
 file-filter	Templates	Sablonok
 	Flattener Preview	Lapítás előnézete
 	Flip	Tükrözés
@@ -2457,7 +2457,6 @@ file-filter	Templates	Sablonok
 	Join	Összekapcsolás
 	Join Our Discord	Csatlakozz a Discordunkhoz
 	Join our Discord	Csatlakozz a Discordunkhoz
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Csatlakozz az ArtCraft-közösséghez a Discordon (discord.gg/artcraft)
 	Join the lines of each paragraph	Bekezdések sorainak összefűzése
 	Join Tool	Összekapcsolás
 	Joins	Csatlakozások
@@ -5357,7 +5356,7 @@ mark-style	Japanese	Japán
 	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration mázolatlan CMYK (FOGRA52)
 	studioMID Illustration Help…	studioMID Illustration súgó…
 	studioMID Illustration Beta	A studioMID Illustration a getartcraft.com oldalon
-	Source code (VectorCraft)	A studioMID Illustration a GitHubon
+	Source code	A studioMID Illustration a GitHubon
 	studioMID Illustration Swatches (.vcswatches)	VectorCraft-színminták (.vcswatches)
 	Vectors	Vektorok
 	Version	Verzió

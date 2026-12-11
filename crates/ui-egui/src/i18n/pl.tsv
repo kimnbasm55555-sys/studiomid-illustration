@@ -926,9 +926,9 @@
 	Save Swatch Library…	Zapisz bibliotekę próbek…
 	Symbol Libraries	Biblioteki symboli
 	Help	Pomoc
-	ArtCraft Website	Strona ArtCraft
+	studioMID Website	Strona ArtCraft
 	studioMID Illustration Beta	studioMID Illustration w getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration w serwisie GitHub
+	Source code	studioMID Illustration w serwisie GitHub
 	Search Commands…	Szukaj poleceń…
 	studioMID Illustration Help…	Pomoc studioMID Illustration…
 	Auto Color	Kolor automatyczny
@@ -4588,10 +4588,9 @@ effect	Regular	Normalny
 	Recent Files	Ostatnie pliki
 	Vector illustration — fast, open, scriptable.	Ilustracja wektorowa — szybka, otwarta, skryptowalna.
 	Welcome to studioMID Illustration	Witamy w studioMID Illustration
-	ArtCraft website	Strona ArtCraft
+	studioMID website	Strona ArtCraft
 	Discord	Discord
 	Join our Discord	Dołącz do naszego Discorda
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Dołącz do społeczności ArtCraft na Discordzie (discord.gg/artcraft)
 	Source code on GitHub	Kod źródłowy w serwisie GitHub
 	All Tools	Wszystkie narzędzia
 	Draw	Rysuj
@@ -6660,7 +6659,7 @@ file-filter	Preferences	Preferencje
 file-filter	Export presets	Ustawienia eksportu
 file-filter	SVG Compressed	SVG skompresowany
 file-filter	PDF-compatible .ai	.ai zgodny z PDF
-file-filter	VectorCraft Template	Szablon VectorCraft
+file-filter	studioMID Illustration Template	Szablon VectorCraft
 file-filter	Templates	Szablony
 diagnostics	render	renderowanie
 diagnostics	ui	interfejs

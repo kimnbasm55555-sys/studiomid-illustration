@@ -1943,8 +1943,8 @@ swatch	Aqua	أزرق مائي
 	Artboards:	ألواح التصميم:
 	Artboards: {n}	ألواح التصميم: {n}
 @msg	artboardSpacing must be from 0 to 100000 points	يجب أن تكون artboardSpacing من 0 إلى 100000 نقطة
-	ArtCraft Website	موقع ArtCraft
-	ArtCraft website	موقع ArtCraft
+	studioMID Website	موقع ArtCraft
+	studioMID website	موقع ArtCraft
 	Artistic	فني
 	Artistic Brushes	فرش فنية
 	Artwork	العمل الفني
@@ -5520,7 +5520,6 @@ mark-style	Japanese	ياباني
 	Join Our Discord	انضم إلى ديسكورد
 	Join our Discord	انضم إلى ديسكورد
 	Join Point Text	ربط النص النقطي
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	انضم إلى مجتمع ArtCraft على ديسكورد (discord.gg/artcraft)
 	Join the ArtCraft Discord	انضم إلى خادم ArtCraft على Discord
 	Join the ArtCraft Discord…	الانضمام إلى Discord الخاص بـ ArtCraft…
 	Join the lines of each paragraph	ربط أسطر كل فقرة
@@ -12065,12 +12064,12 @@ font-technology	Variable	متغير
 	studioMID Illustration is in Safe Mode: no plug-ins load or run until it starts normally.	يعمل studioMID Illustration في الوضع الآمن: لا يتم تحميل أي مكونات إضافية أو تشغيلها حتى يبدأ بشكل طبيعي.
 	studioMID Illustration Nightly's updates come from ArtCraft Launcher.	تأتي تحديثات studioMID Illustration Nightly من ArtCraft Launcher.
 	studioMID Illustration Beta	studioMID Illustration على getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration على GitHub
+	Source code	studioMID Illustration على GitHub
 	studioMID Illustration read this script without running it.	قرأ studioMID Illustration هذا البرنامج النصي دون تشغيله.
 @msg	studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	يقرأ studioMID Illustration {ASE_MAX_ENTRIES} من الألوان والمجموعات على الأكثر من ملف تبادل عينات الألوان، وتحتوي هذه المكتبة على {entries}
 	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	يخزّن studioMID Illustration هذا الاختيار، لكن النسخ والقص لا يستخدمان بعد تنسيق حافظة متجهية قديمًا.
 	studioMID Illustration Swatches (.vcswatches)	عينات ألوان studioMID Illustration (.vcswatches)
-file-filter	VectorCraft Template	قالب VectorCraft
+file-filter	studioMID Illustration Template	قالب VectorCraft
 	studioMID Illustration Title Bar on Every Desktop	شريط عنوان studioMID Illustration على كل سطح مكتب
 	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration Uncoated CMYK (FOGRA52)
 	studioMID Illustration Updates	تحديثات studioMID Illustration

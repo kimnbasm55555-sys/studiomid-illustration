@@ -967,9 +967,9 @@
 	Save Swatch Library…	Tallenna värimallikirjasto…
 	Symbol Libraries	Symbolikirjastot
 	Help	Ohje
-	ArtCraft Website	ArtCraft-verkkosivusto
+	studioMID Website	ArtCraft-verkkosivusto
 	studioMID Illustration Beta	studioMID Illustration getartcraft.comissa
-	Source code (VectorCraft)	studioMID Illustration GitHubissa
+	Source code	studioMID Illustration GitHubissa
 	Search Commands…	Hae komentoja…
 	studioMID Illustration Help…	VectorCraft-ohje…
 	Auto Color	Automaattinen väri
@@ -4657,10 +4657,9 @@ effect	Regular	Normaali
 	Recent Files	Viimeisimmät tiedostot
 	Vector illustration — fast, open, scriptable.	Vektorikuvitusta – nopea, avoin, skriptattava.
 	Welcome to studioMID Illustration	Tervetuloa VectorCraftiin
-	ArtCraft website	ArtCraftin verkkosivusto
+	studioMID website	ArtCraftin verkkosivusto
 	Discord	Discord
 	Join our Discord	Liity Discordiimme
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Liity ArtCraft-yhteisöön Discordissa (discord.gg/artcraft)
 	Source code on GitHub	Lähdekoodi GitHubissa
 	All Tools	Kaikki työkalut
 	Draw	Piirrä
@@ -6738,7 +6737,7 @@ file-filter	Preferences	Asetukset
 file-filter	Export presets	Vientiesiasetukset
 file-filter	SVG Compressed	Pakattu SVG
 file-filter	PDF-compatible .ai	PDF-yhteensopiva .ai
-file-filter	VectorCraft Template	VectorCraft-malli
+file-filter	studioMID Illustration Template	VectorCraft-malli
 file-filter	Templates	Mallit
 diagnostics	render	renderöinti
 diagnostics	ui	käyttöliittymä

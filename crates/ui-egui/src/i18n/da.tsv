@@ -3786,9 +3786,9 @@ liquify-list-end	{0}, {1}	{0} og {1}
 	Save Swatch Library…	Gem bibliotek med farveprøver…
 	Symbol Libraries	Symbolbiblioteker
 	Help	Hjælp
-	ArtCraft Website	ArtCrafts websted
+	studioMID Website	ArtCrafts websted
 	studioMID Illustration Beta	studioMID Illustration på getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration på GitHub
+	Source code	studioMID Illustration på GitHub
 	Search Commands…	Søg i kommandoer…
 	studioMID Illustration Help…	Hjælp til studioMID Illustration…
 	Auto Color	Autofarve
@@ -7312,10 +7312,9 @@ effect	Regular	Regular
 	Recent Files	Seneste filer
 	Vector illustration — fast, open, scriptable.	Vektorillustration — hurtig, åben, scriptbar.
 	Welcome to studioMID Illustration	Velkommen til studioMID Illustration
-	ArtCraft website	ArtCraft-websted
+	studioMID website	ArtCraft-websted
 	Discord	Discord
 	Join our Discord	Deltag i vores Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Deltag i ArtCraft-fællesskabet på Discord (discord.gg/artcraft)
 	Source code on GitHub	Kildekode på GitHub
 	All Tools	Alle værktøjer
 	Draw	Tegn
@@ -8981,7 +8980,7 @@ file-filter	Preferences	Præferencer
 file-filter	Export presets	Eksportforudindstillinger
 file-filter	SVG Compressed	Komprimeret SVG
 file-filter	PDF-compatible .ai	PDF-kompatibel .ai
-file-filter	VectorCraft Template	VectorCraft-skabelon
+file-filter	studioMID Illustration Template	VectorCraft-skabelon
 file-filter	Templates	Skabeloner
 diagnostics	render	Gengivelse
 diagnostics	ui	Brugerflade

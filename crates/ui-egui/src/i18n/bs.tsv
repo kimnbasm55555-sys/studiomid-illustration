@@ -969,9 +969,9 @@
 	Save Swatch Library…	Sačuvaj biblioteku uzoraka boja…
 	Symbol Libraries	Biblioteke simbola
 	Help	Pomoć
-	ArtCraft Website	Web stranica ArtCrafta
+	studioMID Website	Web stranica ArtCrafta
 	studioMID Illustration Beta	studioMID Illustration na getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration na GitHubu
+	Source code	studioMID Illustration na GitHubu
 	Search Commands…	Pretraži naredbe…
 	studioMID Illustration Help…	Pomoć za studioMID Illustration…
 	Auto Color	Automatska boja
@@ -4638,10 +4638,9 @@ effect	Regular	Obično
 	Recent Files	Nedavne datoteke
 	Vector illustration — fast, open, scriptable.	Vektorska ilustracija — brza, otvorena, skriptabilna.
 	Welcome to studioMID Illustration	Dobro došli u studioMID Illustration
-	ArtCraft website	Web stranica ArtCrafta
+	studioMID website	Web stranica ArtCrafta
 	Discord	Discord
 	Join our Discord	Pridružite nam se na Discordu
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Pridružite se ArtCraft zajednici na Discordu (discord.gg/artcraft)
 	Source code on GitHub	Izvorni kod na GitHubu
 	All Tools	Svi alati
 	Draw	Crtaj
@@ -6354,7 +6353,7 @@ file-filter	Preferences	Postavke
 file-filter	Export presets	Predlošci izvoza
 file-filter	SVG Compressed	Komprimirani SVG
 file-filter	PDF-compatible .ai	.ai kompatibilan s PDF-om
-file-filter	VectorCraft Template	VectorCraft predložak
+file-filter	studioMID Illustration Template	VectorCraft predložak
 file-filter	Templates	Predlošci
 diagnostics	render	iscrtavanje
 diagnostics	ui	interfejs

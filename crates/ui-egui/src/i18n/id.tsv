@@ -1660,9 +1660,9 @@
 	Save Swatch Library…	Simpan pustaka sampel warna…
 	Symbol Libraries	Pustaka simbol
 	Help	Bantuan
-	ArtCraft Website	Situs web ArtCraft
+	studioMID Website	Situs web ArtCraft
 	studioMID Illustration Beta	studioMID Illustration di getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration di GitHub
+	Source code	studioMID Illustration di GitHub
 	Search Commands…	Cari perintah…
 	studioMID Illustration Help…	Bantuan studioMID Illustration…
 	Auto Color	Warna otomatis
@@ -5175,10 +5175,9 @@ effect	Regular	Reguler
 	Recent Files	File terkini
 	Vector illustration — fast, open, scriptable.	Ilustrasi vektor — cepat, terbuka, mendukung skrip.
 	Welcome to studioMID Illustration	Selamat datang di studioMID Illustration
-	ArtCraft website	Situs web ArtCraft
+	studioMID website	Situs web ArtCraft
 	Discord	Discord
 	Join our Discord	Gabung ke Discord kami
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Bergabunglah dengan komunitas ArtCraft di Discord (discord.gg/artcraft)
 	Source code on GitHub	Kode sumber di GitHub
 	All Tools	Semua alat
 	Draw	Menggambar
@@ -6772,7 +6771,7 @@ file-filter	Preferences	Preferensi
 file-filter	Export presets	Preset ekspor
 file-filter	SVG Compressed	SVG terkompresi
 file-filter	PDF-compatible .ai	.ai kompatibel PDF
-file-filter	VectorCraft Template	Templat VectorCraft
+file-filter	studioMID Illustration Template	Templat VectorCraft
 file-filter	Templates	Templat
 diagnostics	render	Render
 diagnostics	ui	UI

@@ -851,7 +851,7 @@ fn built_in_tree(english_names: bool, listed: &Listed) -> Vec<(&'static str, Vec
                 c("Join Our Discord", "help.discord"),
                 c("studioMID Website", "help.website"),
                 c("studioMID Illustration Beta", "help.appPage"),
-                c("Source code (VectorCraft)", "help.github"),
+                c("Source code", "help.github"),
                 Sep,
                 c("studioMID Illustration Help…", "help.discover"),
                 c("Safe Mode…", "help.safeMode"),

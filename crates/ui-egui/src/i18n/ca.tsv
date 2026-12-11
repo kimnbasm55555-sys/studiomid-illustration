@@ -403,8 +403,8 @@ antiAlias	Sharp	Nítid
 	Artboard:	Tauler:
 	Artboards	Taulers
 	Artboards: {n}	Taulers: {n}
-	ArtCraft Website	Lloc web d’ArtCraft
-	ArtCraft website	Lloc web d’ArtCraft
+	studioMID Website	Lloc web d’ArtCraft
+	studioMID website	Lloc web d’ArtCraft
 	Artistic	Artístic
 	Artwork	Art
 	Artwork Colors	Colors de l’art
@@ -2471,7 +2471,6 @@ digits	Malayalam	Malaiàlam
 	Join	Uneix
 	Join Our Discord	Uneix-te al nostre Discord
 	Join our Discord	Uneix-te al nostre Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Uneix-te a la comunitat ArtCraft a Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Uneix les línies de cada paràgraf
 	Join Tool	Eina d’unió
 	Joins	Unions
@@ -5983,7 +5982,7 @@ digits	Malayalam	Malaiàlam
 	studioMID Illustration Uncoated CMYK (FOGRA52)	CMYK no estucat de studioMID Illustration (FOGRA52)
 	studioMID Illustration Help…	Ajuda de studioMID Illustration…
 	studioMID Illustration Beta	studioMID Illustration a getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration al GitHub
+	Source code	studioMID Illustration al GitHub
 	studioMID Illustration read this script without running it.	studioMID Illustration ha llegit aquest script sense executar-lo.
 	studioMID Illustration Swatches (.vcswatches)	Mostres de studioMID Illustration (.vcswatches)
 	Vectors	Vectors
@@ -8073,7 +8072,7 @@ file-filter	Export presets	Preajustos d’exportació
 file-filter	SVG Compressed	SVG comprimit
 file-filter	Swatch libraries	Biblioteques de mostres
 file-filter	Templates	Plantilles
-file-filter	VectorCraft Template	Plantilla de VectorCraft
+file-filter	studioMID Illustration Template	Plantilla de VectorCraft
 font-script	Japanese	Japonès
 font-technology	Variable	Variable
 gradient-kind	Radial	Radial

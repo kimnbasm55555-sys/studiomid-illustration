@@ -251,8 +251,8 @@ font-technology	Variable	Променливи
 	Artboard {number}	Работна област {number}
 	Artboard:	Работна област:
 	Artboards	Работни области
-	ArtCraft Website	Уебсайт на ArtCraft
-	ArtCraft website	Уебсайт на ArtCraft
+	studioMID Website	Уебсайт на ArtCraft
+	studioMID website	Уебсайт на ArtCraft
 	Artwork Colors	Цветове на произведението
 	As Multiple Assets	Като множество активи
 	As Single Asset	Като един актив
@@ -2064,7 +2064,6 @@ font-technology	Variable	Променливи
 	Join	Свързване
 	Join Our Discord	Присъединете се към нашия Discord
 	Join our Discord	Присъединете се към нашия Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Присъединете се към общността на ArtCraft в Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Свързване на редовете на всеки параграф
 	Join Tool	Инструмент „Свързване“
 	Justification…	Подравняване…
@@ -4636,7 +4635,7 @@ digits	Malayalam	Малаялам
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration не се затвори нормално последния път. Тези документи съдържаха незапазени промени:
 	studioMID Illustration Help…	Помощ за studioMID Illustration…
 	studioMID Illustration Beta	studioMID Illustration в getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration в GitHub
+	Source code	studioMID Illustration в GitHub
 	Vectors	Вектори
 	Version {version} — open-source vector illustration in pure Rust.	Версия {version} — векторна илюстрация с отворен код на чист Rust.
 	Version:	Версия:
@@ -6716,7 +6715,7 @@ file-filter	Export presets	Набори за експортиране
 file-filter	SVG Compressed	Компресиран SVG
 file-filter	Swatch libraries	Библиотеки с образци
 file-filter	Templates	Шаблони
-file-filter	VectorCraft Template	Шаблон на VectorCraft
+file-filter	studioMID Illustration Template	Шаблон на VectorCraft
 gradient-kind	Radial	Радиален
 mark-style	Japanese	Японски
 theme	Appearance	Външен вид

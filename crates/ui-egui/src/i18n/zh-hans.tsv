@@ -210,8 +210,8 @@ antiAlias	Sharp	锐利
 	Artboard {number}	画板 {number}
 	Artboard:	画板：
 	Artboards	画板
-	ArtCraft Website	ArtCraft 网站
-	ArtCraft website	ArtCraft 网站
+	studioMID Website	ArtCraft 网站
+	studioMID website	ArtCraft 网站
 	Artwork Colors	图稿颜色
 	As Multiple Assets	作为多个资源
 	As Single Asset	作为单一资源
@@ -1436,7 +1436,7 @@ file-filter	Preferences	首选项
 file-filter	Export presets	导出预设
 file-filter	SVG Compressed	压缩 SVG
 file-filter	PDF-compatible .ai	PDF 兼容 .ai
-file-filter	VectorCraft Template	VectorCraft 模板
+file-filter	studioMID Illustration Template	VectorCraft 模板
 file-filter	Templates	模板
 	Flattener Preview	拼合预览
 	Flip Across	跨轴翻转
@@ -1958,7 +1958,6 @@ file-filter	Templates	模板
 	Join	连接
 	Join Our Discord	加入 Discord
 	Join our Discord	加入我们的 Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	在 Discord 加入 ArtCraft 社区 (discord.gg/artcraft)
 	Join the lines of each paragraph	合并每个段落的行
 	Join Tool	连接工具
 	Justification…	对齐设置…
@@ -4492,7 +4491,7 @@ variable-list-end	{0}, {1}	{0}和{1}
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration 上次未正常退出。以下文档有未存储的更改：
 	studioMID Illustration Help…	studioMID Illustration 说明…
 	studioMID Illustration Beta	getartcraft.com 上的 studioMID Illustration
-	Source code (VectorCraft)	GitHub 上的 studioMID Illustration
+	Source code	GitHub 上的 studioMID Illustration
 	Vectors	矢量
 	Version {version} — open-source vector illustration in pure Rust.	版本 {version} — 以纯 Rust 打造的开放原始码矢量插画软件。
 	Version:	版本：

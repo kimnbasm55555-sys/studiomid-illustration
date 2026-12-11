@@ -504,7 +504,7 @@ pub const FORMATS: &[Format] = &[
     Format { id: "bmp", label: "BMP", extensions: &["bmp"], mime: "image/bmp", read: true, write: true, raster: true, options: BMP_OPTIONS },
     Format {
         id: "template",
-        label: "VectorCraft Template",
+        label: "studioMID Illustration Template",
         extensions: &["vctemplate"],
         mime: "application/json",
         read: true,

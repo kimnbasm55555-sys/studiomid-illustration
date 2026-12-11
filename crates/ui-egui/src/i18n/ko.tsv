@@ -1028,9 +1028,9 @@ digits	Malayalam	말라얄람어
 	Save Swatch Library…	견본 라이브러리 저장…
 	Symbol Libraries	심볼 라이브러리
 	Help	도움말
-	ArtCraft Website	ArtCraft 웹사이트
+	studioMID Website	studioMID 웹사이트
 	studioMID Illustration Beta	studioMID Illustration Beta
-	Source code (VectorCraft)	GitHub의 VectorCraft 원본 소스
+	Source code	소스 코드
 	Search Commands…	명령 검색…
 	studioMID Illustration Help…	studioMID Illustration 도움말…
 	Preview	미리 보기
@@ -1259,7 +1259,7 @@ antiAlias	Sharp	날카롭게
 	Arrange: Bring to Front	배열: 맨 앞으로 가져오기
 	Arrowheads:	화살촉:
 	Art using a deleted global swatch keeps its colour.	삭제된 글로벌 견본을 사용한 아트워크는 색상을 유지합니다.
-	ArtCraft website	ArtCraft 웹사이트
+	studioMID website	studioMID 웹사이트
 	Artboard Options	아트보드 옵션
 	Artboard Options…	아트보드 옵션…
 	Artboard Tool	아트보드 도구
@@ -2385,7 +2385,6 @@ antiAlias	Sharp	날카롭게
 	Italian	이탈리아어
 	Join Tool	결합 도구
 	Join our Discord	Discord 참여하기
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Discord에서 ArtCraft 커뮤니티에 참여하세요 (discord.gg/artcraft)
 	Join the lines of each paragraph	각 단락의 줄 결합
 	Justification…	양끝 맞춤…
 	Keep Formatting	서식 유지
@@ -4363,7 +4362,7 @@ file-filter	Preferences	환경 설정
 file-filter	Export presets	내보내기 사전 설정
 file-filter	SVG Compressed	압축된 SVG
 file-filter	PDF-compatible .ai	PDF 호환 .ai
-file-filter	VectorCraft Template	VectorCraft 템플릿
+file-filter	studioMID Illustration Template	studioMID Illustration 템플릿
 file-filter	Templates	템플릿
 	Focal Fill	초점 칠
 	Focal Stroke	초점 선

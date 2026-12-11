@@ -748,8 +748,8 @@ antiAlias	Sharp	शार्प
 	Artboard:	आर्टबोर्ड:
 	Artboards	आर्टबोर्ड्स
 	Artboards: {n}	आर्टबोर्ड: {n}
-	ArtCraft website	ArtCraft वेबसाइट
-	ArtCraft Website	ArtCraft वेबसाइट
+	studioMID website	ArtCraft वेबसाइट
+	studioMID Website	ArtCraft वेबसाइट
 	Artistic	कलात्मक
 	Artwork	आर्टवर्क
 	Artwork Cleanup	आर्टवर्क की सफ़ाई
@@ -2972,7 +2972,6 @@ arrowhead	Feather	पंख
 	Join our Discord	हमारे डिसकॉर्ड में शामिल हों
 	Join Our Discord	हमारे डिसकॉर्ड में शामिल हों
 	Join Point Text	पॉइंट टेक्स्ट जोड़ें
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Discord (discord.gg/artcraft) पर ArtCraft समुदाय में शामिल हों
 	Join the lines of each paragraph	हर पैराग्राफ़ की लाइनें जोड़ें
 	Join Tool	जॉइन टूल
 	Joins	जुड़ना
@@ -6410,7 +6409,7 @@ arrowhead	Feather	पंख
 	studioMID Illustration Uncoated CMYK (FOGRA52)	वेक्टर क्रेफ्ट अनकोटेड CMYK (FOGRA52)
 	studioMID Illustration Help…	studioMID Illustration मदद…
 	studioMID Illustration Beta	getartcraft.com पर studioMID Illustration
-	Source code (VectorCraft)	GitHub पर studioMID Illustration
+	Source code	GitHub पर studioMID Illustration
 	studioMID Illustration read this script without running it.	studioMID Illustration ने इस स्क्रिप्ट को रन किए बिना पढ़ा।
 	studioMID Illustration Swatches (.vcswatches)	studioMID Illustration स्वॉचेस (.vcswatches)
 	studioMID Illustration Updates	वेक्टर क्रेफ्ट अपडेट
@@ -10144,7 +10143,7 @@ file-filter	SVG Compressed	SVG संपीड़ित
 file-filter	Swatch libraries	स्वॉच लाइब्रेरीज़
 file-filter	Templates	टेम्पलेट्स
 file-filter	Tracing presets	ट्रेसिंग प्रीसेट्स
-file-filter	VectorCraft Template	वेक्टर क्राफ्ट टेम्पलेट
+file-filter	studioMID Illustration Template	वेक्टर क्राफ्ट टेम्पलेट
 font-script	Japanese	जापानी
 font-technology	Variable	वेरिएबल
 gradient-kind	Radial	रेडियल

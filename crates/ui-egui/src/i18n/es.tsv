@@ -264,8 +264,8 @@ font-technology	Variable	Variables
 	Artboard {number}	Mesa de trabajo {number}
 	Artboard:	Mesa de trabajo:
 	Artboards	Mesas de trabajo
-	ArtCraft Website	Sitio web de ArtCraft
-	ArtCraft website	Sitio web de ArtCraft
+	studioMID Website	Sitio web de ArtCraft
+	studioMID website	Sitio web de ArtCraft
 	Artwork Colors	Colores de la ilustración
 	As Multiple Assets	Como varios recursos
 	As Single Asset	Como un solo recurso
@@ -2000,7 +2000,6 @@ font-technology	Variable	Variables
 	Join	Unir
 	Join Our Discord	Únete a nuestro Discord
 	Join our Discord	Únete a nuestro Discord
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Únete a la comunidad de ArtCraft en Discord (discord.gg/artcraft)
 	Join the lines of each paragraph	Unir las líneas de cada párrafo
 	Join Tool	Herramienta Unir
 	Justification…	Justificación…
@@ -4609,7 +4608,7 @@ digits	Malayalam	Malayálam
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration no se cerró correctamente la última vez. Estos documentos tenían cambios sin guardar:
 	studioMID Illustration Help…	Ayuda de studioMID Illustration…
 	studioMID Illustration Beta	studioMID Illustration en getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration en GitHub
+	Source code	studioMID Illustration en GitHub
 	Vectors	Vectores
 	Version {version} — open-source vector illustration in pure Rust.	Versión {version}: ilustración vectorial de código abierto en Rust puro.
 	Version:	Versión:
@@ -6735,7 +6734,7 @@ file-filter	Preferences	Preferencias
 file-filter	Export presets	Ajustes de exportación
 file-filter	SVG Compressed	SVG comprimido
 file-filter	PDF-compatible .ai	.ai compatible con PDF
-file-filter	VectorCraft Template	Plantilla de VectorCraft
+file-filter	studioMID Illustration Template	Plantilla de VectorCraft
 file-filter	Templates	Plantillas
 diagnostics	render	renderizado
 diagnostics	ui	interfaz

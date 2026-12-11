@@ -243,7 +243,7 @@ font-technology	Variable	Μεταβλητές
 	Artboard {number}	Πίνακας σχεδίασης {number}
 	Artboard:	Πίνακας σχεδίασης:
 	Artboards	Πίνακες σχεδίασης
-	ArtCraft Website	Ιστότοπος ArtCraft
+	studioMID Website	Ιστότοπος ArtCraft
 	Artwork Colors	Χρώματα γραφικού
 	As Multiple Assets	Ως πολλαπλά στοιχεία
 	As Single Asset	Ως ένα στοιχείο
@@ -3256,7 +3256,7 @@ file-filter	Export presets	Προκαθορισμένα εξαγωγής
 file-filter	SVG Compressed	Συμπιεσμένο SVG
 file-filter	Swatch libraries	Βιβλιοθήκες δειγμάτων χρωμάτων
 file-filter	Templates	Πρότυπα
-file-filter	VectorCraft Template	Πρότυπο VectorCraft
+file-filter	studioMID Illustration Template	Πρότυπο VectorCraft
 gradient-kind	Radial	Ακτινωτό
 mark-style	Japanese	Ιαπωνικά
 theme	Appearance	Εμφάνιση
@@ -3270,7 +3270,7 @@ theme	Appearance	Εμφάνιση
 	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	Μια μικρότερη τιμή ακολουθεί πιστά το περίγραμμα· μια μεγαλύτερη δημιουργεί λιγότερα σημεία και πιο ομαλές καμπύλες.
 	Applies when the linked file is relinked or updated.	Εφαρμόζεται όταν το συνδεδεμένο αρχείο επανασυνδέεται ή ενημερώνεται.
 	Art using a deleted global swatch keeps its colour.	Τα σχέδια που χρησιμοποιούν διαγραμμένο καθολικό δείγμα διατηρούν το χρώμα τους.
-	ArtCraft website	Ιστότοπος ArtCraft
+	studioMID website	Ιστότοπος ArtCraft
 	Built-in presets are read-only: New… starts an editable copy.	Οι ενσωματωμένες προεπιλογές είναι μόνο για ανάγνωση: το Νέο… δημιουργεί επεξεργάσιμο αντίγραφο.
 	Built-in presets don't change: New makes a copy you can edit.	Οι ενσωματωμένες προεπιλογές δεν τροποποιούνται: το Νέο δημιουργεί αντίγραφο για επεξεργασία.
 	Built-in presets don't change: New… starts an editable copy.	Οι ενσωματωμένες προεπιλογές δεν τροποποιούνται: το Νέο… δημιουργεί επεξεργάσιμο αντίγραφο.
@@ -3299,7 +3299,6 @@ theme	Appearance	Εμφάνιση
 	How colours outside the press's gamut are separated.	Πώς διαχωρίζονται τα χρώματα εκτός της χρωματικής γκάμας του τυπογραφικού πιεστηρίου.
 	Italian	Ιταλικά
 	Japanese	Ιαπωνικά
-	Join the ArtCraft community on Discord (discord.gg/artcraft)	Γίνετε μέλος της κοινότητας ArtCraft στο Discord (discord.gg/artcraft)
 	Keep a link to an image file instead of only embedding it	Διατήρηση συνδέσμου προς το αρχείο εικόνας αντί μόνο της ενσωμάτωσής του
 	Keep the pasted color as a new swatch with a numbered name.	Διατήρηση του επικολλημένου χρώματος ως νέο δείγμα με αριθμημένο όνομα.
 	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	Κάθε καταχώριση του αρχείου αντιστοιχίζεται σε εργαλείο, εντολή ή πίνακα του studioMID Illustration. Ελέγξτε τις αντιστοιχίσεις και συμπληρώστε όσα απομένουν.
@@ -5138,7 +5137,7 @@ digits	Malayalam	Μαλαγιάλαμ
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	Το studioMID Illustration δεν τερματίστηκε κανονικά την προηγούμενη φορά. Τα ακόλουθα έγγραφα είχαν μη αποθηκευμένες αλλαγές:
 	studioMID Illustration Help…	Βοήθεια studioMID Illustration…
 	studioMID Illustration Beta	studioMID Illustration στο getartcraft.com
-	Source code (VectorCraft)	studioMID Illustration στο GitHub
+	Source code	studioMID Illustration στο GitHub
 	Vectors	Διανύσματα
 	Version {version} — open-source vector illustration in pure Rust.	Έκδοση {version} — διανυσματική σχεδίαση ανοιχτού κώδικα εξ ολοκλήρου σε Rust.
 	Vertical %	Κατακόρυφα %
