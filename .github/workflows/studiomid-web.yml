@@ -1,0 +1,39 @@
+# studioMID Illustration Beta: 웹 버전 빌드 → web-dist 브랜치에 올림 (MID 사이트 /illustration/ 에 복사해 씀)
+name: studioMID web build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: web-build
+  cancel-in-progress: true
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rust (rust-toolchain.toml 의 버전과 wasm 대상)
+        run: rustup show && rustup target add wasm32-unknown-unknown
+      - uses: Swatinem/rust-cache@v2
+        with:
+          cache-targets: true
+      - name: trunk
+        run: |
+          curl -sL https://github.com/trunk-rs/trunk/releases/download/v0.22.2/trunk-x86_64-unknown-linux-gnu.tar.gz | tar xz
+          sudo mv trunk /usr/local/bin/
+      - name: 웹 빌드
+        working-directory: apps/vectorcraft-web
+        run: trunk build --release
+      - name: web-dist 브랜치에 올리기
+        run: |
+          cd dist/web
+          rm -rf .stage .trunk-lock
+          git init -q -b web-dist
+          git config user.name "studioMID build"
+          git config user.email "build@studiomid.local"
+          git add -A
+          git commit -qm "web build ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${GITHUB_REPOSITORY}.git" web-dist
