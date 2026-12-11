@@ -96,7 +96,8 @@ impl Trailing {
 
 /// The start of the bar: the brand mark (the OS draws its own icon in a native frame), Home and the menus.
 fn leading(ui: &mut Ui, app: &mut VectorcraftApp) {
-    if !matches!(WindowHost::of(ui.ctx()).frame(), Frame::Native) {
+    // 웹(브라우저)에서도 로고와 이름을 보여 줌 (브라우저는 앱 아이콘을 따로 그려 주지 않으므로)
+    if cfg!(target_arch = "wasm32") || !matches!(WindowHost::of(ui.ctx()).frame(), Frame::Native) {
         let image = || (*brand::image()).clone();
         Picture::new(tl!("studioMID Illustration"), brand::BRAND_KEY, &image).show(ui);
         // 로고 옆에 제품 이름 글자

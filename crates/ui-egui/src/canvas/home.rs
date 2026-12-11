@@ -44,7 +44,7 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
     let mut links = vec![];
     let discord = crate::credits::discord_url(app);
     if !discord.is_empty() {
-        links.push(StartLink::url(tl!("Join our Discord"), Some(IconId::new("message-circle")), discord).primary());
+        links.push(StartLink::url(tl!("Contact Studio MID"), Some(IconId::new("message-circle")), discord).primary());
     }
     for ((label, url), icon) in crate::community::link_urls(app).into_iter().zip(LINK_ICONS) {
         links.push(StartLink::url(tl!(label), Some(IconId::new(icon)), url));
