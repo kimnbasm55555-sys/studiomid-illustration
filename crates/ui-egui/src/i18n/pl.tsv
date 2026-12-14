@@ -4826,8 +4826,8 @@ font-technology	Variable	Zmienne
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Tekst otwieranego lub osadzanego pliku PDF trafia do dokumentu jako edytowalny tekst albo jako kontury, które wyglądają tak samo na komputerze bez jego czcionek.
 	Linked pages show the file's own text.	Połączone strony pokazują własny tekst pliku.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Gdy połączony plik się zmieni, Automatycznie wczytuje go ponownie, Pytaj przy modyfikacji najpierw pyta, a Ręcznie zostawia go bez zmian i pokazuje uwagę na pasku stanu.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	W wersji na komputer folder, w którym zaczynają Nowy z szablonu… i Zapisz jako szablon…; zostaw puste, aby użyć VectorCraft Templates w folderze dokumentów.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Edytuj oryginał otwiera połączony plik w domyślnej aplikacji systemu dla jego typu; po wyłączeniu połączony obraz rastrowy otwiera się w PhotoCraft, jeśli jest zainstalowany.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	W wersji na komputer folder, w którym zaczynają Nowy z szablonu… i Zapisz jako szablon…; zostaw puste, aby użyć studioMID Illustration Templates w folderze dokumentów.
+	Edit Original opens a linked file in the system's default app for its type.	Edytuj oryginał otwiera połączony plik w domyślnej aplikacji systemu dla jego typu; po wyłączeniu połączony obraz rastrowy otwiera się w PhotoCraft, jeśli jest zainstalowany.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Plik zapisany starszą wersją studioMID Illustration otwiera się z [Converted] po nazwie, a Zapisz pyta, gdzie go zapisać; po wyłączeniu Zapisz zastępuje plik.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Pliki i szablony studioMID Illustration są zapisywane skompresowane, więc są mniejsze, chyba że zapis stanowi inaczej; zapisy dla wersji, które nie otwierają skompresowanych plików, pozostają nieskompresowane.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Kopiuj i Wytnij przekazują innym aplikacjom także kod SVG kompozycji; na komputerze kod nie jest kopiowany jako tekst, gdy kompozycja osadza ponad 1 MiB obrazów.
@@ -6386,7 +6386,7 @@ variable-list-end	{0}, {1}	{0} i {1}
 	All shortcuts reset to defaults.	Wszystkie skróty przywrócono do domyślnych.
 	Imported. Press OK to keep the imported set.	Zaimportowano. Naciśnij OK, aby zachować zaimportowany zestaw.
 	⚠ {chord} was already used by {names} — it has been removed there.	Uwaga: skrót {chord} był już używany przez {names} — został tam usunięty.
-	VectorCraft Defaults	Domyślne VectorCraft
+	studioMID Illustration Defaults	Domyślne studioMID Illustration
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} skrót jest przypisany więcej niż raz|{n} skróty są przypisane więcej niż raz|{n} skrótów jest przypisanych więcej niż raz
 # Import Shortcut Set (Keyboard Shortcuts › Import…, File › Open of a .kys file) and its commands.
 	Import Shortcut Set	Importuj zestaw skrótów
@@ -6410,7 +6410,7 @@ variable-list-end	{0}, {1}	{0} i {1}
 	Tools take a single key (optionally with Shift)	Narzędzia przyjmują pojedynczy klawisz (opcjonalnie z Shift)
 	A later row takes this shortcut	Ten skrót przejmuje dalszy wiersz
 	Same item as a later row	Ten sam element co w dalszym wierszu
-	Start from VectorCraft Defaults	Zacznij od domyślnych skrótów VectorCraft
+	Start from studioMID Illustration Defaults	Zacznij od domyślnych skrótów studioMID Illustration
 	Add to the Current Shortcuts	Dodaj do bieżących skrótów
 	Remember My Choices	Zapamiętaj moje wybory
 	{ready} of {total} ready	Gotowe: {ready} z {total}
@@ -6659,7 +6659,7 @@ file-filter	Preferences	Preferencje
 file-filter	Export presets	Ustawienia eksportu
 file-filter	SVG Compressed	SVG skompresowany
 file-filter	PDF-compatible .ai	.ai zgodny z PDF
-file-filter	studioMID Illustration Template	Szablon VectorCraft
+file-filter	studioMID Illustration Template	Szablon studioMID Illustration
 file-filter	Templates	Szablony
 diagnostics	render	renderowanie
 diagnostics	ui	interfejs

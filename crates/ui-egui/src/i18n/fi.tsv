@@ -166,7 +166,7 @@
 	Tools take a single key (optionally with Shift)	Työkaluille annetaan yksi näppäin (valinnaisesti Vaihto-näppäimen kanssa)
 	A later row takes this shortcut	Myöhempi rivi käyttää tätä pikanäppäintä
 	Same item as a later row	Sama kohde kuin myöhemmällä rivillä
-	Start from VectorCraft Defaults	Aloita VectorCraftin oletuksista
+	Start from studioMID Illustration Defaults	Aloita VectorCraftin oletuksista
 	Add to the Current Shortcuts	Lisää nykyisiin pikanäppäimiin
 	Remember My Choices	Muista valintani
 	{ready} of {total} ready	{ready}/{total} valmiina
@@ -971,7 +971,7 @@
 	studioMID Illustration Beta	studioMID Illustration getartcraft.comissa
 	Source code	studioMID Illustration GitHubissa
 	Search Commands…	Hae komentoja…
-	studioMID Illustration Help…	VectorCraft-ohje…
+	studioMID Illustration Help…	studioMID Illustration-ohje…
 	Auto Color	Automaattinen väri
 	Automatic	Automaattinen
 	Isolate Selected Group	Eristä valittu ryhmä
@@ -2570,7 +2570,7 @@ digits	Malayalam	Malajalam
 	Multiple objects	Useita objekteja
 	Graphics: {adapter}	Grafiikka: {adapter}
 	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Osa ArtCraftia. MIT OR Apache-2.0. Fontit: Source Sans 3, Inter, JetBrains Mono (OFL). Kuvakkeet: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Osa ArtCraftia. MIT OR Apache-2.0. Fontit: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Kuvakkeet: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Osa ArtCraftia. MIT OR Apache-2.0. Fontit: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Kuvakkeet: Lucide (ISC) + studioMID Illustration.
 	Version {version} — open-source vector illustration in pure Rust.	Versio {version} — avoimen lähdekoodin vektorikuvitusohjelma puhtaalla Rustilla.
 	Align to Page	Tasaa sivuun
 	Smooth Color	Tasainen väri
@@ -3023,7 +3023,7 @@ digits	Malayalam	Malajalam
 	On: one locked object showing the document, updated when it changes.	Päällä: yksi lukittu objekti, joka näyttää asiakirjan ja päivittyy sen muuttuessa.
 	Off: an editable copy of its art, embedded in this document.	Pois: muokattava kopio sen kuvituksesta upotettuna tähän asiakirjaan.
 	Images: link to the file instead of only embedding it.	Kuvat: linkitä tiedostoon sen sijaan, että se vain upotetaan.
-	studioMID Illustration documents: one locked object, updated when the file changes.	VectorCraft-asiakirjat: yksi lukittu objekti, joka päivittyy tiedoston muuttuessa.
+	studioMID Illustration documents: one locked object, updated when the file changes.	studioMID Illustration-asiakirjat: yksi lukittu objekti, joka päivittyy tiedoston muuttuessa.
 	Alignment:	Tasaus:
 	Applies when the linked file is relinked or updated.	Koskee tilannetta, jossa linkitetty tiedosto linkitetään uudelleen tai päivitetään.
 	Bounds (Fill Proportionally)	Rajat (täytä suhteellisesti)
@@ -3126,7 +3126,7 @@ digits	Malayalam	Malajalam
 	A new preset starting from the selected one	Uusi esiasetus valitun pohjalta
 	Differences from {preset}:	Erot esiasetukseen {preset}:
 	Differences from [Default]:	Erot esiasetukseen [Oletus]:
-	Differences from VectorCraft Default:	Erot esiasetukseen VectorCraft-oletus:
+	Differences from studioMID Illustration Default:	Erot esiasetukseen studioMID Illustration-oletus:
 	Edit…	Muokkaa…
 	None.	Ei mitään.
 	Presets:	Esiasetukset:
@@ -3274,7 +3274,7 @@ antiAlias	Sharp	Terävä
 	Color images	Värikuvat
 	Compatibility:	Yhteensopivuus:
 	PDF 1.7	PDF 1.7
-	VectorCraft Default	VectorCraft-oletus
+	studioMID Illustration Default	studioMID Illustration-oletus
 	High Quality Print	Korkealaatuinen tuloste
 	[High Quality Print]	[Korkealaatuinen tuloste]
 	Press Quality	Painolaatu
@@ -3368,7 +3368,7 @@ antiAlias	Sharp	Terävä
 	A File…	Tiedosto…
 	GPL palettes keep solid colours only, as RGB.	GPL-paletit säilyttävät vain tasavärit RGB-muodossa.
 	Save Swatch Library	Tallenna värimallikirjasto
-	studioMID Illustration Swatches (.vcswatches)	VectorCraft-värimallit (.vcswatches)
+	studioMID Illustration Swatches (.vcswatches)	studioMID Illustration-värimallit (.vcswatches)
 	Save To:	Tallenna kohteeseen:
 	Saved to User Defined: {}	Tallennettu käyttäjän määrittämiin: {}
 	Selected Swatches Only	Vain valitut värimallit
@@ -4543,7 +4543,7 @@ axis	Both	Molemmat
 	Print as Bitmap	Tulosta bittikarttana
 	Draft	Vedos
 	Default	Oletus
-	[VectorCraft Default]	[VectorCraft-oletus]
+	[studioMID Illustration Default]	[studioMID Illustration-oletus]
 	Magenta	Magenta
 	Page	Sivu
 	Print Tiling	Tulostuksen ruudutus
@@ -4822,7 +4822,7 @@ font-technology	Variable	Muuttuvat
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	Kun asetus on päällä, Cmd/Ctrl pohjassa viivaimesta vetämisen alussa tekee apuviivan vain aktiiviselle piirtoalustalle, tai piirtoalustatyökalulla koko piirtopohjan apuviivan.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	Ruudukon väri; pääruudukkoviivojen väliset viivat piirretään sen vaaleammalla sävyllä.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	Piirtää ruudukon viivoina tai pisteinä pääruudukkoviivoja pitkin jokaisen jaon kohdalla.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	Pääruudukkoviivojen etäisyys kaikissa avoimissa asiakirjoissa ja uusissa; VectorCraft-asiakirja avautuu ruudukolla, jonka kanssa se tallennettiin.
+	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	Pääruudukkoviivojen etäisyys kaikissa avoimissa asiakirjoissa ja uusissa; studioMID Illustration-asiakirja avautuu ruudukolla, jonka kanssa se tallennettiin.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Moneenko osaan kukin pääruudukon ruutu jaetaan; Kohdista ruudukkoon kohdistaa näihin osiin myös silloin, kun zoomaus piilottaa niiden viivat.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	Piirtää ruudukon kuvituksen taakse; pois päältä ruudukko piirretään sen päälle.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	Pikseliesikatselussa 600 %:n tai suuremmalla zoomauksella aktiivinen näkymä näyttää kuvituksen päällä viivan jokaisen asiakirjan pikselin reunassa.
@@ -4895,10 +4895,10 @@ font-technology	Variable	Muuttuvat
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Avaamasi tai upottamasi PDF:n teksti tuodaan muokattavana tekstinä tai ääriviivoina, jotka näyttävät samalta tietokoneella, jossa sen fontteja ei ole.
 	Linked pages show the file's own text.	Linkitetyt sivut näyttävät tiedoston oman tekstin.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Kun linkitetty tiedosto muuttuu, Automaattisesti lukee sen uudelleen, Kysy, kun muokattu kysyy ensin, ja Manuaalisesti jättää sen ennalleen ja näyttää ilmoituksen tilarivillä.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	Työpöytäversiossa kansio, josta Uusi mallipohjasta… ja Tallenna mallipohjana… alkavat; jätä tyhjäksi, niin käytetään asiakirjakansiosi VectorCraft Templates -kansiota.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Muokkaa alkuperäistä avaa linkitetyn tiedoston järjestelmän oletussovelluksessa sen tyypin mukaan; pois päältä linkitetty rasterikuva avautuu PhotoCraftissa, jos se on asennettu.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Työpöytäversiossa kansio, josta Uusi mallipohjasta… ja Tallenna mallipohjana… alkavat; jätä tyhjäksi, niin käytetään asiakirjakansiosi studioMID Illustration Templates -kansiota.
+	Edit Original opens a linked file in the system's default app for its type.	Muokkaa alkuperäistä avaa linkitetyn tiedoston järjestelmän oletussovelluksessa sen tyypin mukaan; pois päältä linkitetty rasterikuva avautuu PhotoCraftissa, jos se on asennettu.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	VectorCraftin vanhemmalla versiolla tallennettu tiedosto avautuu nimensä perässä [Converted], ja Tallenna kysyy tallennuspaikan; pois päältä Tallenna korvaa tiedoston.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	VectorCraft-tiedostot ja -mallipohjat tallennetaan pakattuina, jolloin ne ovat pienempiä, ellei tallennus määrää toisin; tallennukset versioille, jotka eivät avaa pakattuja tiedostoja, jäävät pakkaamattomiksi.
+	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	studioMID Illustration-tiedostot ja -mallipohjat tallennetaan pakattuina, jolloin ne ovat pienempiä, ellei tallennus määrää toisin; tallennukset versioille, jotka eivät avaa pakattuja tiedostoja, jäävät pakkaamattomiksi.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Kopioi ja Leikkaa antavat muille sovelluksille myös piirroksen SVG-koodin; työpöydällä koodia ei kopioida tekstinä, kun piirros upottaa yli 1 MiB kuvia.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	Windowsissa Kopioi ja Leikkaa antavat muille sovelluksille myös piirroksen PDF:n; muut alustat eivät vielä kopioi PDF:ää.
 	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	studioMID Illustration tallentaa tämän valinnan, mutta Kopioi ja Leikkaa eivät vielä käytä vanhan vektorileikepöydän muotoa.
@@ -5739,7 +5739,7 @@ liquify-list-end	{0}, {1}	{0} ja {1}
 @msg	no file system here	täällä ei ole tiedostojärjestelmää
 @msg	no file writer	ei tiedostonkirjoittajaa
 @msg	no files to place	ei sijoitettavia tiedostoja
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` ei ole VectorCraft-asiakirja, PDF- eikä PDF-yhteensopiva .ai-tiedosto
+@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` ei ole studioMID Illustration-asiakirja, PDF- eikä PDF-yhteensopiva .ai-tiedosto
 @msg	no format to export to	ei vientimuotoa
 @msg	no free recovery area	ei vapaata palautusaluetta
 @msg	no gradient stop or freeform point is selected	liukuvärin väripistettä tai vapaamuotoista pistettä ei ole valittu
@@ -5787,7 +5787,7 @@ liquify-list-end	{0}, {1}	{0} ja {1}
 @msg	the action set file is larger than 8 MiB	toimintosarjatiedosto on suurempi kuin 8 MiB
 @msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes	`{ID}`: viite olisi suurempi kuin {MAX_BYTES} tavua
 @msg	the action set file holds more than 1,000 actions	toimintosarjatiedostossa on yli 1 000 toimintoa
-@msg	the action set file needs a later version of studioMID Illustration	toimintosarjatiedosto vaatii uudemman VectorCraft-version
+@msg	the action set file needs a later version of studioMID Illustration	toimintosarjatiedosto vaatii uudemman studioMID Illustration-version
 @msg	an action in the action set file has more than 10,000 steps	toimintosarjatiedoston toiminnossa on yli 10 000 vaihetta
 @msg	no such anchor	ankkuria ei ole
 @msg	no such artboard	piirtoalustaa ei ole
@@ -5829,7 +5829,7 @@ liquify-list-end	{0}, {1}	{0} ja {1}
 @msg	node {_1} is not text	solmu {_1} ei ole tekstiä
 @msg	node {_1} is on a locked artboard	solmu {_1} on lukitulla piirtoalustalla
 @msg	not a DXF drawing	ei DXF-piirustus
-@msg	not a studioMID Illustration file: {0}	ei VectorCraft-tiedosto: {0}
+@msg	not a studioMID Illustration file: {0}	ei studioMID Illustration-tiedosto: {0}
 @msg	not a studioMID Illustration shortcut set (missing `overrides`)	ei VectorCraftin pikanäppäinjoukko (`overrides` puuttuu)
 @msg	not a blend	ei sulautus
 @msg	not a graphic style library (format `{_1}`)	ei grafiikkatyylikirjasto (muoto `{_1}`)
@@ -6487,7 +6487,7 @@ variable-list-end	{0}, {1}	{0} ja {1}
 	All shortcuts reset to defaults.	Kaikki pikanäppäimet palautettiin oletuksiin.
 	Imported. Press OK to keep the imported set.	Tuotu. Säilytä tuotu joukko painamalla OK.
 	⚠ {chord} was already used by {names} — it has been removed there.	Huomio: {chord} oli jo käytössä kohteessa {names} — se on poistettu sieltä.
-	VectorCraft Defaults	VectorCraftin oletukset
+	studioMID Illustration Defaults	VectorCraftin oletukset
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} pikanäppäin on määritetty useammin kuin kerran|{n} pikanäppäintä on määritetty useammin kuin kerran
 	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Simuloi tulostaa päällepainatukset siten kuin päällepainatuksen esikatselu ne näyttää; erottelut säilyttävät ne aina. Esiasetus litistää läpinäkyvyyden ennen tulostusta (PostScript-tiedostoissa se litistetään aina).
 	Preserve	Säilytä
@@ -6737,7 +6737,7 @@ file-filter	Preferences	Asetukset
 file-filter	Export presets	Vientiesiasetukset
 file-filter	SVG Compressed	Pakattu SVG
 file-filter	PDF-compatible .ai	PDF-yhteensopiva .ai
-file-filter	studioMID Illustration Template	VectorCraft-malli
+file-filter	studioMID Illustration Template	studioMID Illustration-malli
 file-filter	Templates	Mallit
 diagnostics	render	renderöinti
 diagnostics	ui	käyttöliittymä
@@ -8794,7 +8794,7 @@ breakText	Glyphs	Merkit
 	Path Only	Vain polku
 @msg	The art is too large to copy as a picture: other apps get no PNG of it	Grafiikka on liian suuri kopioitavaksi kuvana: muut sovellukset eivät saa siitä PNG-kuvaa
 	Check for Updates…	Tarkista päivitykset…
-	studioMID Illustration Updates	VectorCraft-päivitykset
+	studioMID Illustration Updates	studioMID Illustration-päivitykset
 	Invalid panel layout; restored the default dock	Virheellinen paneeliasettelu; oletustelakka palautettiin
 	Preparing the image…	Valmistellaan kuvaa…
 	Tracing the colors…	Jäljitetään värejä…

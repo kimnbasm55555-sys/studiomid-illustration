@@ -1507,7 +1507,7 @@ file-filter	Preferences	Preferenze
 file-filter	Export presets	Predefiniti di esportazione
 file-filter	SVG Compressed	SVG compresso
 file-filter	PDF-compatible .ai	.ai compatibile con PDF
-file-filter	studioMID Illustration Template	Modello VectorCraft
+file-filter	studioMID Illustration Template	Modello studioMID Illustration
 file-filter	Templates	Modelli
 	Flattener Preview	Anteprima appiattimento
 	Flip Across	Capovolgi trasversalmente
@@ -2090,7 +2090,7 @@ file-filter	Templates	Modelli
 	Tools take a single key (optionally with Shift)	Gli strumenti accettano un solo tasto (facoltativamente con Shift)
 	A later row takes this shortcut	Una riga successiva usa questa scelta rapida
 	Same item as a later row	Stessa voce di una riga successiva
-	Start from VectorCraft Defaults	Parti dai valori predefiniti di VectorCraft
+	Start from studioMID Illustration Defaults	Parti dai valori predefiniti di studioMID Illustration
 	Add to the Current Shortcuts	Aggiungi alle scelte rapide attuali
 	Remember My Choices	Ricorda le mie scelte
 	{ready} of {total} ready	{ready} su {total} pronti
@@ -3545,8 +3545,8 @@ digits	Malayalam	Malayalam
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Il testo di un PDF che apri o incorpori arriva come testo modificabile o come contorni che appaiono uguali su un computer senza i suoi font.
 	Linked pages show the file's own text.	Le pagine collegate mostrano il testo del file stesso.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Quando un file collegato cambia, Automaticamente lo rilegge, Chiedi se modificato te lo chiede prima, e Manualmente lo lascia com’è e mostra un avviso nella barra di stato.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	Nella versione desktop, la cartella da cui partono Nuovo da modello… e Salva come modello…; lasciala vuota per VectorCraft Templates nella tua cartella dei documenti.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Modifica originale apre un file collegato nell’app predefinita del sistema per il suo tipo; se disattivata, un’immagine raster collegata si apre in PhotoCraft, se installato.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Nella versione desktop, la cartella da cui partono Nuovo da modello… e Salva come modello…; lasciala vuota per studioMID Illustration Templates nella tua cartella dei documenti.
+	Edit Original opens a linked file in the system's default app for its type.	Modifica originale apre un file collegato nell’app predefinita del sistema per il suo tipo; se disattivata, un’immagine raster collegata si apre in PhotoCraft, se installato.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Un file salvato da una versione precedente di studioMID Illustration si apre con [Converted] dopo il nome, e Salva chiede dove salvarlo; se disattivata, Salva sostituisce il file.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	I file e i modelli studioMID Illustration vengono salvati compressi, quindi più piccoli, salvo che un salvataggio indichi altrimenti; i salvataggi per versioni che non aprono file compressi restano non compressi.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Copia e Taglia danno anche ad altre app il codice SVG della grafica; sul desktop il codice non viene copiato come testo quando la grafica incorpora più di 1 MiB di immagini.

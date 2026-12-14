@@ -3678,7 +3678,7 @@ digits	Devanagari	الديفاناغارية
 @msgplural	Downloaded {n} file|Downloaded {n} files	تم تنزيل {n} ملف|تم تنزيل {n} ملف|تم تنزيل {n} ملفين|تم تنزيل {n} ملفات|تم تنزيل {n} ملفًا|تم تنزيل {n} ملف
 	Downloaded {what}	تم تنزيل {what}
 @msg	Downloaded {what}	تم تنزيل {what}
-	Downloading is off. Install or Refresh List turns it on, for every Craft app.	التنزيل متوقف. يشغّله الأمر تثبيت أو تحديث القائمة لكل تطبيقات Craft.
+	Downloading is off. Install or Refresh List turns it on.	التنزيل متوقف. يشغّله الأمر تثبيت أو تحديث القائمة لكل تطبيقات Craft.
 	Draft	مسودة
 	Drag	سحب
 	Drag a face, an edge or the ring to rotate. Shift turns about one screen axis.	اسحب وجهًا أو حافة أو الحلقة للتدوير. مع Shift يكون الدوران حول محور واحد من محاور الشاشة.
@@ -3878,7 +3878,7 @@ digits	Devanagari	الديفاناغارية
 	Edit or Apply Color Group…	تحرير مجموعة الألوان أو تطبيقها…
 	Edit or Apply Colors	تحرير الألوان أو تطبيقها
 	Edit Original	تحرير الأصل
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	يفتح تحرير الأصل الملف المرتبط في التطبيق الافتراضي للنظام لنوعه؛ وعند إيقاف الخيار تُفتح الصورة النقطية المرتبطة في PhotoCraft حيث يكون مثبتًا.
+	Edit Original opens a linked file in the system's default app for its type.	يفتح تحرير الأصل الملف المرتبط في التطبيق الافتراضي للنظام لنوعه؛ وعند إيقاف الخيار تُفتح الصورة النقطية المرتبطة في PhotoCraft حيث يكون مثبتًا.
 @msg	Edit Original opens image and document files only; “{name}” is not one	يفتح تحرير الأصل ملفات الصور والمستندات فقط، و“{name}” ليس منها
 	Edit Original with:	تحرير الأصل باستخدام:
 	Edit Paragraph Style	تحرير نمط الفقرة
@@ -5628,7 +5628,7 @@ digits	Kannada	الكانادية
 	Language Level 3	المستوى اللغوي 3
 	Language Options	خيارات اللغة
 	Language Packs	حزم اللغات
-	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.	تضيف حزم اللغات التدقيق الإملائي والواصلة للغات غير الإنجليزية. وتتشاركها تطبيقات Craft الأخرى.
+	Language packs add spelling and hyphenation for languages other than English.	تضيف حزم اللغات التدقيق الإملائي والواصلة للغات غير الإنجليزية. وتتشاركها تطبيقات Craft الأخرى.
 	Language packs aren't available: there is no font store folder for this user.	حزم اللغات غير متاحة: لا يوجد مجلد لمخزن الخطوط لهذا المستخدم.
 	Language packs can't be installed in the browser yet: only English is spell-checked here.	لا يمكن تثبيت حزم اللغات في المتصفح بعد: يُدقَّق إملاء الإنجليزية فقط هنا.
 @id	language.name	العربية
@@ -7263,7 +7263,7 @@ digits	Odia	الأوديا
 	On Screen	على الشاشة
 	On the desktop, a save to a file is written in the background while you keep editing; off, you wait until it is written.	على سطح المكتب، يُكتب الحفظ في ملف في الخلفية بينما تواصل التحرير؛ وعند إيقاف الخيار تنتظر حتى تتم كتابته.
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	على سطح المكتب، تُكتب عمليات التصدير إلى الملفات والحزم في الخلفية بينما تواصل التحرير، باستثناء عمليات التصدير ثلاثية الأبعاد؛ وعند إيقاف الخيار تنتظر انتهاءها.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	على سطح المكتب، المجلد الذي يبدأ فيه جديد من قالب… وحفظ كقالب…؛ اتركه فارغًا لاستخدام VectorCraft Templates في مجلد المستندات.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	على سطح المكتب، المجلد الذي يبدأ فيه جديد من قالب… وحفظ كقالب…؛ اتركه فارغًا لاستخدام studioMID Illustration Templates في مجلد المستندات.
 	On the desktop, the folder recovery copies are kept in; leave it blank for studioMID Illustration's own folder. The web version keeps them in the browser.	على سطح المكتب، المجلد الذي تُحفظ فيه نسخ الاسترداد؛ اتركه فارغًا لاستخدام مجلد studioMID Illustration الخاص. يحتفظ إصدار الويب بها في المتصفح.
 	On the desktop, this folder's .wasm plug-ins load at startup and when OK sets a new folder, except in Safe Mode; one that asks for permissions loads only after you grant them. The web version loads none.	على سطح المكتب، تُحمَّل المكونات الإضافية بصيغة .wasm في هذا المجلد عند بدء التشغيل وعندما يعيّن موافق مجلدًا جديدًا، إلا في الوضع الآمن؛ والمكون الذي يطلب أذونات لا يُحمَّل إلا بعد منحها. لا يُحمّل إصدار الويب أيًا منها.
 	On: one locked object showing the document, updated when it changes.	تشغيل: كائن مقفل واحد يعرض المستند، ويُحدَّث عند تغيّره.
@@ -12052,8 +12052,8 @@ font-technology	Variable	متغير
 	studioMID Illustration	studioMID Illustration
 	studioMID Illustration Coated CMYK (FOGRA51)	studioMID Illustration Coated CMYK (FOGRA51)
 	studioMID Illustration copies the fonts to {folder}.	ينسخ studioMID Illustration الخطوط إلى {folder}.
-	VectorCraft Default	افتراضي VectorCraft
-	VectorCraft Defaults	افتراضيات VectorCraft
+	studioMID Illustration Default	افتراضي studioMID Illustration
+	studioMID Illustration Defaults	افتراضيات studioMID Illustration
 	studioMID Illustration documents: one locked object, updated when the file changes.	مستندات studioMID Illustration: كائن واحد مقفل، يُحدَّث عند تغيّر الملف.
 @msg	studioMID Illustration doesn't search other apps' or the system's folders: {path}	لا يبحث studioMID Illustration في مجلدات التطبيقات الأخرى أو النظام: {path}
 @msg	studioMID Illustration doesn't search the Shared or Public folder in Users: {path}	لا يبحث studioMID Illustration في المجلد Shared أو Public داخل Users: {path}
@@ -12069,7 +12069,7 @@ font-technology	Variable	متغير
 @msg	studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	يقرأ studioMID Illustration {ASE_MAX_ENTRIES} من الألوان والمجموعات على الأكثر من ملف تبادل عينات الألوان، وتحتوي هذه المكتبة على {entries}
 	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	يخزّن studioMID Illustration هذا الاختيار، لكن النسخ والقص لا يستخدمان بعد تنسيق حافظة متجهية قديمًا.
 	studioMID Illustration Swatches (.vcswatches)	عينات ألوان studioMID Illustration (.vcswatches)
-file-filter	studioMID Illustration Template	قالب VectorCraft
+file-filter	studioMID Illustration Template	قالب studioMID Illustration
 	studioMID Illustration Title Bar on Every Desktop	شريط عنوان studioMID Illustration على كل سطح مكتب
 	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration Uncoated CMYK (FOGRA52)
 	studioMID Illustration Updates	تحديثات studioMID Illustration

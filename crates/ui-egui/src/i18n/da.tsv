@@ -294,7 +294,7 @@ liquify-list-end	{0}, {1}	{0} og {1}
 @msg	line {line}: value for `{var}` must be true or false	linje {line}: værdien for `{var}` skal være true eller false
 @msg	line {line}: value for `{var}` is longer than {MAX_GRAPH_CSV} bytes	linje {line}: værdien for `{var}` er længere end {MAX_GRAPH_CSV} byte
 @msg	a bristle brush name can have at most {max} characters: `{name}` has {count}	navnet på en børstepensel kan have højst {max} tegn: `{name}` har {count}
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` er ikke et VectorCraft-dokument, en PDF eller en PDF-kompatibel .ai-fil
+@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` er ikke et studioMID Illustration-dokument, en PDF eller en PDF-kompatibel .ai-fil
 @msg	no saved preset named `{name}`	ingen gemt forudindstilling med navnet `{name}`
 @msg	no saved preset named `{name}` to rename	ingen gemt forudindstilling med navnet `{name}` at omdøbe
 @msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes	`{ID}`: referencen ville være større end {MAX_BYTES} byte
@@ -1005,7 +1005,7 @@ liquify-list-end	{0}, {1}	{0} og {1}
 	Keyboard Shortcuts…	Tastaturgenveje…
 	Import Shortcut Set	Importér genvejssæt
 	Import Shortcut Set…	Importér genvejssæt…
-	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	Hver post i filen matches med et VectorCraft-værktøj, en kommando eller et panel. Kontrollér matchene, og angiv det, der mangler.
+	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	Hver post i filen matches med et studioMID Illustration-værktøj, en kommando eller et panel. Kontrollér matchene, og angiv det, der mangler.
 	Keys	Taster
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	Filen skriver taster og ændringstaster som koder. Kontrollér de foreslåede betydninger, og angiv de koder, der endnu ikke er kendt.
 	Click, then press the key this code stands for (Esc cancels)	Klik, og tryk derefter på den tast, som koden står for (Esc annullerer)
@@ -1024,7 +1024,7 @@ liquify-list-end	{0}, {1}	{0} og {1}
 	Tools take a single key (optionally with Shift)	Værktøjer bruger en enkelt tast (eventuelt med Shift)
 	A later row takes this shortcut	En senere række bruger denne genvej
 	Same item as a later row	Samme element som en senere række
-	Start from VectorCraft Defaults	Start fra VectorCrafts standarder
+	Start from studioMID Illustration Defaults	Start fra VectorCrafts standarder
 	Add to the Current Shortcuts	Føj til de aktuelle genveje
 	Remember My Choices	Husk mine valg
 	{ready} of {total} ready	{ready} af {total} klar
@@ -3502,7 +3502,7 @@ liquify-list-end	{0}, {1}	{0} og {1}
 	Working CMYK	Arbejds-CMYK
 	RGB	RGB
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
-	studioMID Illustration Generic CMYK (SWOP-like)	VectorCraft-generisk CMYK (SWOP-lignende)
+	studioMID Illustration Generic CMYK (SWOP-like)	studioMID Illustration-generisk CMYK (SWOP-lignende)
 	studioMID Illustration Coated CMYK (FOGRA51)	studioMID Illustration bestrøget CMYK (FOGRA51)
 	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration ubestrøget CMYK (FOGRA52)
 	Legacy Macintosh RGB (Gamma 1.8)	Ældre Macintosh RGB (gamma 1,8)
@@ -5273,7 +5273,7 @@ digits	Malayalam	Malayalam
 	Multiple objects	Flere objekter
 	Graphics: {adapter}	Grafik: {adapter}
 	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Del af ArtCraft. MIT OR Apache-2.0. Skrifttyper: Source Sans 3, Inter, JetBrains Mono (OFL). Ikoner: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Del af ArtCraft. MIT OR Apache-2.0. Skrifttyper: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikoner: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Del af ArtCraft. MIT OR Apache-2.0. Skrifttyper: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikoner: Lucide (ISC) + studioMID Illustration.
 	Version {version} — open-source vector illustration in pure Rust.	Version {version} — open source-vektorillustration i ren Rust.
 	Align to Page	Justér til side
 	Smooth Color	Jævn farve
@@ -5725,7 +5725,7 @@ digits	Malayalam	Malayalam
 	On: one locked object showing the document, updated when it changes.	Til: ét låst objekt, der viser dokumentet, og som opdateres, når det ændres.
 	Off: an editable copy of its art, embedded in this document.	Fra: en redigerbar kopi af dens grafik, indlejret i dette dokument.
 	Images: link to the file instead of only embedding it.	Billeder: link til filen i stedet for kun at indlejre den.
-	studioMID Illustration documents: one locked object, updated when the file changes.	VectorCraft-dokumenter: ét låst objekt, som opdateres, når filen ændres.
+	studioMID Illustration documents: one locked object, updated when the file changes.	studioMID Illustration-dokumenter: ét låst objekt, som opdateres, når filen ændres.
 	Alignment:	Justering:
 	Applies when the linked file is relinked or updated.	Anvendes, når linket til filen genoprettes eller filen opdateres.
 	Bounds (Fill Proportionally)	Grænser (udfyld proportionalt)
@@ -5828,7 +5828,7 @@ digits	Malayalam	Malayalam
 	A new preset starting from the selected one	En ny forudindstilling, der starter ud fra den valgte
 	Differences from {preset}:	Afvigelser fra {preset}:
 	Differences from [Default]:	Afvigelser fra [Standard]:
-	Differences from VectorCraft Default:	Afvigelser fra VectorCraft-standard:
+	Differences from studioMID Illustration Default:	Afvigelser fra studioMID Illustration-standard:
 	Edit…	Redigér…
 	None.	Ingen.
 	Presets:	Forudindstillinger:
@@ -5976,7 +5976,7 @@ antiAlias	Sharp	Skarp
 	Color images	Farvebilleder
 	Compatibility:	Kompatibilitet:
 	PDF 1.7	PDF 1.7
-	VectorCraft Default	VectorCraft-standard
+	studioMID Illustration Default	studioMID Illustration-standard
 	High Quality Print	Udskrivning i høj kvalitet
 	[High Quality Print]	[Udskrivning i høj kvalitet]
 	Press Quality	Trykkvalitet
@@ -6070,7 +6070,7 @@ antiAlias	Sharp	Skarp
 	A File…	En fil…
 	GPL palettes keep solid colours only, as RGB.	GPL-paletter indeholder kun massive farver, som RGB.
 	Save Swatch Library	Gem farveprøvebibliotek
-	studioMID Illustration Swatches (.vcswatches)	VectorCraft-farveprøver (.vcswatches)
+	studioMID Illustration Swatches (.vcswatches)	studioMID Illustration-farveprøver (.vcswatches)
 	Save To:	Gem i:
 	Saved to User Defined: {}	Gemt i Brugerdefineret: {}
 	Selected Swatches Only	Kun valgte farveprøver
@@ -7200,7 +7200,7 @@ axis	Both	Begge
 	Print as Bitmap	Udskriv som bitmap
 	Draft	Udkast
 	Default	Standard
-	[VectorCraft Default]	[VectorCraft Standard]
+	[studioMID Illustration Default]	[studioMID Illustration Standard]
 	Magenta	Magenta
 	Page	Side
 	Print Tiling	Sideopdeling ved udskrivning
@@ -7475,7 +7475,7 @@ font-technology	Variable	Variable
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	Når den er slået til, laver Cmd/Ctrl holdt nede i starten af et træk fra en lineal en hjælpelinje kun på den aktive kunstplade, eller med tegnebrætværktøjet en hjælpelinje over hele lærredet.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	Gitterets farve; linjerne mellem hovedgitterlinjerne tegnes i en svagere nuance af den.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	Tegner gitteret som linjer eller som prikker langs hovedgitterlinjerne ved hver underinddeling.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	Afstanden mellem hovedgitterlinjer i alle åbne dokumenter og i nye; et VectorCraft-dokument åbnes med det gitter, det blev gemt med.
+	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	Afstanden mellem hovedgitterlinjer i alle åbne dokumenter og i nye; et studioMID Illustration-dokument åbnes med det gitter, det blev gemt med.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Hvor mange dele hvert hovedgitterfelt deles i; Fastgør til gitter fastgør til disse dele, også når zoomniveauet skjuler deres linjer.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	Tegner gitteret bag illustrationen; slået fra tegnes gitteret oven på den.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	I pixel-forhåndsvisning ved 600 % zoom eller mere viser den aktive visning en linje ved kanten af hver dokumentpixel oven på illustrationen.
@@ -7547,10 +7547,10 @@ font-technology	Variable	Variable
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Teksten i en PDF, du åbner eller indlejrer, kommer ind som redigerbar tekst eller som omrids, der ser ens ud på en computer uden dens skrifttyper.
 	Linked pages show the file's own text.	Linkede sider viser filens egen tekst.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Når en linket fil ændres, læser Automatisk den igen, Spørg ved ændringer spørger dig først, og Manuelt lader den være og viser en besked i statuslinjen.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	I desktopversionen den mappe, Ny fra skabelon… og Gem som skabelon… starter i; lad den stå tom for VectorCraft Templates i din dokumentmappe.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Redigér original åbner en linket fil i systemets standardapp for dens type; slået fra åbnes et linket rasterbillede i PhotoCraft, hvis det er installeret.
-	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	En fil gemt af en ældre VectorCraft-version åbnes med [Converted] efter navnet, og Gem spørger, hvor den skal gemmes; slået fra erstatter Gem filen.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	VectorCraft-filer og -skabeloner gemmes komprimeret og fylder derfor mindre, medmindre en gemning angiver andet; gemninger til versioner, der ikke kan åbne komprimerede filer, forbliver ukomprimerede.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	I desktopversionen den mappe, Ny fra skabelon… og Gem som skabelon… starter i; lad den stå tom for studioMID Illustration Templates i din dokumentmappe.
+	Edit Original opens a linked file in the system's default app for its type.	Redigér original åbner en linket fil i systemets standardapp for dens type; slået fra åbnes et linket rasterbillede i PhotoCraft, hvis det er installeret.
+	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	En fil gemt af en ældre studioMID Illustration-version åbnes med [Converted] efter navnet, og Gem spørger, hvor den skal gemmes; slået fra erstatter Gem filen.
+	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	studioMID Illustration-filer og -skabeloner gemmes komprimeret og fylder derfor mindre, medmindre en gemning angiver andet; gemninger til versioner, der ikke kan åbne komprimerede filer, forbliver ukomprimerede.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Kopiér og Klip giver også andre apps tegningens SVG-kode; på skrivebordet kopieres koden ikke som tekst, når tegningen indlejrer mere end 1 MiB billeder.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	På Windows giver Kopiér og Klip også andre apps en PDF af tegningen; de andre platforme kopierer endnu ikke en PDF.
 	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	studioMID Illustration gemmer dette valg, men Kopiér og Klip bruger endnu ikke et format til den ældre vektorudklipsholder.
@@ -8202,8 +8202,8 @@ imageTrace	Outline	Kontur
 @msg	no user workspace `{from}`	intet brugerarbejdsområde `{from}`
 @msg	node {_1} is not text	knuden {_1} er ikke tekst
 @msg	not a DXF drawing	ikke en DXF-tegning
-@msg	not a studioMID Illustration file: {0}	ikke en VectorCraft-fil: {0}
-@msg	not a studioMID Illustration shortcut set (missing `overrides`)	ikke et VectorCraft-genvejssæt (`overrides` mangler)
+@msg	not a studioMID Illustration file: {0}	ikke en studioMID Illustration-fil: {0}
+@msg	not a studioMID Illustration shortcut set (missing `overrides`)	ikke et studioMID Illustration-genvejssæt (`overrides` mangler)
 @msg	not a graphic style library (format `{_1}`)	ikke et bibliotek med grafiske stilarter (format `{_1}`)
 @msg	not a stored central record	ikke en gemt central post
 @msg	not a valid plug-in module: {0}	ikke et gyldigt plug-in-modul: {0}
@@ -8756,7 +8756,7 @@ imageTrace	Outline	Kontur
 	All shortcuts reset to defaults.	Alle genveje er nulstillet til standard.
 	Imported. Press OK to keep the imported set.	Importeret. Tryk på OK for at beholde det importerede sæt.
 	⚠ {chord} was already used by {names} — it has been removed there.	Advarsel: {chord} blev allerede brugt af {names} — den er blevet fjernet der.
-	VectorCraft Defaults	VectorCraft-standard
+	studioMID Illustration Defaults	studioMID Illustration-standard
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} genvej er tildelt mere end én gang|{n} genveje er tildelt mere end én gang
 	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Simulér udskriver overprint, som de vises i Overprint-forhåndsvisningen; separationer bevarer dem altid. En forudindstilling flader gennemsigtighed ud før udskrivning (PostScript-filer flader den altid ud).
 	Preserve	Bevar
@@ -8980,7 +8980,7 @@ file-filter	Preferences	Præferencer
 file-filter	Export presets	Eksportforudindstillinger
 file-filter	SVG Compressed	Komprimeret SVG
 file-filter	PDF-compatible .ai	PDF-kompatibel .ai
-file-filter	studioMID Illustration Template	VectorCraft-skabelon
+file-filter	studioMID Illustration Template	studioMID Illustration-skabelon
 file-filter	Templates	Skabeloner
 diagnostics	render	Gengivelse
 diagnostics	ui	Brugerflade
@@ -10858,7 +10858,7 @@ breakText	Glyphs	Glyffer
 # Copy Troubleshooting Info
 	Copy Troubleshooting Info	Kopiér fejlfindingsoplysninger
 @msg	Copied the troubleshooting info	Kopierede fejlfindingsoplysningerne
-@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Den seneste VectorCraft-session holdt op med at svare, før den blev lukket. Hjælp › Kopiér fejlfindingsoplysninger kopierer detaljerne til en fejlrapport
+@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Den seneste studioMID Illustration-session holdt op med at svare, før den blev lukket. Hjælp › Kopiér fejlfindingsoplysninger kopierer detaljerne til en fejlrapport
 
 # Safe Mode
 	Safe Mode…	Sikker tilstand…

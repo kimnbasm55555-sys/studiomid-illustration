@@ -258,7 +258,7 @@ liquify-list-end	{0}, {1}	{0} en {1}
 @msg	line {line}: value for `{var}` must be true or false	regel {line}: de waarde voor `{var}` moet true of false zijn
 @msg	line {line}: value for `{var}` is longer than {MAX_GRAPH_CSV} bytes	regel {line}: de waarde voor `{var}` is langer dan {MAX_GRAPH_CSV} bytes
 @msg	a bristle brush name can have at most {max} characters: `{name}` has {count}	de naam van een borstelpenseel mag maximaal {max} tekens hebben: `{name}` heeft er {count}
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` is geen VectorCraft-document, geen PDF en geen PDF-compatibel .ai-bestand
+@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` is geen studioMID Illustration-document, geen PDF en geen PDF-compatibel .ai-bestand
 @msg	no saved preset named `{name}`	geen opgeslagen voorinstelling met de naam `{name}`
 @msg	no saved preset named `{name}` to rename	geen opgeslagen voorinstelling met de naam `{name}` om te hernoemen
 @msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes	`{ID}`: de verwijzing zou groter worden dan {MAX_BYTES} bytes
@@ -845,7 +845,7 @@ liquify-list-end	{0}, {1}	{0} en {1}
 	Keyboard Shortcuts…	Sneltoetsen…
 	Import Shortcut Set	Sneltoetsenset importeren
 	Import Shortcut Set…	Sneltoetsenset importeren…
-	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	Elk item in het bestand is gekoppeld aan een VectorCraft-gereedschap, -opdracht of -paneel. Controleer de overeenkomsten en geef aan wat er overblijft.
+	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	Elk item in het bestand is gekoppeld aan een studioMID Illustration-gereedschap, -opdracht of -paneel. Controleer de overeenkomsten en geef aan wat er overblijft.
 	Keys	Toetsen
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	In het bestand worden toetsen en modificatietoetsen als codes geschreven. Controleer de voorgestelde betekenissen en geef aan welke codes nog niet bekend zijn.
 	Click, then press the key this code stands for (Esc cancels)	Klik en druk vervolgens op de toets waar deze code voor staat (Esc annuleert)
@@ -864,7 +864,7 @@ liquify-list-end	{0}, {1}	{0} en {1}
 	Tools take a single key (optionally with Shift)	Gereedschappen gebruiken één toets (eventueel met Shift)
 	A later row takes this shortcut	Een latere rij gebruikt deze sneltoets
 	Same item as a later row	Zelfde item als een latere rij
-	Start from VectorCraft Defaults	Beginnen met de standaardinstellingen van VectorCraft
+	Start from studioMID Illustration Defaults	Beginnen met de standaardinstellingen van studioMID Illustration
 	Add to the Current Shortcuts	Toevoegen aan de huidige sneltoetsen
 	Remember My Choices	Mijn keuzes onthouden
 	{ready} of {total} ready	{ready} van {total} klaar
@@ -1359,9 +1359,9 @@ liquify-list-end	{0}, {1}	{0} en {1}
 	Working CMYK	CMYK-werkruimte
 	RGB	RGB
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
-	studioMID Illustration Generic CMYK (SWOP-like)	Generieke VectorCraft-CMYK (SWOP-achtig)
-	studioMID Illustration Coated CMYK (FOGRA51)	Gestreken VectorCraft-CMYK (FOGRA51)
-	studioMID Illustration Uncoated CMYK (FOGRA52)	Ongestreken VectorCraft-CMYK (FOGRA52)
+	studioMID Illustration Generic CMYK (SWOP-like)	Generieke studioMID Illustration-CMYK (SWOP-achtig)
+	studioMID Illustration Coated CMYK (FOGRA51)	Gestreken studioMID Illustration-CMYK (FOGRA51)
+	studioMID Illustration Uncoated CMYK (FOGRA52)	Ongestreken studioMID Illustration-CMYK (FOGRA52)
 	Legacy Macintosh RGB (Gamma 1.8)	Verouderde Macintosh-RGB (Gamma 1.8)
 	Internet Standard RGB (sRGB)	Internetstandaard-RGB (sRGB)
 	Monitor RGB	Monitor-RGB
@@ -1647,7 +1647,7 @@ liquify-list-end	{0}, {1}	{0} en {1}
 	studioMID Illustration Beta	studioMID Illustration op getartcraft.com
 	Source code	studioMID Illustration op GitHub
 	Search Commands…	Opdrachten zoeken…
-	studioMID Illustration Help…	VectorCraft-help…
+	studioMID Illustration Help…	studioMID Illustration-help…
 	Auto Color	Automatische kleur
 	Automatic	Automatisch
 	Isolate Selected Group	Geselecteerde groep isoleren
@@ -1788,10 +1788,10 @@ liquify-list-end	{0}, {1}	{0} en {1}
 	Stained Glass…	Glas in lood…
 	Texturizer…	Texturizer…
 	System Title Bar	Systeemtitelbalk
-	studioMID Illustration Title Bar on Every Desktop	VectorCraft-titelbalk op elk bureaublad
+	studioMID Illustration Title Bar on Every Desktop	studioMID Illustration-titelbalk op elk bureaublad
 	The VECTORCRAFT_TITLEBAR environment variable chooses the title bar while it is set.	Zolang de omgevingsvariabele VECTORCRAFT_TITLEBAR is ingesteld, kiest die de titelbalk.
 	System Title Bar takes precedence over this option while it is on.	Zolang Systeemtitelbalk is ingeschakeld, heeft die voorrang op deze optie.
-	This desktop draws the window's title bar with this option on or off while studioMID Illustration Title Bar on Every Desktop is off.	Zolang VectorCraft-titelbalk op elk bureaublad is uitgeschakeld, tekent dit bureaublad de titelbalk van het venster, of deze optie nu aan of uit staat.
+	This desktop draws the window's title bar with this option on or off while studioMID Illustration Title Bar on Every Desktop is off.	Zolang studioMID Illustration-titelbalk op elk bureaublad is uitgeschakeld, tekent dit bureaublad de titelbalk van het venster, of deze optie nu aan of uit staat.
 	Exit	Afsluiten
 	Distort	Vervormen
 	Diffuse Glow…	Diffuse gloed…
@@ -3132,7 +3132,7 @@ digits	Malayalam	Malayalam
 	Multiple objects	Meerdere objecten
 	Graphics: {adapter}	Grafisch: {adapter}
 	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Onderdeel van ArtCraft. MIT OR Apache-2.0. Lettertypen: Source Sans 3, Inter, JetBrains Mono (OFL). Pictogrammen: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Onderdeel van ArtCraft. MIT OR Apache-2.0. Lettertypen: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Pictogrammen: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Onderdeel van ArtCraft. MIT OR Apache-2.0. Lettertypen: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Pictogrammen: Lucide (ISC) + studioMID Illustration.
 	Version {version} — open-source vector illustration in pure Rust.	Versie {version} — open-source vectorillustratie in pure Rust.
 	Align to Page	Uitlijnen op pagina
 	Smooth Color	Vloeiende kleur
@@ -3584,7 +3584,7 @@ digits	Malayalam	Malayalam
 	On: one locked object showing the document, updated when it changes.	Aan: één vergrendeld object dat het document weergeeft, bijgewerkt wanneer het verandert.
 	Off: an editable copy of its art, embedded in this document.	Uit: een bewerkbare kopie van de artwork, ingesloten in dit document.
 	Images: link to the file instead of only embedding it.	Afbeeldingen: koppel aan het bestand in plaats van het alleen in te sluiten.
-	studioMID Illustration documents: one locked object, updated when the file changes.	VectorCraft-documenten: één vergrendeld object, bijgewerkt wanneer het bestand verandert.
+	studioMID Illustration documents: one locked object, updated when the file changes.	studioMID Illustration-documenten: één vergrendeld object, bijgewerkt wanneer het bestand verandert.
 	Alignment:	Uitlijning:
 	Applies when the linked file is relinked or updated.	Is van toepassing wanneer het gekoppelde bestand opnieuw gekoppeld of bijgewerkt wordt.
 	Bounds (Fill Proportionally)	Begrenzing (proportioneel vullen)
@@ -3687,7 +3687,7 @@ digits	Malayalam	Malayalam
 	A new preset starting from the selected one	Een nieuwe voorinstelling, beginnend bij de geselecteerde
 	Differences from {preset}:	Verschillen met {preset}:
 	Differences from [Default]:	Verschillen met [Standaard]:
-	Differences from VectorCraft Default:	Verschillen met de VectorCraft-standaard:
+	Differences from studioMID Illustration Default:	Verschillen met de studioMID Illustration-standaard:
 	Edit…	Bewerken…
 	None.	Geen.
 	Presets:	Voorinstellingen:
@@ -3835,7 +3835,7 @@ antiAlias	Sharp	Scherp
 	Color images	Kleurafbeeldingen
 	Compatibility:	Compatibiliteit:
 	PDF 1.7	PDF 1.7
-	VectorCraft Default	VectorCraft-standaard
+	studioMID Illustration Default	studioMID Illustration-standaard
 	High Quality Print	Hoge afdrukkwaliteit
 	[High Quality Print]	[Hoge afdrukkwaliteit]
 	Press Quality	Perskwaliteit
@@ -3929,7 +3929,7 @@ antiAlias	Sharp	Scherp
 	A File…	Een bestand…
 	GPL palettes keep solid colours only, as RGB.	GPL-paletten bevatten alleen effen kleuren, als RGB.
 	Save Swatch Library	Bibliotheek met stalen opslaan
-	studioMID Illustration Swatches (.vcswatches)	VectorCraft-stalen (.vcswatches)
+	studioMID Illustration Swatches (.vcswatches)	studioMID Illustration-stalen (.vcswatches)
 	Save To:	Opslaan in:
 	Saved to User Defined: {}	Opgeslagen in Door gebruiker gedefinieerd: {}
 	Selected Swatches Only	Alleen geselecteerde stalen
@@ -5059,7 +5059,7 @@ axis	Both	Beide
 	Print as Bitmap	Afdrukken als bitmap
 	Draft	Concept
 	Default	Standaard
-	[VectorCraft Default]	[VectorCraft-standaard]
+	[studioMID Illustration Default]	[studioMID Illustration-standaard]
 	Magenta	Magenta
 	Page	Pagina
 	Print Tiling	Tegelgewijs afdrukken
@@ -5334,7 +5334,7 @@ font-technology	Variable	Variabel
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	Als dit aan staat, maakt Cmd/Ctrl ingedrukt aan het begin van een sleep vanuit een liniaal een hulplijn op alleen het actieve tekenbord, of met het tekengebied-gereedschap een hulplijn over het hele canvas.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	De kleur van het raster; de lijnen tussen de hoofdrasterlijnen worden in een vagere tint ervan getekend.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	Tekent het raster als lijnen, of als stippen langs de hoofdrasterlijnen bij elke onderverdeling.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	De afstand tussen hoofdrasterlijnen in elk open document en in nieuwe; een VectorCraft-document opent met het raster waarmee het is opgeslagen.
+	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	De afstand tussen hoofdrasterlijnen in elk open document en in nieuwe; een studioMID Illustration-document opent met het raster waarmee het is opgeslagen.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	In hoeveel delen elk hoofdrastervak wordt verdeeld; Uitlijnen op raster lijnt uit op deze delen, ook als de zoom hun lijnen verbergt.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	Tekent het raster achter de illustratie; uit wordt het raster eroverheen getekend.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	In Pixelvoorbeeld bij 600% zoom of meer toont de actieve weergave over de illustratie een lijn langs de rand van elke documentpixel.
@@ -5407,10 +5407,10 @@ font-technology	Variable	Variabel
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	De tekst van een PDF die u opent of insluit, komt binnen als bewerkbare tekst of als omlijningen die er op een computer zonder de lettertypen ervan hetzelfde uitzien.
 	Linked pages show the file's own text.	Gekoppelde pagina's tonen de eigen tekst van het bestand.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Als een gekoppeld bestand verandert, leest Automatisch het opnieuw, vraagt Vragen bij wijziging het u eerst, en laat Handmatig het zoals het is met een melding in de statusbalk.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	In de desktopversie de map waarin Nieuw van sjabloon… en Opslaan als sjabloon… beginnen; laat leeg voor VectorCraft Templates in uw documentenmap.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Origineel bewerken opent een gekoppeld bestand in de standaardapp van het systeem voor dat type; uit opent een gekoppelde rasterafbeelding in PhotoCraft als dat geïnstalleerd is.
-	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Een bestand dat een oudere VectorCraft-versie heeft opgeslagen, opent met [Converted] achter de naam, en Opslaan vraagt waar het moet worden opgeslagen; uit vervangt Opslaan het bestand.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	VectorCraft-bestanden en -sjablonen worden gecomprimeerd en dus kleiner opgeslagen, tenzij een opslag iets anders zegt; wat wordt opgeslagen voor versies die geen gecomprimeerde bestanden openen, blijft ongecomprimeerd.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	In de desktopversie de map waarin Nieuw van sjabloon… en Opslaan als sjabloon… beginnen; laat leeg voor studioMID Illustration Templates in uw documentenmap.
+	Edit Original opens a linked file in the system's default app for its type.	Origineel bewerken opent een gekoppeld bestand in de standaardapp van het systeem voor dat type; uit opent een gekoppelde rasterafbeelding in PhotoCraft als dat geïnstalleerd is.
+	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Een bestand dat een oudere studioMID Illustration-versie heeft opgeslagen, opent met [Converted] achter de naam, en Opslaan vraagt waar het moet worden opgeslagen; uit vervangt Opslaan het bestand.
+	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	studioMID Illustration-bestanden en -sjablonen worden gecomprimeerd en dus kleiner opgeslagen, tenzij een opslag iets anders zegt; wat wordt opgeslagen voor versies die geen gecomprimeerde bestanden openen, blijft ongecomprimeerd.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Kopiëren en Knippen geven andere apps ook de SVG-code van de illustratie; op de desktop wordt de code niet als tekst gekopieerd als de illustratie meer dan 1 MiB aan afbeeldingen insluit.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	Op Windows geven Kopiëren en Knippen andere apps ook een PDF van de illustratie; de andere platforms kopiëren nog geen PDF.
 	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	studioMID Illustration slaat deze keuze op, maar Kopiëren en Knippen gebruiken nog geen indeling van het verouderde vectorklembord.
@@ -6066,8 +6066,8 @@ imageTrace	Outline	Contour
 @msg	no user workspace `{from}`	geen gebruikerswerkruimte `{from}`
 @msg	node {_1} is not text	knooppunt {_1} is geen tekst
 @msg	not a DXF drawing	geen DXF-tekening
-@msg	not a studioMID Illustration file: {0}	geen VectorCraft-bestand: {0}
-@msg	not a studioMID Illustration shortcut set (missing `overrides`)	geen VectorCraft-sneltoetsenset (`overrides` ontbreekt)
+@msg	not a studioMID Illustration file: {0}	geen studioMID Illustration-bestand: {0}
+@msg	not a studioMID Illustration shortcut set (missing `overrides`)	geen studioMID Illustration-sneltoetsenset (`overrides` ontbreekt)
 @msg	not a graphic style library (format `{_1}`)	geen bibliotheek met grafische stijlen (indeling `{_1}`)
 @msg	not a stored central record	geen opgeslagen centraal record
 @msg	not a valid plug-in module: {0}	geen geldige plug-inmodule: {0}
@@ -8469,7 +8469,7 @@ imageTrace	Outline	Contour
 	All shortcuts reset to defaults.	Alle sneltoetsen zijn teruggezet op de standaardwaarden.
 	Imported. Press OK to keep the imported set.	Geïmporteerd. Druk op OK om de geïmporteerde set te behouden.
 	⚠ {chord} was already used by {names} — it has been removed there.	Waarschuwing: {chord} werd al gebruikt door {names} — hij is daar verwijderd.
-	VectorCraft Defaults	VectorCraft-standaard
+	studioMID Illustration Defaults	studioMID Illustration-standaard
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} sneltoets is meer dan één keer toegewezen|{n} sneltoetsen zijn meer dan één keer toegewezen
 	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Simuleren drukt overdrukken af zoals het Overdrukvoorbeeld ze toont; scheidingen behouden ze altijd. Een voorinstelling vlakt transparantie af vóór het afdrukken (PostScript-bestanden vlakken die altijd af).
 	Preserve	Behouden
@@ -8693,7 +8693,7 @@ file-filter	Preferences	Voorkeuren
 file-filter	Export presets	Exportvoorinstellingen
 file-filter	SVG Compressed	Gecomprimeerde SVG
 file-filter	PDF-compatible .ai	PDF-compatibel .ai
-file-filter	studioMID Illustration Template	VectorCraft-sjabloon
+file-filter	studioMID Illustration Template	studioMID Illustration-sjabloon
 file-filter	Templates	Sjablonen
 diagnostics	render	render
 diagnostics	ui	ui

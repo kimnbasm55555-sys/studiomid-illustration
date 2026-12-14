@@ -3539,8 +3539,8 @@ arrowhead	Feather	પીંછું
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	તમે ખોલો કે એમ્બેડ કરો તે PDF નું ટેક્સ્ટ સંપાદનયોગ્ય ટેક્સ્ટ તરીકે આવે છે, અથવા આઉટલાઇન્સ તરીકે, જે તેના ફૉન્ટ વગરના કમ્પ્યુટર પર પણ એકસરખી દેખાય છે.
 	Linked pages show the file's own text.	લિંક કરેલાં પેજ ફાઇલનું પોતાનું ટેક્સ્ટ બતાવે છે.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	લિંક કરેલી ફાઇલ બદલાય ત્યારે, આપમેળે તેને ફરીથી વાંચે છે, ફેરફાર થાય ત્યારે પૂછો પહેલાં તમને પૂછે છે, અને જાતે તેને એમ જ રહેવા દે છે અને સ્ટેટસ બારમાં નોંધ બતાવે છે.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	ડેસ્કટોપ સંસ્કરણમાં, જે ફોલ્ડરમાં ટેમ્પ્લેટમાંથી નવું… અને ટેમ્પ્લેટ તરીકે સાચવો… શરૂ થાય છે; તમારા દસ્તાવેજ ફોલ્ડરમાંના VectorCraft Templates માટે તેને ખાલી છોડો.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	મૂળ સંપાદિત કરો લિંક કરેલી ફાઇલને તેના પ્રકાર માટેની સિસ્ટમની ડિફૉલ્ટ ઍપમાં ખોલે છે; બંધ હોય ત્યારે, લિંક કરેલી રાસ્ટર છબી PhotoCraft ઇન્સ્ટોલ હોય તો તેમાં ખૂલે છે.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	ડેસ્કટોપ સંસ્કરણમાં, જે ફોલ્ડરમાં ટેમ્પ્લેટમાંથી નવું… અને ટેમ્પ્લેટ તરીકે સાચવો… શરૂ થાય છે; તમારા દસ્તાવેજ ફોલ્ડરમાંના studioMID Illustration Templates માટે તેને ખાલી છોડો.
+	Edit Original opens a linked file in the system's default app for its type.	મૂળ સંપાદિત કરો લિંક કરેલી ફાઇલને તેના પ્રકાર માટેની સિસ્ટમની ડિફૉલ્ટ ઍપમાં ખોલે છે; બંધ હોય ત્યારે, લિંક કરેલી રાસ્ટર છબી PhotoCraft ઇન્સ્ટોલ હોય તો તેમાં ખૂલે છે.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	studioMID Illustration ના જૂના સંસ્કરણથી સાચવેલી ફાઇલ તેના નામ પછી [Converted] સાથે ખૂલે છે, અને સાચવો પૂછે છે કે તેને ક્યાં સાચવવી; બંધ હોય ત્યારે, સાચવો ફાઇલને બદલી નાખે છે.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	સાચવતી વખતે બીજું કંઈ જણાવ્યું ન હોય તો, studioMID Illustration ફાઇલો અને ટેમ્પ્લેટ સંકુચિત રીતે સચવાય છે, તેથી નાની હોય છે; સંકુચિત ફાઇલો ન ખોલી શકતાં સંસ્કરણો માટેના સેવ સંકુચિત થતા નથી.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	નકલ અને કાપો બીજી એપ્સને આર્ટનો SVG કોડ પણ આપે છે; ડેસ્કટોપ પર, આર્ટમાં 1 MiB કરતાં વધુ છબીઓ જડેલી હોય ત્યારે કોડ ટેક્સ્ટ તરીકે નકલ થતો નથી.
@@ -4235,7 +4235,7 @@ arrowhead	Feather	પીંછું
 	Start Tile	શરૂઆતની ટાઇલ
 	Start arrowhead	શરૂઆતનું એરોહેડ
 	Start at:	આનાથી શરૂ કરો:
-	Start from VectorCraft Defaults	VectorCraft ડિફૉલ્ટથી શરૂ કરો
+	Start from studioMID Illustration Defaults	studioMID Illustration ડિફૉલ્ટથી શરૂ કરો
 	Start in Safe Mode	સેફ મોડમાં શરૂ કરો
 	Start:	શરૂ:
 	Static Symbol	સ્ટેટિક સિમ્બોલ
@@ -5319,7 +5319,7 @@ file-filter	SVG Compressed	સંકુચિત SVG
 file-filter	Swatch libraries	સ્વેચ લાઇબ્રેરીઓ
 file-filter	Templates	ટેમ્પ્લેટ્સ
 file-filter	Tracing presets	ટ્રેસિંગ પ્રીસેટ્સ
-file-filter	studioMID Illustration Template	VectorCraft ટેમ્પ્લેટ
+file-filter	studioMID Illustration Template	studioMID Illustration ટેમ્પ્લેટ
 gradient-kind	Radial	રેડિયલ
 lighting	Light	લાઇટ
 mark-style	Japanese	જાપાનીઝ

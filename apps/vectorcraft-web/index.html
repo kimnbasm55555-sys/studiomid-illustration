@@ -10,13 +10,13 @@
   <meta name="theme-color" content="#262626">
   <title>studioMID Illustration Beta</title>
   <!-- Tab and home-screen icons: copied from assets/app-icon (one folder per size, the PNG names are equal). -->
-  <link data-trunk rel="copy-file" href="../../assets/app-icon/hicolor/scalable/apps/ai.storyteller.vectorcraft.svg" data-target-path="icons" />
-  <link data-trunk rel="copy-file" href="../../assets/app-icon/hicolor/32x32/apps/ai.storyteller.vectorcraft.png" data-target-path="icons/32" />
-  <link data-trunk rel="copy-file" href="../../assets/app-icon/hicolor/256x256/apps/ai.storyteller.vectorcraft.png" data-target-path="icons/256" />
-  <link rel="icon" type="image/svg+xml" href="icons/ai.storyteller.vectorcraft.svg">
-  <link rel="icon" type="image/png" sizes="32x32" href="icons/32/ai.storyteller.vectorcraft.png">
-  <link rel="apple-touch-icon" href="icons/256/ai.storyteller.vectorcraft.png">
-  <link data-trunk rel="rust" data-bin="vectorcraft-web" data-wasm-opt="z" data-weak-refs />
+  <link data-trunk rel="copy-file" href="../../packaging/studiomid/studiomid-illustration-logo.svg" data-target-path="icons" />
+  <link data-trunk rel="copy-file" href="../../packaging/studiomid/studiomid-illustration-32.png" data-target-path="icons" />
+  <link data-trunk rel="copy-file" href="../../packaging/studiomid/studiomid-illustration-256.png" data-target-path="icons" />
+  <link rel="icon" type="image/svg+xml" href="icons/studiomid-illustration-logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/studiomid-illustration-32.png">
+  <link rel="apple-touch-icon" href="icons/studiomid-illustration-256.png">
+  <link data-trunk rel="rust" data-bin="vectorcraft-web" data-target-name="studiomid-illustration" data-wasm-opt="z" data-weak-refs />
   <!-- The plug-in worker: checks plug-ins being installed and runs filters off the page (apps/vectorcraft-plugin-worker). -->
   <link data-trunk rel="rust" href="../vectorcraft-plugin-worker/Cargo.toml" data-bin="vectorcraft-plugin-worker" data-type="worker" data-loader-shim data-wasm-opt="z" />
   <style>
@@ -39,6 +39,6 @@
 </head>
 <body>
   <canvas id="vectorcraft_canvas"></canvas>
-  <div id="vectorcraft_loading"><img src="icons/ai.storyteller.vectorcraft.svg" alt="" width="72" height="72"><div class="wm"><b>studioMID</b> Illustration <span>Beta</span></div><div class="ld" id="vectorcraft_loading_text">불러오는 중&hellip;</div></div>
+  <div id="vectorcraft_loading"><img src="icons/studiomid-illustration-logo.svg" alt="" width="72" height="72"><div class="wm"><b>studioMID</b> Illustration <span>Beta</span></div><div class="ld" id="vectorcraft_loading_text">불러오는 중&hellip;</div></div>
 </body>
 </html>

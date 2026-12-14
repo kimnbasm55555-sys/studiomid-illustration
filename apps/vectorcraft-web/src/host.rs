@@ -117,7 +117,7 @@ mod bridge {
                 return;
             }
             let Some(host) = Host::connect(super::APP, canvas) else {
-                log::warn!("vectorcraft-web: the new canvas isn't hosted (no data-host=\"page\"): the host page no longer hears the app");
+                log::warn!("studiomid-illustration: the new canvas isn't hosted (no data-host=\"page\"): the host page no longer hears the app");
                 return;
             };
             *self.host.borrow_mut() = host;
@@ -152,7 +152,7 @@ mod bridge {
 
         /// A message from the host that was refused: logged, and the host told.
         fn refuse(&self, why: &str) {
-            log::warn!("vectorcraft-web: {why}");
+            log::warn!("studiomid-illustration: {why}");
             self.post_failed(why);
         }
 
@@ -164,7 +164,7 @@ mod bridge {
         /// The app runs: the host can send a document.
         pub(crate) fn post_ready(&self) {
             if let Err(e) = self.host().post_ready(env!("CARGO_PKG_VERSION"), false) {
-                log::error!("vectorcraft-web: couldn't tell the host the app is ready: {e}");
+                log::error!("studiomid-illustration: couldn't tell the host the app is ready: {e}");
             }
         }
 
@@ -172,7 +172,7 @@ mod bridge {
         /// refused.
         pub(crate) fn post_failed(&self, error: &str) {
             if let Err(e) = self.host().post_failed(error, None) {
-                log::error!("vectorcraft-web: couldn't tell the host about {error}: {e}");
+                log::error!("studiomid-illustration: couldn't tell the host about {error}: {e}");
             }
         }
 

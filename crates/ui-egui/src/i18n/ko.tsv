@@ -2335,7 +2335,7 @@ antiAlias	Sharp	날카롭게
 	Tools take a single key (optionally with Shift)	도구에는 키 하나만 지정할 수 있습니다(Shift 포함 가능)
 	A later row takes this shortcut	뒤의 행이 이 단축키를 사용합니다
 	Same item as a later row	뒤의 행과 같은 항목
-	Start from VectorCraft Defaults	VectorCraft 기본값에서 시작
+	Start from studioMID Illustration Defaults	studioMID Illustration 기본값에서 시작
 	Add to the Current Shortcuts	현재 단축키에 추가
 	Remember My Choices	내 선택 기억
 	{ready} of {total} ready	준비됨 {ready}/{total}
@@ -3487,8 +3487,8 @@ mark-style	Japanese	일본식
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	열거나 포함하는 PDF의 텍스트를 편집 가능한 텍스트로, 또는 글꼴이 없는 컴퓨터에서도 똑같이 보이는 윤곽선으로 가져옵니다.
 	Linked pages show the file's own text.	연결된 페이지는 파일 자체의 텍스트를 표시합니다.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	연결된 파일이 바뀌면 자동으로는 다시 읽고, 수정 시 확인은 먼저 묻고, 수동은 그대로 두고 상태 표시줄에 메모를 표시합니다.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	데스크톱 버전에서 템플릿에서 새로 만들기…와 템플릿으로 저장…이 처음 여는 폴더입니다. 비워 두면 문서 폴더의 VectorCraft Templates를 사용합니다.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	원본 편집은 연결된 파일을 해당 유형에 대한 시스템 기본 앱에서 엽니다. 끄면 연결된 래스터 이미지는 PhotoCraft가 설치되어 있을 때 PhotoCraft에서 열립니다.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	데스크톱 버전에서 템플릿에서 새로 만들기…와 템플릿으로 저장…이 처음 여는 폴더입니다. 비워 두면 문서 폴더의 studioMID Illustration Templates를 사용합니다.
+	Edit Original opens a linked file in the system's default app for its type.	원본 편집은 연결된 파일을 해당 유형에 대한 시스템 기본 앱에서 엽니다.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	이전 버전의 studioMID Illustration으로 저장한 파일은 이름 뒤에 [Converted]가 붙어 열리고, 저장은 저장할 위치를 묻습니다. 끄면 저장이 파일을 바꿉니다.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	studioMID Illustration 파일과 템플릿은 저장에서 달리 지정하지 않는 한 압축되어 더 작게 저장됩니다. 압축 파일을 열 수 없는 버전용으로 저장하면 압축하지 않습니다.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	복사와 잘라내기는 아트의 SVG 코드도 다른 앱에 전달합니다. 데스크톱에서는 아트에 1 MiB가 넘는 이미지가 포함되면 코드가 텍스트로 복사되지 않습니다.
@@ -11099,7 +11099,7 @@ file-filter	Applications	응용 프로그램
 	The selection changed. Run Export Selection again.	선택이 바뀌었습니다. 선택 항목 내보내기를 다시 실행하세요.
 	Run on its own when the selection, a document or a layer changes	선택, 문서, 레이어가 바뀌면 저절로 실행
 	Show a panel of its own in Window › Plug-ins	윈도우 › 플러그인에 자체 패널 표시
-	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.	언어 팩은 영어 말고 다른 언어의 맞춤법 검사와 하이픈 넣기를 더합니다. 다른 Craft 앱과 함께 씁니다.
+	Language packs add spelling and hyphenation for languages other than English.	언어 팩은 영어 말고 다른 언어의 맞춤법 검사와 하이픈 넣기를 더합니다.
 	Language packs can't be installed in the browser yet: only English is spell-checked here.	브라우저에서는 아직 언어 팩을 설치할 수 없어 여기서는 영어만 맞춤법을 검사합니다.
 	Spelling and hyphenation	맞춤법과 하이픈 넣기
 	Couldn't get the list of Language packs: {error}	언어 팩 목록을 가져오지 못했습니다: {error}
@@ -11110,7 +11110,7 @@ file-filter	Applications	응용 프로그램
 	Couldn't remove the {language} Language pack: {error}	{language} 언어 팩을 삭제하지 못했습니다: {error}
 	Installing… {percent}%	설치하는 중… {percent}%
 	Language packs aren't available: there is no font store folder for this user.	이 사용자에게 글꼴 저장 폴더가 없어 언어 팩을 쓸 수 없습니다.
-	Downloading is off. Install or Refresh List turns it on, for every Craft app.	내려받기가 꺼져 있습니다. 설치나 목록 새로 고침을 누르면 모든 Craft 앱에서 켜집니다.
+	Downloading is off. Install or Refresh List turns it on.	내려받기가 꺼져 있습니다. 설치나 목록 새로 고침을 누르면 켜집니다.
 	Packs come from a test list: {source}	시험용 목록에서 팩을 가져옵니다: {source}
 	Refresh List	목록 새로 고침
 	Getting the list of languages…	언어 목록을 가져오는 중…
@@ -11360,3 +11360,17 @@ file-filter	Applications	응용 프로그램
 	Type or paste your text: it wraps inside the shape.	글을 입력하거나 붙여 넣으면 모양 안에서 줄이 바뀝니다.
 	Type your text: it follows the path.	글을 입력하면 패스를 따라 놓입니다.
 	With the rectangle still selected, click a color in the Swatches panel to fill it.	사각형을 선택한 채로 견본 패널에서 색을 클릭해 칠하세요.
+	Figure sizes	피겨 크기
+	1, 1.5 and 2 columns together	1·1.5·2단 한 번에 (3.75 · 5.5 · 7.5 in)
+	1 column (3.75 in)	1단 (3.75 in)
+	1.5 columns (5.5 in)	1.5단 (5.5 in)
+	2 columns (7.5 in)	2단 (7.5 in)
+	Graphical abstract	그림초록
+	Layout A: Subject, Methods, Results	A형: Subject · Methods · Results
+	Layout B: Subject, Methods, Results with arrows	B형: Subject · Methods · Results (화살표)
+	Layout C: Aims, Methods, Results	C형: Aims · Methods · Results
+	Layout D: Methods and cohort, Outcomes	D형: Methods and cohort · Outcomes
+	Layout E: Methods and cohort, Outcomes with arrow	E형: Methods and cohort · Outcomes (화살표)
+	Layout F: one panel	F형: 한 칸
+	Graphical abstract, blank 16:9 (no official template)	그림초록 16:9 빈 화면 (공식 템플릿 없음)
+	Journals change their templates: check the journal's instructions for authors before you submit.	학술지 템플릿은 바뀔 수 있습니다. 제출 전에 학술지 투고 규정을 확인하세요.

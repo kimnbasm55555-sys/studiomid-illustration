@@ -152,7 +152,7 @@
 	Tools take a single key (optionally with Shift)	Alati primaju jednu tipku (po želji sa Shiftom)
 	A later row takes this shortcut	Kasniji red preuzima ovu prečicu
 	Same item as a later row	Ista stavka kao kasniji red
-	Start from VectorCraft Defaults	Počni od zadanih postavki VectorCrafta
+	Start from studioMID Illustration Defaults	Počni od zadanih postavki VectorCrafta
 	Add to the Current Shortcuts	Dodaj u trenutne prečice
 	Remember My Choices	Zapamti moje izbore
 	{ready} of {total} ready	Spremno {ready} od {total}
@@ -2539,7 +2539,7 @@ digits	Malayalam	Malajalam
 	Multiple objects	Više objekata
 	Graphics: {adapter}	Grafika: {adapter}
 	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Dio ArtCrafta. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, JetBrains Mono (OFL). Ikone: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Dio ArtCrafta. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikone: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Dio ArtCrafta. MIT OR Apache-2.0. Fontovi: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikone: Lucide (ISC) + studioMID Illustration.
 	Version {version} — open-source vector illustration in pure Rust.	Verzija {version} — vektorska ilustracija otvorenog koda u čistom Rustu.
 	Align to Page	Poravnaj sa stranicom
 	Smooth Color	Glatka boja
@@ -3101,7 +3101,7 @@ digits	Malayalam	Malajalam
 	A new preset starting from the selected one	Novi predložak koji počinje od odabranog
 	Differences from {preset}:	Razlike od {preset}:
 	Differences from [Default]:	Razlike od [Zadano]:
-	Differences from VectorCraft Default:	Razlike od VectorCraft zadano:
+	Differences from studioMID Illustration Default:	Razlike od studioMID Illustration zadano:
 	Edit…	Uredi…
 	None.	Ništa.
 	Presets:	Unaprijed postavljene vrijednosti:
@@ -3249,7 +3249,7 @@ antiAlias	Sharp	Oštro
 	Color images	Slike u boji
 	Compatibility:	Kompatibilnost:
 	PDF 1.7	PDF 1.7
-	VectorCraft Default	VectorCraft zadano
+	studioMID Illustration Default	studioMID Illustration zadano
 	High Quality Print	Štampa visokog kvaliteta
 	[High Quality Print]	[Štampa visokog kvaliteta]
 	Press Quality	Štamparski kvalitet
@@ -4517,7 +4517,7 @@ axis	Both	Obje
 	Print as Bitmap	Štampaj kao bitmapu
 	Draft	Nacrt
 	Default	Zadano
-	[VectorCraft Default]	[VectorCraft zadano]
+	[studioMID Illustration Default]	[studioMID Illustration zadano]
 	Magenta	Magenta
 	Page	Stranica
 	Print Tiling	Popločavanje štampe
@@ -4875,8 +4875,8 @@ font-technology	Variable	Varijabilni
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Tekst PDF-a koji otvorite ili ugradite dolazi kao tekst koji se može uređivati ili kao obrisi koji izgledaju isto na računaru bez njegovih fontova.
 	Linked pages show the file's own text.	Povezane stranice prikazuju vlastiti tekst datoteke.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Kada se povezana datoteka promijeni, Automatski je ponovo čita, Pitaj kad je izmijenjeno vas prvo pita, a Ručno je ostavlja kakva jeste i prikazuje napomenu na statusnoj traci.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	U desktop verziji folder u kojem počinju Novo iz predloška… i Sačuvaj kao predložak…; ostavite prazno za VectorCraft Templates u vašem folderu dokumenata.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Uredi original otvara povezanu datoteku u zadanoj aplikaciji sistema za njen tip; isključeno, povezana rasterska slika otvara se u PhotoCraftu ako je instaliran.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	U desktop verziji folder u kojem počinju Novo iz predloška… i Sačuvaj kao predložak…; ostavite prazno za studioMID Illustration Templates u vašem folderu dokumenata.
+	Edit Original opens a linked file in the system's default app for its type.	Uredi original otvara povezanu datoteku u zadanoj aplikaciji sistema za njen tip; isključeno, povezana rasterska slika otvara se u PhotoCraftu ako je instaliran.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Datoteka sačuvana starijom verzijom VectorCrafta otvara se sa [Converted] iza imena, a Sačuvaj pita gdje je sačuvati; isključeno, Sačuvaj zamjenjuje datoteku.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	studioMID Illustration datoteke i predlošci čuvaju se komprimirani, pa su manji, osim ako čuvanje ne kaže drugačije; čuvanja za verzije koje ne otvaraju komprimirane datoteke ostaju nekomprimirana.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Kopiraj i Izreži daju drugim aplikacijama i SVG kod crteža; na desktopu se kod ne kopira kao tekst kada crtež ugrađuje više od 1 MiB slika.
@@ -6103,7 +6103,7 @@ imageTrace	Outline	Obris
 	All shortcuts reset to defaults.	Sve prečice su vraćene na zadane.
 	Imported. Press OK to keep the imported set.	Uvezeno. Pritisnite U redu da zadržite uvezeni skup.
 	⚠ {chord} was already used by {names} — it has been removed there.	⚠ {chord} je već koristio {names} — tamo je uklonjena.
-	VectorCraft Defaults	Zadane postavke VectorCrafta
+	studioMID Illustration Defaults	Zadane postavke VectorCrafta
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} prečica je dodijeljena više puta|{n} prečice su dodijeljene više puta|{n} prečica je dodijeljeno više puta
 	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Simuliraj štampa pretiske onako kako ih prikazuje Pregled pretiska; separacije ih uvijek zadržavaju. Predložak spljoštava prozirnost prije štampanja (PostScript datoteke je uvijek spljoštavaju).
 	Preserve	Očuvaj
@@ -6353,7 +6353,7 @@ file-filter	Preferences	Postavke
 file-filter	Export presets	Predlošci izvoza
 file-filter	SVG Compressed	Komprimirani SVG
 file-filter	PDF-compatible .ai	.ai kompatibilan s PDF-om
-file-filter	studioMID Illustration Template	VectorCraft predložak
+file-filter	studioMID Illustration Template	studioMID Illustration predložak
 file-filter	Templates	Predlošci
 diagnostics	render	iscrtavanje
 diagnostics	ui	interfejs

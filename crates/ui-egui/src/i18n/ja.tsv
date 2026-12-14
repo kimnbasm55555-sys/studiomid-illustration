@@ -2390,7 +2390,7 @@ antiAlias	Sharp	シャープ
 	Tools take a single key (optionally with Shift)	ツールには 1 つのキーのみ割り当てられます (Shift との組み合わせは可)
 	A later row takes this shortcut	後の行がこのショートカットを使用
 	Same item as a later row	後の行と同じ項目
-	Start from VectorCraft Defaults	VectorCraft の初期設定から開始
+	Start from studioMID Illustration Defaults	studioMID Illustration の初期設定から開始
 	Add to the Current Shortcuts	現在のショートカットに追加
 	Remember My Choices	選択内容を記憶
 	{ready} of {total} ready	{total} 件中 {ready} 件が適用可能
@@ -3497,8 +3497,8 @@ mark-style	Japanese	日本式
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	開く PDF や埋め込む PDF のテキストを、編集可能なテキストとして、またはフォントのないコンピューターでも同じに見えるアウトラインとして読み込みます。
 	Linked pages show the file's own text.	リンクしたページにはファイル自体のテキストが表示されます。
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	リンクされたファイルが変更されたとき、自動では読み直し、変更時に確認では先に確認し、手動ではそのままにしてステータスバーにメモを表示します。
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	デスクトップ版で、テンプレートから新規…とテンプレートとして保存…が最初に開くフォルダーです。空欄にすると書類フォルダー内の VectorCraft Templates を使います。
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	オリジナルを編集で、リンクされたファイルを種類に応じたシステムの既定のアプリで開きます。オフの場合、リンクされたラスター画像はインストールされていれば PhotoCraft で開きます。
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	デスクトップ版で、テンプレートから新規…とテンプレートとして保存…が最初に開くフォルダーです。空欄にすると書類フォルダー内の studioMID Illustration Templates を使います。
+	Edit Original opens a linked file in the system's default app for its type.	オリジナルを編集で、リンクされたファイルを種類に応じたシステムの既定のアプリで開きます。オフの場合、リンクされたラスター画像はインストールされていれば PhotoCraft で開きます。
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	古いバージョンの studioMID Illustration で保存されたファイルは名前の後に [Converted] が付いて開き、保存では保存先を確認します。オフの場合、保存でファイルを置き換えます。
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	studioMID Illustration のファイルとテンプレートは、保存で別の指定がない限り圧縮して小さく保存します。圧縮ファイルを開けないバージョン向けの保存は圧縮しません。
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	コピーと切り取りは、アートの SVG コードも他のアプリに渡します。デスクトップでは、アートに 1 MiB を超える画像が埋め込まれていると、コードはテキストとしてコピーされません。
@@ -4372,7 +4372,7 @@ file-filter	Preferences	環境設定
 file-filter	Export presets	書き出しプリセット
 file-filter	SVG Compressed	SVG 圧縮
 file-filter	PDF-compatible .ai	PDF 互換の .ai
-file-filter	studioMID Illustration Template	VectorCraft テンプレート
+file-filter	studioMID Illustration Template	studioMID Illustration テンプレート
 file-filter	Templates	テンプレート
 	Focal Fill	焦点の塗り
 	Focal Stroke	焦点の線

@@ -1989,7 +1989,7 @@ font-technology	Variable	Variabla
 	Tools take a single key (optionally with Shift)	Verktyg använder en enda tangent (eventuellt med Shift)
 	A later row takes this shortcut	En senare rad använder detta kortkommando
 	Same item as a later row	Samma objekt som en senare rad
-	Start from VectorCraft Defaults	Utgå från standardvärdena i VectorCraft
+	Start from studioMID Illustration Defaults	Utgå från standardvärdena i studioMID Illustration
 	Add to the Current Shortcuts	Lägg till i aktuella kortkommandon
 	Remember My Choices	Kom ihåg mina val
 	{ready} of {total} ready	{ready} av {total} klara
@@ -3340,7 +3340,7 @@ digits	Malayalam	Malayalam
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	När det är på skapar Cmd/Ctrl, nedtryckt i början av en dragning från en linjal, en stödlinje bara på den aktiva ritytan, eller med ritytsverktyget en stödlinje över hela arbetsytan.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	Rutnätets färg; linjerna mellan huvudlinjerna ritas i en blekare nyans av den.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	Ritar rutnätet som linjer, eller som punkter längs huvudlinjerna vid varje underindelning.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	Avståndet mellan rutnätets huvudlinjer i varje öppet dokument och i nya; ett VectorCraft-dokument öppnas med det rutnät det sparades med.
+	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	Avståndet mellan rutnätets huvudlinjer i varje öppet dokument och i nya; ett studioMID Illustration-dokument öppnas med det rutnät det sparades med.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Hur många delar varje huvudruta i rutnätet delas i; Fäst mot rutnät fäster mot dessa delar, även när zoomen döljer deras linjer.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	Ritar rutnätet bakom grafiken; av ritas rutnätet ovanpå den.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	I pixelförhandsgranskning vid 600 % zoom eller mer visar den aktiva vyn en linje vid kanten av varje dokumentpixel ovanpå grafiken.
@@ -3413,10 +3413,10 @@ digits	Malayalam	Malayalam
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Texten i en PDF som du öppnar eller bäddar in kommer in som redigerbar text eller som konturlinjer som ser likadana ut på en dator utan dess teckensnitt.
 	Linked pages show the file's own text.	Länkade sidor visar filens egen text.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	När en länkad fil ändras läser Automatiskt in den igen, Fråga vid ändring frågar dig först, och Manuellt låter den vara och visar en notis i statusfältet.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	I skrivbordsversionen mappen som Ny från mall… och Spara som mall… börjar i; lämna tom för VectorCraft Templates i din dokumentmapp.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Redigera original öppnar en länkad fil i systemets standardapp för dess typ; avstängt öppnas en länkad rasterbild i PhotoCraft om det är installerat.
-	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	En fil sparad av en äldre VectorCraft-version öppnas med [Converted] efter namnet, och Spara frågar var den ska sparas; avstängt ersätter Spara filen.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	VectorCraft-filer och -mallar sparas komprimerade och blir därmed mindre, om inte en sparning anger annat; sparningar för versioner som inte kan öppna komprimerade filer förblir okomprimerade.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	I skrivbordsversionen mappen som Ny från mall… och Spara som mall… börjar i; lämna tom för studioMID Illustration Templates i din dokumentmapp.
+	Edit Original opens a linked file in the system's default app for its type.	Redigera original öppnar en länkad fil i systemets standardapp för dess typ; avstängt öppnas en länkad rasterbild i PhotoCraft om det är installerat.
+	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	En fil sparad av en äldre studioMID Illustration-version öppnas med [Converted] efter namnet, och Spara frågar var den ska sparas; avstängt ersätter Spara filen.
+	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	studioMID Illustration-filer och -mallar sparas komprimerade och blir därmed mindre, om inte en sparning anger annat; sparningar för versioner som inte kan öppna komprimerade filer förblir okomprimerade.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Kopiera och Klipp ut ger även andra appar teckningens SVG-kod; på skrivbordet kopieras koden inte som text när teckningen bäddar in mer än 1 MiB bilder.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	I Windows ger Kopiera och Klipp ut även andra appar en PDF av teckningen; de andra plattformarna kopierar ännu ingen PDF.
 	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	studioMID Illustration sparar det här valet, men Kopiera och Klipp ut använder ännu inget format för äldre vektorurklipp.
@@ -4514,7 +4514,7 @@ digits	Malayalam	Malayalam
 	Vector Halftone…	Vektorrastrering…
 	Vector illustration — fast, open, scriptable.	Vektorillustration – snabb, öppen, skriptbar.
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration avslutades inte normalt förra gången. De här dokumenten hade osparade ändringar:
-	studioMID Illustration Help…	VectorCraft-hjälp…
+	studioMID Illustration Help…	studioMID Illustration-hjälp…
 	studioMID Illustration Beta	studioMID Illustration på getartcraft.com
 	Source code	studioMID Illustration på GitHub
 	Vectors	Vektorer
@@ -5391,7 +5391,7 @@ liquify-list-end	{0}, {1}	{0} och {1}
 @msg	no file system here	inget filsystem här
 @msg	no file writer	ingen filskrivare
 @msg	no files to place	inga filer att placera
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` är inte ett VectorCraft-dokument, en PDF eller en PDF-kompatibel .ai-fil
+@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` är inte ett studioMID Illustration-dokument, en PDF eller en PDF-kompatibel .ai-fil
 @msg	no format to export to	inget format att exportera till
 @msg	no free recovery area	inget ledigt återställningsområde
 @msg	no gradient stop or freeform point is selected	inget gradientstopp eller fri punkt är markerad
@@ -5479,7 +5479,7 @@ liquify-list-end	{0}, {1}	{0} och {1}
 @msg	node {_1} is not text	nod {_1} är inte text
 @msg	node {_1} is on a locked artboard	nod {_1} ligger på en låst rityta
 @msg	not a DXF drawing	inte en DXF-ritning
-@msg	not a studioMID Illustration file: {0}	inte en VectorCraft-fil: {0}
+@msg	not a studioMID Illustration file: {0}	inte en studioMID Illustration-fil: {0}
 @msg	not a studioMID Illustration shortcut set (missing `overrides`)	inte en kortkommandouppsättning för studioMID Illustration (`overrides` saknas)
 @msg	not a blend	inte en blandning
 @msg	not a graphic style library (format `{_1}`)	inte ett bibliotek med grafiska stilar (format `{_1}`)
@@ -5919,7 +5919,7 @@ variable-list-end	{0}, {1}	{0} och {1}
 	On: one locked object showing the document, updated when it changes.	På: ett låst objekt som visar dokumentet och uppdateras när det ändras.
 	Off: an editable copy of its art, embedded in this document.	Av: en redigerbar kopia av grafiken, inbäddad i det här dokumentet.
 	Images: link to the file instead of only embedding it.	Bilder: länka till filen i stället för att bara bädda in den.
-	studioMID Illustration documents: one locked object, updated when the file changes.	VectorCraft-dokument: ett låst objekt som uppdateras när filen ändras.
+	studioMID Illustration documents: one locked object, updated when the file changes.	studioMID Illustration-dokument: ett låst objekt som uppdateras när filen ändras.
 	A file dialog is open: choose there first	En fildialog är öppen: välj där först
 	The document was closed while its file dialog was open	Dokumentet stängdes medan dess fildialogruta var öppen
 	The dialog was closed before its file dialog answered	Dialogrutan stängdes innan dess fildialogruta svarade
@@ -6578,7 +6578,7 @@ arrowhead	Feather	Fjäder
 	DWG (use DXF)	DWG (använd DXF)
 	Default Graphic Style	Standardgrafikstil
 	Diamond (open)	Romb (öppen)
-	Differences from VectorCraft Default:	Skillnader från VectorCraft-standard:
+	Differences from studioMID Illustration Default:	Skillnader från studioMID Illustration-standard:
 	Differences from [Default]:	Skillnader från [Standard]:
 	Diffusion	Diffusion
 	Direct Selection	Direktmarkering
@@ -6696,7 +6696,7 @@ arrowhead	Feather	Fjäder
 	PDF/X-4:2010	PDF/X-4:2010
 	PRs	PR:er
 	Page Cover 1640×624	Sidomslag 1640×624
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Del av ArtCraft. MIT OR Apache-2.0. Typsnitt: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikoner: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Del av ArtCraft. MIT OR Apache-2.0. Typsnitt: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikoner: Lucide (ISC) + studioMID Illustration.
 	Pattern Swatches	Mönsterfärgrutor
 	Pen	Penna
 	Pentagram	Pentagram
@@ -6836,12 +6836,12 @@ arrowhead	Feather	Fjäder
 	Up (right reading)	Upp (rättläst)
 	Use Default	Använd standard
 	Variation	Variation
-	VectorCraft Default	VectorCraft-standard
-	VectorCraft Defaults	VectorCraft-standardvärden
+	studioMID Illustration Default	studioMID Illustration-standard
+	studioMID Illustration Defaults	studioMID Illustration-standardvärden
 	studioMID Illustration Generic CMYK (SWOP-like)	studioMID Illustration allmän CMYK (SWOP-liknande)
 	studioMID Illustration Coated CMYK (FOGRA51)	studioMID Illustration bestruken CMYK (FOGRA51)
 	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration obestruken CMYK (FOGRA52)
-	studioMID Illustration Swatches (.vcswatches)	VectorCraft-färgrutor (.vcswatches)
+	studioMID Illustration Swatches (.vcswatches)	studioMID Illustration-färgrutor (.vcswatches)
 	Vertical Align	Vertikal justering
 	Vertical Area Type	Vertikal områdestext
 	Vertical Type	Vertikal text
@@ -6878,7 +6878,7 @@ arrowhead	Feather	Fjäder
 	[PDF/X-4:2010]	[PDF/X-4:2010]
 	[Press Quality]	[Tryckkvalitet]
 	[Smallest File Size]	[Minsta filstorlek]
-	[VectorCraft Default]	[VectorCraft-standard]
+	[studioMID Illustration Default]	[studioMID Illustration-standard]
 	of	av
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
 	x Height	x-höjd
@@ -6912,7 +6912,7 @@ file-filter	Export presets	Exportförinställningar
 file-filter	SVG Compressed	SVG komprimerad
 file-filter	Swatch libraries	Färgrutebibliotek
 file-filter	Templates	Mallar
-file-filter	studioMID Illustration Template	VectorCraft-mall
+file-filter	studioMID Illustration Template	studioMID Illustration-mall
 gradient-kind	Radial	Radiell
 mark-style	Japanese	Japanska
 theme	Appearance	Utseende
@@ -8899,7 +8899,7 @@ digits	Hindi	Hindi
 @msg	`{_1}` is built in and always listed	`{_1}` är inbyggd och listas alltid
 @msg	`{_1}` is not a font file the last text.findFontFiles search found	`{_1}` är inte en typsnittsfil som den senaste sökningen med text.findFontFiles hittade
 @msg	`{_1}` would be overwritten by the package: choose a different folder or name	`{_1}` skulle skrivas över av paketet: välj en annan mapp eller ett annat namn
-@msg	`{f}` belongs to a studioMID Illustration that is running	`{f}` tillhör en VectorCraft-instans som körs
+@msg	`{f}` belongs to a studioMID Illustration that is running	`{f}` tillhör en studioMID Illustration-instans som körs
 @msg	`{f}` is the copy of a document open now	`{f}` är kopian av ett dokument som är öppet nu
 @msg	`{file}` has no art to place	`{file}` har ingen grafik att placera
 @msg	`{file}` is over {_1} MB	`{file}` är större än {_1} MB
@@ -10736,7 +10736,7 @@ digits	Hindi	Hindi
 # Copy Troubleshooting Info
 	Copy Troubleshooting Info	Kopiera felsökningsinformation
 @msg	Copied the troubleshooting info	Kopierade felsökningsinformationen
-@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Den senaste VectorCraft-sessionen slutade svara innan den stängdes. Hjälp › Kopiera felsökningsinformation kopierar detaljerna till en felrapport
+@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Den senaste studioMID Illustration-sessionen slutade svara innan den stängdes. Hjälp › Kopiera felsökningsinformation kopierar detaljerna till en felrapport
 
 # Safe Mode
 	Safe Mode…	Felsäkert läge…

@@ -895,7 +895,7 @@
 	Tools take a single key (optionally with Shift)	Alat menggunakan satu tombol (opsional dengan Shift)
 	A later row takes this shortcut	Baris selanjutnya menggunakan pintasan ini
 	Same item as a later row	Item yang sama dengan baris selanjutnya
-	Start from VectorCraft Defaults	Mulai dari default VectorCraft
+	Start from studioMID Illustration Defaults	Mulai dari default studioMID Illustration
 	Add to the Current Shortcuts	Tambahkan ke pintasan saat ini
 	Remember My Choices	Ingat pilihan saya
 	{ready} of {total} ready	{ready} dari {total} siap
@@ -3149,7 +3149,7 @@ digits	Malayalam	Malayalam
 	Multiple objects	Beberapa objek
 	Graphics: {adapter}	Grafis: {adapter}
 	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Bagian dari ArtCraft. MIT OR Apache-2.0. Font: Source Sans 3, Inter, JetBrains Mono (OFL). Ikon: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Bagian dari ArtCraft. MIT OR Apache-2.0. Font: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikon: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Bagian dari ArtCraft. MIT OR Apache-2.0. Font: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikon: Lucide (ISC) + studioMID Illustration.
 	Version {version} — open-source vector illustration in pure Rust.	Versi {version} — ilustrasi vektor sumber terbuka dalam Rust murni.
 	Align to Page	Ratakan ke halaman
 	Smooth Color	Warna mulus
@@ -3697,7 +3697,7 @@ digits	Malayalam	Malayalam
 	A new preset starting from the selected one	Preset baru yang dimulai dari preset terpilih
 	Differences from {preset}:	Perbedaan dari {preset}:
 	Differences from [Default]:	Perbedaan dari [Default]:
-	Differences from VectorCraft Default:	Perbedaan dari VectorCraft Default:
+	Differences from studioMID Illustration Default:	Perbedaan dari studioMID Illustration Default:
 	Edit…	Edit…
 	None.	Tidak ada.
 	Presets:	Preset:
@@ -3845,7 +3845,7 @@ antiAlias	Sharp	Tajam
 	Color images	Gambar berwarna
 	Compatibility:	Kompatibilitas:
 	PDF 1.7	PDF 1.7
-	VectorCraft Default	VectorCraft Default
+	studioMID Illustration Default	studioMID Illustration Default
 	High Quality Print	Cetak kualitas tinggi
 	[High Quality Print]	[Cetak kualitas tinggi]
 	Press Quality	Kualitas cetak
@@ -5063,7 +5063,7 @@ axis	Both	Keduanya
 	Print as Bitmap	Cetak sebagai bitmap
 	Draft	Draf
 	Default	Default
-	[VectorCraft Default]	[Default VectorCraft]
+	[studioMID Illustration Default]	[Default studioMID Illustration]
 	Magenta	Magenta
 	Page	Halaman
 	Print Tiling	Pengubinan cetak
@@ -5411,8 +5411,8 @@ font-technology	Variable	Variabel
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Teks PDF yang Anda buka atau sematkan masuk sebagai teks yang dapat diedit, atau sebagai outline yang tampak sama di komputer tanpa fontnya.
 	Linked pages show the file's own text.	Halaman tertaut menampilkan teks milik berkas itu sendiri.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Saat berkas tertaut berubah, Otomatis membacanya lagi, Tanya saat diubah bertanya dulu kepada Anda, dan Secara manual membiarkannya lalu menampilkan catatan di bilah status.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	Di versi desktop, folder tempat Baru dari templat… dan Simpan sebagai templat… dimulai; biarkan kosong untuk VectorCraft Templates di folder dokumen Anda.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Edit asli membuka berkas tertaut di aplikasi bawaan sistem untuk jenisnya; jika nonaktif, gambar raster tertaut terbuka di PhotoCraft jika terpasang.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Di versi desktop, folder tempat Baru dari templat… dan Simpan sebagai templat… dimulai; biarkan kosong untuk studioMID Illustration Templates di folder dokumen Anda.
+	Edit Original opens a linked file in the system's default app for its type.	Edit asli membuka berkas tertaut di aplikasi bawaan sistem untuk jenisnya; jika nonaktif, gambar raster tertaut terbuka di PhotoCraft jika terpasang.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Berkas yang disimpan oleh versi studioMID Illustration lama terbuka dengan [Converted] di belakang namanya, dan Simpan menanyakan tempat menyimpannya; jika nonaktif, Simpan menimpa berkas itu.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Berkas dan templat studioMID Illustration disimpan terkompresi sehingga lebih kecil, kecuali penyimpanan menentukan lain; penyimpanan untuk versi yang tidak bisa membuka berkas terkompresi tetap tidak terkompresi.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Salin dan Potong juga memberi aplikasi lain kode SVG dari karya; di desktop, kode tidak disalin sebagai teks jika karya menyematkan gambar lebih dari 1 MiB.
@@ -6547,7 +6547,7 @@ imageTrace	Outline	Kontur
 	All shortcuts reset to defaults.	Semua pintasan diatur ulang ke default.
 	Imported. Press OK to keep the imported set.	Terimpor. Tekan OK untuk mempertahankan set yang diimpor.
 	⚠ {chord} was already used by {names} — it has been removed there.	Peringatan: {chord} sudah digunakan oleh {names} — pintasan tersebut telah dihapus di sana.
-	VectorCraft Defaults	Default VectorCraft
+	studioMID Illustration Defaults	Default studioMID Illustration
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} pintasan ditetapkan lebih dari satu kali
 	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Simulasi mencetak overprint sebagaimana ditampilkan Pratinjau Overprint; separasi selalu mempertahankannya. Preset meratakan transparansi sebelum mencetak (berkas PostScript selalu meratakannya).
 	Preserve	Pertahankan
@@ -6771,7 +6771,7 @@ file-filter	Preferences	Preferensi
 file-filter	Export presets	Preset ekspor
 file-filter	SVG Compressed	SVG terkompresi
 file-filter	PDF-compatible .ai	.ai kompatibel PDF
-file-filter	studioMID Illustration Template	Templat VectorCraft
+file-filter	studioMID Illustration Template	Templat studioMID Illustration
 file-filter	Templates	Templat
 diagnostics	render	Render
 diagnostics	ui	UI

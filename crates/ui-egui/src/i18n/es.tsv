@@ -2046,7 +2046,7 @@ font-technology	Variable	Variables
 	Tools take a single key (optionally with Shift)	Las herramientas usan una sola tecla (opcionalmente con Shift)
 	A later row takes this shortcut	Una fila posterior usa este método abreviado
 	Same item as a later row	Mismo elemento que una fila posterior
-	Start from VectorCraft Defaults	Partir de los valores predeterminados de VectorCraft
+	Start from studioMID Illustration Defaults	Partir de los valores predeterminados de studioMID Illustration
 	Add to the Current Shortcuts	Agregar a los métodos abreviados actuales
 	Remember My Choices	Recordar mis elecciones
 	{ready} of {total} ready	{ready} de {total} listos
@@ -3493,8 +3493,8 @@ digits	Malayalam	Malayálam
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	El texto de un PDF que abre o incrusta entra como texto editable o como contornos que se ven igual en un equipo sin sus fuentes.
 	Linked pages show the file's own text.	Las páginas vinculadas muestran el texto propio del archivo.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Cuando un archivo vinculado cambia, Automáticamente lo vuelve a leer, Preguntar al modificar le pregunta primero, y Manualmente lo deja como está y muestra un aviso en la barra de estado.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	En la versión de escritorio, la carpeta en la que empiezan Nuevo a partir de plantilla… y Guardar como plantilla…; déjela vacía para VectorCraft Templates en su carpeta de documentos.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Editar original abre un archivo vinculado en la aplicación predeterminada del sistema para su tipo; desactivado, una imagen rasterizada vinculada se abre en PhotoCraft si está instalado.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	En la versión de escritorio, la carpeta en la que empiezan Nuevo a partir de plantilla… y Guardar como plantilla…; déjela vacía para studioMID Illustration Templates en su carpeta de documentos.
+	Edit Original opens a linked file in the system's default app for its type.	Editar original abre un archivo vinculado en la aplicación predeterminada del sistema para su tipo; desactivado, una imagen rasterizada vinculada se abre en PhotoCraft si está instalado.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Un archivo guardado por una versión anterior de studioMID Illustration se abre con [Converted] tras su nombre, y Guardar pregunta dónde guardarlo; desactivado, Guardar reemplaza el archivo.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Los archivos y plantillas de studioMID Illustration se guardan comprimidos, por lo que ocupan menos, salvo que un guardado indique otra cosa; lo que se guarda para versiones que no abren archivos comprimidos queda sin comprimir.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Copiar y Cortar también dan a otras aplicaciones el código SVG del dibujo; en el escritorio, el código no se copia como texto cuando el dibujo incrusta más de 1 MiB de imágenes.
@@ -6526,7 +6526,7 @@ effect	Regular	Regular
 	All shortcuts reset to defaults.	Se restablecieron todos los métodos abreviados a los valores predeterminados.
 	Imported. Press OK to keep the imported set.	Importado. Presiona Aceptar para conservar el conjunto importado.
 	⚠ {chord} was already used by {names} — it has been removed there.	Atención: {chord} ya estaba en uso por {names}; se quitó de allí.
-	VectorCraft Defaults	Valores predeterminados de VectorCraft
+	studioMID Illustration Defaults	Valores predeterminados de studioMID Illustration
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} método abreviado está asignado más de una vez|{n} métodos abreviados están asignados más de una vez
 	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	«Simular» imprime las sobreimpresiones tal como las muestra la vista previa de sobreimpresión; las separaciones siempre las conservan. Un preajuste acopla la transparencia antes de imprimir (los archivos PostScript siempre la acoplan).
 	Preserve	Conservar
@@ -6734,7 +6734,7 @@ file-filter	Preferences	Preferencias
 file-filter	Export presets	Ajustes de exportación
 file-filter	SVG Compressed	SVG comprimido
 file-filter	PDF-compatible .ai	.ai compatible con PDF
-file-filter	studioMID Illustration Template	Plantilla de VectorCraft
+file-filter	studioMID Illustration Template	Plantilla de studioMID Illustration
 file-filter	Templates	Plantillas
 diagnostics	render	renderizado
 diagnostics	ui	interfaz
@@ -6816,7 +6816,7 @@ mark-style	Japanese	Japonesas
 	Touch Type	Retocar texto
 	UTF-16 (Unicode)	UTF-16 (Unicode)
 	Variation	Variación
-	VectorCraft Default	Predeterminado de VectorCraft
+	studioMID Illustration Default	Predeterminado de studioMID Illustration
 	studioMID Illustration Generic CMYK (SWOP-like)	CMYK genérico de studioMID Illustration (similar a SWOP)
 	studioMID Illustration Coated CMYK (FOGRA51)	CMYK estucado de studioMID Illustration (FOGRA51)
 	studioMID Illustration Uncoated CMYK (FOGRA52)	CMYK no estucado de studioMID Illustration (FOGRA52)

@@ -377,11 +377,11 @@ pub(crate) const DESCRIPTIONS: &[(&str, &str)] = &[
     ),
     (
         "templatesFolder",
-        "On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.",
+        "On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.",
     ),
     (
         "editOriginalSystemDefaults",
-        "Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.",
+        "Edit Original opens a linked file in the system's default app for its type.",
     ),
     (
         "appendConverted",

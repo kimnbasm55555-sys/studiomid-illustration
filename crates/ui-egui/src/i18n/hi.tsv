@@ -93,7 +93,7 @@
 	[Press Quality]	[प्रेस गुणवत्ता]
 	[Smallest File Size]	[सबसे छोटा फ़ाइल साइज़]
 	[Unnamed]	[बिना नाम]
-	[VectorCraft Default]	[VectorCraft डिफ़ॉल्ट]
+	[studioMID Illustration Default]	[studioMID Illustration डिफ़ॉल्ट]
 	{count} of {total} artboards	{total} में से {count} आर्टबोर्ड
 	{effect} is already applied	{effect} पहले से लागू है
 	{file}, line {line}	{file}, पंक्ति {line}
@@ -1724,7 +1724,7 @@ arrowhead	Feather	पंख
 	Difference	डिफ़रेंस
 	Differences from [Default]:	[Default] से अंतर:
 	Differences from {preset}:	{preset} से अंतर:
-	Differences from VectorCraft Default:	वेक्टर क्रेफ्ट डिफ़ॉल्ट से मतभेद:
+	Differences from studioMID Illustration Default:	वेक्टर क्रेफ्ट डिफ़ॉल्ट से मतभेद:
 	Diffuse	डिफ़्यूज़
 	Diffuse Glow	डिफ़्यूज़ ग्लो
 	Diffuse Glow…	डिफ़्यूज़ ग्लो…
@@ -3943,7 +3943,7 @@ arrowhead	Feather	पंख
 	Parametric Shape	पैरामीट्रिक आकार
 	Parametric Shape Tool	पैरामीट्रिक आकार टूल
 	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	ArtCraft का हिस्सा। MIT OR Apache-2.0. फ़ॉन्ट: Source Sans 3, Inter, JetBrains Mono (OFL). आइकन: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	ArtCraft का हिस्सा। MIT OR Apache-2.0। फ़ॉन्ट: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL)। आइकन: Lucide (ISC) + studioMID Illustration।
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	ArtCraft का हिस्सा। MIT OR Apache-2.0। फ़ॉन्ट: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL)। आइकन: Lucide (ISC) + studioMID Illustration।
 	Password	पासवर्ड
 	Paste	पेस्ट करें
 	Paste Design	पेस्ट डिजाइन
@@ -4871,8 +4871,8 @@ arrowhead	Feather	पंख
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	आप जो PDF खोलते या एम्बेड करते हैं, उसका टेक्स्ट संपादन योग्य टेक्स्ट के रूप में आता है, या रूपरेखा के रूप में, जो उसके फ़ॉन्ट के बिना वाले कंप्यूटर पर भी वैसी ही दिखती है।
 	Linked pages show the file's own text.	लिंक किए गए पृष्ठ फ़ाइल का अपना टेक्स्ट दिखाते हैं।
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	जब कोई लिंक की गई फ़ाइल बदलती है, अपने-आप उसे फिर से पढ़ता है, बदलाव होने पर पूछें पहले आपसे पूछता है, व मैन्युअल उसे वैसे ही छोड़कर स्टेटस बार में एक नोट दिखाता है।
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	डेस्कटॉप संस्करण में, वह फ़ोल्डर जिसमें टेम्पलेट से नया… व टेम्पलेट के रूप में सेव करें… शुरू होते हैं; अपने डॉक्यूमेंट फ़ोल्डर में VectorCraft Templates के लिए इसे खाली छोड़ें।
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	मूल एडिट करें लिंक की गई फ़ाइल को उसके प्रकार के लिए सिस्टम के डिफ़ॉल्ट ऐप में खोलता है; बंद होने पर, लिंक की गई रास्टर इमेज PhotoCraft इंस्टॉल होने पर उसमें खुलती है।
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	डेस्कटॉप संस्करण में, वह फ़ोल्डर जिसमें टेम्पलेट से नया… व टेम्पलेट के रूप में सेव करें… शुरू होते हैं; अपने डॉक्यूमेंट फ़ोल्डर में studioMID Illustration Templates के लिए इसे खाली छोड़ें।
+	Edit Original opens a linked file in the system's default app for its type.	मूल एडिट करें लिंक की गई फ़ाइल को उसके प्रकार के लिए सिस्टम के डिफ़ॉल्ट ऐप में खोलता है; बंद होने पर, लिंक की गई रास्टर इमेज PhotoCraft इंस्टॉल होने पर उसमें खुलती है।
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	studioMID Illustration के पुराने संस्करण से सेव की गई फ़ाइल अपने नाम के बाद [Converted] के साथ खुलती है, व सेव पूछता है कि उसे कहाँ सेव करें; बंद होने पर, सेव फ़ाइल को बदल देता है।
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	जब तक कोई सेव कुछ और न कहे, studioMID Illustration फ़ाइलें व टेम्पलेट्स कंप्रेस करके सेव होते हैं, इसलिए छोटे होते हैं; कंप्रेस फ़ाइलें न खोल पाने वाले संस्करणों के लिए सेव बिना कंप्रेस रहते हैं।
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	कॉपी करें और काटें दूसरे ऐप्स को आर्ट का SVG कोड भी देते हैं; डेस्कटॉप पर, आर्ट में 1 MiB से अधिक इमेज एम्बेड होने पर कोड टेक्स्ट के रूप में कॉपी नहीं होता।
@@ -5738,7 +5738,7 @@ arrowhead	Feather	पंख
 	Star Tool	स्टार टूल
 	Start arrowhead	आरंभिक तीरहेड
 	Start at:	शुरू करें:
-	Start from VectorCraft Defaults	वेक्टर क्रेफ्ट डिफ़ॉल्ट से शुरू
+	Start from studioMID Illustration Defaults	वेक्टर क्रेफ्ट डिफ़ॉल्ट से शुरू
 	Start Global Edit	ग्लोबल एडिट
 	Start Length	प्रारंभ लंबाई
 	Start Percent	शुरू करें प्रतिशत
@@ -6400,8 +6400,8 @@ arrowhead	Feather	पंख
 	Vector illustration — fast, open, scriptable.	वेक्टर चित्रण - तेज, खुला, स्क्रिप्टेबल।
 	studioMID Illustration {release} and later (version {n})	studioMID Illustration {release} और बाद के संस्करण (संस्करण {n})
 	studioMID Illustration copies the fonts to {folder}.	studioMID Illustration फ़ॉन्ट को {folder} में कॉपी करता है।
-	VectorCraft Default	VectorCraft डिफ़ॉल्ट
-	VectorCraft Defaults	VectorCraft डिफ़ॉल्ट
+	studioMID Illustration Default	studioMID Illustration डिफ़ॉल्ट
+	studioMID Illustration Defaults	studioMID Illustration डिफ़ॉल्ट
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	पिछली बार studioMID Illustration सामान्य तरीके से बंद नहीं हुआ था। इन डॉक्यूमेंट्स में बिना सेव किए बदलाव थे:
 	studioMID Illustration documents: one locked object, updated when the file changes.	studioMID Illustration डॉक्यूमेंट्स: एक लॉक्ड ऑब्जेक्ट, जो फ़ाइल बदलने पर अपडेट होता है।
 	studioMID Illustration Generic CMYK (SWOP-like)	वेक्टर क्रेफ्ट जेनेरिक CMYK (SWOP-like)
@@ -9933,7 +9933,7 @@ variable-list-end	{0}, {1}	{0} और {1}
 @msg	studioMID Illustration doesn't search other apps' or the system's folders: {path}	वेक्टर क्रेफ्ट अन्य एप्लिकेशन या सिस्टम के फ़ोल्डर्स की खोज नहीं करता है: {path}
 @msg	studioMID Illustration doesn't search the Shared or Public folder in Users: {path}	वेक्टर क्रेफ्ट उपयोगकर्ताओं में साझा या सार्वजनिक फ़ोल्डर की खोज नहीं करता है: {path}
 @msg	studioMID Illustration failed to start: {e}	वेक्टर क्रेफ्ट शुरू करने में विफल रहा: {e}
-@msg	studioMID Illustration's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	studioMID Illustration के फ़ॉन्ट फ़ोल्डर यहां सेट नहीं है: डेस्कटॉप ऐप और VectorCraft-क्लाई ने इसे सेट किया
+@msg	studioMID Illustration's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	studioMID Illustration के फ़ॉन्ट फ़ोल्डर यहां सेट नहीं है: डेस्कटॉप ऐप और studioMID Illustration-क्लाई ने इसे सेट किया
 @msg	version {0} files can't be compressed: only version {COMPRESSED_SINCE} and later open compressed files	संस्करण {0} की फ़ाइलें संपीड़ित नहीं हो सकतीं: केवल संस्करण {COMPRESSED_SINCE} और बाद के संस्करण संपीड़ित फ़ाइलें खोलते हैं
 @msg	videoRulerPixelAspectRatio must be a number from 0.1 to 10	videoRulerPixelAspectRatio को 0.1 से 10 के बीच संख्या होना चाहिए
 @msg	view is required	view आवश्यक है

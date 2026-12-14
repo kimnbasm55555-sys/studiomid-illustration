@@ -1436,7 +1436,7 @@ file-filter	Preferences	首选项
 file-filter	Export presets	导出预设
 file-filter	SVG Compressed	压缩 SVG
 file-filter	PDF-compatible .ai	PDF 兼容 .ai
-file-filter	studioMID Illustration Template	VectorCraft 模板
+file-filter	studioMID Illustration Template	studioMID Illustration 模板
 file-filter	Templates	模板
 	Flattener Preview	拼合预览
 	Flip Across	跨轴翻转
@@ -3386,8 +3386,8 @@ digits	Malayalam	马拉雅拉姆数字
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	打开或嵌入的 PDF 中的文本以可编辑文本导入，或以轮廓导入，在没有其字体的电脑上看起来也一样。
 	Linked pages show the file's own text.	链接的页面显示文件本身的文本。
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	链接文件更改时，“自动”会重新读取，“修改时询问”会先询问你，“手动”则保持不变并在状态栏显示提示。
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	在桌面版中，“从模板新建…”和“存为模板…”打开时所在的文件夹；留空则使用文档文件夹中的 VectorCraft Templates。
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	“编辑原稿”用系统中该类型的默认应用打开链接文件；关闭此项后，若已安装 PhotoCraft，链接的栅格图像会在 PhotoCraft 中打开。
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	在桌面版中，“从模板新建…”和“存为模板…”打开时所在的文件夹；留空则使用文档文件夹中的 studioMID Illustration Templates。
+	Edit Original opens a linked file in the system's default app for its type.	“编辑原稿”用系统中该类型的默认应用打开链接文件；关闭此项后，若已安装 PhotoCraft，链接的栅格图像会在 PhotoCraft 中打开。
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	由旧版 studioMID Illustration 保存的文件打开时名称后会加上 [Converted]，“保存”会询问保存位置；关闭此项后，“保存”会替换该文件。
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	除非保存时另有指定，studioMID Illustration 文件和模板以压缩形式保存，因此更小；为无法打开压缩文件的版本保存时不压缩。
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	复制和剪切还会将图稿的 SVG 代码提供给其他应用；在桌面版中，图稿嵌入的图像超过 1 MiB 时，代码不会作为文本复制。
@@ -4685,7 +4685,7 @@ imageTrace	Outline	轮廓
 	  — {n} characters from another font	  — {n} 个字符来自其他字体
 	[Normal Character Style]	[正常字符样式]
 	[Normal Paragraph Style]	[正常段落样式]
-	VectorCraft Defaults	VectorCraft 默认
+	studioMID Illustration Defaults	studioMID Illustration 默认
 	Menu Commands	菜单命令
 	Tool	工具
 	Command	命令
@@ -6005,7 +6005,7 @@ liquify-list-end	{0}, {1}	{0}和{1}
 	Tools take a single key (optionally with Shift)	工具只能使用单个键 (可搭配 Shift)
 	A later row takes this shortcut	后面的行会使用此快捷键
 	Same item as a later row	与后面某一行的项目相同
-	Start from VectorCraft Defaults	从 VectorCraft 默认开始
+	Start from studioMID Illustration Defaults	从 studioMID Illustration 默认开始
 	Add to the Current Shortcuts	添加到当前快捷键
 	Remember My Choices	记住我的选择
 	{ready} of {total} ready	{total} 个中有 {ready} 个就绪
@@ -6067,7 +6067,7 @@ liquify-list-end	{0}, {1}	{0}和{1}
 	X:	X：
 	Y:	Y：
 	Text Displayed in Cell	单元格中显示的文本
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	ArtCraft 的一部分。MIT 或 Apache-2.0 许可。字体：Source Sans 3、Inter、JetBrains Mono、Noto Sans SC (OFL)。图标：Lucide (ISC)+ studioMID Illustration。
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	ArtCraft 的一部分。MIT 或 Apache-2.0 许可。字体：Source Sans 3、Inter、JetBrains Mono、Noto Sans SC (OFL)。图标：Lucide (ISC)+ studioMID Illustration。
 	RGB	RGB
 	Pattern Swatches	图案色板
 	Default Graphic Style	默认图形样式
@@ -6135,10 +6135,10 @@ liquify-list-end	{0}, {1}	{0}和{1}
 	Visible & Printable Layers	可见且可打印的图层
 	SVG 1.1	SVG 1.1
 	Unsorted	不排序
-	Differences from VectorCraft Default:	与 VectorCraft 默认设置的差异：
+	Differences from studioMID Illustration Default:	与 studioMID Illustration 默认设置的差异：
 	Differences from [Default]:	与 [默认] 的差异：
 	Keeps the document editable: studioMID Illustration reopens the PDF with nothing lost. For files you'll edit again.	保持文档可编辑：studioMID Illustration 可无损重新打开该 PDF。适合还会再次编辑的文件。
-	VectorCraft Default	VectorCraft 默认设置
+	studioMID Illustration Default	studioMID Illustration 默认设置
 	PDF 1.7	PDF 1.7
 	[Default]	[默认]
 	[Custom]	[自定义]
@@ -6151,7 +6151,7 @@ liquify-list-end	{0}, {1}	{0}和{1}
 	[PDF/X-4:2010]	[PDF/X-4:2010]
 	[Press Quality]	[印刷质量]
 	[Smallest File Size]	[最小文件大小]
-	[VectorCraft Default]	[VectorCraft 默认设置]
+	[studioMID Illustration Default]	[studioMID Illustration 默认设置]
 	High Resolution	高分辨率
 	Maximize Editability	最大化可编辑性
 	Preserve Appearance	保留外观

@@ -1492,7 +1492,7 @@ file-filter	Preferences	Настройки
 file-filter	Export presets	Наборы настроек экспорта
 file-filter	SVG Compressed	Сжатый SVG
 file-filter	PDF-compatible .ai	.ai, совместимый с PDF
-file-filter	studioMID Illustration Template	Шаблон VectorCraft
+file-filter	studioMID Illustration Template	Шаблон studioMID Illustration
 file-filter	Templates	Шаблоны
 	Flattener Preview	Предварительный просмотр объединения
 	Flip Across	Отразить поперёк
@@ -2075,7 +2075,7 @@ file-filter	Templates	Шаблоны
 	Tools take a single key (optionally with Shift)	Инструментам назначается одна клавиша (можно с Shift)
 	A later row takes this shortcut	Это сочетание забирает строка ниже
 	Same item as a later row	Тот же элемент, что и в строке ниже
-	Start from VectorCraft Defaults	Начать со значений VectorCraft по умолчанию
+	Start from studioMID Illustration Defaults	Начать со значений studioMID Illustration по умолчанию
 	Add to the Current Shortcuts	Добавить к текущим сочетаниям клавиш
 	Remember My Choices	Запомнить мой выбор
 	{ready} of {total} ready	Готово: {ready} из {total}
@@ -3526,8 +3526,8 @@ digits	Malayalam	Малаялам
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Текст открываемого или встраиваемого PDF поступает как редактируемый текст или как контуры, которые выглядят так же на компьютере без его шрифтов.
 	Linked pages show the file's own text.	Связанные страницы показывают собственный текст файла.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Когда связанный файл меняется, «Автоматически» перечитывает его, «Спрашивать при изменении» сначала спрашивает вас, а «Вручную» оставляет его как есть и показывает заметку в строке состояния.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	В настольной версии папка, с которой начинают «Создать из шаблона…» и «Сохранить как шаблон…»; оставьте пустой для VectorCraft Templates в вашей папке документов.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	«Редактировать оригинал» открывает связанный файл в стандартном приложении системы для его типа; если выключено, связанное растровое изображение открывается в PhotoCraft, если он установлен.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	В настольной версии папка, с которой начинают «Создать из шаблона…» и «Сохранить как шаблон…»; оставьте пустой для studioMID Illustration Templates в вашей папке документов.
+	Edit Original opens a linked file in the system's default app for its type.	«Редактировать оригинал» открывает связанный файл в стандартном приложении системы для его типа; если выключено, связанное растровое изображение открывается в PhotoCraft, если он установлен.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Файл, сохранённый более старой версией studioMID Illustration, открывается с [Converted] после имени, а «Сохранить» спрашивает, куда его сохранить; если выключено, «Сохранить» заменяет файл.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Файлы и шаблоны studioMID Illustration сохраняются сжатыми и поэтому меньше, если сохранение не указывает иное; сохранения для версий, которые не открывают сжатые файлы, остаются несжатыми.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Копировать и Вырезать также передают другим приложениям SVG-код графики; на компьютере код не копируется как текст, если графика встраивает больше 1 МиБ изображений.
@@ -8055,8 +8055,8 @@ arrowhead	Target	Мишень
 	Up (right reading)	Вверх (прямое чтение)
 	Use Default	По умолчанию
 	Variation	Вариант
-	VectorCraft Default	VectorCraft по умолчанию
-	VectorCraft Defaults	Стандартные VectorCraft
+	studioMID Illustration Default	studioMID Illustration по умолчанию
+	studioMID Illustration Defaults	Стандартные studioMID Illustration
 	studioMID Illustration Generic CMYK (SWOP-like)	Общий CMYK studioMID Illustration (как SWOP)
 	studioMID Illustration Coated CMYK (FOGRA51)	CMYK studioMID Illustration для мелованной бумаги (FOGRA51)
 	studioMID Illustration Uncoated CMYK (FOGRA52)	CMYK studioMID Illustration для немелованной бумаги (FOGRA52)
@@ -8722,7 +8722,7 @@ breakText	Glyphs	Глифы
 	Color Table (4 colors)	Таблица цветов (4 цвета)
 	Create PDF layers from top-level layers	Создавать PDF-слои из слоёв верхнего уровня
 	Current Colors (0)	Текущие цвета (0)
-	Differences from VectorCraft Default:	Отличия от значений VectorCraft по умолчанию:
+	Differences from studioMID Illustration Default:	Отличия от значений studioMID Illustration по умолчанию:
 	Differences from [Default]:	Отличия от [По умолчанию]:
 	Dimension Lines	Размерные линии
 	Dimension Text	Размерный текст
@@ -8754,7 +8754,7 @@ breakText	Glyphs	Глифы
 	PDF/X-1a:2001	PDF/X-1a:2001
 	PDF/X-3:2002	PDF/X-3:2002
 	PDF/X-4:2010	PDF/X-4:2010
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Часть ArtCraft. MIT OR Apache-2.0. Шрифты: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Значки: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Часть ArtCraft. MIT OR Apache-2.0. Шрифты: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Значки: Lucide (ISC) + studioMID Illustration.
 	Phone 375×812	Телефон 375×812
 	Photo Low Fidelity	Фото (низкое качество)
 	Preparing the image…	Подготовка изображения…
@@ -8801,7 +8801,7 @@ breakText	Glyphs	Глифы
 	[PDF/X-3:2002]	[PDF/X-3:2002]
 	[PDF/X-4:2010]	[PDF/X-4:2010]
 	[Smallest File Size]	[Минимальный размер файла]
-	[VectorCraft Default]	[Значения VectorCraft по умолчанию]
+	[studioMID Illustration Default]	[Значения studioMID Illustration по умолчанию]
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
 @id	file.close	Закрыть файл
 @id	pathfinder.add	Объединить

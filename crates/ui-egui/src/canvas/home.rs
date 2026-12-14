@@ -50,6 +50,7 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
         links.push(StartLink::url(tl!(label), Some(IconId::new(icon)), url));
     }
     let mut pressed = None;
+    let mut chosen = None;
     let mut child = ui.new_child(egui::UiBuilder::new().max_rect(rect).layout(egui::Layout::top_down(egui::Align::Min)));
     let words = recent_words(app.ui_language());
     // Production's community links read in the accent alone, with no underline, and the recent files are headed
@@ -72,6 +73,7 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
         .templates_title(tl!("Quickly start a new file"))
         .links(&links)
         .links_title(tl!("Community"))
+        .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &mut chosen))
         .section(StartPlace::AfterSections, |ui, _| learn(ui, &mut pressed));
     let out = with_env(&mut child, set_env, |ui| start.show(ui));
     for action in out.actions {
@@ -81,6 +83,124 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
         && let Err(e) = app.run(command, args)
     {
         app.status(e);
+    }
+    if let Some(choice) = chosen {
+        use_template(app, choice);
+    }
+}
+
+/// studioMID: what a card of the Templates section opens.
+#[derive(Clone, Copy)]
+enum TemplateChoice {
+    /// A new document of figure artboards, each `(width in points, name)`, side by side and `FIGURE_HEIGHT` high.
+    Figure(&'static [(f64, &'static str)]),
+    /// A journal's graphical abstract template: its file name and the PDF made from its PowerPoint file.
+    Pdf(&'static str, &'static [u8]),
+    /// A blank 16:9 graphical abstract (13.33 × 7.5 in, the journals' PowerPoint slide), named so.
+    Blank16x9(&'static str),
+}
+
+/// The figure artboards' height: 5 in.
+const FIGURE_HEIGHT: f64 = 360.0;
+/// Journal figure widths: 1 column 3.75 in, 1.5 columns 5.5 in, 2 columns (full page) 7.5 in.
+const FIGURE_1: (f64, &str) = (270.0, "1 column (3.75 in)");
+const FIGURE_15: (f64, &str) = (396.0, "1.5 columns (5.5 in)");
+const FIGURE_2: (f64, &str) = (540.0, "2 columns (7.5 in)");
+
+macro_rules! journal_pdf {
+    ($file:literal) => {
+        TemplateChoice::Pdf($file, include_bytes!(concat!("../../assets/journal-templates/", $file)))
+    };
+}
+
+/// The Templates section's cards: a title over its templates. The journals' own templates are in
+/// `assets/journal-templates` (its README says where each came from).
+const TEMPLATE_CARDS: &[(&str, &[(&str, TemplateChoice)])] = &[
+    (
+        "Figure sizes",
+        &[
+            ("1, 1.5 and 2 columns together", TemplateChoice::Figure(&[FIGURE_1, FIGURE_15, FIGURE_2])),
+            ("1 column (3.75 in)", TemplateChoice::Figure(&[FIGURE_1])),
+            ("1.5 columns (5.5 in)", TemplateChoice::Figure(&[FIGURE_15])),
+            ("2 columns (7.5 in)", TemplateChoice::Figure(&[FIGURE_2])),
+        ],
+    ),
+    ("Yonsei Medical Journal (YMJ)", &[("Graphical abstract", journal_pdf!("ymj-ga.pdf"))]),
+    (
+        "Clinical Endoscopy (CE)",
+        &[
+            ("Layout A: Subject, Methods, Results", journal_pdf!("ce-ga-a.pdf")),
+            ("Layout B: Subject, Methods, Results with arrows", journal_pdf!("ce-ga-b.pdf")),
+            ("Layout C: Aims, Methods, Results", journal_pdf!("ce-ga-c.pdf")),
+            ("Layout D: Methods and cohort, Outcomes", journal_pdf!("ce-ga-d.pdf")),
+            ("Layout E: Methods and cohort, Outcomes with arrow", journal_pdf!("ce-ga-e.pdf")),
+            ("Layout F: one panel", journal_pdf!("ce-ga-f.pdf")),
+        ],
+    ),
+    (
+        "Journal of Korean Medical Science (JKMS)",
+        &[("Graphical abstract, blank 16:9 (no official template)", TemplateChoice::Blank16x9("JKMS graphical abstract"))],
+    ),
+];
+
+/// studioMID: the Templates section right under New and Open: figure sizes and the journals' graphical abstract
+/// templates, a card each, as the Learn section draws its cards. It records the template chosen in `chosen`.
+fn journal_templates(ui: &mut Ui, chosen: &mut Option<TemplateChoice>) {
+    let across = if ui.available_width() + 0.5 >= Env::of(ui).tokens.size.page.column { FOUR } else { TWO };
+    let section = Section::fixed(tl!("Templates")).quiet_header().header_gap(Gap::PageHeading);
+    let _ = section.show(ui, |ui, _| {
+        let _ = Stack::new().gap(Gap::Stack).fill_width().show(ui, |ui, _| {
+            let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
+                for (title, items) in TEMPLATE_CARDS {
+                    let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
+                    let _ = card.show(ui, |ui, _| {
+                        let _ = Text::new(tl!(*title)).role(TypeRole::BodyStrong).show(ui);
+                        let _ = Stack::new().gap(Gap::PageLink).show(ui, |ui, _| {
+                            for (label, choice) in *items {
+                                if clicked(&Link::new(tl!(*label)).id_salt(*label).show(ui)) {
+                                    *chosen = Some(*choice);
+                                }
+                            }
+                        });
+                    });
+                }
+            });
+            let _ = Text::new(tl!("Journals change their templates: check the journal's instructions for authors before you submit."))
+                .role(TypeRole::Caption)
+                .show(ui);
+        });
+    });
+}
+
+/// Open the template chosen in the Templates section; a step that fails says why in the status bar.
+fn use_template(app: &mut VectorcraftApp, choice: TemplateChoice) {
+    match choice {
+        TemplateChoice::Pdf(name, bytes) => crate::io::open_bytes_reporting(app, name, bytes),
+        TemplateChoice::Blank16x9(name) => {
+            if let Err(e) = app.run("file.new", json!({ "width": 960, "height": 540, "units": "Inches", "name": name })) {
+                app.status(e);
+            }
+        }
+        TemplateChoice::Figure(boards) => {
+            let Some(((width, name), rest)) = boards.split_first() else { return };
+            let mut steps = vec![
+                ("file.new", json!({ "width": width, "height": FIGURE_HEIGHT, "units": "Inches", "name": "Figure template" })),
+                ("artboard.setProps", json!({ "index": 0, "name": name })),
+            ];
+            for (width, name) in rest {
+                steps.push(("artboard.new", json!({ "width": width, "height": FIGURE_HEIGHT, "name": name })));
+            }
+            for (command, args) in steps {
+                if let Err(e) = app.run(command, args) {
+                    app.status(e);
+                    return;
+                }
+            }
+            if !rest.is_empty() {
+                // Shows all the artboards; the document is made either way.
+                let _ = app.run("view.fitAll", json!({}));
+            }
+        }
     }
 }
 

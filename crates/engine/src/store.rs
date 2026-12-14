@@ -1631,7 +1631,7 @@ impl Session {
             // The file grants nothing. A new grant replaces it with a signed file that holds that
             // grant alone; removing one takes its entry out and leaves the rest unsigned.
             (Trust::Unsigned, Some(_)) => {
-                log::warn!("replacing the stored plug-in grants {}: VectorCraft didn't write them for this folder", dir.join(GRANTS_FILE).display());
+                log::warn!("replacing the stored plug-in grants {}: studioMID Illustration didn't write them for this folder", dir.join(GRANTS_FILE).display());
                 file.grants.clear();
                 file.other.clear();
             }
@@ -2598,7 +2598,7 @@ fn read_grants(dir: &Path) -> Result<GrantsFile, GrantsError> {
     };
     if trust == Trust::Unsigned {
         log::warn!(
-            "the stored plug-in grants {} were not written by VectorCraft for this folder: the plug-ins that list permissions ask for them again",
+            "the stored plug-in grants {} were not written by studioMID Illustration for this folder: the plug-ins that list permissions ask for them again",
             path.display()
         );
     }

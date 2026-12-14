@@ -195,9 +195,9 @@ impl Failure {
     /// the count.
     pub const HANDLER: &'static str = "its {event} handler failed: {error}";
     pub const EVENTS_OFF_ONE: &'static str =
-        "its events are off until it is installed again or VectorCraft starts again, after {n} failed handler in a row";
+        "its events are off until it is installed again or studioMID Illustration starts again, after {n} failed handler in a row";
     pub const EVENTS_OFF_OTHER: &'static str =
-        "its events are off until it is installed again or VectorCraft starts again, after {n} failed handlers in a row";
+        "its events are off until it is installed again or studioMID Illustration starts again, after {n} failed handlers in a row";
 }
 
 /// The session's plug-in event state.

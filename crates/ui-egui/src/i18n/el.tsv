@@ -1944,7 +1944,7 @@ font-technology	Variable	Μεταβλητές
 	Tools take a single key (optionally with Shift)	Τα εργαλεία χρησιμοποιούν ένα πλήκτρο (προαιρετικά με Shift)
 	A later row takes this shortcut	Μια επόμενη γραμμή χρησιμοποιεί αυτή τη συντόμευση
 	Same item as a later row	Ίδιο στοιχείο με επόμενη γραμμή
-	Start from VectorCraft Defaults	Εκκίνηση από τις προεπιλογές του VectorCraft
+	Start from studioMID Illustration Defaults	Εκκίνηση από τις προεπιλογές του studioMID Illustration
 	Add to the Current Shortcuts	Προσθήκη στις τρέχουσες συντομεύσεις
 	Remember My Choices	Απομνημόνευση των επιλογών μου
 	{ready} of {total} ready	{ready} από {total} έτοιμα
@@ -3256,7 +3256,7 @@ file-filter	Export presets	Προκαθορισμένα εξαγωγής
 file-filter	SVG Compressed	Συμπιεσμένο SVG
 file-filter	Swatch libraries	Βιβλιοθήκες δειγμάτων χρωμάτων
 file-filter	Templates	Πρότυπα
-file-filter	studioMID Illustration Template	Πρότυπο VectorCraft
+file-filter	studioMID Illustration Template	Πρότυπο studioMID Illustration
 gradient-kind	Radial	Ακτινωτό
 mark-style	Japanese	Ιαπωνικά
 theme	Appearance	Εμφάνιση
@@ -4327,8 +4327,8 @@ digits	Malayalam	Μαλαγιάλαμ
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Το κείμενο ενός PDF που ανοίγετε ή ενσωματώνετε εισάγεται ως επεξεργάσιμο κείμενο ή ως περιγράμματα που φαίνονται ίδια σε υπολογιστή χωρίς τις γραμματοσειρές του.
 	Linked pages show the file's own text.	Οι συνδεδεμένες σελίδες δείχνουν το κείμενο του ίδιου του αρχείου.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Όταν αλλάζει ένα συνδεδεμένο αρχείο, το Αυτόματα το διαβάζει ξανά, το Ερώτηση όταν τροποποιηθεί σας ρωτά πρώτα και το Χειροκίνητα το αφήνει ως έχει και δείχνει μια σημείωση στη γραμμή κατάστασης.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	Στην έκδοση για υπολογιστή, ο φάκελος όπου ξεκινούν το Νέο από πρότυπο… και η Αποθήκευση ως πρότυπο…· αφήστε τον κενό για το VectorCraft Templates στον φάκελο εγγράφων σας.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Η Επεξεργασία πρωτοτύπου ανοίγει ένα συνδεδεμένο αρχείο στην προεπιλεγμένη εφαρμογή του συστήματος για τον τύπο του· όταν είναι ανενεργό, μια συνδεδεμένη εικόνα raster ανοίγει στο PhotoCraft, αν είναι εγκατεστημένο.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Στην έκδοση για υπολογιστή, ο φάκελος όπου ξεκινούν το Νέο από πρότυπο… και η Αποθήκευση ως πρότυπο…· αφήστε τον κενό για το studioMID Illustration Templates στον φάκελο εγγράφων σας.
+	Edit Original opens a linked file in the system's default app for its type.	Η Επεξεργασία πρωτοτύπου ανοίγει ένα συνδεδεμένο αρχείο στην προεπιλεγμένη εφαρμογή του συστήματος για τον τύπο του· όταν είναι ανενεργό, μια συνδεδεμένη εικόνα raster ανοίγει στο PhotoCraft, αν είναι εγκατεστημένο.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Ένα αρχείο αποθηκευμένο από παλαιότερη έκδοση του studioMID Illustration ανοίγει με [Converted] μετά το όνομά του, και η Αποθήκευση ρωτά πού να το αποθηκεύσει· όταν είναι ανενεργό, η Αποθήκευση αντικαθιστά το αρχείο.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Τα αρχεία και τα πρότυπα του studioMID Illustration αποθηκεύονται συμπιεσμένα, άρα μικρότερα, εκτός αν μια αποθήκευση ορίζει κάτι άλλο· οι αποθηκεύσεις για εκδόσεις που δεν ανοίγουν συμπιεσμένα αρχεία μένουν ασυμπίεστες.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Η Αντιγραφή και η Αποκοπή δίνουν και κώδικα SVG του σχεδίου σε άλλες εφαρμογές· στην επιφάνεια εργασίας ο κώδικας δεν αντιγράφεται ως κείμενο όταν το σχέδιο ενσωματώνει εικόνες άνω του 1 MiB.
@@ -6459,7 +6459,7 @@ arrowhead	Feather	Φτερό
 	DWG (use DXF)	DWG (χρησιμοποιήστε DXF)
 	Default Graphic Style	Προεπιλεγμένο στυλ γραφικών
 	Diamond (open)	Ρόμβος (ανοιχτός)
-	Differences from VectorCraft Default:	Διαφορές από τις προεπιλογές VectorCraft:
+	Differences from studioMID Illustration Default:	Διαφορές από τις προεπιλογές studioMID Illustration:
 	Differences from [Default]:	Διαφορές από την [Προεπιλογή]:
 	Do Not Scale	Χωρίς κλιμάκωση
 	Don't include profiles	Να μη συμπεριληφθούν προφίλ
@@ -6541,7 +6541,7 @@ arrowhead	Feather	Φτερό
 	Outlined Text	Κείμενο ως περιγράμματα
 	PRs	Αιτήματα συγχώνευσης
 	Page Cover 1640×624	Εξώφυλλο σελίδας 1640×624
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Μέρος του ArtCraft. MIT ή Apache-2.0. Γραμματοσειρές: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Εικονίδια: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Μέρος του ArtCraft. MIT ή Apache-2.0. Γραμματοσειρές: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Εικονίδια: Lucide (ISC) + studioMID Illustration.
 	Pattern Swatches	Δείγματα μοτίβων
 	Pentagram	Πεντάγραμμο
 	Photo Low Fidelity	Φωτογραφία χαμηλής πιστότητας
@@ -6644,8 +6644,8 @@ arrowhead	Feather	Φτερό
 	Unsorted	Χωρίς ταξινόμηση
 	Up (right reading)	Επάνω (ανάγνωση από δεξιά)
 	Variation	Παραλλαγή
-	VectorCraft Default	Προεπιλογή VectorCraft
-	VectorCraft Defaults	Προεπιλογές VectorCraft
+	studioMID Illustration Default	Προεπιλογή studioMID Illustration
+	studioMID Illustration Defaults	Προεπιλογές studioMID Illustration
 	studioMID Illustration Generic CMYK (SWOP-like)	Γενικό CMYK του studioMID Illustration (τύπου SWOP)
 	studioMID Illustration Coated CMYK (FOGRA51)	CMYK επιχρισμένου χαρτιού του studioMID Illustration (FOGRA51)
 	studioMID Illustration Uncoated CMYK (FOGRA52)	CMYK μη επιχρισμένου χαρτιού του studioMID Illustration (FOGRA52)
@@ -6672,7 +6672,7 @@ arrowhead	Feather	Φτερό
 	[PDF/X-4:2010]	[PDF/X-4:2010]
 	[Press Quality]	[Ποιότητα τυπογραφείου]
 	[Smallest File Size]	[Ελάχιστο μέγεθος αρχείου]
-	[VectorCraft Default]	[Προεπιλογή VectorCraft]
+	[studioMID Illustration Default]	[Προεπιλογή studioMID Illustration]
 	of	από
 	x Height	Ύψος x
 	Em Box Height	Ύψος τετραγώνου em

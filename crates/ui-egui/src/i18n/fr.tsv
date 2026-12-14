@@ -2036,7 +2036,7 @@ font-technology	Variable	Variables
 	Tools take a single key (optionally with Shift)	Les outils prennent une seule touche (éventuellement avec Maj)
 	A later row takes this shortcut	Une ligne suivante prend ce raccourci
 	Same item as a later row	Même élément qu’une ligne suivante
-	Start from VectorCraft Defaults	Partir des valeurs par défaut de VectorCraft
+	Start from studioMID Illustration Defaults	Partir des valeurs par défaut de studioMID Illustration
 	Add to the Current Shortcuts	Ajouter aux raccourcis actuels
 	Remember My Choices	Mémoriser mes choix
 	{ready} of {total} ready	{ready} sur {total} prêts
@@ -3481,8 +3481,8 @@ digits	Malayalam	Malayalam
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Le texte d’un PDF que vous ouvrez ou incorporez arrive en texte modifiable, ou en contours qui s’affichent de la même façon sur un ordinateur sans ses polices.
 	Linked pages show the file's own text.	Les pages liées affichent le texte propre au fichier.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Quand un fichier lié change, Automatiquement le relit, Demander en cas de modification vous le demande d’abord, et Manuellement le laisse tel quel avec une note dans la barre d’état.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	Dans la version de bureau, Nouveau d’après un modèle… et Enregistrer comme modèle… s’ouvrent dans ce dossier. Laissez-le vide pour VectorCraft Templates dans votre dossier de documents.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Modifier l’original ouvre un fichier lié dans l’application par défaut du système pour son type. Désactivée, une image matricielle liée s’ouvre dans PhotoCraft s’il est installé.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Dans la version de bureau, Nouveau d’après un modèle… et Enregistrer comme modèle… s’ouvrent dans ce dossier. Laissez-le vide pour studioMID Illustration Templates dans votre dossier de documents.
+	Edit Original opens a linked file in the system's default app for its type.	Modifier l’original ouvre un fichier lié dans l’application par défaut du système pour son type. Désactivée, une image matricielle liée s’ouvre dans PhotoCraft s’il est installé.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Un fichier enregistré par une ancienne version de studioMID Illustration s’ouvre avec [Converted] après son nom, et Enregistrer demande où l’enregistrer. Désactivée, Enregistrer remplace le fichier.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Les fichiers et modèles studioMID Illustration sont enregistrés compressés, donc plus petits, sauf si un enregistrement en décide autrement. Ceux enregistrés pour des versions qui n’ouvrent pas les fichiers compressés restent non compressés.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Copier et Couper donnent aussi aux autres applications le code SVG de l’illustration. Sur ordinateur, le code n’est pas copié comme texte quand l’illustration incorpore plus de 1 Mio d’images.
@@ -6663,7 +6663,7 @@ arrowhead	Feather	Empennage
 	DWG (use DXF)	DWG (utiliser DXF)
 	Default Graphic Style	Style graphique par défaut
 	Diamond (open)	Losange (ouvert)
-	Differences from VectorCraft Default:	Différences par rapport à VectorCraft par défaut :
+	Differences from studioMID Illustration Default:	Différences par rapport à studioMID Illustration par défaut :
 	Differences from [Default]:	Différences par rapport à [Par défaut] :
 	Diffusion	Diffusion
 	Direct Selection	Sélection directe
@@ -6782,7 +6782,7 @@ arrowhead	Feather	Empennage
 	PDF/X-4:2010	PDF/X-4:2010
 	PRs	PR
 	Page Cover 1640×624	Couverture de page 1640×624
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Fait partie d’ArtCraft. MIT OR Apache-2.0. Polices : Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icônes : Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Fait partie d’ArtCraft. MIT OR Apache-2.0. Polices : Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icônes : Lucide (ISC) + studioMID Illustration.
 	Pattern Swatches	Nuances de motif
 	Pen	Plume
 	Pentagram	Pentagramme
@@ -6922,8 +6922,8 @@ arrowhead	Feather	Empennage
 	Up (right reading)	Vers le haut (lisible à l’endroit)
 	Use Default	Utiliser la valeur par défaut
 	Variation	Variation
-	VectorCraft Default	VectorCraft par défaut
-	VectorCraft Defaults	Valeurs par défaut de VectorCraft
+	studioMID Illustration Default	studioMID Illustration par défaut
+	studioMID Illustration Defaults	Valeurs par défaut de studioMID Illustration
 	studioMID Illustration Generic CMYK (SWOP-like)	CMJN générique studioMID Illustration (de type SWOP)
 	studioMID Illustration Coated CMYK (FOGRA51)	CMJN couché studioMID Illustration (FOGRA51)
 	studioMID Illustration Uncoated CMYK (FOGRA52)	CMJN non couché studioMID Illustration (FOGRA52)
@@ -6964,7 +6964,7 @@ arrowhead	Feather	Empennage
 	[PDF/X-4:2010]	[PDF/X-4:2010]
 	[Press Quality]	[Qualité de presse]
 	[Smallest File Size]	[Taille de fichier minimale]
-	[VectorCraft Default]	[VectorCraft par défaut]
+	[studioMID Illustration Default]	[studioMID Illustration par défaut]
 	of	sur
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
 	x Height	Hauteur d’x
@@ -6998,7 +6998,7 @@ file-filter	Export presets	Paramètres prédéfinis d’export
 file-filter	SVG Compressed	SVG compressé
 file-filter	Swatch libraries	Bibliothèques de nuances
 file-filter	Templates	Modèles
-file-filter	studioMID Illustration Template	Modèle VectorCraft
+file-filter	studioMID Illustration Template	Modèle studioMID Illustration
 gradient-kind	Radial	Radial
 mark-style	Japanese	Japonais
 theme	Appearance	Apparence

@@ -261,7 +261,7 @@ pub(super) fn page(app: &mut VectorcraftApp, ui: &mut Ui) {
     let list = index(app);
     let installed = packs::installed();
     if !backend.downloads_on() {
-        Text::new(tl!("Downloading is off. Install or Refresh List turns it on, for every Craft app.")).show(ui);
+        Text::new(tl!("Downloading is off. Install or Refresh List turns it on.")).show(ui);
     }
     if let Some(test) = backend.index_override() {
         Notice::new(Tone::Warn, crate::i18n::fmt(tl!("Packs come from a test list: {source}"), &[("source", &shown_error(&test))])).show(ui);

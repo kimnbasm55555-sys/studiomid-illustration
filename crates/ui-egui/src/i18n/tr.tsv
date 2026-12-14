@@ -1868,7 +1868,7 @@ font-technology	Variable	Değişken
 	Tools take a single key (optionally with Shift)	Araçlar tek bir tuş alır (isteğe bağlı olarak Shift ile)
 	A later row takes this shortcut	Daha sonraki bir satır bu kısayolu alır
 	Same item as a later row	Daha sonraki bir satırla aynı öğe
-	Start from VectorCraft Defaults	VectorCraft Varsayılanlarından Başlayın
+	Start from studioMID Illustration Defaults	studioMID Illustration Varsayılanlarından Başlayın
 	Add to the Current Shortcuts	Geçerli Kısayollara Ekle
 	Remember My Choices	Seçimlerimi Hatırla
 	{ready} of {total} ready	{total}'nin {ready}'si hazır
@@ -3252,8 +3252,8 @@ digits	Malayalam	Malayalam
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Açtığınız veya gömdüğünüz bir PDF'nin metni düzenlenebilir metin olarak ya da yazı tipleri olmayan bir bilgisayarda aynı görünen ana hatlar olarak gelir.
 	Linked pages show the file's own text.	Bağlı sayfalar dosyanın kendi metnini gösterir.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Bağlı bir dosya değiştiğinde Otomatik olarak onu yeniden okur, Değiştirildiğinde Sor önce size sorar, Manuel olarak ise onu olduğu gibi bırakıp durum çubuğunda bir not gösterir.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	Masaüstü sürümünde Şablondan yeni… ve Şablon Olarak Kaydet… komutlarının başladığı klasör; belgeler klasörünüzdeki VectorCraft Templates için boş bırakın.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Orijinali Düzenle, bağlı bir dosyayı sistemin o tür için varsayılan uygulamasında açar; kapalıyken bağlı bir raster görüntü, kuruluysa PhotoCraft'ta açılır.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Masaüstü sürümünde Şablondan yeni… ve Şablon Olarak Kaydet… komutlarının başladığı klasör; belgeler klasörünüzdeki studioMID Illustration Templates için boş bırakın.
+	Edit Original opens a linked file in the system's default app for its type.	Orijinali Düzenle, bağlı bir dosyayı sistemin o tür için varsayılan uygulamasında açar; kapalıyken bağlı bir raster görüntü, kuruluysa PhotoCraft'ta açılır.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	studioMID Illustration'ın eski bir sürümüyle kaydedilmiş bir dosya, adının ardında [Converted] ile açılır ve Kaydet nereye kaydedileceğini sorar; kapalıyken Kaydet dosyanın üzerine yazar.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	studioMID Illustration dosyaları ve şablonları, bir kayıt aksini belirtmedikçe sıkıştırılarak ve böylece daha küçük kaydedilir; sıkıştırılmış dosyaları açamayan sürümler için yapılan kayıtlar sıkıştırılmadan kalır.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Kopyala ve Kes, çizimin SVG kodunu da diğer uygulamalara verir; masaüstünde, çizim 1 MiB'tan fazla görüntü gömdüğünde kod metin olarak kopyalanmaz.
@@ -6420,7 +6420,7 @@ arrowhead	Feather	Tüy
 	DWG (use DXF)	DWG (DXF kullanın)
 	Default Graphic Style	Varsayılan Grafik Stili
 	Diamond (open)	Elmas (açık)
-	Differences from VectorCraft Default:	VectorCraft Varsayılanından Farklar:
+	Differences from studioMID Illustration Default:	studioMID Illustration Varsayılanından Farklar:
 	Differences from [Default]:	[Varsayılan]'dan farkları:
 	Diffusion	Difüzyon
 	Direct Selection	Doğrudan Seçim
@@ -6538,7 +6538,7 @@ arrowhead	Feather	Tüy
 	PDF/X-4:2010	PDF/X-4:2010
 	PRs	PR'ler
 	Page Cover 1640×624	Sayfa Kapağı 1640×624
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	ArtCraft'ın bir parçası. MIT VEYA Apache-2.0. Yazı Tipleri: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Simgeler: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	ArtCraft'ın bir parçası. MIT VEYA Apache-2.0. Yazı Tipleri: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Simgeler: Lucide (ISC) + studioMID Illustration.
 	Pattern Swatches	Desen Örnekleri
 	Pen	Kalem
 	Pentagram	Pentagram
@@ -6678,8 +6678,8 @@ arrowhead	Feather	Tüy
 	Up (right reading)	Yukarı (sağ okuma)
 	Use Default	Varsayılanı Kullan
 	Variation	Varyasyon
-	VectorCraft Default	VectorCraft Varsayılanı
-	VectorCraft Defaults	VectorCraft Varsayılanları
+	studioMID Illustration Default	studioMID Illustration Varsayılanı
+	studioMID Illustration Defaults	studioMID Illustration Varsayılanları
 	studioMID Illustration Generic CMYK (SWOP-like)	studioMID Illustration Genel CMYK (SWOP benzeri)
 	studioMID Illustration Coated CMYK (FOGRA51)	studioMID Illustration Kaplamalı CMYK (FOGRA51)
 	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration Kaplamasız CMYK (FOGRA52)
@@ -6720,7 +6720,7 @@ arrowhead	Feather	Tüy
 	[PDF/X-4:2010]	[PDF/X-4:2010]
 	[Press Quality]	[Basın Kalitesi]
 	[Smallest File Size]	[En Küçük Dosya Boyutu]
-	[VectorCraft Default]	[VectorCraft Varsayılanı]
+	[studioMID Illustration Default]	[studioMID Illustration Varsayılanı]
 	of	arasında
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
 	x Height	x Yükseklik
@@ -6754,7 +6754,7 @@ file-filter	SVG Compressed	Sıkıştırılmış SVG
 file-filter	Swatch libraries	Renk örneği kitaplıkları
 file-filter	Templates	Şablonlar
 file-filter	Tracing presets	İzleme önayarları
-file-filter	studioMID Illustration Template	VectorCraft Şablonu
+file-filter	studioMID Illustration Template	studioMID Illustration Şablonu
 gradient-kind	Radial	Radyal
 mark-style	Japanese	Japon
 theme	Appearance	Görünüm

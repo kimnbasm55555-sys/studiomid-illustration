@@ -1723,7 +1723,7 @@ file-filter	Preferences	Tùy chọn
 file-filter	Export presets	Cài đặt sẵn xuất
 file-filter	SVG Compressed	SVG nén
 file-filter	PDF-compatible .ai	.ai tương thích PDF
-file-filter	studioMID Illustration Template	Mẫu VectorCraft
+file-filter	studioMID Illustration Template	Mẫu studioMID Illustration
 file-filter	Templates	Mẫu
 	Flattener Preview	Xem trước làm phẳng
 	Flip	Lật
@@ -2257,7 +2257,7 @@ digits	Hindi	Hindi
 	Tools take a single key (optionally with Shift)	Công cụ chỉ nhận một phím đơn (tùy chọn với Shift)
 	A later row takes this shortcut	Một hàng phía sau dùng phím tắt này
 	Same item as a later row	Cùng mục với một hàng phía sau
-	Start from VectorCraft Defaults	Bắt đầu từ mặc định VectorCraft
+	Start from studioMID Illustration Defaults	Bắt đầu từ mặc định studioMID Illustration
 	Add to the Current Shortcuts	Thêm vào phím tắt hiện tại
 	Remember My Choices	Ghi nhớ lựa chọn của tôi
 	{ready} of {total} ready	Sẵn sàng {ready} trong {total}
@@ -3857,8 +3857,8 @@ mark-style	Japanese	Kiểu Nhật
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Văn bản của PDF bạn mở hoặc nhúng được đưa vào dưới dạng văn bản có thể chỉnh sửa, hoặc dưới dạng đường bao trông giống hệt trên máy tính không có phông chữ của nó.
 	Linked pages show the file's own text.	Các trang liên kết hiển thị văn bản riêng của tệp.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Khi một tệp liên kết thay đổi, Tự động đọc lại nó, Hỏi khi đã sửa đổi hỏi bạn trước, còn Thủ công giữ nguyên và hiện ghi chú trên thanh trạng thái.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	Trên phiên bản máy tính, thư mục mà Mới từ mẫu… và Lưu thành mẫu… bắt đầu; để trống để dùng VectorCraft Templates trong thư mục tài liệu của bạn.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Chỉnh sửa bản gốc mở tệp liên kết trong ứng dụng mặc định của hệ thống cho loại của nó; khi tắt, ảnh raster liên kết mở trong PhotoCraft nếu đã cài.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Trên phiên bản máy tính, thư mục mà Mới từ mẫu… và Lưu thành mẫu… bắt đầu; để trống để dùng studioMID Illustration Templates trong thư mục tài liệu của bạn.
+	Edit Original opens a linked file in the system's default app for its type.	Chỉnh sửa bản gốc mở tệp liên kết trong ứng dụng mặc định của hệ thống cho loại của nó; khi tắt, ảnh raster liên kết mở trong PhotoCraft nếu đã cài.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Tệp được lưu bởi phiên bản studioMID Illustration cũ hơn sẽ mở với [Converted] sau tên, và Lưu hỏi nơi lưu; khi tắt, Lưu thay thế tệp.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Tệp và mẫu studioMID Illustration được lưu ở dạng nén nên nhỏ hơn, trừ khi lần lưu chỉ định khác; các lần lưu cho phiên bản không mở được tệp nén vẫn không nén.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Sao chép và Cắt cũng đưa mã SVG của hình cho ứng dụng khác; trên máy tính, mã không được sao chép dưới dạng văn bản khi hình nhúng hơn 1 MiB ảnh.

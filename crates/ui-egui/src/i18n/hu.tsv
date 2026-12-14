@@ -150,7 +150,7 @@
 	[Press Quality]	[Nyomdai minőség]
 	[Smallest File Size]	[Legkisebb fájlméret]
 	[Unnamed]	[Névtelen]
-	[VectorCraft Default]	[VectorCraft alapértelmezés]
+	[studioMID Illustration Default]	[studioMID Illustration alapértelmezés]
 	A file dialog is open: choose there first	Egy fájlválasztó ablak nyitva van: előbb ott válassz
 	A File…	Fájlba…
 	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	Kisebb értéknél az útvonal szorosan követi a vonást, nagyobbnál kevesebb pont és simább görbék keletkeznek.
@@ -1180,7 +1180,7 @@ arrowhead	Target	Céltábla
 	Diamond (open)	Rombusz (nyitott)
 	Difference	Különbség
 	Differences from [Default]:	Eltérések az [Alapértelmezett] beállítástól:
-	Differences from VectorCraft Default:	Eltérések a VectorCraft alapértelmezésétől:
+	Differences from studioMID Illustration Default:	Eltérések a studioMID Illustration alapértelmezésétől:
 	Differences from {preset}:	Eltérések ettől: {preset}:
 	Diffuse Glow	Szórt ragyogás
 	Diffuse Glow…	Szórt ragyogás…
@@ -1811,7 +1811,7 @@ file-filter	Preferences	Beállítások
 file-filter	Export presets	Exportálási előbeállítások
 file-filter	SVG Compressed	Tömörített SVG
 file-filter	PDF-compatible .ai	PDF-kompatibilis .ai
-file-filter	studioMID Illustration Template	VectorCraft-sablon
+file-filter	studioMID Illustration Template	studioMID Illustration-sablon
 file-filter	Templates	Sablonok
 	Flattener Preview	Lapítás előnézete
 	Flip	Tükrözés
@@ -2512,7 +2512,7 @@ file-filter	Templates	Sablonok
 	Tools take a single key (optionally with Shift)	Eszközhöz egyetlen billentyű rendelhető (Shifttel vagy anélkül)
 	A later row takes this shortcut	Ezt a billentyűparancsot egy későbbi sor kapja meg
 	Same item as a later row	Ugyanaz az elem, mint egy későbbi sorban
-	Start from VectorCraft Defaults	Kiindulás a VectorCraft-alapértékekből
+	Start from studioMID Illustration Defaults	Kiindulás a studioMID Illustration-alapértékekből
 	Add to the Current Shortcuts	Hozzáadás a jelenlegi billentyűparancsokhoz
 	Remember My Choices	Választásaim megjegyzése
 	{ready} of {total} ready	Kész: {ready}/{total}
@@ -3292,7 +3292,7 @@ file-filter	Templates	Sablonok
 	Paragraph Styles	Bekezdésstílusok
 	Paragraph Symbol	Bekezdésjel
 	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Az ArtCraft része. MIT OR Apache-2.0. Betűtípusok: Source Sans 3, Inter, JetBrains Mono (OFL). Ikonok: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Az ArtCraft része. MIT OR Apache-2.0. Betűtípusok: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikonok: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Az ArtCraft része. MIT OR Apache-2.0. Betűtípusok: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikonok: Lucide (ISC) + studioMID Illustration.
 	Password	Jelszó
 	Paste	Beillesztés
 	Paste in Back	Beillesztés mögé
@@ -4011,7 +4011,7 @@ mark-style	Japanese	Japán
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	Bekapcsolva a vonalzóból való húzás kezdetén lenyomva tartott Cmd/Ctrl csak az aktív rajztáblán hoz létre segédvonalat, a Rajztábla eszközzel pedig a teljes vászonra kiterjedőt.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	A rács színe; a fő rácsvonalak közötti vonalak ennek halványabb árnyalatával jelennek meg.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	A rácsot vonalakként, vagy a fő rácsvonalak mentén minden osztásnál pontokként rajzolja.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	A fő rácsvonalak távolsága minden megnyitott dokumentumban és az újakban; a VectorCraft-dokumentum azzal a ráccsal nyílik meg, amellyel mentették.
+	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	A fő rácsvonalak távolsága minden megnyitott dokumentumban és az újakban; a studioMID Illustration-dokumentum azzal a ráccsal nyílik meg, amellyel mentették.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Hány részre oszlik a rács minden fő négyzete; az Illesztés a rácshoz ezekhez a részekhez illeszt, akkor is, ha a nagyítás elrejti a vonalaikat.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	A rácsot a grafika mögé rajzolja; kikapcsolva a rács a grafika fölé kerül.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	Pixeles előnézetben 600% vagy nagyobb nagyításnál az aktív nézet a grafika fölött vonalat mutat a dokumentum minden pixelének szélén.
@@ -4083,10 +4083,10 @@ mark-style	Japanese	Japán
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	A megnyitott vagy beágyazott PDF szövege szerkeszthető szövegként érkezik, vagy vázlatként, amely a betűkészletei nélküli számítógépen is ugyanúgy néz ki.
 	Linked pages show the file's own text.	A csatolt oldalak a fájl saját szövegét mutatják.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Ha egy csatolt fájl megváltozik, az Automatikusan újra beolvassa, a Kérdés módosításkor előbb rákérdez, a Kézzel pedig változatlanul hagyja, és megjegyzést mutat az állapotsoron.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	Az asztali változatban a mappa, amelyből az Új sablonból… és a Mentés sablonként… indul; hagyja üresen a dokumentumok mappájában lévő VectorCraft Templates mappához.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Az Eredeti szerkesztése a csatolt fájlt a rendszer adott típushoz tartozó alapértelmezett alkalmazásában nyitja meg; kikapcsolva a csatolt raszterkép a PhotoCraftban nyílik meg, ha telepítve van.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Az asztali változatban a mappa, amelyből az Új sablonból… és a Mentés sablonként… indul; hagyja üresen a dokumentumok mappájában lévő studioMID Illustration Templates mappához.
+	Edit Original opens a linked file in the system's default app for its type.	Az Eredeti szerkesztése a csatolt fájlt a rendszer adott típushoz tartozó alapértelmezett alkalmazásában nyitja meg; kikapcsolva a csatolt raszterkép a PhotoCraftban nyílik meg, ha telepítve van.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	A studioMID Illustration egy régebbi verziójával mentett fájl a neve után [Converted] jelöléssel nyílik meg, és a Mentés megkérdezi, hova mentse; kikapcsolva a Mentés felülírja a fájlt.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	A VectorCraft-fájlok és -sablonok tömörítve, így kisebb méretben mentődnek, hacsak a mentés mást nem ad meg; a tömörített fájlokat meg nem nyitó verziókhoz készülő mentések tömörítetlenek maradnak.
+	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	A studioMID Illustration-fájlok és -sablonok tömörítve, így kisebb méretben mentődnek, hacsak a mentés mást nem ad meg; a tömörített fájlokat meg nem nyitó verziókhoz készülő mentések tömörítetlenek maradnak.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	A Másolás és a Kivágás a grafika SVG-kódját is átadja más alkalmazásoknak; asztali gépen a kód nem másolódik szövegként, ha a grafika 1 MiB-nál több képet ágyaz be.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	Windowson a Másolás és a Kivágás a grafika PDF-jét is átadja más alkalmazásoknak; a többi platform még nem másol PDF-et.
 	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	A studioMID Illustration menti ezt a választást, de a Másolás és a Kivágás még nem használ régi vektoros vágólapformátumot.
@@ -5347,17 +5347,17 @@ mark-style	Japanese	Japán
 	Vector Halftone…	Vektoros rácspontos raszter…
 	Vector illustration — fast, open, scriptable.	Vektoros illusztráció – gyors, nyílt, szkriptelhető.
 	studioMID Illustration copies the fonts to {folder}.	A studioMID Illustration ide másolja a betűtípusokat: {folder}.
-	VectorCraft Default	VectorCraft alapértelmezés
-	VectorCraft Defaults	VectorCraft-alapértékek
+	studioMID Illustration Default	studioMID Illustration alapértelmezés
+	studioMID Illustration Defaults	studioMID Illustration-alapértékek
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	A studioMID Illustration legutóbb nem szabályosan lépett ki. Ezekben a dokumentumokban mentetlen módosítások voltak:
-	studioMID Illustration documents: one locked object, updated when the file changes.	VectorCraft-dokumentumok: egyetlen zárolt objektum, amely a fájl változásakor frissül.
+	studioMID Illustration documents: one locked object, updated when the file changes.	studioMID Illustration-dokumentumok: egyetlen zárolt objektum, amely a fájl változásakor frissül.
 	studioMID Illustration Generic CMYK (SWOP-like)	studioMID Illustration általános CMYK (SWOP-szerű)
 	studioMID Illustration Coated CMYK (FOGRA51)	studioMID Illustration mázolt CMYK (FOGRA51)
 	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration mázolatlan CMYK (FOGRA52)
 	studioMID Illustration Help…	studioMID Illustration súgó…
 	studioMID Illustration Beta	A studioMID Illustration a getartcraft.com oldalon
 	Source code	A studioMID Illustration a GitHubon
-	studioMID Illustration Swatches (.vcswatches)	VectorCraft-színminták (.vcswatches)
+	studioMID Illustration Swatches (.vcswatches)	studioMID Illustration-színminták (.vcswatches)
 	Vectors	Vektorok
 	Version	Verzió
 	Version {version} — open-source vector illustration in pure Rust.	Verzió: {version} – nyílt forráskódú vektoros illusztráció, tisztán Rustban.
@@ -6195,7 +6195,7 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	no file system here	itt nincs fájlrendszer
 @msg	no file writer	nincs fájlíró
 @msg	no files to place	nincs elhelyezendő fájl
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	nem VectorCraft-dokumentum, PDF- vagy PDF-kompatibilis .ai-fájl: `{file}`
+@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	nem studioMID Illustration-dokumentum, PDF- vagy PDF-kompatibilis .ai-fájl: `{file}`
 @msg	No fonts are missing in this document	Ebből a dokumentumból nem hiányzik betűtípus
 @msg	no format to export to	nincs exportálási formátum
 @msg	no free recovery area	nincs szabad helyreállítási terület
@@ -6297,8 +6297,8 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	not a PSD file	nem PSD-fájl
 @msg	not a stored central record	nem tárolt központi rekord
 @msg	not a valid plug-in module: {0}	nem érvényes bővítménymodul: {0}
-@msg	not a studioMID Illustration file: {0}	nem VectorCraft-fájl: {0}
-@msg	not a studioMID Illustration shortcut set (missing `overrides`)	nem VectorCraft-billentyűparancskészlet (hiányzik: `overrides`)
+@msg	not a studioMID Illustration file: {0}	nem studioMID Illustration-fájl: {0}
+@msg	not a studioMID Illustration shortcut set (missing `overrides`)	nem studioMID Illustration-billentyűparancskészlet (hiányzik: `overrides`)
 @msg	not a blend	nem összemosás
 @msg	not an EMF or WMF file	nem EMF- vagy WMF-fájl
 @msg	not an HP-GL file	nem HP-GL-fájl

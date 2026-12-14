@@ -2066,7 +2066,7 @@ digits	Devanagari	دیوناگری
 	Edit Gradient	ویرایش گرادیان
 	Edit Opacity Mask	ویرایش ماسک کدری
 	Edit Original	ویرایش اصلی
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	«ویرایش اصلی» فایل پیوندشده را در برنامهٔ پیش‌فرض سیستم برای نوع آن باز می‌کند؛ اگر خاموش باشد، تصویر شطرنجی پیوندشده در PhotoCraft باز می‌شود، اگر نصب شده باشد.
+	Edit Original opens a linked file in the system's default app for its type.	«ویرایش اصلی» فایل پیوندشده را در برنامهٔ پیش‌فرض سیستم برای نوع آن باز می‌کند؛ اگر خاموش باشد، تصویر شطرنجی پیوندشده در PhotoCraft باز می‌شود، اگر نصب شده باشد.
 @msg	Edit Original opens image and document files only; “{name}” is not one	«ویرایش اصلی» فقط فایل‌های تصویر و سند را باز می‌کند؛ «{name}» از این نوع نیست
 	Edit Original with:	ویرایش اصلی با:
 	Edit PDF Preset	ویرایش پیش‌تنظیم PDF
@@ -4183,7 +4183,7 @@ digits	Odia	اودیا
 	On the desktop, a save to a file is written in the background while you keep editing; off, you wait until it is written.	در نسخهٔ رومیزی، ذخیره در فایل در پس‌زمینه نوشته می‌شود و شما به ویرایش ادامه می‌دهید؛ وقتی خاموش است، تا پایان نوشتن منتظر می‌مانید.
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	در نسخهٔ رومیزی، برون‌بری به فایل‌ها و بسته‌ها در پس‌زمینه نوشته می‌شود و شما به ویرایش ادامه می‌دهید، به‌جز برون‌بری‌های سه‌بعدی؛ وقتی خاموش است، منتظر آن‌ها می‌مانید.
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	در نسخهٔ رومیزی، افزونه‌های .wasm این پوشه هنگام راه‌اندازی و وقتی با پوشهٔ جدیدی در اینجا روی تأیید کلیک می‌کنید بارگذاری می‌شوند، به‌جز در حالت امن؛ نسخهٔ وب آن‌ها را بارگذاری نمی‌کند.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	در نسخهٔ رومیزی، پوشه‌ای که «جدید از قالب…» و «ذخیره به‌عنوان قالب…» در آن باز می‌شوند؛ برای VectorCraft Templates در پوشهٔ اسناد خود، آن را خالی بگذارید.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	در نسخهٔ رومیزی، پوشه‌ای که «جدید از قالب…» و «ذخیره به‌عنوان قالب…» در آن باز می‌شوند؛ برای studioMID Illustration Templates در پوشهٔ اسناد خود، آن را خالی بگذارید.
 	On the desktop, the folder recovery copies are kept in; leave it blank for studioMID Illustration's own folder. The web version keeps them in the browser.	در نسخهٔ رومیزی، پوشه‌ای که نسخه‌های بازیابی در آن نگهداری می‌شوند؛ برای پوشهٔ خود studioMID Illustration آن را خالی بگذارید. نسخهٔ وب آن‌ها را در مرورگر نگه می‌دارد.
 	On the desktop, this folder's .wasm plug-ins load at startup and when OK sets a new folder, except in Safe Mode; one that asks for permissions loads only after you grant them. The web version loads none.	در نسخهٔ رومیزی، افزونه‌های .wasm این پوشه هنگام راه‌اندازی و وقتی تأیید پوشهٔ جدیدی تعیین می‌کند بارگذاری می‌شوند، به‌جز در حالت امن؛ افزونه‌ای که مجوز می‌خواهد فقط پس از اعطای مجوز بارگذاری می‌شود. نسخهٔ وب هیچ‌کدام را بارگذاری نمی‌کند.
 	On: one locked object showing the document, updated when it changes.	روشن: یک شیء قفل‌شده که سند را نشان می‌دهد و با تغییر آن به‌روز می‌شود.
@@ -6368,7 +6368,7 @@ effect	Soft	نرم
 	Start With:	شروع با:
 	Start arrowhead	سرفلش آغازین
 	Start at:	شروع از:
-	Start from VectorCraft Defaults	شروع از پیش‌فرض‌های VectorCraft
+	Start from studioMID Illustration Defaults	شروع از پیش‌فرض‌های studioMID Illustration
 	Start in Safe Mode	شروع در حالت امن
 	Start:	شروع:
 	Static Symbol	نماد ایستا
@@ -7186,12 +7186,12 @@ font-technology	Variable	متغیر
 	Vector illustration — fast, open, scriptable.	تصویرسازی برداری: سریع، باز، اسکریپت‌پذیر.
 	studioMID Illustration	studioMID Illustration
 	studioMID Illustration Coated CMYK (FOGRA51)	studioMID Illustration CMYK روکش‌دار (FOGRA51)
-	VectorCraft Default	پیش‌فرض VectorCraft
-	VectorCraft Defaults	پیش‌فرض‌های VectorCraft
+	studioMID Illustration Default	پیش‌فرض studioMID Illustration
+	studioMID Illustration Defaults	پیش‌فرض‌های studioMID Illustration
 	studioMID Illustration Generic CMYK (SWOP-like)	studioMID Illustration CMYK عمومی (شبیه SWOP)
 	studioMID Illustration Help…	راهنمای studioMID Illustration…
 	studioMID Illustration Swatches (.vcswatches)	نمونه‌رنگ‌های studioMID Illustration (.vcswatches)
-file-filter	studioMID Illustration Template	قالب VectorCraft
+file-filter	studioMID Illustration Template	قالب studioMID Illustration
 	studioMID Illustration Title Bar on Every Desktop	نوار عنوان studioMID Illustration در همهٔ میزکارها
 	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration CMYK بدون روکش (FOGRA52)
 	studioMID Illustration Updates	به‌روزرسانی‌های studioMID Illustration

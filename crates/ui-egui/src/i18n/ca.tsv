@@ -149,7 +149,7 @@
 	[Press Quality]	[Qualitat d’impremta]
 	[Smallest File Size]	[Mida de fitxer més petita]
 	[Unnamed]	[Sense nom]
-	[VectorCraft Default]	[VectorCraft predeterminat]
+	[studioMID Illustration Default]	[studioMID Illustration predeterminat]
 	A file dialog is open: choose there first	Hi ha un diàleg de fitxers obert: tria-hi primer
 	A File per Object	Un fitxer per objecte
 	A File…	Un fitxer…
@@ -1311,7 +1311,7 @@ arrowhead	Target	Diana
 	Diamond (open)	Rombe (obert)
 	Difference	Diferència
 	Differences from [Default]:	Diferències respecte de [Default]:
-	Differences from VectorCraft Default:	Diferències respecte del VectorCraft predeterminat:
+	Differences from studioMID Illustration Default:	Diferències respecte del studioMID Illustration predeterminat:
 	Differences from {preset}:	Diferències respecte de {preset}:
 	Diffuse	Difon
 	Diffuse Glow	Resplendor difusa
@@ -3404,7 +3404,7 @@ digits	Malayalam	Malaiàlam
 	Paragraph Styles	Estils de paràgraf
 	Paragraph Symbol	Símbol de paràgraf
 	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Forma part d’ArtCraft. MIT OR Apache-2.0. Tipus de lletra: Source Sans 3, Inter, JetBrains Mono (OFL). Icones: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on VectorCraft by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + VectorCraft.	Forma part d’ArtCraft. MIT OR Apache-2.0. Tipus de lletra: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icones: Lucide (ISC) + studioMID Illustration.
+	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Forma part d’ArtCraft. MIT OR Apache-2.0. Tipus de lletra: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icones: Lucide (ISC) + studioMID Illustration.
 	Password	Contrasenya
 	Paste	Enganxa
 	Paste Design	Enganxa el disseny
@@ -4245,8 +4245,8 @@ digits	Malayalam	Malaiàlam
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	El text d’un PDF que obriu o incrusteu entra com a text editable o com a contorns que es veuen igual en un ordinador sense les seves fonts.
 	Linked pages show the file's own text.	Les pàgines enllaçades mostren el text propi del fitxer.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Quan un fitxer enllaçat canvia, Automàticament el torna a llegir, Pregunta quan es modifiqui us ho pregunta abans, i Manualment el deixa com està i mostra un avís a la barra d’estat.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for VectorCraft Templates in your documents folder.	A la versió d’escriptori, la carpeta on comencen Nou a partir d’una plantilla… i Desa com a plantilla…; deixeu-la buida per a VectorCraft Templates a la vostra carpeta de documents.
-	Edit Original opens a linked file in the system's default app for its type; off, a linked raster image opens in PhotoCraft where it is installed.	Edita l’original obre un fitxer enllaçat amb l’aplicació per defecte del sistema per al seu tipus; desactivat, una imatge ràster enllaçada s’obre a PhotoCraft si està instal·lat.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	A la versió d’escriptori, la carpeta on comencen Nou a partir d’una plantilla… i Desa com a plantilla…; deixeu-la buida per a studioMID Illustration Templates a la vostra carpeta de documents.
+	Edit Original opens a linked file in the system's default app for its type.	Edita l’original obre un fitxer enllaçat amb l’aplicació per defecte del sistema per al seu tipus; desactivat, una imatge ràster enllaçada s’obre a PhotoCraft si està instal·lat.
 	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Un fitxer desat per una versió anterior de studioMID Illustration s’obre amb [Converted] després del nom, i Desa pregunta on desar-lo; desactivat, Desa substitueix el fitxer.
 	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Els fitxers i les plantilles de studioMID Illustration es desen comprimits, i ocupen menys, tret que un desament indiqui el contrari; el que es desa per a versions que no obren fitxers comprimits queda sense comprimir.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Copia i Retalla també donen a altres aplicacions el codi SVG del dibuix; a l’escriptori, el codi no es copia com a text quan el dibuix incrusta més d’1 MiB d’imatges.
@@ -5364,7 +5364,7 @@ digits	Malayalam	Malaiàlam
 	Star Tool	Eina d’estrella
 	Start arrowhead	Punta de fletxa inicial
 	Start at:	Comença a:
-	Start from VectorCraft Defaults	Parteix dels valors predeterminats del VectorCraft
+	Start from studioMID Illustration Defaults	Parteix dels valors predeterminats del studioMID Illustration
 	Start Global Edit	Inicia l’edició global
 	Start Tile	Mosaic inicial
 	Start:	Inici:
@@ -5973,8 +5973,8 @@ digits	Malayalam	Malaiàlam
 	Vector Halftone…	Semitons vectorials…
 	Vector illustration — fast, open, scriptable.	Il·lustració vectorial — ràpida, oberta i programable.
 	studioMID Illustration copies the fonts to {folder}.	studioMID Illustration copia els tipus de lletra a {folder}.
-	VectorCraft Default	VectorCraft per defecte
-	VectorCraft Defaults	Valors per defecte de VectorCraft
+	studioMID Illustration Default	studioMID Illustration per defecte
+	studioMID Illustration Defaults	Valors per defecte de studioMID Illustration
 	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration no es va tancar correctament l’última vegada. Aquests documents tenien canvis no desats:
 	studioMID Illustration documents: one locked object, updated when the file changes.	Documents de studioMID Illustration: un objecte bloquejat, actualitzat quan canvia el fitxer.
 	studioMID Illustration Generic CMYK (SWOP-like)	CMYK genèric de studioMID Illustration (similar a SWOP)
@@ -8072,7 +8072,7 @@ file-filter	Export presets	Preajustos d’exportació
 file-filter	SVG Compressed	SVG comprimit
 file-filter	Swatch libraries	Biblioteques de mostres
 file-filter	Templates	Plantilles
-file-filter	studioMID Illustration Template	Plantilla de VectorCraft
+file-filter	studioMID Illustration Template	Plantilla de studioMID Illustration
 font-script	Japanese	Japonès
 font-technology	Variable	Variable
 gradient-kind	Radial	Radial
