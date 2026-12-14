@@ -108,8 +108,8 @@ const FIGURE_15: (f64, &str) = (396.0, "1.5 columns (5.5 in)");
 const FIGURE_2: (f64, &str) = (540.0, "2 columns (7.5 in)");
 
 macro_rules! journal_pdf {
-    ($file:literal) => {
-        TemplateChoice::Pdf($file, include_bytes!(concat!("../../assets/journal-templates/", $file)))
+    ($name:literal, $file:literal) => {
+        TemplateChoice::Pdf($name, include_bytes!(concat!("../../assets/journal-templates/", $file)))
     };
 }
 
@@ -119,27 +119,27 @@ const TEMPLATE_CARDS: &[(&str, &[(&str, TemplateChoice)])] = &[
     (
         "Figure sizes",
         &[
-            ("1, 1.5 and 2 columns together", TemplateChoice::Figure(&[FIGURE_1, FIGURE_15, FIGURE_2])),
+            ("All three sizes", TemplateChoice::Figure(&[FIGURE_1, FIGURE_15, FIGURE_2])),
             ("1 column (3.75 in)", TemplateChoice::Figure(&[FIGURE_1])),
             ("1.5 columns (5.5 in)", TemplateChoice::Figure(&[FIGURE_15])),
             ("2 columns (7.5 in)", TemplateChoice::Figure(&[FIGURE_2])),
         ],
     ),
-    ("Yonsei Medical Journal (YMJ)", &[("Graphical abstract", journal_pdf!("ymj-ga.pdf"))]),
+    ("Yonsei Medical Journal (YMJ)", &[("Graphical abstract", journal_pdf!("YMJ graphical abstract.pdf", "ymj-ga.pdf"))]),
     (
         "Clinical Endoscopy (CE)",
         &[
-            ("Layout A: Subject, Methods, Results", journal_pdf!("ce-ga-a.pdf")),
-            ("Layout B: Subject, Methods, Results with arrows", journal_pdf!("ce-ga-b.pdf")),
-            ("Layout C: Aims, Methods, Results", journal_pdf!("ce-ga-c.pdf")),
-            ("Layout D: Methods and cohort, Outcomes", journal_pdf!("ce-ga-d.pdf")),
-            ("Layout E: Methods and cohort, Outcomes with arrow", journal_pdf!("ce-ga-e.pdf")),
-            ("Layout F: one panel", journal_pdf!("ce-ga-f.pdf")),
+            ("Layout A: 3 panels", journal_pdf!("CE graphical abstract A.pdf", "ce-ga-a.pdf")),
+            ("Layout B: 3 panels, arrows", journal_pdf!("CE graphical abstract B.pdf", "ce-ga-b.pdf")),
+            ("Layout C: Aims and 2 rows", journal_pdf!("CE graphical abstract C.pdf", "ce-ga-c.pdf")),
+            ("Layout D: 2 panels", journal_pdf!("CE graphical abstract D.pdf", "ce-ga-d.pdf")),
+            ("Layout E: 2 panels, arrow", journal_pdf!("CE graphical abstract E.pdf", "ce-ga-e.pdf")),
+            ("Layout F: 1 panel", journal_pdf!("CE graphical abstract F.pdf", "ce-ga-f.pdf")),
         ],
     ),
     (
         "Journal of Korean Medical Science (JKMS)",
-        &[("Graphical abstract, blank 16:9 (no official template)", TemplateChoice::Blank16x9("JKMS graphical abstract"))],
+        &[("Blank 16:9 graphical abstract", TemplateChoice::Blank16x9("JKMS graphical abstract"))],
     ),
 ];
 
@@ -165,7 +165,7 @@ fn journal_templates(ui: &mut Ui, chosen: &mut Option<TemplateChoice>) {
                     });
                 }
             });
-            let _ = Text::new(tl!("Journals change their templates: check the journal's instructions for authors before you submit."))
+            let _ = Text::new(tl!("JKMS has no official template, so it opens a blank 16:9 page. Journals change their templates: check the journal's instructions for authors before you submit."))
                 .role(TypeRole::Caption)
                 .show(ui);
         });
