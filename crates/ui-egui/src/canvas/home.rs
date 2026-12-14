@@ -173,12 +173,23 @@ fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'stat
     let key = egui::Id::unique(("mid-template-shown", title));
     let mut shown: &'static str = ui.ctx().data(|d| d.get_temp::<&'static str>(key)).unwrap_or(items[0].0);
     let width = ui.available_width();
-    let row = ui.text_style_height(&egui::TextStyle::Body) + 10.0;
+    // One link's pitch (its height and the gap to the next), measured from the first two links as they draw.
+    let pitch_key = egui::Id::unique("mid-template-link-pitch");
+    let pitch = ui.ctx().data(|d| d.get_temp::<f32>(pitch_key)).unwrap_or(ui.text_style_height(&egui::TextStyle::Body) + 6.0);
     let mut links = |ui: &mut Ui, shown: &mut &'static str| {
         let mut show_links = |ui: &mut Ui| {
             let _ = Stack::new().gap(Gap::PageLink).show(ui, |ui, _| {
+                let mut tops = Vec::with_capacity(2);
                 for (label, choice) in items {
                     let response = Link::new(tl!(*label)).id_salt(*label).show(ui);
+                    if tops.len() < 2 {
+                        tops.push(response.rect.top());
+                        if let [a, b] = tops[..] {
+                            if b > a {
+                                ui.ctx().data_mut(|d| d.insert_temp(pitch_key, b - a));
+                            }
+                        }
+                    }
                     if response.hovered() {
                         *shown = label;
                     }
@@ -189,13 +200,19 @@ fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'stat
             });
         };
         if items.len() > 3 {
-            let _ = egui::ScrollArea::vertical().id_salt(("mid-template-links", title)).max_height(row * 3.0 + 4.0).auto_shrink([false, true]).show(ui, |ui| show_links(ui));
+            // Exactly three links show; the rest scroll, with the scroll bar always shown so it reads as a list to scroll.
+            let _ = egui::ScrollArea::vertical()
+                .id_salt(("mid-template-links", title))
+                .max_height(pitch * 3.0 - 2.0)
+                .auto_shrink([false, true])
+                .scroll_bar_visibility(egui::scroll_area::ScrollBarVisibility::AlwaysVisible)
+                .show(ui, |ui| show_links(ui));
         } else {
             show_links(ui);
         }
     };
-    if width >= 380.0 {
-        let list_width = (width * 0.42).clamp(170.0, 260.0);
+    if width >= 300.0 {
+        let list_width = (width * 0.45).clamp(150.0, 260.0);
         let _ = ui.horizontal_top(|ui| {
             let _ = ui.allocate_ui_with_layout(egui::vec2(list_width, 0.0), egui::Layout::top_down(egui::Align::Min), |ui| links(ui, &mut shown));
             ui.add_space(12.0);
