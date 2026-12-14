@@ -28,7 +28,9 @@
       var HOME = 'https://studiomid.vercel.app/illustration/';
       var stop = function (why) {
         var t = {
-          login: ko ? '이 프로그램은 studioMID 홈페이지에서 로그인한 뒤 쓸 수 있습니다.' : 'Sign in on the studioMID website to use this program.',
+          login: window.top === window
+            ? (ko ? '이 프로그램은 studioMID 홈페이지에서 로그인한 뒤 쓸 수 있습니다.' : 'Sign in on the studioMID website to use this program.')
+            : (ko ? '로그인을 확인하지 못했습니다. 이 화면을 새로고침(F5)한 뒤 다시 「시작」을 눌러 주세요.' : 'Could not confirm your sign-in. Reload this page (F5) and press Start again.'),
           session: ko ? '같은 계정으로 다른 곳에서 사용 중입니다. studioMID 홈페이지에서 다시 시작해 주세요.' : 'This account is in use somewhere else. Start again on the studioMID website.',
           net: ko ? '로그인을 확인하지 못했습니다. 인터넷 연결을 확인하고 다시 시작해 주세요.' : 'Could not check your sign-in. Check your connection and start again.'
         }[why];
