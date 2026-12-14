@@ -19,11 +19,56 @@
       var say = function (t) { var el = document.getElementById('vectorcraft_loading_text'); if (el) el.textContent = t; };
       var base = window.fetch;
       if (!base || !window.ReadableStream) return;
+
+      // 로그인 확인: studioMID 홈페이지 창 안에서 열렸고, 그 창이 보낸 로그인 표(토큰)와 창 번호가
+      // 지금 이 계정을 쓰는 곳이 맞을 때만 프로그램을 시작함. 주소로 바로 들어오면 홈페이지로 안내함.
+      var ALLOWED = ['https://studiomid.vercel.app', 'https://studiomid.com', 'https://www.studiomid.com'];
+      var SB = 'https://hztjlebtqnfaykhujegg.supabase.co';
+      var KEY = 'sb_publishable_HfrGORRmQeNxxK_ONKpEBg_utaDl3iN';
+      var HOME = 'https://studiomid.vercel.app/illustration/';
+      var stop = function (why) {
+        var t = {
+          login: ko ? '이 프로그램은 studioMID 홈페이지에서 로그인한 뒤 쓸 수 있습니다.' : 'Sign in on the studioMID website to use this program.',
+          session: ko ? '같은 계정으로 다른 곳에서 사용 중입니다. studioMID 홈페이지에서 다시 시작해 주세요.' : 'This account is in use somewhere else. Start again on the studioMID website.',
+          net: ko ? '로그인을 확인하지 못했습니다. 인터넷 연결을 확인하고 다시 시작해 주세요.' : 'Could not check your sign-in. Check your connection and start again.'
+        }[why];
+        var box = document.getElementById('vectorcraft_loading');
+        if (box) box.style.pointerEvents = 'auto';
+        say(t);
+        var el = document.getElementById('vectorcraft_loading_text');
+        if (el && window.top === window) {
+          var a = document.createElement('a');
+          a.href = HOME; a.textContent = ko ? 'studioMID 홈페이지로 가기' : 'Go to the studioMID website';
+          a.style.cssText = 'display:block;margin-top:14px;color:#f2f2f2;font-size:15px';
+          el.appendChild(a);
+        }
+      };
+      var gate = new Promise(function (ok, no) {
+        if (window.top === window) { no('login'); return; }
+        var done = false;
+        addEventListener('message', function (e) {
+          if (done || ALLOWED.indexOf(e.origin) < 0 || e.source !== window.parent || !e.data || e.data.type !== 'mid-auth') return;
+          done = true;
+          base(SB + '/rest/v1/rpc/session_alive', {
+            method: 'POST',
+            headers: { apikey: KEY, Authorization: 'Bearer ' + e.data.token, 'Content-Type': 'application/json' },
+            body: JSON.stringify({ sid: e.data.sid })
+          }).then(function (r) { return r.ok ? r.json() : false; })
+            .then(function (v) { if (v === true) ok(); else no('session'); }, function () { no('net'); });
+        });
+        var ask = function () { if (!done) window.parent.postMessage({ type: 'mid-ready' }, '*'); };
+        ask(); setTimeout(ask, 1500); setTimeout(ask, 4000);
+        setTimeout(function () { if (!done) { done = true; no('login'); } }, 12000);
+      });
+      gate.catch(function (why) {
+        if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { stop(why); });
+        else stop(why);
+      });
       window.fetch = function (input, init) {
         var url = typeof input === 'string' ? input : (input && input.url) || String(input);
         var p = base.apply(this, arguments);
         if (!/vectorcraft-web-[^\/]*_bg\.wasm/.test(url)) return p;
-        return p.then(function (r) {
+        return gate.then(function () { return p; }, function () { return new Promise(function () {}); }).then(function (r) {
           if (!r.ok || !r.body) return r;
           var got = 0, last = -1, reader = r.body.getReader();
           var stream = new ReadableStream({
