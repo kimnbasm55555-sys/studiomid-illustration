@@ -43,12 +43,14 @@
           el.appendChild(a);
         }
       };
+      var PARENT = null;   // 로그인을 확인해 준 studioMID 홈페이지 창의 주소
       var gate = new Promise(function (ok, no) {
         if (window.top === window) { no('login'); return; }
         var done = false;
         addEventListener('message', function (e) {
           if (done || ALLOWED.indexOf(e.origin) < 0 || e.source !== window.parent || !e.data || e.data.type !== 'mid-auth') return;
           done = true;
+          PARENT = e.origin;
           base(SB + '/rest/v1/rpc/session_alive', {
             method: 'POST',
             headers: { apikey: KEY, Authorization: 'Bearer ' + e.data.token, 'Content-Type': 'application/json' },
@@ -60,6 +62,32 @@
         ask(); setTimeout(ask, 1500); setTimeout(ask, 4000);
         setTimeout(function () { if (!done) { done = true; no('login'); } }, 12000);
       });
+      // 저장·열기는 홈페이지 창이 맡음: 프로그램이 저장하려는 파일을 홈페이지 창으로 보내고
+      // (그 창에서 팀 폴더·내 PC·구글 드라이브·원드라이브 중 고른 곳에 저장), 홈페이지 창이 보낸 파일을 엶.
+      var appReady = false, waiting = [];
+      var canvas = function () { return document.getElementById('vectorcraft_canvas'); };
+      var openInApp = function (name, bytes) {
+        if (!appReady) { waiting.push([name, bytes]); return; }
+        canvas().dispatchEvent(new CustomEvent('vectorcraft:open', { detail: { name: name, bytes: bytes } }));
+      };
+      gate.then(function () {
+        var post = function (msg, transfer) { window.parent.postMessage(msg, PARENT, transfer || []); };
+        document.addEventListener('vectorcraft:ready', function () {
+          appReady = true; post({ type: 'mid-app-ready' });
+          waiting.splice(0).forEach(function (w) { openInApp(w[0], w[1]); });
+        }, true);
+        document.addEventListener('vectorcraft:save', function (e) {
+          var d = e.detail || {}, b = d.bytes;
+          var buf = b instanceof ArrayBuffer ? b : b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength);
+          post({ type: 'mid-save', name: d.name, bytes: buf }, [buf]);
+        }, true);
+        document.addEventListener('vectorcraft:dirty', function (e) { post({ type: 'mid-dirty', dirty: !!(e.detail && e.detail.dirty) }); }, true);
+        document.addEventListener('vectorcraft:failed', function (e) { post({ type: 'mid-failed', error: String(e.detail && e.detail.error || '') }); }, true);
+        addEventListener('message', function (e) {
+          if (e.origin !== PARENT || e.source !== window.parent || !e.data || e.data.type !== 'mid-open') return;
+          openInApp(String(e.data.name || ''), e.data.bytes);
+        });
+      }, function () {});
       gate.catch(function (why) {
         if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { stop(why); });
         else stop(why);
@@ -122,7 +150,7 @@
   </style>
 </head>
 <body>
-  <canvas id="vectorcraft_canvas"></canvas>
+  <canvas id="vectorcraft_canvas" data-host="page"></canvas>
   <div id="vectorcraft_loading"><img src="icons/studiomid-illustration-logo.svg" alt="" width="72" height="72"><div class="wm"><b>studioMID</b> Illustration <span>Beta</span></div><div class="ld" id="vectorcraft_loading_text">불러오는 중&hellip;</div></div>
 </body>
 </html>
