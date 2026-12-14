@@ -155,13 +155,7 @@ fn journal_templates(ui: &mut Ui, chosen: &mut Option<TemplateChoice>) {
                     let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
                     let _ = card.show(ui, |ui, _| {
                         let _ = Text::new(tl!(*title)).role(TypeRole::BodyStrong).show(ui);
-                        let _ = Stack::new().gap(Gap::PageLink).show(ui, |ui, _| {
-                            for (label, choice) in *items {
-                                if clicked(&Link::new(tl!(*label)).id_salt(*label).show(ui)) {
-                                    *chosen = Some(*choice);
-                                }
-                            }
-                        });
+                        template_card_body(ui, title, items, chosen);
                     });
                 }
             });
@@ -170,6 +164,102 @@ fn journal_templates(ui: &mut Ui, chosen: &mut Option<TemplateChoice>) {
                 .show(ui);
         });
     });
+}
+
+/// studioMID: a template card's links and its preview. More than three links scroll inside the card; the preview
+/// shows the link under the pointer (the first one until then) and sits right of the links when the card is wide
+/// enough, under them otherwise.
+fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'static str, TemplateChoice)], chosen: &mut Option<TemplateChoice>) {
+    let key = egui::Id::unique(("mid-template-shown", title));
+    let mut shown: &'static str = ui.ctx().data(|d| d.get_temp::<&'static str>(key)).unwrap_or(items[0].0);
+    let width = ui.available_width();
+    let row = ui.text_style_height(&egui::TextStyle::Body) + 10.0;
+    let mut links = |ui: &mut Ui, shown: &mut &'static str| {
+        let mut show_links = |ui: &mut Ui| {
+            let _ = Stack::new().gap(Gap::PageLink).show(ui, |ui, _| {
+                for (label, choice) in items {
+                    let response = Link::new(tl!(*label)).id_salt(*label).show(ui);
+                    if response.hovered() {
+                        *shown = label;
+                    }
+                    if clicked(&response) {
+                        *chosen = Some(*choice);
+                    }
+                }
+            });
+        };
+        if items.len() > 3 {
+            let _ = egui::ScrollArea::vertical().id_salt(("mid-template-links", title)).max_height(row * 3.0 + 4.0).auto_shrink([false, true]).show(ui, |ui| show_links(ui));
+        } else {
+            show_links(ui);
+        }
+    };
+    if width >= 380.0 {
+        let list_width = (width * 0.42).clamp(170.0, 260.0);
+        let _ = ui.horizontal_top(|ui| {
+            let _ = ui.allocate_ui_with_layout(egui::vec2(list_width, 0.0), egui::Layout::top_down(egui::Align::Min), |ui| links(ui, &mut shown));
+            ui.add_space(12.0);
+            let rest = ui.available_width();
+            template_preview(ui, shown, rest);
+        });
+    } else {
+        links(ui, &mut shown);
+        template_preview(ui, shown, width);
+    }
+    ui.ctx().data_mut(|d| d.insert_temp(key, shown));
+}
+
+/// The picture of the template a link opens, at most `width` wide (and 170 points high), with a thin frame.
+fn template_preview(ui: &mut Ui, label: &str, width: f32) {
+    let Some((name, bytes)) = preview_bytes(label) else { return };
+    let Some(texture) = preview_texture(ui, name, bytes) else { return };
+    let [w, h] = texture.size();
+    let aspect = h as f32 / w.max(1) as f32;
+    let mut size = egui::vec2(width.max(40.0), width.max(40.0) * aspect);
+    if size.y > 170.0 {
+        size = egui::vec2(170.0 / aspect, 170.0);
+    }
+    let (rect, _) = ui.allocate_exact_size(size, egui::Sense::hover());
+    ui.painter().image(texture.id(), rect, egui::Rect::from_min_max(egui::pos2(0.0, 0.0), egui::pos2(1.0, 1.0)), egui::Color32::WHITE);
+    ui.painter().rect_stroke(rect, 0.0, egui::Stroke::new(1.0, egui::Color32::from_gray(110)), egui::StrokeKind::Inside);
+}
+
+/// The preview's texture, decoded once and kept for the session.
+fn preview_texture(ui: &Ui, name: &'static str, bytes: &'static [u8]) -> Option<egui::TextureHandle> {
+    let id = egui::Id::unique(("mid-template-texture", name));
+    if let Some(texture) = ui.ctx().data(|d| d.get_temp::<egui::TextureHandle>(id)) {
+        return Some(texture);
+    }
+    let img = image::load_from_memory(bytes).ok()?.to_rgba8();
+    let color = egui::ColorImage::from_rgba_unmultiplied([img.width() as usize, img.height() as usize], img.as_raw());
+    let texture = ui.ctx().load_texture(format!("mid-template-{name}"), color, egui::TextureOptions::LINEAR);
+    ui.ctx().data_mut(|d| d.insert_temp(id, texture.clone()));
+    Some(texture)
+}
+
+macro_rules! preview {
+    ($file:literal) => {
+        Some(($file, include_bytes!(concat!("../../assets/template-previews/", $file)) as &'static [u8]))
+    };
+}
+
+/// The preview picture of each template link.
+fn preview_bytes(label: &str) -> Option<(&'static str, &'static [u8])> {
+    match label {
+        "All three sizes" => preview!("figure-sizes.png"),
+        "1 column (3.75 in)" => preview!("figure-1.png"),
+        "1.5 columns (5.5 in)" => preview!("figure-15.png"),
+        "2 columns (7.5 in)" => preview!("figure-2.png"),
+        "Graphical abstract" => preview!("ymj-ga.png"),
+        "Layout A: 3 panels" => preview!("ce-ga-a.png"),
+        "Layout B: 3 panels, arrows" => preview!("ce-ga-b.png"),
+        "Layout C: Aims and 2 rows" => preview!("ce-ga-c.png"),
+        "Layout D: 2 panels" => preview!("ce-ga-d.png"),
+        "Layout E: 2 panels, arrow" => preview!("ce-ga-e.png"),
+        "Layout F: 1 panel" => preview!("ce-ga-f.png"),
+        "Blank 16:9 graphical abstract" => preview!("jkms-blank.png"),
+        _ => None,
+    }
 }
 
 /// Open the template chosen in the Templates section; a step that fails says why in the status bar.
