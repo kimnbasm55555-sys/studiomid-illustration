@@ -201,12 +201,16 @@ fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'stat
         };
         if items.len() > 3 {
             // Exactly three links show; the rest scroll, with the scroll bar always shown so it reads as a list to scroll.
-            let _ = egui::ScrollArea::vertical()
-                .id_salt(("mid-template-links", title))
-                .max_height(pitch * 3.0 - 2.0)
-                .auto_shrink([false, true])
-                .scroll_bar_visibility(egui::scroll_area::ScrollBarVisibility::AlwaysVisible)
-                .show(ui, |ui| show_links(ui));
+            // The app's scroll bars float and fade out; this list keeps a solid bar so it reads as one to scroll.
+            let _ = ui.scope(|ui| {
+                ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
+                let _ = egui::ScrollArea::vertical()
+                    .id_salt(("mid-template-links", title))
+                    .max_height(pitch * 3.0 - 2.0)
+                    .auto_shrink([false, true])
+                    .scroll_bar_visibility(egui::scroll_area::ScrollBarVisibility::AlwaysVisible)
+                    .show(ui, |ui| show_links(ui));
+            });
         } else {
             show_links(ui);
         }
