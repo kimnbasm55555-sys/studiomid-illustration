@@ -9,6 +9,45 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="theme-color" content="#262626">
   <title>studioMID Illustration Beta</title>
+  <script>
+    // 프로그램 파일(약 200MB, 받는 양은 압축해서 약 75MB)을 받는 동안 몇 % 받았는지 보여 줌.
+    // 크기는 빌드할 때 __WASM_BYTES__ 자리에 들어감. 두 번째부터는 브라우저에 남아 있어서 빨리 열림.
+    (function () {
+      var total = Number('__WASM_BYTES__') || 0;
+      var q = /[?&]lang=([a-z-]+)/i.exec(location.search);
+      var ko = (q ? q[1] : (navigator.language || '')).toLowerCase().indexOf('ko') === 0;
+      var say = function (t) { var el = document.getElementById('vectorcraft_loading_text'); if (el) el.textContent = t; };
+      var base = window.fetch;
+      if (!base || !window.ReadableStream) return;
+      window.fetch = function (input, init) {
+        var url = typeof input === 'string' ? input : (input && input.url) || String(input);
+        var p = base.apply(this, arguments);
+        if (!/vectorcraft-web-[^\/]*_bg\.wasm/.test(url)) return p;
+        return p.then(function (r) {
+          if (!r.ok || !r.body) return r;
+          var got = 0, last = -1, reader = r.body.getReader();
+          var stream = new ReadableStream({
+            pull: function (c) {
+              return reader.read().then(function (d) {
+                if (d.done) { say(ko ? '준비하는 중… (처음 한 번만 조금 걸립니다)' : 'Getting ready…'); c.close(); return; }
+                got += d.value.byteLength;
+                if (total) {
+                  var pct = Math.min(99, Math.floor(got * 100 / total));
+                  if (pct !== last) { last = pct; say((ko ? '불러오는 중… ' : 'Loading… ') + pct + '%'); }
+                } else {
+                  var mb = Math.floor(got / 1048576);
+                  if (mb !== last) { last = mb; say((ko ? '불러오는 중… ' : 'Loading… ') + mb + ' MB'); }
+                }
+                c.enqueue(d.value);
+              });
+            },
+            cancel: function (why) { return reader.cancel(why); }
+          });
+          return new Response(stream, { status: r.status, statusText: r.statusText, headers: r.headers });
+        });
+      };
+    })();
+  </script>
   <!-- Tab and home-screen icons: copied from assets/app-icon (one folder per size, the PNG names are equal). -->
   <link data-trunk rel="copy-file" href="../../packaging/studiomid/studiomid-illustration-logo.svg" data-target-path="icons" />
   <link data-trunk rel="copy-file" href="../../packaging/studiomid/studiomid-illustration-32.png" data-target-path="icons" />

@@ -45,6 +45,8 @@ jobs:
           rm -rf .stage .trunk-lock
           mkdir -p licenses && cp ../../LICENSE-MIT ../../LICENSE-APACHE ../../NOTICE ../../ASSETS.md licenses/ && cp ../../assets/icons/LICENSE-*.txt ../../assets/fonts/OFL-*.txt licenses/ 2>/dev/null || true
           python3 ../../packaging/studiomid/strip_wasm.py *.wasm
+          WASM=$(ls vectorcraft-web-*_bg.wasm | head -1); SIZE=$(stat -c%s "$WASM"); echo "main wasm $WASM $SIZE bytes"
+          sed -i "s/__WASM_BYTES__/$SIZE/" index.html && grep -c "'$SIZE'" index.html
           for f in *.wasm; do brotli -k -q 11 "$f" || true; gzip -k -9 "$f"; done
           ls -la
       - uses: actions/upload-pages-artifact@v3
