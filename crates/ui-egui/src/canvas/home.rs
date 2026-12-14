@@ -1,7 +1,7 @@
 use craft::behavior::{ColumnWidth, IconId};
 use craft::i18n::WordSet as _;
 use craft::ui::buttons::{Link, LinkLook};
-use craft::ui::contract::{Bind, Gap, Pad, Props as _, Show as _, ShowContainer as _, clicked};
+use craft::ui::contract::{Bind, Gap, Pad, Props as _, Scroll, Show as _, ShowContainer as _, clicked};
 use craft::ui::display::Text;
 use craft::ui::layout::CellAlign;
 use craft::ui::layout_components::{Grid, Stack};
@@ -201,15 +201,11 @@ fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'stat
         };
         if items.len() > 3 {
             // Exactly three links show; the rest scroll, with the scroll bar always shown so it reads as a list to scroll.
-            // The app's scroll bars float and fade out; this list keeps a solid bar so it reads as one to scroll.
-            let _ = ui.scope(|ui| {
-                ui.style_mut().spacing.scroll = egui::style::ScrollStyle::solid();
-                let _ = egui::ScrollArea::vertical()
-                    .id_salt(("mid-template-links", title))
-                    .max_height(pitch * 3.0 - 2.0)
-                    .auto_shrink([false, true])
-                    .scroll_bar_visibility(egui::scroll_area::ScrollBarVisibility::AlwaysVisible)
-                    .show(ui, |ui| show_links(ui));
+            // The start page scrolls with the app's own scroll regions, which pass the wheel to the innermost region
+            // under the pointer; an egui ScrollArea inside one never gets the wheel. So the list is one of those regions
+            // too: three links of room, the rest scroll, with its bar (shown at rest) so it reads as a list to scroll.
+            let _ = Stack::new().fill_width().room_height(pitch * 3.0 - 2.0).show(ui, |ui, _| {
+                let _ = Stack::new().fill_width().scroll(Scroll::vertical()).show(ui, |ui, _| show_links(ui));
             });
         } else {
             show_links(ui);
