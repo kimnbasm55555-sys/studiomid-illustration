@@ -142,7 +142,8 @@ fn category_view(app: &mut VectorcraftApp, ui: &mut Ui, c: &ImageCategory) {
                             if response.on_hover_text(&item.name).clicked() {
                                 mid_host::send(json!({ "act": "image-place", "category": c.id, "id": item.id }));
                             }
-                            ui.add(egui::Label::new(egui::RichText::new(&item.name).small()).truncate());
+                            // 그림 이름: 어두운 화면에서도 읽히게 글자색을 또렷하게
+                            ui.add(egui::Label::new(egui::RichText::new(&item.name).small().color(ui.visuals().strong_text_color())).truncate());
                         });
                     }
                 });
