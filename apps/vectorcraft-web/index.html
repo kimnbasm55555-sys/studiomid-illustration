@@ -89,6 +89,29 @@
           if (e.origin !== PARENT || e.source !== window.parent || !e.data || e.data.type !== 'mid-open') return;
           openInApp(String(e.data.name || ''), e.data.bytes);
         });
+        // 원격 조작: 화면을 공유한 사람이 '조작 권한'을 준 팀원의 마우스·키보드를 홈페이지 창이 보내 주면,
+        // 프로그램 화면에 같은 동작을 넣음. 좌표는 이 창 크기에 대한 비율(0~1)로 옴.
+        var focusApp = function (c) { c.dispatchEvent(new FocusEvent('focus')); };
+        addEventListener('message', function (e) {
+          if (e.origin !== PARENT || e.source !== window.parent || !e.data || e.data.type !== 'mid-input') return;
+          var v = e.data.ev || {}, c = canvas();
+          if (!c) return;
+          var x = Math.max(0, Math.min(1, +v.x || 0)) * innerWidth, y = Math.max(0, Math.min(1, +v.y || 0)) * innerHeight;
+          var mods = { ctrlKey: !!v.ctrl, shiftKey: !!v.shift, altKey: !!v.alt, metaKey: !!v.meta };
+          var at = { bubbles: true, cancelable: true, clientX: x, clientY: y, button: v.button | 0, buttons: v.buttons | 0 };
+          for (var k in mods) at[k] = mods[k];
+          var ptr = function (type) { var o = { pointerId: 77, pointerType: 'mouse', isPrimary: true }; for (var k in at) o[k] = at[k]; c.dispatchEvent(new PointerEvent(type, o)); };
+          if (v.t === 'down') { focusApp(c); ptr('pointerdown'); }
+          else if (v.t === 'move') { c.dispatchEvent(new MouseEvent('mousemove', at)); }
+          else if (v.t === 'up') { ptr('pointerup'); }
+          else if (v.t === 'wheel') { var w = { deltaX: +v.dx || 0, deltaY: +v.dy || 0, deltaMode: 0 }; for (var k2 in at) w[k2] = at[k2]; c.dispatchEvent(new WheelEvent('wheel', w)); }
+          else if (v.t === 'keydown' || v.t === 'keyup') {
+            focusApp(c);
+            var kb = { key: String(v.key || ''), code: String(v.code || ''), bubbles: true, cancelable: true };
+            for (var k3 in mods) kb[k3] = mods[k3];
+            c.dispatchEvent(new KeyboardEvent(v.t, kb));
+          }
+        });
       }, function () {});
       gate.catch(function (why) {
         if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { stop(why); });
