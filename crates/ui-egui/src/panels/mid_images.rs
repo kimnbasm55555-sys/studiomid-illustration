@@ -4,9 +4,11 @@
 //! ([`crate::mid_host`]).
 
 use craft::ui::buttons::Link;
+use craft::ui::contract::Bind;
 use craft::ui::contract::{Props as _, Show as _, clicked};
 use craft::ui::display::{Shade, Text};
 use craft::ui::style::TypeRole;
+use craft::ui::text::TextField;
 use egui::Ui;
 use serde_json::json;
 
@@ -31,14 +33,8 @@ pub fn show(app: &mut VectorcraftApp, ui: &mut Ui) {
     }
     // 검색: 그림 이름·영문 이름·찾기 낱말로 모든 분류에서 찾음. 비우면 분류 목록
     let mut query = mid_host::with(|h| h.query.clone());
-    let _ = ui.horizontal(|ui| {
-        let edit = egui::TextEdit::singleline(&mut query).hint_text(tl!("Find pictures by name")).desired_width(ui.available_width() - 28.0);
-        let r = ui.add(edit);
-        if !query.is_empty() && ui.small_button("✕").on_hover_text(tl!("Clear the search")).clicked() {
-            query.clear();
-            r.request_focus();
-        }
-    });
+    // 앱의 입력 칸(TextField)을 써야 글자를 칠 때마다 포커스를 잃지 않음. 지우기(✕)와 Esc 지우기가 함께 붙음
+    let _ = TextField::search(tl!("Find pictures by name"), Bind::bound(&mut query)).placeholder(tl!("Find pictures by name")).show(ui);
     mid_host::with(|h| h.query = query.clone());
     ui.add_space(4.0);
     if !query.trim().is_empty() {
