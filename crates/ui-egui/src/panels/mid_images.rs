@@ -11,7 +11,7 @@ use egui::Ui;
 use serde_json::json;
 
 use crate::VectorcraftApp;
-use crate::mid_host::{self, ImageCategory};
+use crate::mid_host::{self, ImageCategory, ImageItem};
 
 /// A thumbnail's side in the category grid.
 const THUMB: f32 = 84.0;
@@ -27,6 +27,33 @@ pub fn show(app: &mut VectorcraftApp, ui: &mut Ui) {
     let all: Vec<&ImageCategory> = groups.iter().flat_map(|g| &g.categories).collect();
     if let Some(category) = open.as_deref().and_then(|id| all.iter().find(|c| c.id == id)) {
         category_view(app, ui, category);
+        return;
+    }
+    // 검색: 그림 이름·영문 이름·찾기 낱말로 모든 분류에서 찾음. 비우면 분류 목록
+    let mut query = mid_host::with(|h| h.query.clone());
+    let _ = ui.horizontal(|ui| {
+        let edit = egui::TextEdit::singleline(&mut query).hint_text(tl!("Find pictures by name")).desired_width(ui.available_width() - 28.0);
+        let r = ui.add(edit);
+        if !query.is_empty() && ui.small_button("✕").on_hover_text(tl!("Clear the search")).clicked() {
+            query.clear();
+            r.request_focus();
+        }
+    });
+    mid_host::with(|h| h.query = query.clone());
+    ui.add_space(4.0);
+    if !query.trim().is_empty() {
+        let found: Vec<(String, ImageItem)> =
+            all.iter().flat_map(|c| c.items.iter().filter(|i| i.matches(&query)).map(|i| (c.id.clone(), i.clone()))).collect();
+        if found.is_empty() {
+            let _ = Text::new(tl!("No pictures match. Try another word.")).shade(Shade::Muted).show(ui);
+        } else {
+            let _ = Text::new(format!("{} {}", found.len(), tl!("pictures found. Click one to put it in the document.")))
+                .role(TypeRole::Caption)
+                .shade(Shade::Muted)
+                .show(ui);
+            ui.add_space(4.0);
+            picture_grid(ui, &found, "mid-image-search");
+        }
         return;
     }
     let mut favorites = app.ui.mid_favorites.clone();
@@ -77,7 +104,6 @@ fn category_row(ui: &mut Ui, c: &ImageCategory, favorites: &mut Vec<String>, cho
 
 /// An open category: a way back to the list, its name with its heart, then its pictures in a grid.
 fn category_view(app: &mut VectorcraftApp, ui: &mut Ui, c: &ImageCategory) {
-    mid_host::want_thumbs(&c.id);
     let mut favorites = app.ui.mid_favorites.clone();
     let mut back = false;
     let _ = ui.horizontal(|ui| {
@@ -99,59 +125,55 @@ fn category_view(app: &mut VectorcraftApp, ui: &mut Ui, c: &ImageCategory) {
     } else {
         let _ = Text::new(tl!("Click a picture to put it in the document.")).role(TypeRole::Caption).shade(Shade::Muted).show(ui);
         ui.add_space(4.0);
-        let thumbs = mid_host::with(|h| c.items.iter().map(|i| h.thumbs.get(&i.id).cloned()).collect::<Vec<_>>());
-        let across = ((ui.available_width() + 6.0) / (THUMB + 6.0)).floor().max(1.0) as usize;
-        egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| {
-            for (row, items) in c.items.chunks(across).enumerate() {
-                let _ = ui.horizontal_top(|ui| {
-                    for (col, item) in items.iter().enumerate() {
-                        let bytes = &thumbs[row * across + col];
-                        let _ = ui.allocate_ui_with_layout(egui::vec2(THUMB, THUMB + 30.0), egui::Layout::top_down(egui::Align::Center), |ui| {
-                            let (rect, response) = ui.allocate_exact_size(egui::vec2(THUMB, THUMB), egui::Sense::click());
-                            let painter = ui.painter();
-                            painter.rect_filled(rect, 2.0, egui::Color32::WHITE);
-                            match bytes.as_deref().and_then(|b| mid_host::texture(ui.ctx(), &format!("image-{}", item.id), b)) {
-                                Some(t) => {
-                                    let [w, h] = t.size();
-                                    let scale = (THUMB - 8.0) / (w.max(h).max(1) as f32);
-                                    let size = egui::vec2(w as f32 * scale, h as f32 * scale);
-                                    let at = egui::Rect::from_center_size(rect.center(), size);
-                                    painter.image(
-                                        t.id(),
-                                        at,
-                                        egui::Rect::from_min_max(egui::pos2(0.0, 0.0), egui::pos2(1.0, 1.0)),
-                                        egui::Color32::WHITE,
-                                    );
-                                }
-                                None => {
-                                    painter.text(
-                                        rect.center(),
-                                        egui::Align2::CENTER_CENTER,
-                                        "…",
-                                        egui::FontId::proportional(14.0),
-                                        egui::Color32::GRAY,
-                                    );
-                                }
-                            }
-                            let stroke = if response.hovered() {
-                                ui.visuals().selection.stroke
-                            } else {
-                                egui::Stroke::new(1.0, egui::Color32::from_gray(110))
-                            };
-                            ui.painter().rect_stroke(rect, 2.0, stroke, egui::StrokeKind::Inside);
-                            if response.on_hover_text(&item.name).clicked() {
-                                mid_host::send(json!({ "act": "image-place", "category": c.id, "id": item.id }));
-                            }
-                            // 그림 이름: 어두운 화면에서도 읽히게 글자색을 또렷하게
-                            ui.add(egui::Label::new(egui::RichText::new(&item.name).small().color(ui.visuals().strong_text_color())).truncate());
-                        });
-                    }
-                });
-                ui.add_space(6.0);
-            }
-        });
+        let items: Vec<(String, ImageItem)> = c.items.iter().map(|i| (c.id.clone(), i.clone())).collect();
+        picture_grid(ui, &items, "mid-image-grid");
     }
     if back {
         mid_host::with(|h| h.category = None);
     }
+}
+
+/// Pictures in a grid, as many across as fit; a click puts one in the document. Only the rows on screen are drawn,
+/// and only their thumbnails are asked of the page, so a category of hundreds stays quick.
+fn picture_grid(ui: &mut Ui, items: &[(String, ImageItem)], salt: &str) {
+    let across = ((ui.available_width() + 6.0) / (THUMB + 6.0)).floor().max(1.0) as usize;
+    let rows = items.len().div_ceil(across);
+    let row_height = THUMB + 30.0 + 6.0;
+    egui::ScrollArea::vertical().id_salt(salt).auto_shrink([false, false]).show_rows(ui, row_height, rows, |ui, range| {
+        let shown = &items[range.start * across..(range.end * across).min(items.len())];
+        mid_host::want_thumbs(&shown.iter().map(|(_, i)| i.id.as_str()).collect::<Vec<_>>());
+        let thumbs = mid_host::with(|h| shown.iter().map(|(_, i)| h.thumbs.get(&i.id).cloned()).collect::<Vec<_>>());
+        for (row, chunk) in shown.chunks(across).enumerate() {
+            let _ = ui.horizontal_top(|ui| {
+                for (col, (category, item)) in chunk.iter().enumerate() {
+                    let bytes = &thumbs[row * across + col];
+                    let _ = ui.allocate_ui_with_layout(egui::vec2(THUMB, THUMB + 30.0), egui::Layout::top_down(egui::Align::Center), |ui| {
+                        let (rect, response) = ui.allocate_exact_size(egui::vec2(THUMB, THUMB), egui::Sense::click());
+                        let painter = ui.painter();
+                        painter.rect_filled(rect, 2.0, egui::Color32::WHITE);
+                        match bytes.as_deref().and_then(|b| mid_host::texture(ui.ctx(), &format!("image-{}", item.id), b)) {
+                            Some(t) => {
+                                let [w, h] = t.size();
+                                let scale = (THUMB - 8.0) / (w.max(h).max(1) as f32);
+                                let at = egui::Rect::from_center_size(rect.center(), egui::vec2(w as f32 * scale, h as f32 * scale));
+                                painter.image(t.id(), at, egui::Rect::from_min_max(egui::pos2(0.0, 0.0), egui::pos2(1.0, 1.0)), egui::Color32::WHITE);
+                            }
+                            None => {
+                                painter.text(rect.center(), egui::Align2::CENTER_CENTER, "…", egui::FontId::proportional(14.0), egui::Color32::GRAY);
+                            }
+                        }
+                        let stroke =
+                            if response.hovered() { ui.visuals().selection.stroke } else { egui::Stroke::new(1.0, egui::Color32::from_gray(110)) };
+                        ui.painter().rect_stroke(rect, 2.0, stroke, egui::StrokeKind::Inside);
+                        if response.on_hover_text(&item.name).clicked() {
+                            mid_host::send(json!({ "act": "image-place", "category": category, "id": item.id }));
+                        }
+                        // 그림 이름: 어두운 화면에서도 읽히게 글자색을 또렷하게
+                        ui.add(egui::Label::new(egui::RichText::new(&item.name).small().color(ui.visuals().strong_text_color())).truncate());
+                    });
+                }
+            });
+            ui.add_space(6.0);
+        }
+    });
 }

@@ -49,6 +49,16 @@ pub struct WorkFile {
 pub struct ImageItem {
     pub id: String,
     pub name: String,
+    /// What a search matches besides the name: its other-language name and keywords, as the page sends them.
+    pub keys: String,
+}
+
+impl ImageItem {
+    /// Whether every word of `query` is in its name or keywords, ignoring case.
+    pub fn matches(&self, query: &str) -> bool {
+        let hay = format!("{} {}", self.name, self.keys).to_lowercase();
+        query.split_whitespace().all(|w| hay.contains(&w.to_lowercase()))
+    }
 }
 
 /// A category of the image bank (Anatomy, Histology, Organoid…).
@@ -83,7 +93,7 @@ pub struct MidHost {
     pub groups: Vec<ImageGroup>,
     /// Thumbnails by image id: PNG or JPEG bytes.
     pub thumbs: HashMap<String, Vec<u8>>,
-    /// Categories whose thumbnails were asked for.
+    /// Pictures whose thumbnails were asked for.
     thumbs_asked: HashSet<String>,
     /// Messages for the page, oldest first.
     outbox: Vec<Value>,
@@ -91,6 +101,8 @@ pub struct MidHost {
     places: Vec<(String, String)>,
     /// The Images panel's open category, if any.
     pub category: Option<String>,
+    /// The Images panel's search words; empty, the list of categories.
+    pub query: String,
     /// The Home screen's work files filter: a [`WorkSource`] id, or all of them.
     pub source: Option<String>,
 }
@@ -178,11 +190,12 @@ pub fn pump(app: &mut VectorcraftApp) {
     }
 }
 
-/// Asks the page for a category's thumbnails, once.
-pub fn want_thumbs(category: &str) {
+/// Asks the page for these pictures' thumbnails, each once: the grid asks only for the rows it shows.
+pub fn want_thumbs(ids: &[&str]) {
     with(|h| {
-        if h.thumbs_asked.insert(category.to_owned()) {
-            h.outbox.push(json!({ "act": "image-thumbs", "category": category }));
+        let new: Vec<&str> = ids.iter().copied().filter(|id| h.thumbs_asked.insert((*id).to_owned())).collect();
+        if !new.is_empty() {
+            h.outbox.push(json!({ "act": "image-thumbs", "ids": new }));
         }
     });
 }
@@ -350,9 +363,11 @@ mod tests {
             assert_eq!(h.groups[0].categories[0].items[0].name, "심장");
         });
         assert_eq!(menu_groups(), vec![("기초의학".to_owned(), vec![("anatomy".to_owned(), "해부학".to_owned())])]);
-        want_thumbs("anatomy");
-        want_thumbs("anatomy");
-        assert_eq!(take_outbox().len(), 1, "a category's thumbnails are asked for once");
+        want_thumbs(&["i1"]);
+        want_thumbs(&["i1"]);
+        assert_eq!(take_outbox().len(), 1, "a picture's thumbnail is asked for once");
+        let heart = ImageItem { id: "h".into(), name: "심장 앞면".into(), keys: "Heart anterior 순환".into() };
+        assert!(heart.matches("심장") && heart.matches("HEART 앞면") && !heart.matches("심장 폐"));
     }
 
     #[test]
