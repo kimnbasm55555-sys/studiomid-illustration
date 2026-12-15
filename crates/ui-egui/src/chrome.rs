@@ -104,7 +104,6 @@ fn leading(ui: &mut Ui, app: &mut VectorcraftApp) {
         // 바 높이 가운데에 맞춰 글자를 놓음
         ui.allocate_ui_with_layout(egui::vec2(0.0, ui.available_height()), egui::Layout::left_to_right(egui::Align::Center), |ui| {
             ui.add(egui::Label::new(egui::RichText::new("MID Canvas").strong()).selectable(false));
-            ui.add(egui::Label::new(egui::RichText::new("Beta").small().weak()).selectable(false));
         });
     }
     let mut home = menus::home_showing(app);
