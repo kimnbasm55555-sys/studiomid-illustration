@@ -347,7 +347,7 @@ impl VectorcraftApp {
     /// shows the first of the PNG's and PDF's notes and how many there are; hovering the message
     /// lists them ([`crate::io::show_with_notes`]).
     pub(crate) fn publish_clipboard(&mut self, cut: bool) {
-        // Ruler guides copied alone stay in studioMID Illustration, but the Copy still replaces what the
+        // Ruler guides copied alone stay in MID Canvas, but the Copy still replaces what the
         // system clipboard held: it is emptied, so the next Paste takes the guides rather than
         // what another app copied before, and what another app copies after still wins (#3226).
         if !self.session.clipboard.has_art() {

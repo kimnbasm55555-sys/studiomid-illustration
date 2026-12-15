@@ -482,7 +482,7 @@ pub(crate) fn pump(app: &mut VectorcraftApp, ctx: &egui::Context) {
     }
 }
 
-/// Is dialog file entry `file` a studioMID Illustration document on disk (what Link places as one locked
+/// Is dialog file entry `file` a MID Canvas document on disk (what Link places as one locked
 /// object), or a PDF, `.ai`, EPS or PostScript file on disk? A DCS file (an EPS file naming its
 /// plates) is placed as a linked image instead. Where the platform reads part of a file, only the
 /// file's start is read; a file longer than that is taken to be at least as long as its binary EPS
@@ -1167,7 +1167,7 @@ pub fn selected_image_info(app: &mut VectorcraftApp) -> Option<&Value> {
 }
 
 /// This function caches the `links.info {metadataOnly: true}` reply for the one selected placed document.
-/// Placed documents include PDF and `.ai` pages, EPS files and linked studioMID Illustration documents.
+/// Placed documents include PDF and `.ai` pages, EPS files and linked MID Canvas documents.
 /// The Control bar and Properties reuse the reply until the document, its revision or the selected
 /// object changes.
 pub fn selected_placed_info(app: &mut VectorcraftApp) -> Option<&Value> {

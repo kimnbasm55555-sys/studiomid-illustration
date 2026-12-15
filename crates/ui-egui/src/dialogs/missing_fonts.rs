@@ -3,7 +3,7 @@
 //! on the first of them, to replace it) and Close. Neither brings the dialog back for that open.
 //! Search Fonts Folder (the `Fonts` folder next to the document, as File › Package writes it) and
 //! Find in Folder… look for their files (`text.findFontFiles`, on separate threads), and Add Fonts
-//! copies the files the user chooses into studioMID Illustration's own Fonts folder (`text.addFontFiles`).
+//! copies the files the user chooses into MID Canvas's own Fonts folder (`text.addFontFiles`).
 //! Type › Find Font's Find in Folder… opens it too (`ui.findFontsInFolder`), and so does
 //! `ui.missingFontsDialog`.
 //!
@@ -278,7 +278,7 @@ impl StackDialog for MissingFontsDialog {
                     if any_found {
                         Text::new(tl!("Copy only fonts you own or are licensed to install.")).shade(Shade::Muted).show(ui);
                         if let Some(dir) = vectorcraft_text::app_font_dir() {
-                            let text = crate::i18n::fmt(tl!("studioMID Illustration copies the fonts to {folder}."), &[("folder", &dir.to_string_lossy())]);
+                            let text = crate::i18n::fmt(tl!("MID Canvas copies the fonts to {folder}."), &[("folder", &dir.to_string_lossy())]);
                             Text::new(text).shade(Shade::Muted).show(ui);
                         }
                     }
@@ -606,7 +606,7 @@ fn find_fonts(app: &mut VectorcraftApp, uid: u64) -> Result<(), String> {
     Ok(())
 }
 
-/// Add Fonts: copy the chosen files into studioMID Illustration's Fonts folder.
+/// Add Fonts: copy the chosen files into MID Canvas's Fonts folder.
 fn add_fonts(app: &mut VectorcraftApp, chosen: &[Value]) -> Result<Value, String> {
     if chosen.is_empty() {
         return Err("choose the font files to add".into());

@@ -1,4 +1,4 @@
-//! studioMID Illustration's egui frontend: menus, tools, panels and dialogs over `vectorcraft-engine`.
+//! MID Canvas's egui frontend: menus, tools, panels and dialogs over `vectorcraft-engine`.
 //!
 //! The UI is thin: every action goes through [`VectorcraftApp::run`], which dispatches UI commands
 //! (view/window) here and everything else to the engine. The same entry point serves menus,
@@ -6,7 +6,7 @@
 #![forbid(unsafe_code)]
 #![doc(test(attr(forbid(unsafe_code))))]
 
-/// studioMID Illustration as craft-update knows it, with its 128 px icon and accent colour: the update
+/// MID Canvas as craft-update knows it, with its 128 px icon and accent colour: the update
 /// prompt shows both, and an AppImage's menu entry gets the icon.
 #[cfg(not(target_arch = "wasm32"))]
 pub const UPDATE_APP: craft::update::app::App = craft::update::app::App {
@@ -60,6 +60,7 @@ pub mod keymap;
 pub mod language_packs;
 pub mod layout_migration;
 pub mod menus;
+pub mod mid_host;
 pub mod opening;
 mod original_editor;
 pub mod os_window;
@@ -222,12 +223,12 @@ pub struct VectorcraftApp {
     /// A URL to open through egui in the next frame's tick.
     pending_url: Option<String>,
     /// `VECTORCRAFT_TITLEBAR` chose this window's frame (Linux and the BSDs), so Preferences › User
-    /// Interface › System Title Bar and studioMID Illustration Title Bar on Every Desktop do not apply while
+    /// Interface › System Title Bar and MID Canvas Title Bar on Every Desktop do not apply while
     /// it is set. `false` unless the host sets it.
     pub titlebar_from_env: bool,
     /// Linux and the BSDs: `VECTORCRAFT_TITLEBAR` is unset and the desktop would draw the window's
     /// frame on this session with Preferences › User Interface › System Title Bar on or off while
-    /// studioMID Illustration Title Bar on Every Desktop is off, so the dialog says so under System Title Bar.
+    /// MID Canvas Title Bar on Every Desktop is off, so the dialog says so under System Title Bar.
     /// Set by the desktop app from the frame decision when it opens the window; `false` elsewhere.
     pub desktop_keeps_frame: bool,
     /// The graphics adapter the window renders with ("name (backend)"), as the host reports it:

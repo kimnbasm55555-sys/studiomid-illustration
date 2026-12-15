@@ -1,6 +1,6 @@
-# Ελληνικά (el) — studioMID Illustration
+# Ελληνικά (el) — MID Canvas
 # Πλήρης αρχικός κατάλογος μεταφράσεων, κοινή ορολογία με το PhotoCraft.
-# Original Greek translations from studioMID Illustration English source; context<TAB>source<TAB>translation.
+# Original Greek translations from MID Canvas English source; context<TAB>source<TAB>translation.
 # Preserved the 2,183 source entries and added manually drafted Greek interface strings.
 # Product names and technical format identifiers are intentionally left as-is.
 # Requires live native review and Rust i18n test run before a PR.
@@ -84,7 +84,7 @@
 	A File…	Αρχείο…
 	A new preset starting from the selected one	Νέα προεπιλογή με βάση την επιλεγμένη
 	A saved copy of the selected preset	Αποθηκευμένο αντίγραφο της επιλεγμένης προεπιλογής
-	About studioMID Illustration	Σχετικά με το studioMID Illustration
+	About MID Canvas	Σχετικά με το MID Canvas
 	above	παραπάνω
 	Absolute Position	Απόλυτη θέση
 	Accurate	Ακριβές
@@ -202,7 +202,7 @@ font-technology	Variable	Μεταβλητές
 	Appearance of Black	Απεικόνιση του μαύρου
 	Appearance Panel	Πίνακας εμφάνισης
 	Appearance panel	Πίνακας εμφάνισης
-	Applies the next time studioMID Illustration starts.	Εφαρμόζεται στην επόμενη εκκίνηση του studioMID Illustration.
+	Applies the next time MID Canvas starts.	Εφαρμόζεται στην επόμενη εκκίνηση του MID Canvas.
 	Apply	Εφαρμογή
 	Apply Brush	Εφαρμογή πινέλου
 	Apply Character Style	Εφαρμογή στυλ χαρακτήρων
@@ -422,7 +422,7 @@ font-technology	Variable	Μεταβλητές
 	Check Script	Έλεγχος σεναρίου
 	Check Script…	Έλεγχος σεναρίου…
 	Copy Report	Αντιγραφή αναφοράς
-	studioMID Illustration read this script without running it.	Το studioMID Illustration διάβασε αυτό το σενάριο χωρίς να το εκτελέσει.
+	MID Canvas read this script without running it.	Το MID Canvas διάβασε αυτό το σενάριο χωρίς να το εκτελέσει.
 	Needs nothing beyond plain JavaScript	Απαιτεί μόνο απλή JavaScript
 	Needs the document model	Απαιτεί το μοντέλο εγγράφου
 	Needs files	Απαιτεί πρόσβαση σε αρχεία
@@ -1935,7 +1935,7 @@ font-technology	Variable	Μεταβλητές
 	not known yet	δεν είναι ακόμη γνωστό
 	Shortcuts	Συντομεύσεις
 	In the File	Στο αρχείο
-	In studioMID Illustration	Στο studioMID Illustration
+	In MID Canvas	Στο MID Canvas
 	Needs Attention Only	Μόνο όσα απαιτούν προσοχή
 	Ready	Έτοιμο
 	Needs a choice	Απαιτεί επιλογή
@@ -1944,7 +1944,7 @@ font-technology	Variable	Μεταβλητές
 	Tools take a single key (optionally with Shift)	Τα εργαλεία χρησιμοποιούν ένα πλήκτρο (προαιρετικά με Shift)
 	A later row takes this shortcut	Μια επόμενη γραμμή χρησιμοποιεί αυτή τη συντόμευση
 	Same item as a later row	Ίδιο στοιχείο με επόμενη γραμμή
-	Start from studioMID Illustration Defaults	Εκκίνηση από τις προεπιλογές του studioMID Illustration
+	Start from MID Canvas Defaults	Εκκίνηση από τις προεπιλογές του MID Canvas
 	Add to the Current Shortcuts	Προσθήκη στις τρέχουσες συντομεύσεις
 	Remember My Choices	Απομνημόνευση των επιλογών μου
 	{ready} of {total} ready	{ready} από {total} έτοιμα
@@ -2941,7 +2941,7 @@ liquify-list-end	{0}, {1}	{0} και {1}
 @msg	Split Into Grid: select paths large enough for the grid	Διαίρεση σε πλέγμα: επιλέξτε αρκετά μεγάλες διαδρομές για το πλέγμα
 @msg	Targa files are RGB: colorModel rgb	Τα αρχεία Targa είναι RGB: colorModel rgb
 @msg	Text Wrap: select a wrap object	Αναδίπλωση κειμένου: επιλέξτε αντικείμενο αναδίπλωσης
-@msg	This shortcut file is in a form studioMID Illustration can't read.	Αυτό το αρχείο συντομεύσεων έχει μορφή που δεν μπορεί να διαβάσει το studioMID Illustration.
+@msg	This shortcut file is in a form MID Canvas can't read.	Αυτό το αρχείο συντομεύσεων έχει μορφή που δεν μπορεί να διαβάσει το MID Canvas.
 @msg	`antiAlias` must be "none", "sharp", "crisp" or "strong"	Το `antiAlias` πρέπει να είναι "none", "sharp", "crisp" ή "strong"
 @msg	`aspect` must be a number (%)	Το `aspect` πρέπει να είναι αριθμός (%)
 @msg	`at` must be [x, y]	Το `at` πρέπει να είναι [x, y]
@@ -3256,7 +3256,7 @@ file-filter	Export presets	Προκαθορισμένα εξαγωγής
 file-filter	SVG Compressed	Συμπιεσμένο SVG
 file-filter	Swatch libraries	Βιβλιοθήκες δειγμάτων χρωμάτων
 file-filter	Templates	Πρότυπα
-file-filter	studioMID Illustration Template	Πρότυπο studioMID Illustration
+file-filter	MID Canvas Template	Πρότυπο MID Canvas
 gradient-kind	Radial	Ακτινωτό
 mark-style	Japanese	Ιαπωνικά
 theme	Appearance	Εμφάνιση
@@ -3301,7 +3301,7 @@ theme	Appearance	Εμφάνιση
 	Japanese	Ιαπωνικά
 	Keep a link to an image file instead of only embedding it	Διατήρηση συνδέσμου προς το αρχείο εικόνας αντί μόνο της ενσωμάτωσής του
 	Keep the pasted color as a new swatch with a numbered name.	Διατήρηση του επικολλημένου χρώματος ως νέο δείγμα με αριθμημένο όνομα.
-	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	Κάθε καταχώριση του αρχείου αντιστοιχίζεται σε εργαλείο, εντολή ή πίνακα του studioMID Illustration. Ελέγξτε τις αντιστοιχίσεις και συμπληρώστε όσα απομένουν.
+	Each entry of the file is matched to a MID Canvas tool, command or panel. Check the matches and answer what is left.	Κάθε καταχώριση του αρχείου αντιστοιχίζεται σε εργαλείο, εντολή ή πίνακα του MID Canvas. Ελέγξτε τις αντιστοιχίσεις και συμπληρώστε όσα απομένουν.
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	Το αρχείο αποθηκεύει πλήκτρα και τροποποιητές ως κωδικούς. Ελέγξτε τις προτεινόμενες αντιστοιχίσεις και συμπληρώστε τους άγνωστους κωδικούς.
 	Click, then press the key this code stands for (Esc cancels)	Κάντε κλικ και πατήστε το πλήκτρο που αντιστοιχεί στον κωδικό (Esc για ακύρωση)
 	The file is too large to read in full, so only its first part is listed.	Το αρχείο είναι πολύ μεγάλο για πλήρη ανάγνωση· εμφανίζεται μόνο το αρχικό τμήμα του.
@@ -3758,7 +3758,7 @@ theme	Appearance	Εμφάνιση
 	Paragraph Style	Στυλ παραγράφου
 	Paragraph Style Options	Επιλογές στυλ παραγράφου
 	Paragraph Symbol	Σύμβολο παραγράφου
-	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Μέρος του ArtCraft. MIT ή Apache-2.0. Γραμματοσειρές: Source Sans 3, Inter, JetBrains Mono (OFL). Εικονίδια: Lucide (ISC) + studioMID Illustration.
+	MID Canvas. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Μέρος του ArtCraft. MIT ή Apache-2.0. Γραμματοσειρές: Source Sans 3, Inter, JetBrains Mono (OFL). Εικονίδια: Lucide (ISC) + MID Canvas.
 	Password	Κωδικός πρόσβασης
 	Paste in Back	Επικόλληση στο πίσω μέρος
 	Paste in Front	Επικόλληση στο μπροστινό μέρος
@@ -3939,7 +3939,7 @@ digits	Malayalam	Μαλαγιάλαμ
 	Quality {quality}	Ποιότητα {quality}
 	Quarter Space	Τεταρτοδιάστημα
 	Quickly start a new file	Γρήγορη δημιουργία νέου αρχείου
-	Quit studioMID Illustration	Τερματισμός studioMID Illustration
+	Quit MID Canvas	Τερματισμός MID Canvas
 	Radar Graph Tool	Αραχνοειδές γράφημα (Radar Graph Tool)
 	Radial Glows	Ακτινικές λάμψεις
 	Radius 1	Ακτίνα 1
@@ -4051,7 +4051,7 @@ digits	Malayalam	Μαλαγιάλαμ
 @plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read	Δεν ήταν δυνατή η ανάγνωση {n} φακέλου ή αρχείου|Δεν ήταν δυνατή η ανάγνωση {n} φακέλων ή αρχείων
 	The search stopped at its limit: search a smaller folder.	Η αναζήτηση έφτασε στο όριό της: επιλέξτε μικρότερο φάκελο.
 	Copy only fonts you own or are licensed to install.	Αντιγράψτε μόνο γραμματοσειρές που σας ανήκουν ή έχετε άδεια να εγκαταστήσετε.
-	studioMID Illustration copies the fonts to {folder}.	Το studioMID Illustration αντιγράφει τις γραμματοσειρές στον φάκελο {folder}.
+	MID Canvas copies the fonts to {folder}.	Το MID Canvas αντιγράφει τις γραμματοσειρές στον φάκελο {folder}.
 	Registered Trademark Symbol	Σύμβολο καταχωρισμένου εμπορικού σήματος
 	Registration marks	Σημάδια ευθυγράμμισης
 	Registry name:	Όνομα καταχώρισης:
@@ -4250,11 +4250,11 @@ digits	Malayalam	Μαλαγιάλαμ
 	Snaps drawing, moving and scaling to the grid's subdivisions, even while the grid is hidden; while it is on, Snap to Pixel does not apply.	Προσκολλά τη σχεδίαση, τη μετακίνηση και την κλιμάκωση στις υποδιαιρέσεις του πλέγματος, ακόμη και όταν το πλέγμα είναι κρυφό· όσο είναι ενεργό, η Προσκόλληση σε εικονοστοιχείο δεν ισχύει.
 	The color of guides that are not selected; an artboard with a Guide Label draws its own guides in the label's color instead.	Το χρώμα των οδηγών που δεν είναι επιλεγμένοι· ένας πίνακας σχεδίασης με Ετικέτα οδηγών σχεδιάζει τους δικούς του οδηγούς στο χρώμα της ετικέτας.
 	Draws guides as solid lines or as dots, including the guides already in the document.	Σχεδιάζει τους οδηγούς ως συνεχείς γραμμές ή ως κουκκίδες, μαζί με τους οδηγούς που υπάρχουν ήδη στο έγγραφο.
-	With this on, guides are locked when studioMID Illustration starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Όταν είναι ενεργό, οι οδηγοί κλειδώνονται κατά την εκκίνηση του studioMID Illustration· η αλλαγή της επιλογής τους κλειδώνει ή τους ξεκλειδώνει αμέσως, και το Προβολή › Οδηγοί › Κλείδωμα οδηγών αλλάζει ακόμη το κλείδωμα.
+	With this on, guides are locked when MID Canvas starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Όταν είναι ενεργό, οι οδηγοί κλειδώνονται κατά την εκκίνηση του MID Canvas· η αλλαγή της επιλογής τους κλειδώνει ή τους ξεκλειδώνει αμέσως, και το Προβολή › Οδηγοί › Κλείδωμα οδηγών αλλάζει ακόμη το κλείδωμα.
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	Όταν είναι ενεργό, το Cmd/Ctrl πατημένο στην αρχή μιας μεταφοράς από χάρακα δημιουργεί οδηγό μόνο στον ενεργό πίνακα σχεδίασης, ή οδηγό σε όλο τον καμβά με το εργαλείο πίνακα σχεδίασης.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	Το χρώμα του πλέγματος· οι γραμμές ανάμεσα στις κύριες γραμμές πλέγματος σχεδιάζονται σε πιο αχνή απόχρωσή του.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	Σχεδιάζει το πλέγμα ως γραμμές ή ως κουκκίδες κατά μήκος των κύριων γραμμών πλέγματος σε κάθε υποδιαίρεση.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	Η απόσταση ανάμεσα στις κύριες γραμμές πλέγματος σε κάθε ανοιχτό έγγραφο και στα νέα· ένα έγγραφο studioMID Illustration ανοίγει με το πλέγμα με το οποίο αποθηκεύτηκε.
+	The distance between major gridlines, in every open document and in new ones; a MID Canvas document opens with the grid it was saved with.	Η απόσταση ανάμεσα στις κύριες γραμμές πλέγματος σε κάθε ανοιχτό έγγραφο και στα νέα· ένα έγγραφο MID Canvas ανοίγει με το πλέγμα με το οποίο αποθηκεύτηκε.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Σε πόσα μέρη χωρίζεται κάθε κύριο τετράγωνο του πλέγματος· η Προσκόλληση στο πλέγμα προσκολλά σε αυτά τα μέρη, ακόμη κι όταν το ζουμ κρύβει τις γραμμές τους.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	Σχεδιάζει το πλέγμα πίσω από το έργο· όταν είναι ανενεργό, το πλέγμα σχεδιάζεται από πάνω του.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	Στην Προεπισκόπηση εικονοστοιχείων με ζουμ 600% ή περισσότερο, η ενεργή προβολή δείχνει πάνω από το έργο μια γραμμή στην άκρη κάθε εικονοστοιχείου του εγγράφου.
@@ -4286,8 +4286,8 @@ digits	Malayalam	Μαλαγιάλαμ
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	Στην έκδοση για υπολογιστή, τα πρόσθετα .wasm αυτού του φακέλου φορτώνονται κατά την εκκίνηση και όταν κάνετε κλικ στο Εντάξει με νέο φάκελο εδώ, εκτός από την Ασφαλή λειτουργία· η έκδοση web δεν τα φορτώνει.
 	Normal keeps each plug-in's own limits; with Large, a plug-in filter or command may run at least 250 million instructions besides those for its input. The time limit stays the same.	Το Κανονική διατηρεί τα δικά όρια κάθε επέκτασης· με το Μεγάλο, ένα φίλτρο ή μια εντολή επέκτασης μπορεί να εκτελέσει τουλάχιστον 250 εκατομμύρια εντολές επιπλέον εκείνων για την είσοδό του. Το χρονικό όριο μένει το ίδιο.
 	How many instructions each run of a plug-in object filter may use; Large allows more than Normal with the same 60-second limit. Heavy filters keep their own budget.	Πόσες εντολές μπορεί να χρησιμοποιεί κάθε εκτέλεση φίλτρου αντικειμένων επέκτασης· το Μεγάλο επιτρέπει περισσότερες από το Κανονική, με το ίδιο όριο 60 δευτερολέπτων. Τα βαριά φίλτρα κρατούν το δικό τους όριο.
-	The first scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	Η πρώτη επιλογή δίσκου προσωρινής αποθήκευσης: Startup, None ή διαδρομή φακέλου· το studioMID Illustration την αποθηκεύει, αλλά δεν χρησιμοποιεί ακόμη δίσκους προσωρινής αποθήκευσης.
-	The second scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	Η δεύτερη επιλογή δίσκου προσωρινής αποθήκευσης: Startup, None ή διαδρομή φακέλου· το studioMID Illustration την αποθηκεύει, αλλά δεν χρησιμοποιεί ακόμη δίσκους προσωρινής αποθήκευσης.
+	The first scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	Η πρώτη επιλογή δίσκου προσωρινής αποθήκευσης: Startup, None ή διαδρομή φακέλου· το MID Canvas την αποθηκεύει, αλλά δεν χρησιμοποιεί ακόμη δίσκους προσωρινής αποθήκευσης.
+	The second scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	Η δεύτερη επιλογή δίσκου προσωρινής αποθήκευσης: Startup, None ή διαδρομή φακέλου· το MID Canvas την αποθηκεύει, αλλά δεν χρησιμοποιεί ακόμη δίσκους προσωρινής αποθήκευσης.
 	How light or dark the interface is.	Πόσο φωτεινό ή σκοτεινό είναι το περιβάλλον χρήστη.
 	The set of colors the interface is drawn in.	Το σύνολο χρωμάτων με το οποίο σχεδιάζεται το περιβάλλον χρήστη.
 	The color of controls that are on, chosen or focused; the menu is dimmed while the Color Scheme has an accent of its own.	Το χρώμα των στοιχείων ελέγχου που είναι ενεργά, επιλεγμένα ή εστιασμένα· το μενού είναι αχνό όσο ο Χρωματικός συνδυασμός έχει δικό του χρώμα έμφασης.
@@ -4296,10 +4296,10 @@ digits	Malayalam	Μαλαγιάλαμ
 	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.	Εμφανίζει το όνομα κάθε ομάδας εργαλείων πάνω από τα εργαλεία της στη γραμμή εργαλείων· όταν είναι ανενεργό, οι ομάδες ακολουθούν η μία την άλλη χωρίς τίποτα ανάμεσα.
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	Από εδώ και πέρα, τα έγγραφα που ανοίγετε ή δημιουργείτε ανοίγουν σε καρτέλες· όταν είναι ανενεργό, το καθένα ανοίγει σε αιωρούμενο παράθυρο. Τα ήδη ανοιχτά έγγραφα μένουν εκεί που είναι.
 	Makes the document tabs taller and their names larger.	Κάνει τις καρτέλες των εγγράφων ψηλότερες και τα ονόματά τους μεγαλύτερα.
-	From the next start, the system draws the window's title bar where studioMID Illustration would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	Από την επόμενη εκκίνηση, το σύστημα σχεδιάζει τη γραμμή τίτλου του παραθύρου εκεί όπου αλλιώς το studioMID Illustration θα σχεδίαζε τη δική του· σε Linux και BSD προηγείται η μεταβλητή VECTORCRAFT_TITLEBAR.
-	From the next start, studioMID Illustration draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	Από την επόμενη εκκίνηση, το studioMID Illustration σχεδιάζει τη γραμμή τίτλου ακόμη κι εκεί όπου θα τη σχεδίαζε η επιφάνεια εργασίας, εκτός αν είναι ενεργή η Γραμμή τίτλου συστήματος ή την επιλέγει η μεταβλητή VECTORCRAFT_TITLEBAR.
+	From the next start, the system draws the window's title bar where MID Canvas would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	Από την επόμενη εκκίνηση, το σύστημα σχεδιάζει τη γραμμή τίτλου του παραθύρου εκεί όπου αλλιώς το MID Canvas θα σχεδίαζε τη δική του· σε Linux και BSD προηγείται η μεταβλητή VECTORCRAFT_TITLEBAR.
+	From the next start, MID Canvas draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	Από την επόμενη εκκίνηση, το MID Canvas σχεδιάζει τη γραμμή τίτλου ακόμη κι εκεί όπου θα τη σχεδίαζε η επιφάνεια εργασίας, εκτός αν είναι ενεργή η Γραμμή τίτλου συστήματος ή την επιλέγει η μεταβλητή VECTORCRAFT_TITLEBAR.
 	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.	Μεγαλώνει ή μικραίνει το περιβάλλον χρήστη· το έργο στον καμβά κρατά το μέγεθός του στο ίδιο ζουμ.
-	The tool pointers studioMID Illustration draws grow and shrink with UI Scaling; off, they keep their size.	Οι δείκτες εργαλείων που σχεδιάζει το studioMID Illustration μεγαλώνουν και μικραίνουν με την Κλιμάκωση περιβάλλοντος χρήστη· όταν είναι ανενεργό, κρατούν το μέγεθός τους.
+	The tool pointers MID Canvas draws grow and shrink with UI Scaling; off, they keep their size.	Οι δείκτες εργαλείων που σχεδιάζει το MID Canvas μεγαλώνουν και μικραίνουν με την Κλιμάκωση περιβάλλοντος χρήστη· όταν είναι ανενεργό, κρατούν το μέγεθός τους.
 	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	Η γλώσσα του περιβάλλοντος χρήστη· το Αυτόματα χρησιμοποιεί τη γλώσσα του συστήματος. Ο διάλογος αλλάζει γλώσσα μόλις επιλέξετε μία.
 	Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate.	Η Κινούμενη μεγέθυνση λειτουργεί μόνο όσο αυτό είναι ενεργό· όταν είναι ανενεργό, η Κινούμενη μεγέθυνση είναι αχνή και η μεγέθυνση δεν κινείται.
 	The wheel's zoom glides in, and the Zoom tool zooms as you drag sideways or hold it down; off, the Zoom tool zooms to the area you drag across.	Η μεγέθυνση με τον τροχό γλιστρά ομαλά, και το εργαλείο Μεγέθυνση μεγεθύνει καθώς σύρετε στο πλάι ή το κρατάτε πατημένο· όταν είναι ανενεργό, μεγεθύνει στην περιοχή που σύρετε.
@@ -4309,7 +4309,7 @@ digits	Malayalam	Μαλαγιάλαμ
 	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.	Από την επόμενη εκκίνηση, το παράθυρο δείχνει τα καρέ χωρίς αναμονή για ανανέωση της οθόνης, έως 240 το δευτερόλεπτο· ανενεργό, τα ρυθμίζει η οθόνη. Υπερισχύει η λειτουργία που ορίζεται στην εκκίνηση.
 	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.	Τα περισσότερα βήματα αναίρεσης που κρατά κάθε έγγραφο· μικρότερος αριθμός αφαιρεί τα παλαιότερα βήματα όταν κάνετε κλικ στο Εντάξει. Βήματα μπορεί να φύγουν και νωρίτερα αν πιάνουν πολλή μνήμη.
 	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.	Δείχνει το έργο να αλλάζει όσο σύρετε· όταν είναι ανενεργό, περιγράμματα ακολουθούν τη μεταφορά και το έργο αλλάζει όταν αφήσετε. Ένας οδηγός χάρακα κινείται πάντα όσο σύρετε.
-	How many worker threads draw the artwork; -1 uses one fewer than the cores studioMID Illustration may use, at most 8, and 0 uses none. The web version always uses none.	Πόσα νήματα εργασίας σχεδιάζουν το έργο· το -1 χρησιμοποιεί ένα λιγότερο από τους πυρήνες που επιτρέπονται στο studioMID Illustration, έως 8, και το 0 κανένα. Η έκδοση web δεν χρησιμοποιεί ποτέ.
+	How many worker threads draw the artwork; -1 uses one fewer than the cores MID Canvas may use, at most 8, and 0 uses none. The web version always uses none.	Πόσα νήματα εργασίας σχεδιάζουν το έργο· το -1 χρησιμοποιεί ένα λιγότερο από τους πυρήνες που επιτρέπονται στο MID Canvas, έως 8, και το 0 κανένα. Η έκδοση web δεν χρησιμοποιεί ποτέ.
 	From the next start on a Wayland desktop, X11 (XWayland) opens the window through XWayland; the other choices do so only when a pen is attached.	Από την επόμενη εκκίνηση σε επιφάνεια εργασίας Wayland, το X11 (XWayland) ανοίγει το παράθυρο μέσω XWayland· οι άλλες επιλογές το κάνουν μόνο όταν είναι συνδεδεμένη γραφίδα.
 	From the next start, the desktop version shows frames without waiting for the display's refresh, at most 240 a second; off, the display paces them.	Από την επόμενη εκκίνηση, η έκδοση για υπολογιστή εμφανίζει καρέ χωρίς να περιμένει την ανανέωση της οθόνης, έως 240 το δευτερόλεπτο· όταν είναι ανενεργό, η οθόνη ορίζει τον ρυθμό τους.
 	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	Ο μεγαλύτερος προϋπολογισμός πενταπλασιάζει τις βασικές εντολές κάθε εκτέλεσης ενός φίλτρου αντικειμένων και κρατά την ίδια προσαύξηση ανά byte εισόδου· τα βαριά φίλτρα, τα ζωντανά εφέ, οι εξαγωγείς και οι εισαγωγείς κρατούν τα δικά τους όρια.
@@ -4318,24 +4318,24 @@ digits	Malayalam	Μαλαγιάλαμ
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	Στην έκδοση για υπολογιστή, οι εξαγωγές σε αρχεία και οι συσκευασίες γράφονται στο παρασκήνιο ενώ συνεχίζετε την επεξεργασία, εκτός από τις εξαγωγές 3D· όταν είναι ανενεργό, τις περιμένετε.
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	Κάθε λίγα λεπτά κρατά ένα αντίγραφο ανάκτησης κάθε εγγράφου με μη αποθηκευμένες αλλαγές από το τελευταίο του αντίγραφο· όταν είναι ανενεργό, δεν γίνονται περιοδικά αντίγραφα.
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	Πόσα λεπτά περνούν ανάμεσα στα αντίγραφα ανάκτησης όσο είναι ενεργή η Αυτόματη αποθήκευση δεδομένων ανάκτησης.
-	On the desktop, the folder recovery copies are kept in; leave it blank for studioMID Illustration's own folder. The web version keeps them in the browser.	Στην έκδοση για υπολογιστή, ο φάκελος όπου φυλάσσονται τα αντίγραφα ανάκτησης· αφήστε τον κενό για τον φάκελο του studioMID Illustration. Η έκδοση web τα φυλά στο πρόγραμμα περιήγησης.
+	On the desktop, the folder recovery copies are kept in; leave it blank for MID Canvas's own folder. The web version keeps them in the browser.	Στην έκδοση για υπολογιστή, ο φάκελος όπου φυλάσσονται τα αντίγραφα ανάκτησης· αφήστε τον κενό για τον φάκελο του MID Canvas. Η έκδοση web τα φυλά στο πρόγραμμα περιήγησης.
 	No timed recovery copies are made of documents with more than 20,000 objects.	Δεν γίνονται περιοδικά αντίγραφα ανάκτησης για έγγραφα με περισσότερα από 20.000 αντικείμενα.
-	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and studioMID Illustration still remembers up to 30.	Το Άνοιγμα πρόσφατων αρχείων και η Αρχική οθόνη δείχνουν το πολύ τόσα πρόσφατα αρχεία· το 0 δεν δείχνει κανένα, και το studioMID Illustration θυμάται ακόμη έως 30.
+	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and MID Canvas still remembers up to 30.	Το Άνοιγμα πρόσφατων αρχείων και η Αρχική οθόνη δείχνουν το πολύ τόσα πρόσφατα αρχεία· το 0 δεν δείχνει κανένα, και το MID Canvas θυμάται ακόμη έως 30.
 	When a document opens, a linked EPS image that shows its saved preview keeps it instead of reading the EPS file again; changed files still follow Update Links.	Όταν ανοίγει ένα έγγραφο, μια συνδεδεμένη εικόνα EPS που δείχνει την αποθηκευμένη προεπισκόπησή της την κρατά αντί να διαβάσει ξανά το αρχείο EPS· τα αλλαγμένα αρχεία ακολουθούν πάντα την Ενημέρωση συνδέσμων.
 	In Pixel Preview, images are drawn smoothed; off, their pixels show with hard edges. Outside Pixel Preview, images are always smoothed.	Στην Προεπισκόπηση εικονοστοιχείων οι εικόνες σχεδιάζονται εξομαλυμένες· όταν είναι ανενεργό, τα εικονοστοιχεία τους έχουν αιχμηρές άκρες. Εκτός Προεπισκόπησης εικονοστοιχείων οι εικόνες εξομαλύνονται πάντα.
 	PDF Text	Κείμενο PDF
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Το κείμενο ενός PDF που ανοίγετε ή ενσωματώνετε εισάγεται ως επεξεργάσιμο κείμενο ή ως περιγράμματα που φαίνονται ίδια σε υπολογιστή χωρίς τις γραμματοσειρές του.
 	Linked pages show the file's own text.	Οι συνδεδεμένες σελίδες δείχνουν το κείμενο του ίδιου του αρχείου.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Όταν αλλάζει ένα συνδεδεμένο αρχείο, το Αυτόματα το διαβάζει ξανά, το Ερώτηση όταν τροποποιηθεί σας ρωτά πρώτα και το Χειροκίνητα το αφήνει ως έχει και δείχνει μια σημείωση στη γραμμή κατάστασης.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Στην έκδοση για υπολογιστή, ο φάκελος όπου ξεκινούν το Νέο από πρότυπο… και η Αποθήκευση ως πρότυπο…· αφήστε τον κενό για το studioMID Illustration Templates στον φάκελο εγγράφων σας.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for MID Canvas Templates in your documents folder.	Στην έκδοση για υπολογιστή, ο φάκελος όπου ξεκινούν το Νέο από πρότυπο… και η Αποθήκευση ως πρότυπο…· αφήστε τον κενό για το MID Canvas Templates στον φάκελο εγγράφων σας.
 	Edit Original opens a linked file in the system's default app for its type.	Η Επεξεργασία πρωτοτύπου ανοίγει ένα συνδεδεμένο αρχείο στην προεπιλεγμένη εφαρμογή του συστήματος για τον τύπο του· όταν είναι ανενεργό, μια συνδεδεμένη εικόνα raster ανοίγει στο PhotoCraft, αν είναι εγκατεστημένο.
-	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Ένα αρχείο αποθηκευμένο από παλαιότερη έκδοση του studioMID Illustration ανοίγει με [Converted] μετά το όνομά του, και η Αποθήκευση ρωτά πού να το αποθηκεύσει· όταν είναι ανενεργό, η Αποθήκευση αντικαθιστά το αρχείο.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Τα αρχεία και τα πρότυπα του studioMID Illustration αποθηκεύονται συμπιεσμένα, άρα μικρότερα, εκτός αν μια αποθήκευση ορίζει κάτι άλλο· οι αποθηκεύσεις για εκδόσεις που δεν ανοίγουν συμπιεσμένα αρχεία μένουν ασυμπίεστες.
+	A file saved by an older MID Canvas version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Ένα αρχείο αποθηκευμένο από παλαιότερη έκδοση του MID Canvas ανοίγει με [Converted] μετά το όνομά του, και η Αποθήκευση ρωτά πού να το αποθηκεύσει· όταν είναι ανενεργό, η Αποθήκευση αντικαθιστά το αρχείο.
+	MID Canvas files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Τα αρχεία και τα πρότυπα του MID Canvas αποθηκεύονται συμπιεσμένα, άρα μικρότερα, εκτός αν μια αποθήκευση ορίζει κάτι άλλο· οι αποθηκεύσεις για εκδόσεις που δεν ανοίγουν συμπιεσμένα αρχεία μένουν ασυμπίεστες.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Η Αντιγραφή και η Αποκοπή δίνουν και κώδικα SVG του σχεδίου σε άλλες εφαρμογές· στην επιφάνεια εργασίας ο κώδικας δεν αντιγράφεται ως κείμενο όταν το σχέδιο ενσωματώνει εικόνες άνω του 1 MiB.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	Στα Windows, η Αντιγραφή και η Αποκοπή δίνουν και ένα PDF του σχεδίου σε άλλες εφαρμογές· οι άλλες πλατφόρμες δεν αντιγράφουν ακόμη PDF.
-	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	Το studioMID Illustration αποθηκεύει αυτή την επιλογή, αλλά η Αντιγραφή και η Αποκοπή δεν χρησιμοποιούν ακόμη μορφή του πρόχειρου διανυσμάτων παλαιού τύπου.
-	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; studioMID Illustration stores the choice but does not use it yet.	Διατήρηση διαδρομών ή Διατήρηση εμφάνισης και υπερεκτυπώσεων για το πρόχειρο διανυσμάτων παλαιού τύπου· το studioMID Illustration αποθηκεύει την επιλογή αλλά δεν τη χρησιμοποιεί ακόμη.
-	Keep Formatting keeps the styles of text copied from studioMID Illustration type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Η Διατήρηση μορφοποίησης κρατά τα στυλ κειμένου από αντικείμενο κειμένου του studioMID Illustration όταν επικολλάται σε αντικείμενο κειμένου· η Διατήρηση απλού κειμένου του δίνει το στυλ του σημείου όπου καταλήγει.
+	MID Canvas stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	Το MID Canvas αποθηκεύει αυτή την επιλογή, αλλά η Αντιγραφή και η Αποκοπή δεν χρησιμοποιούν ακόμη μορφή του πρόχειρου διανυσμάτων παλαιού τύπου.
+	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; MID Canvas stores the choice but does not use it yet.	Διατήρηση διαδρομών ή Διατήρηση εμφάνισης και υπερεκτυπώσεων για το πρόχειρο διανυσμάτων παλαιού τύπου· το MID Canvas αποθηκεύει την επιλογή αλλά δεν τη χρησιμοποιεί ακόμη.
+	Keep Formatting keeps the styles of text copied from MID Canvas type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Η Διατήρηση μορφοποίησης κρατά τα στυλ κειμένου από αντικείμενο κειμένου του MID Canvas όταν επικολλάται σε αντικείμενο κειμένου· η Διατήρηση απλού κειμένου του δίνει το στυλ του σημείου όπου καταλήγει.
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	Η Εμφάνιση όλων των μαύρων ως πλούσιο μαύρο δείχνει το καθαρό μαύρο CMYK (μόνο μαύρο μελάνι στο 100%) ως μαύρο RGB στον καμβά· η Ακριβής απεικόνιση όλων των μαύρων το μετατρέπει μέσω του χώρου εργασίας CMYK.
 	Output All Blacks as Rich Black draws pure CMYK black as RGB black in RGB and grayscale raster exports and Print as Bitmap; it does not change vector exports, CMYK JPEG, TIFF and PSD, or other printing.	Η Απόδοση όλων των μαύρων ως πλούσιο μαύρο σχεδιάζει το καθαρό μαύρο CMYK ως μαύρο RGB στις εξαγωγές raster RGB και κλίμακας του γκρι και με την Εκτύπωση ως bitmap· δεν αλλάζει τις διανυσματικές εξαγωγές, τα CMYK JPEG, TIFF και PSD ή την άλλη εκτύπωση.
 	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.	Σε οθόνη αφής μεταβαίνει στον χώρο εργασίας αφής· η απενεργοποίηση ή η απώλεια της οθόνης αφής επαναφέρει τον χώρο εργασίας που υπήρχε πριν.
@@ -4355,9 +4355,9 @@ digits	Malayalam	Μαλαγιάλαμ
 	Reverse Spine	Αντιστροφή κεντρικής καμπύλης
 	Revert to the saved version of “{name}”?	Επαναφορά στην αποθηκευμένη έκδοση του «{name}»;
 	Replace “{name}”, the file this document was opened from?	Να αντικατασταθεί το «{name}», το αρχικό αρχείο του εγγράφου;
-	Opening it left out what studioMID Illustration can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Κατά το άνοιγμα παραλείφθηκαν στοιχεία που το studioMID Illustration δεν μπορεί ακόμη να διαβάσει ({what}). Αν αντικαταστήσετε το αρχείο, θα χαθούν οριστικά. Αποθηκεύστε με άλλο όνομα για να τα διατηρήσετε.
+	Opening it left out what MID Canvas can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Κατά το άνοιγμα παραλείφθηκαν στοιχεία που το MID Canvas δεν μπορεί ακόμη να διαβάσει ({what}). Αν αντικαταστήσετε το αρχείο, θα χαθούν οριστικά. Αποθηκεύστε με άλλο όνομα για να τα διατηρήσετε.
 	“{name}” already exists. Replace it?	Το «{name}» υπάρχει ήδη. Να αντικατασταθεί;
-	The name in the save panel was “{typed}”; studioMID Illustration added the file type's extension. Replacing the file overwrites its contents.	Το όνομα στο παράθυρο αποθήκευσης ήταν «{typed}» και το studioMID Illustration πρόσθεσε την επέκταση του τύπου αρχείου. Αν αντικαταστήσετε το αρχείο, τα περιεχόμενά του θα χαθούν.
+	The name in the save panel was “{typed}”; MID Canvas added the file type's extension. Replacing the file overwrites its contents.	Το όνομα στο παράθυρο αποθήκευσης ήταν «{typed}» και το MID Canvas πρόσθεσε την επέκταση του τύπου αρχείου. Αν αντικαταστήσετε το αρχείο, τα περιεχόμενά του θα χαθούν.
 	Revolve…	Περιστροφή γύρω από άξονα…
 	Right Grid:	Δεξί πλέγμα:
 	Right in Front	Δεξιά εμπρός
@@ -5134,10 +5134,10 @@ digits	Malayalam	Μαλαγιάλαμ
 	Vector Halftone	Διανυσματικός ημιτονισμός
 	Vector Halftone…	Διανυσματικός ημιτονισμός…
 	Vector illustration — fast, open, scriptable.	Διανυσματική σχεδίαση — γρήγορη, ανοιχτή και αυτοματοποιήσιμη.
-	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	Το studioMID Illustration δεν τερματίστηκε κανονικά την προηγούμενη φορά. Τα ακόλουθα έγγραφα είχαν μη αποθηκευμένες αλλαγές:
-	studioMID Illustration Help…	Βοήθεια studioMID Illustration…
-	studioMID Illustration Beta	studioMID Illustration στο getartcraft.com
-	Source code	studioMID Illustration στο GitHub
+	MID Canvas didn't quit normally last time. These documents had unsaved changes:	Το MID Canvas δεν τερματίστηκε κανονικά την προηγούμενη φορά. Τα ακόλουθα έγγραφα είχαν μη αποθηκευμένες αλλαγές:
+	MID Canvas Help…	Βοήθεια MID Canvas…
+	MID Canvas	MID Canvas στο getartcraft.com
+	Source code	MID Canvas στο GitHub
 	Vectors	Διανύσματα
 	Version {version} — open-source vector illustration in pure Rust.	Έκδοση {version} — διανυσματική σχεδίαση ανοιχτού κώδικα εξ ολοκλήρου σε Rust.
 	Vertical %	Κατακόρυφα %
@@ -5165,7 +5165,7 @@ digits	Malayalam	Μαλαγιάλαμ
 	Web Safe 216	216 ασφαλή χρώματα ιστού
 	Web Safe RGB	Ασφαλή χρώματα RGB ιστού
 	Web Shift	Μετατόπιση χρωμάτων ιστού
-	Welcome to studioMID Illustration	Καλώς ήρθατε στο studioMID Illustration
+	Welcome to MID Canvas	Καλώς ήρθατε στο MID Canvas
 	When pasting text	Κατά την επικόλληση κειμένου
 	Widget Position:	Θέση στοιχείου:
 	Width Point	Σημείο πλάτους
@@ -5320,7 +5320,7 @@ digits	Malayalam	Μαλαγιάλαμ
 @msg	can't encode the document: {0}	δεν είναι δυνατή η κωδικοποίηση εγγράφου: {0}
 @msg	can't parse shortcut `{c}`	δεν είναι δυνατή η ανάλυση της συντόμευσης `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	δεν είναι δυνατή η ανάλυση της συντόμευσης `{s}` για `{k}`
-@msg	can't save version {0}: studioMID Illustration writes versions {MIN_VERSION} to {VERSION}	δεν είναι δυνατή η αποθήκευση της έκδοσης {0}: το studioMID Illustration γράφει εκδόσεις από {MIN_VERSION} έως {VERSION}
+@msg	can't save version {0}: MID Canvas writes versions {MIN_VERSION} to {VERSION}	δεν είναι δυνατή η αποθήκευση της έκδοσης {0}: το MID Canvas γράφει εκδόσεις από {MIN_VERSION} έως {VERSION}
 @msg	can't write .{ext} images	δεν είναι δυνατή η εγγραφή εικόνων .{ext}
 @msg	cannot distort a zero-size bounding box	δεν είναι δυνατή η παραμόρφωση πλαισίου οριοθέτησης μηδενικού μεγέθους
 @msg	cannot read PDF: {0}	δεν είναι δυνατή η ανάγνωση PDF: {0}
@@ -5350,7 +5350,7 @@ digits	Malayalam	Μαλαγιάλαμ
 @msg	empty brush stroke	κενό περίγραμμα πινέλου
 @msg	empty cutter	κενό αντικείμενο αποκοπής
 @msg	empty path	κενή διαδρομή
-@msg	file version {0} is newer than this studioMID Illustration supports ({VERSION})	η έκδοση αρχείου {0} είναι νεότερη από αυτήν που υποστηρίζει το studioMID Illustration ({VERSION})
+@msg	file version {0} is newer than this MID Canvas supports ({VERSION})	η έκδοση αρχείου {0} είναι νεότερη από αυτήν που υποστηρίζει το MID Canvas ({VERSION})
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	το σημείο ελεύθερης μορφής {i} χρειάζεται `at` [x, y] και έγκυρο `color`
 @msg	freeform line {i} must be an array of point indices	η γραμμή ελεύθερης μορφής {i} πρέπει να είναι πίνακας δεικτών σημείων
 @msg	give both `start` and `end` [x, y] (or neither)	δώστε και τα δύο `start` και `end` [x, y] (ή κανένα)
@@ -5378,9 +5378,9 @@ digits	Malayalam	Μαλαγιάλαμ
 @msg	{label} files hold real numbers up to {max}, and the page of artboard {n}, {side} pt long, needs larger ones: choose PDF 1.6 or later without a PDF/X standard, or a smaller artboard	τα αρχεία {label} δέχονται πραγματικούς αριθμούς έως {max}, και η σελίδα του πίνακα σχεδίασης {n}, μήκους {side} pt, χρειάζεται μεγαλύτερους: επιλέξτε PDF 1.6 ή νεότερο χωρίς πρότυπο PDF/X, ή μικρότερο πίνακα σχεδίασης
 @msg	invalid image data for `{0}`	μη έγκυρα δεδομένα εικόνας για `{0}`
 @msg	invalid parameters for `{cmd}`: {msg}	μη έγκυρες παράμετροι για `{cmd}`: {msg}
-@msg	is not an image studioMID Illustration reads	δεν είναι μορφή εικόνας που μπορεί να διαβάσει το studioMID Illustration
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know	χρησιμοποιεί το `{at}`, το οποίο δεν αναγνωρίζει ο αναγνώστης PostScript του studioMID Illustration
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know, in {procs}	χρησιμοποιεί το `{at}`, το οποίο δεν αναγνωρίζει ο αναγνώστης PostScript του studioMID Illustration, στις διαδικασίες {procs}
+@msg	is not an image MID Canvas reads	δεν είναι μορφή εικόνας που μπορεί να διαβάσει το MID Canvas
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know	χρησιμοποιεί το `{at}`, το οποίο δεν αναγνωρίζει ο αναγνώστης PostScript του MID Canvas
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know, in {procs}	χρησιμοποιεί το `{at}`, το οποίο δεν αναγνωρίζει ο αναγνώστης PostScript του MID Canvas, στις διαδικασίες {procs}
 @msg	its Windows metafile preview was opened instead, which may simplify the art	αντί γι' αυτό ανοίχτηκε η προεπισκόπηση μετααρχείου Windows, η οποία μπορεί να απλοποιεί το σχέδιο
 @msg	its preview was placed instead, at screen resolution	τοποθετήθηκε η προεπισκόπησή του σε ανάλυση οθόνης
 @msg	join needs open paths	η ένωση απαιτεί ανοιχτές διαδρομές
@@ -5456,7 +5456,7 @@ digits	Malayalam	Μαλαγιάλαμ
 @msg	no file system here	δεν υπάρχει σύστημα αρχείων εδώ
 @msg	no file writer	δεν υπάρχει μηχανισμός εγγραφής αρχείων
 @msg	no files to place	δεν υπάρχουν αρχεία για τοποθέτηση
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	Το `{file}` δεν είναι έγγραφο studioMID Illustration, PDF ή αρχείο .ai συμβατό με PDF
+@msg	`{file}` isn't a MID Canvas document, a PDF or a PDF-compatible .ai file	Το `{file}` δεν είναι έγγραφο MID Canvas, PDF ή αρχείο .ai συμβατό με PDF
 @msg	no format to export to	δεν υπάρχει μορφή εξαγωγής
 @msg	no free recovery area	δεν υπάρχει ελεύθερη περιοχή ανάκτησης
 @msg	no gradient stop or freeform point is selected	δεν έχει επιλεγεί σημείο χρώματος ντεγκραντέ ή σημείο ελεύθερης μορφής
@@ -5504,7 +5504,7 @@ digits	Malayalam	Μαλαγιάλαμ
 @msg	the action set file is larger than 8 MiB	το αρχείο συνόλου ενεργειών είναι μεγαλύτερο από 8 MiB
 @msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes	`{ID}`: η αναφορά θα ήταν μεγαλύτερη από {MAX_BYTES} byte
 @msg	the action set file holds more than 1,000 actions	το αρχείο συνόλου ενεργειών περιέχει περισσότερες από 1.000 ενέργειες
-@msg	the action set file needs a later version of studioMID Illustration	το αρχείο συνόλου ενεργειών απαιτεί νεότερη έκδοση του studioMID Illustration
+@msg	the action set file needs a later version of MID Canvas	το αρχείο συνόλου ενεργειών απαιτεί νεότερη έκδοση του MID Canvas
 @msg	an action in the action set file has more than 10,000 steps	μια ενέργεια στο αρχείο συνόλου ενεργειών έχει περισσότερα από 10.000 βήματα
 @msg	no such anchor	δεν υπάρχει τέτοιο σημείο αγκύρωσης
 @msg	no such artboard	δεν υπάρχει τέτοιος πίνακας σχεδίασης
@@ -5546,8 +5546,8 @@ digits	Malayalam	Μαλαγιάλαμ
 @msg	node {_1} is not text	ο κόμβος {_1} δεν είναι κείμενο
 @msg	node {_1} is on a locked artboard	ο κόμβος {_1} βρίσκεται σε κλειδωμένο πίνακα σχεδίασης
 @msg	not a DXF drawing	δεν είναι σχέδιο DXF
-@msg	not a studioMID Illustration file: {0}	δεν είναι αρχείο studioMID Illustration: {0}
-@msg	not a studioMID Illustration shortcut set (missing `overrides`)	δεν είναι σύνολο συντομεύσεων studioMID Illustration (λείπει το `overrides`)
+@msg	not a MID Canvas file: {0}	δεν είναι αρχείο MID Canvas: {0}
+@msg	not a MID Canvas shortcut set (missing `overrides`)	δεν είναι σύνολο συντομεύσεων MID Canvas (λείπει το `overrides`)
 @msg	not a blend	δεν είναι ανάμειξη
 @msg	not a graphic style library (format `{_1}`)	δεν είναι βιβλιοθήκη στυλ γραφικών (μορφή `{_1}`)
 @msg	not a shortcut set: the text doesn't start with a slash name and an opening brace	δεν είναι σύνολο συντομεύσεων: το κείμενο δεν αρχίζει με όνομα μετά από κάθετο και ανοιχτή αγκύλη
@@ -5780,7 +5780,7 @@ digits	Malayalam	Μαλαγιάλαμ
 @msg	not a preferences file: no `format`	δεν είναι αρχείο προτιμήσεων: δεν υπάρχει `format`
 @msg	not a preferences file: no `version`	δεν είναι αρχείο προτιμήσεων: δεν υπάρχει `version`
 @msg	not a preferences file: no `prefs`	δεν είναι αρχείο προτιμήσεων: δεν υπάρχει `prefs`
-@msg	the file was saved by a newer version of studioMID Illustration (version {v})	το αρχείο αποθηκεύτηκε από νεότερη έκδοση του studioMID Illustration (έκδοση {v})
+@msg	the file was saved by a newer version of MID Canvas (version {v})	το αρχείο αποθηκεύτηκε από νεότερη έκδοση του MID Canvas (έκδοση {v})
 @msg	the file holds no preferences	το αρχείο δεν περιέχει προτιμήσεις
 @msg	`{key}` names a folder, which preferences files leave out	το `{key}` ορίζει φάκελο, και τα αρχεία προτιμήσεων δεν περιέχουν φακέλους
 @msg	the file is larger than 1 MB	το αρχείο είναι μεγαλύτερο από 1 MB
@@ -5898,11 +5898,11 @@ variable-list-end	{0}, {1}	{0} και {1}
 @msg	Sent to {_1}	Στάλθηκε στο {_1}
 @msg	{_1} files	{_1} αρχεία
 @msg	The graphics were lost and have been restarted	Η λειτουργία γραφικών διακόπηκε και επανεκκινήθηκε
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary}	Ο αρχικός επεξεργαστής γραφικών δεν μπόρεσε να εμφανίσει το παράθυρο και το studioMID Illustration επανεκκίνησε στον {summary}
-@msg	The last start of studioMID Illustration ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Η τελευταία εκκίνηση του studioMID Illustration τερματίστηκε στον {name} πριν εμφανιστεί το παράθυρο, οπότε ξεκίνησε στον {summary}. Για να δοκιμάσετε ξανά αυτόν τον επεξεργαστή γραφικών, αλλάξτε Προτιμήσεις › Επιδόσεις › Επεξεργαστής γραφικών ή ξεκινήστε με ορισμένη τη μεταβλητή WGPU_BACKEND
-@msg	The last start of studioMID Illustration ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Η τελευταία εκκίνηση του studioMID Illustration τερματίστηκε κατά την απαρίθμηση των επεξεργαστών γραφικών, οπότε ξεκίνησε στον {summary} μόνο με OpenGL. Για να δοκιμάσετε ξανά τα άλλα συστήματα γραφικών, αλλάξτε Προτιμήσεις › Επιδόσεις › Επεξεργαστής γραφικών ή ξεκινήστε με ορισμένη τη μεταβλητή WGPU_BACKEND
-@msg	Loading studioMID Illustration…	Φόρτωση studioMID Illustration…
-@msg	studioMID Illustration failed to start: {e}	Η εκκίνηση του studioMID Illustration απέτυχε: {e}
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary}	Ο αρχικός επεξεργαστής γραφικών δεν μπόρεσε να εμφανίσει το παράθυρο και το MID Canvas επανεκκίνησε στον {summary}
+@msg	The last start of MID Canvas ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Η τελευταία εκκίνηση του MID Canvas τερματίστηκε στον {name} πριν εμφανιστεί το παράθυρο, οπότε ξεκίνησε στον {summary}. Για να δοκιμάσετε ξανά αυτόν τον επεξεργαστή γραφικών, αλλάξτε Προτιμήσεις › Επιδόσεις › Επεξεργαστής γραφικών ή ξεκινήστε με ορισμένη τη μεταβλητή WGPU_BACKEND
+@msg	The last start of MID Canvas ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Η τελευταία εκκίνηση του MID Canvas τερματίστηκε κατά την απαρίθμηση των επεξεργαστών γραφικών, οπότε ξεκίνησε στον {summary} μόνο με OpenGL. Για να δοκιμάσετε ξανά τα άλλα συστήματα γραφικών, αλλάξτε Προτιμήσεις › Επιδόσεις › Επεξεργαστής γραφικών ή ξεκινήστε με ορισμένη τη μεταβλητή WGPU_BACKEND
+@msg	Loading MID Canvas…	Φόρτωση MID Canvas…
+@msg	MID Canvas failed to start: {e}	Η εκκίνηση του MID Canvas απέτυχε: {e}
 @msg	A browser with WebGPU or WebGL2 is required.	Απαιτείται πρόγραμμα περιήγησης με WebGPU ή WebGL2.
 @msg	The graphics were lost and couldn't be restarted.	Η λειτουργία γραφικών διακόπηκε και δεν ήταν δυνατή η επανεκκίνησή της.
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Οι μη αποθηκευμένες αλλαγές διατηρούνται σε αυτό το πρόγραμμα περιήγησης: ανανεώστε τη σελίδα για ανάκτησή τους.
@@ -5936,21 +5936,21 @@ variable-list-end	{0}, {1}	{0} και {1}
 @msg	it has more than {MAX_NODES} objects	περιέχει περισσότερα από {MAX_NODES} αντικείμενα
 @msg	it has no layers	δεν περιέχει επίπεδα
 @msg	it has too many values in a row	περιέχει υπερβολικά πολλές τιμές σε μία γραμμή
-@msg	it has {_1}, which studioMID Illustration doesn't read from it yet	περιέχει {_1}, τα οποία το studioMID Illustration δεν μπορεί ακόμη να διαβάσει
+@msg	it has {_1}, which MID Canvas doesn't read from it yet	περιέχει {_1}, τα οποία το MID Canvas δεν μπορεί ακόμη να διαβάσει
 @msg	its objects are nested too deeply	τα αντικείμενά του έχουν υπερβολικά βαθιά ένθεση
 @msg	its section ending with `%{end}` doesn't end	η ενότητά του που τελειώνει σε `%{end}` δεν τερματίζεται
-@msg	brushes studioMID Illustration can't read yet were left out of the Brushes panel ({_1})	τα πινέλα που το studioMID Illustration δεν μπορεί ακόμη να διαβάσει παραλείφθηκαν από τον πίνακα Πινέλα ({_1})
+@msg	brushes MID Canvas can't read yet were left out of the Brushes panel ({_1})	τα πινέλα που το MID Canvas δεν μπορεί ακόμη να διαβάσει παραλείφθηκαν από τον πίνακα Πινέλα ({_1})
 @msg	objects with several fills or strokes, variable-width strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	τα αντικείμενα με πολλαπλά γεμίσματα, περιγράμματα, περιγράμματα μεταβλητού πλάτους, εφέ ή πινέλα εισήχθησαν ως απεικονίσεις ({_1}): η εμφάνισή τους δεν είναι ακόμη επεξεργάσιμη
 @msg	the name `{name}` isn't UTF-8 and was read as {label}: if it looks wrong, open the file with another legacyNameEncoding	το όνομα `{name}` δεν είναι UTF-8 και διαβάστηκε ως {label}: αν φαίνεται λάθος, ανοίξτε το αρχείο με άλλο legacyNameEncoding
 @msg	the name `{name}` isn't UTF-8, and parts of it aren't valid {label} either: open the file with another legacyNameEncoding	το όνομα `{name}` δεν είναι UTF-8 και τμήματά του δεν είναι έγκυρα ούτε σε {label}: ανοίξτε το αρχείο με άλλο legacyNameEncoding
 @msg	more names that aren't UTF-8 were read as {label} ({count})	περισσότερα ονόματα που δεν είναι UTF-8 διαβάστηκαν ως {label} ({count})
 @msg	gradient “{name}” isn't defined in the file: a plain colour stands in for it	το ντεγκραντέ «{name}» δεν ορίζεται στο αρχείο: χρησιμοποιείται στη θέση του ένα συμπαγές χρώμα
-@msg	an image studioMID Illustration can't read was left out	παραλείφθηκε εικόνα που δεν μπορεί να διαβάσει το studioMID Illustration
+@msg	an image MID Canvas can't read was left out	παραλείφθηκε εικόνα που δεν μπορεί να διαβάσει το MID Canvas
 @msg	graphs come in as plain art, without their data or settings	τα γραφήματα εισάγονται ως απλή γραφική, χωρίς τα δεδομένα και τις ρυθμίσεις τους
 @msg	an image whose data is cut short was left out	παραλείφθηκε εικόνα με περικομμένα δεδομένα
 @msg	an embedded image of {_1} × {_2} pixels was reduced to {_3} × {_4} pixels to keep the layers	μια ενσωματωμένη εικόνα {_1} × {_2} pixel μειώθηκε σε {_3} × {_4} pixel για να διατηρηθούν τα επίπεδα
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	οι συνδεδεμένες εικόνες εμφανίζουν την προεπισκόπηση χαμηλής ανάλυσης που έχει αποθηκευτεί, μέχρι να βρεθούν τα αρχεία τους: επανασυνδέστε τις στον πίνακα Σύνδεσμοι
-@msg	linked type areas past studioMID Illustration's limits were left out	οι συνδεδεμένες περιοχές κειμένου πέρα από τα όρια του studioMID Illustration παραλείφθηκαν
+@msg	linked type areas past MID Canvas's limits were left out	οι συνδεδεμένες περιοχές κειμένου πέρα από τα όρια του MID Canvas παραλείφθηκαν
 @msg	the Line Breaking setting of legacy type was left out	η ρύθμιση αλλαγής γραμμής του κειμένου παλιάς μορφής παραλείφθηκε
 @msg	the Japanese layout rules of legacy type were left out	οι ιαπωνικοί κανόνες διάταξης του κειμένου παλιάς μορφής παραλείφθηκαν
 @msg	type that changes writing direction inside a text object opens in the direction of its first character	το κείμενο που αλλάζει κατεύθυνση γραφής μέσα σε ένα αντικείμενο κειμένου ανοίγει με την κατεύθυνση του πρώτου χαρακτήρα του
@@ -5961,13 +5961,13 @@ variable-list-end	{0}, {1}	{0} και {1}
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	το αρχείο αποθηκεύτηκε χωρίς συμβατότητα PDF και τα δεδομένα επεξεργασίας του δεν μπορούν να διαβαστούν ({why})
 @msg	the PDF part couldn't be read ({_1}): the file opened from its editing data	το τμήμα PDF δεν μπόρεσε να διαβαστεί ({_1}): το αρχείο άνοιξε από τα δεδομένα επεξεργασίας του
 @msg	No fonts are missing in this document	Δεν λείπουν γραμματοσειρές από αυτό το έγγραφο
-@msg	studioMID Illustration doesn't search other apps' or the system's folders: {path}	Το studioMID Illustration δεν αναζητά στους φακέλους άλλων εφαρμογών ή του συστήματος: {path}
-@msg	studioMID Illustration doesn't search the Shared or Public folder in Users: {path}	Το studioMID Illustration δεν αναζητά στους φακέλους Shared ή Public των Χρηστών: {path}
+@msg	MID Canvas doesn't search other apps' or the system's folders: {path}	Το MID Canvas δεν αναζητά στους φακέλους άλλων εφαρμογών ή του συστήματος: {path}
+@msg	MID Canvas doesn't search the Shared or Public folder in Users: {path}	Το MID Canvas δεν αναζητά στους φακέλους Shared ή Public των Χρηστών: {path}
 @msg	{path} is not a folder	το {path} δεν είναι φάκελος
 @msg	the search couldn't start: try again in a moment	η αναζήτηση δεν μπόρεσε να ξεκινήσει: δοκιμάστε ξανά
 @msg	searching a folder isn't available on the web	η αναζήτηση σε φάκελο δεν υποστηρίζεται στο web
 @msg	every search thread stopped on an internal error (please report this bug)	όλα τα νήματα αναζήτησης σταμάτησαν λόγω εσωτερικού σφάλματος (αναφέρετε το πρόβλημα)
-@msg	studioMID Illustration's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	ο φάκελος γραμματοσειρών του studioMID Illustration δεν έχει καθοριστεί εδώ: τον ορίζουν η εφαρμογή υπολογιστή και το vectorcraft-cli
+@msg	MID Canvas's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	ο φάκελος γραμματοσειρών του MID Canvas δεν έχει καθοριστεί εδώ: τον ορίζουν η εφαρμογή υπολογιστή και το vectorcraft-cli
 @msg	choose the font files to add	επιλέξτε τα αρχεία γραμματοσειρών που θέλετε να προσθέσετε
 @msg	not a file	δεν είναι αρχείο
 @msg	not a font file	δεν είναι αρχείο γραμματοσειράς
@@ -5980,13 +5980,13 @@ variable-list-end	{0}, {1}	{0} και {1}
 @msg	No linked files to look for	Δεν υπάρχουν συνδεδεμένα αρχεία για αναζήτηση
 @msg	The link is inside a symbol, graph design, pattern or opacity mask and has no place on the canvas	Ο σύνδεσμος βρίσκεται μέσα σε σύμβολο, σχεδιασμό γραφήματος, μοτίβο ή μάσκα αδιαφάνειας και δεν έχει θέση στον καμβά
 @msg	the art of a graph design in a graph series is drawn again from the design: edit the design to change it	το έργο ενός σχεδιασμού γραφήματος σε μια σειρά γραφήματος σχεδιάζεται ξανά από τον σχεδιασμό: επεξεργαστείτε τον σχεδιασμό για να το αλλάξετε
-	Hide studioMID Illustration	Απόκρυψη studioMID Illustration
+	Hide MID Canvas	Απόκρυψη MID Canvas
 	Bring All to Front	Μεταφορά όλων στο προσκήνιο
 	Break Link	Κατάργηση σύνδεσης
 	On: one locked object showing the document, updated when it changes.	Ενεργό: ένα κλειδωμένο αντικείμενο που εμφανίζει το έγγραφο και ενημερώνεται με τις αλλαγές του.
 	Off: an editable copy of its art, embedded in this document.	Ανενεργό: επεξεργάσιμο αντίγραφο του σχεδίου ενσωματωμένο σε αυτό το έγγραφο.
 	Images: link to the file instead of only embedding it.	Εικόνες: σύνδεση με το αρχείο αντί μόνο της ενσωμάτωσης.
-	studioMID Illustration documents: one locked object, updated when the file changes.	Έγγραφα studioMID Illustration: ένα κλειδωμένο αντικείμενο που ενημερώνεται όταν αλλάζει το αρχείο.
+	MID Canvas documents: one locked object, updated when the file changes.	Έγγραφα MID Canvas: ένα κλειδωμένο αντικείμενο που ενημερώνεται όταν αλλάζει το αρχείο.
 	A file dialog is open: choose there first	Υπάρχει ανοιχτό παράθυρο αρχείων: ολοκληρώστε πρώτα την επιλογή εκεί
 	The document was closed while its file dialog was open	Το έγγραφο έκλεισε ενώ ήταν ανοιχτό το παράθυρο αρχείων του
 	The dialog was closed before its file dialog answered	Το παράθυρο διαλόγου έκλεισε πριν ολοκληρωθεί το παράθυρο επιλογής αρχείου
@@ -6069,11 +6069,11 @@ variable-list-end	{0}, {1}	{0} και {1}
 @msg	the HEIC or HEIF file can't be read	δεν είναι δυνατή η ανάγνωση του αρχείου HEIC ή HEIF
 @msg	the HEIC or HEIF file holds a kind of image that can't be read	το αρχείο HEIC ή HEIF περιέχει είδος εικόνας που δεν είναι δυνατό να διαβαστεί
 @msg	HEIC and HEIF images can't be opened in this build	οι εικόνες HEIC και HEIF δεν μπορούν να ανοίξουν σε αυτή την έκδοση
-@msg	CDR {version} drawings can't be opened: studioMID Illustration reads versions 1 to 27	δεν είναι δυνατό το άνοιγμα σχεδίων του CDR {version}: το studioMID Illustration διαβάζει τις εκδόσεις 1 έως 27
+@msg	CDR {version} drawings can't be opened: MID Canvas reads versions 1 to 27	δεν είναι δυνατό το άνοιγμα σχεδίων του CDR {version}: το MID Canvas διαβάζει τις εκδόσεις 1 έως 27
 @msg	this CDR drawing can't be read ({why})	δεν είναι δυνατή η ανάγνωση αυτού του σχεδίου CDR ({why})
-@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects studioMID Illustration doesn't read yet were left out	παραλείφθηκαν κείμενα, bitmap, αναμείξεις, ομόκεντρα περιγράμματα, πινελιές και άλλα αντικείμενα του CDR που το studioMID Illustration δεν διαβάζει ακόμη
+@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects MID Canvas doesn't read yet were left out	παραλείφθηκαν κείμενα, bitmap, αναμείξεις, ομόκεντρα περιγράμματα, πινελιές και άλλα αντικείμενα του CDR που το MID Canvas δεν διαβάζει ακόμη
 @msg	CDR fountain, pattern, texture and PostScript fills were left out	παραλείφθηκαν τα διαβαθμισμένα γεμίσματα και τα γεμίσματα μοτίβου, υφής και PostScript του CDR
-@msg	colors in CDR color models studioMID Illustration doesn't read were opened as black	τα χρώματα σε χρωματικά μοντέλα του CDR που δεν διαβάζει το studioMID Illustration ανοίχτηκαν ως μαύρα
+@msg	colors in CDR color models MID Canvas doesn't read were opened as black	τα χρώματα σε χρωματικά μοντέλα του CDR που δεν διαβάζει το MID Canvas ανοίχτηκαν ως μαύρα
 @msg	CDR library colors that the drawing stores only by number were opened as black spot colors	τα χρώματα βιβλιοθήκης του CDR που το σχέδιο αποθηκεύει μόνο με αριθμό ανοίχτηκαν ως μαύρα πλακάτα χρώματα
 @msg	CDR outline arrowheads were left out	παραλείφθηκαν οι αιχμές βελών των γραμμών περιγράμματος του CDR
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	δεν εφαρμόστηκαν τα περιβλήματα του CDR, και τα σχήματα κάτω από αυτά διατηρούν τα περιγράμματά τους
@@ -6082,9 +6082,9 @@ variable-list-end	{0}, {1}	{0} και {1}
 @msg	damaged parts of the drawing were left out	παραλείφθηκαν κατεστραμμένα τμήματα του σχεδίου
 @msg	CDR pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	οι σελίδες του CDR με μήκος πάνω από 163.830 pt ανοίχτηκαν σε αυτό το μήκος και το γραφικό κοντά στα άκρα τους βρίσκεται έξω από τον πίνακα σχεδίασης
 @msg	this CMX file can't be read ({why})	δεν είναι δυνατή η ανάγνωση αυτού του αρχείου CMX ({why})
-@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects studioMID Illustration doesn't read yet were left out	παραλείφθηκαν κείμενα, εικόνες, ορθογώνια, ελλείψεις, διαδρομές αποκοπής και άλλα αντικείμενα του CMX που το studioMID Illustration δεν διαβάζει ακόμη
+@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects MID Canvas doesn't read yet were left out	παραλείφθηκαν κείμενα, εικόνες, ορθογώνια, ελλείψεις, διαδρομές αποκοπής και άλλα αντικείμενα του CMX που το MID Canvas δεν διαβάζει ακόμη
 @msg	CMX fills other than uniform colors were left out	παραλείφθηκαν τα γεμίσματα του CMX εκτός από τα ενιαία χρώματα
-@msg	colors in CMX color models studioMID Illustration doesn't read were opened as black	τα χρώματα σε χρωματικά μοντέλα του CMX που δεν διαβάζει το studioMID Illustration ανοίχτηκαν ως μαύρα
+@msg	colors in CMX color models MID Canvas doesn't read were opened as black	τα χρώματα σε χρωματικά μοντέλα του CMX που δεν διαβάζει το MID Canvas ανοίχτηκαν ως μαύρα
 @msg	CMX library colors that the file stores only by number were opened as black spot colors	τα χρώματα βιβλιοθήκης του CMX που το αρχείο αποθηκεύει μόνο με αριθμό ανοίχτηκαν ως μαύρα πλακάτα χρώματα
 @msg	CMX outline arrowheads were left out	παραλείφθηκαν οι αιχμές βελών των γραμμών περιγράμματος του CMX
 @msg	CMX lenses were not applied	δεν εφαρμόστηκαν οι φακοί του CMX
@@ -6114,9 +6114,9 @@ variable-list-end	{0}, {1}	{0} και {1}
 @msg	{n} layers were left out (hidden layers and the layers clipped to them)	{n} επίπεδα παραλείφθηκαν (κρυφά επίπεδα και τα επίπεδα που αποκόπτονται σε αυτά)
 @msg	1 layer clipped to a fill layer that wasn't drawn was left out	1 επίπεδο που αποκόπτεται σε επίπεδο γεμίσματος που δεν σχεδιάστηκε παραλείφθηκε
 @msg	{n} layers clipped to fill layers that weren't drawn were left out	{n} επίπεδα που αποκόπτονται σε επίπεδα γεμίσματος που δεν σχεδιάστηκαν παραλείφθηκαν
-@msg	layers in blend modes studioMID Illustration doesn't have ({modes}) were merged with the layers below them	τα επίπεδα σε λειτουργίες ανάμειξης που δεν έχει το studioMID Illustration ({modes}) συγχωνεύτηκαν με τα επίπεδα από κάτω τους
-@msg	1 layer in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	1 επίπεδο σε λειτουργία ανάμειξης που δεν έχει το studioMID Illustration εισήχθη ως Κανονική: η συγχώνευση χρειάζεται περισσότερη μνήμη από όση επιτρέπεται
-@msg	{n} layers in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	{n} επίπεδα σε λειτουργίες ανάμειξης που δεν έχει το studioMID Illustration εισήχθησαν ως Κανονική: η συγχώνευση χρειάζεται περισσότερη μνήμη από όση επιτρέπεται
+@msg	layers in blend modes MID Canvas doesn't have ({modes}) were merged with the layers below them	τα επίπεδα σε λειτουργίες ανάμειξης που δεν έχει το MID Canvas ({modes}) συγχωνεύτηκαν με τα επίπεδα από κάτω τους
+@msg	1 layer in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	1 επίπεδο σε λειτουργία ανάμειξης που δεν έχει το MID Canvas εισήχθη ως Κανονική: η συγχώνευση χρειάζεται περισσότερη μνήμη από όση επιτρέπεται
+@msg	{n} layers in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	{n} επίπεδα σε λειτουργίες ανάμειξης που δεν έχει το MID Canvas εισήχθησαν ως Κανονική: η συγχώνευση χρειάζεται περισσότερη μνήμη από όση επιτρέπεται
 @msg	1 layer clipped to the layer below came in unclipped: the merge needs more memory than allowed	1 επίπεδο που αποκόπτεται στο επίπεδο από κάτω εισήχθη χωρίς αποκοπή: η συγχώνευση χρειάζεται περισσότερη μνήμη από όση επιτρέπεται
 @msg	{n} layers clipped to the layer below came in unclipped: the merge needs more memory than allowed	{n} επίπεδα που αποκόπτονται στο επίπεδο από κάτω εισήχθησαν χωρίς αποκοπή: η συγχώνευση χρειάζεται περισσότερη μνήμη από όση επιτρέπεται
 @msg	hiddenLayers applies to a PSD file placed with layers: true	το hiddenLayers ισχύει για αρχείο PSD που τοποθετείται με layers: true
@@ -6177,10 +6177,10 @@ variable-list-end	{0}, {1}	{0} και {1}
 @msg	`{path}` goes with `{key}`: "assign" only	το `{path}` συνδυάζεται μόνο με `{key}`: "assign"
 	The pasted colors come from a document whose {model} profile is “{from}”; this document's is “{to}”.	Τα χρώματα που επικολλήθηκαν προέρχονται από έγγραφο με προφίλ {model} «{from}»· το προφίλ αυτού του εγγράφου είναι «{to}».
 	System Title Bar	Γραμμή τίτλου συστήματος
-	studioMID Illustration Title Bar on Every Desktop	Γραμμή τίτλου του studioMID Illustration σε κάθε επιφάνεια εργασίας
+	MID Canvas Title Bar on Every Desktop	Γραμμή τίτλου του MID Canvas σε κάθε επιφάνεια εργασίας
 	The VECTORCRAFT_TITLEBAR environment variable chooses the title bar while it is set.	Όσο είναι ορισμένη, η μεταβλητή περιβάλλοντος VECTORCRAFT_TITLEBAR επιλέγει τη γραμμή τίτλου.
 	System Title Bar takes precedence over this option while it is on.	Όσο είναι ενεργή, η Γραμμή τίτλου συστήματος υπερισχύει αυτής της επιλογής.
-	This desktop draws the window's title bar with this option on or off while studioMID Illustration Title Bar on Every Desktop is off.	Όσο η Γραμμή τίτλου του studioMID Illustration σε κάθε επιφάνεια εργασίας είναι ανενεργή, αυτή η επιφάνεια εργασίας σχεδιάζει τη γραμμή τίτλου του παραθύρου, είτε αυτή η επιλογή είναι ενεργή είτε όχι.
+	This desktop draws the window's title bar with this option on or off while MID Canvas Title Bar on Every Desktop is off.	Όσο η Γραμμή τίτλου του MID Canvas σε κάθε επιφάνεια εργασίας είναι ανενεργή, αυτή η επιφάνεια εργασίας σχεδιάζει τη γραμμή τίτλου του παραθύρου, είτε αυτή η επιλογή είναι ενεργή είτε όχι.
 	Value Axis	Άξονας τιμών
 	On Left Side	Στην αριστερή πλευρά
 	On Right Side	Στη δεξιά πλευρά
@@ -6243,7 +6243,7 @@ variable-list-end	{0}, {1}	{0} και {1}
 	Low-Latency Drawing	Σχεδίαση χαμηλής καθυστέρησης
 	Ruler Origin	Αρχή χαράκων
 	Reset Ruler Origin	Επαναφορά αρχής χαράκων
-@msg	the compressed file unpacks to more than studioMID Illustration reads ({_1} MB of document, {_2} MB per image)	το αποσυμπιεσμένο αρχείο υπερβαίνει τα όρια ανάγνωσης του studioMID Illustration ({_1} MB ανά έγγραφο, {_2} MB ανά εικόνα)
+@msg	the compressed file unpacks to more than MID Canvas reads ({_1} MB of document, {_2} MB per image)	το αποσυμπιεσμένο αρχείο υπερβαίνει τα όρια ανάγνωσης του MID Canvas ({_1} MB ανά έγγραφο, {_2} MB ανά εικόνα)
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	το έγγραφο είναι πολύ μεγάλο για συμπιεσμένη αποθήκευση ({0}): αποθηκεύστε το με απενεργοποιημένη τη Χρήση συμπίεσης
 @msg	the file stopped being read (please report this bug)	η ανάγνωση του αρχείου διακόπηκε (αναφέρετε το σφάλμα)
 	Concentric Dividers:	Ομόκεντρα διαχωριστικά:
@@ -6377,7 +6377,7 @@ variable-list-end	{0}, {1}	{0} και {1}
 @msg	EPS doesn't take it (see document.formats)	το EPS δεν τη δέχεται (δείτε document.formats)
 @msg	DXF doesn't take it (see document.formats)	το DXF δεν τη δέχεται (δείτε document.formats)
 @msg	{name} must be {range} (got {v})	το {name} πρέπει να είναι {range} (δόθηκε {v})
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	Ο αρχικός επεξεργαστής γραφικών δεν μπόρεσε να εμφανίσει το παράθυρο και το studioMID Illustration επανεκκίνησε στον {summary} (Ρυθμίσεις › Επιδόσεις › Επεξεργαστής γραφικών › Αυτόματο: χρησιμοποιεί αυτόν που οδηγεί την οθόνη σας)
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	Ο αρχικός επεξεργαστής γραφικών δεν μπόρεσε να εμφανίσει το παράθυρο και το MID Canvas επανεκκίνησε στον {summary} (Ρυθμίσεις › Επιδόσεις › Επεξεργαστής γραφικών › Αυτόματο: χρησιμοποιεί αυτόν που οδηγεί την οθόνη σας)
 @msg	Sent “{title}” to {to}	Το “{title}” στάλθηκε: {to}
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	Το “{title}” στάλθηκε: {to}. Απάντηση της ουράς εκτύπωσης: {note}
 @msg	the default printer	προεπιλεγμένος εκτυπωτής
@@ -6459,7 +6459,7 @@ arrowhead	Feather	Φτερό
 	DWG (use DXF)	DWG (χρησιμοποιήστε DXF)
 	Default Graphic Style	Προεπιλεγμένο στυλ γραφικών
 	Diamond (open)	Ρόμβος (ανοιχτός)
-	Differences from studioMID Illustration Default:	Διαφορές από τις προεπιλογές studioMID Illustration:
+	Differences from MID Canvas Default:	Διαφορές από τις προεπιλογές MID Canvas:
 	Differences from [Default]:	Διαφορές από την [Προεπιλογή]:
 	Do Not Scale	Χωρίς κλιμάκωση
 	Don't include profiles	Να μη συμπεριληφθούν προφίλ
@@ -6510,7 +6510,7 @@ arrowhead	Feather	Φτερό
 	Include tagged source profiles	Συμπερίληψη προφίλ πηγής με ετικέτα
 	Inserting, deleting and rotating pages	Εισαγωγή, διαγραφή και περιστροφή σελίδων
 	Joins:	Συνδέσεις:
-	Keeps the document editable: studioMID Illustration reopens the PDF with nothing lost. For files you'll edit again.	Διατηρεί το έγγραφο επεξεργάσιμο: το studioMID Illustration ανοίγει ξανά το PDF χωρίς απώλειες. Για αρχεία που θα επεξεργαστείτε ξανά.
+	Keeps the document editable: MID Canvas reopens the PDF with nothing lost. For files you'll edit again.	Διατηρεί το έγγραφο επεξεργάσιμο: το MID Canvas ανοίγει ξανά το PDF χωρίς απώλειες. Για αρχεία που θα επεξεργαστείτε ξανά.
 	Kite	Χαρταετός
 	LF (macOS, Linux)	LF (macOS, Linux)
 	Lab Spot Colors	Πλακάτα χρώματα Lab
@@ -6541,7 +6541,7 @@ arrowhead	Feather	Φτερό
 	Outlined Text	Κείμενο ως περιγράμματα
 	PRs	Αιτήματα συγχώνευσης
 	Page Cover 1640×624	Εξώφυλλο σελίδας 1640×624
-	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Μέρος του ArtCraft. MIT ή Apache-2.0. Γραμματοσειρές: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Εικονίδια: Lucide (ISC) + studioMID Illustration.
+	MID Canvas, based on MID Canvas by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + MID Canvas.	Μέρος του ArtCraft. MIT ή Apache-2.0. Γραμματοσειρές: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Εικονίδια: Lucide (ISC) + MID Canvas.
 	Pattern Swatches	Δείγματα μοτίβων
 	Pentagram	Πεντάγραμμο
 	Photo Low Fidelity	Φωτογραφία χαμηλής πιστότητας
@@ -6644,12 +6644,12 @@ arrowhead	Feather	Φτερό
 	Unsorted	Χωρίς ταξινόμηση
 	Up (right reading)	Επάνω (ανάγνωση από δεξιά)
 	Variation	Παραλλαγή
-	studioMID Illustration Default	Προεπιλογή studioMID Illustration
-	studioMID Illustration Defaults	Προεπιλογές studioMID Illustration
-	studioMID Illustration Generic CMYK (SWOP-like)	Γενικό CMYK του studioMID Illustration (τύπου SWOP)
-	studioMID Illustration Coated CMYK (FOGRA51)	CMYK επιχρισμένου χαρτιού του studioMID Illustration (FOGRA51)
-	studioMID Illustration Uncoated CMYK (FOGRA52)	CMYK μη επιχρισμένου χαρτιού του studioMID Illustration (FOGRA52)
-	studioMID Illustration Swatches (.vcswatches)	Δείγματα χρωμάτων studioMID Illustration (.vcswatches)
+	MID Canvas Default	Προεπιλογή MID Canvas
+	MID Canvas Defaults	Προεπιλογές MID Canvas
+	MID Canvas Generic CMYK (SWOP-like)	Γενικό CMYK του MID Canvas (τύπου SWOP)
+	MID Canvas Coated CMYK (FOGRA51)	CMYK επιχρισμένου χαρτιού του MID Canvas (FOGRA51)
+	MID Canvas Uncoated CMYK (FOGRA52)	CMYK μη επιχρισμένου χαρτιού του MID Canvas (FOGRA52)
+	MID Canvas Swatches (.vcswatches)	Δείγματα χρωμάτων MID Canvas (.vcswatches)
 	Vertical Align	Κατακόρυφη στοίχιση
 	Vertical Area Type	Κατακόρυφο κείμενο περιοχής
 	Vertical Type	Κατακόρυφο κείμενο
@@ -6672,7 +6672,7 @@ arrowhead	Feather	Φτερό
 	[PDF/X-4:2010]	[PDF/X-4:2010]
 	[Press Quality]	[Ποιότητα τυπογραφείου]
 	[Smallest File Size]	[Ελάχιστο μέγεθος αρχείου]
-	[studioMID Illustration Default]	[Προεπιλογή studioMID Illustration]
+	[MID Canvas Default]	[Προεπιλογή MID Canvas]
 	of	από
 	x Height	Ύψος x
 	Em Box Height	Ύψος τετραγώνου em
@@ -8639,7 +8639,7 @@ breakText	Glyphs	Γλύφοι
 	Assamese	Ασαμικά
 	Konkani	Κονκανικά
 	Sindhi	Σίντι
-	studioMID Illustration {release} and later (version {n})	studioMID Illustration {release} και νεότερες (έκδοση {n})
+	MID Canvas {release} and later (version {n})	MID Canvas {release} και νεότερες (έκδοση {n})
 # Document Tools add-on: Export All Open Documents (#4920).
 	Export All Open Documents as PDF	Εξαγωγή όλων των ανοιχτών εγγράφων ως PDF
 	Export All Open Documents as SVG	Εξαγωγή όλων των ανοιχτών εγγράφων ως SVG
@@ -8812,21 +8812,21 @@ breakText	Glyphs	Γλύφοι
 # Copy Troubleshooting Info
 	Copy Troubleshooting Info	Αντιγραφή πληροφοριών αντιμετώπισης προβλημάτων
 @msg	Copied the troubleshooting info	Οι πληροφορίες αντιμετώπισης προβλημάτων αντιγράφηκαν
-@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Η τελευταία συνεδρία του studioMID Illustration σταμάτησε να αποκρίνεται πριν κλείσει. Βοήθεια › Αντιγραφή πληροφοριών αντιμετώπισης προβλημάτων αντιγράφει τις λεπτομέρειες για αναφορά σφάλματος
+@msg	The last session of MID Canvas stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Η τελευταία συνεδρία του MID Canvas σταμάτησε να αποκρίνεται πριν κλείσει. Βοήθεια › Αντιγραφή πληροφοριών αντιμετώπισης προβλημάτων αντιγράφει τις λεπτομέρειες για αναφορά σφάλματος
 
 # Safe Mode
 	Safe Mode…	Ασφαλής λειτουργία…
 	Safe Mode	Ασφαλής λειτουργία
 	Help › Safe Mode…	Βοήθεια › Ασφαλής λειτουργία…
 	Enable on Re-launch	Ενεργοποίηση στην επόμενη εκκίνηση
-	The last launch of studioMID Illustration stopped while the plug-in {name} was loading. It may not be what stopped it.	Η τελευταία εκκίνηση του studioMID Illustration σταμάτησε ενώ φορτωνόταν το πρόσθετο {name}. Ίσως δεν είναι αυτό η αιτία.
+	The last launch of MID Canvas stopped while the plug-in {name} was loading. It may not be what stopped it.	Η τελευταία εκκίνηση του MID Canvas σταμάτησε ενώ φορτωνόταν το πρόσθετο {name}. Ίσως δεν είναι αυτό η αιτία.
 	Disable and Continue	Απενεργοποίηση και συνέχεια
 	Start Normally	Κανονική εκκίνηση
 	Start in Safe Mode	Εκκίνηση σε ασφαλή λειτουργία
-	studioMID Illustration is in Safe Mode: no plug-ins load or run until it starts normally.	Το studioMID Illustration είναι σε ασφαλή λειτουργία: κανένα πρόσθετο δεν φορτώνεται ούτε εκτελείται μέχρι να ξεκινήσει κανονικά.
+	MID Canvas is in Safe Mode: no plug-ins load or run until it starts normally.	Το MID Canvas είναι σε ασφαλή λειτουργία: κανένα πρόσθετο δεν φορτώνεται ούτε εκτελείται μέχρι να ξεκινήσει κανονικά.
 	Disabled plug-ins	Απενεργοποιημένα πρόσθετα
 	No plug-ins are disabled.	Δεν υπάρχουν απενεργοποιημένα πρόσθετα.
-@msg	Safe Mode is on: plug-ins don't load or run until studioMID Illustration starts normally	Η ασφαλής λειτουργία είναι ενεργή: τα πρόσθετα δεν φορτώνονται ούτε εκτελούνται μέχρι το studioMID Illustration να ξεκινήσει κανονικά
+@msg	Safe Mode is on: plug-ins don't load or run until MID Canvas starts normally	Η ασφαλής λειτουργία είναι ενεργή: τα πρόσθετα δεν φορτώνονται ούτε εκτελούνται μέχρι το MID Canvas να ξεκινήσει κανονικά
 @msg	give `id` or `file` (see plugin.safeMode)	δώστε `id` ή `file` (δείτε plugin.safeMode)
 @msg	that plug-in isn't disabled (see plugin.safeMode)	αυτό το πρόσθετο δεν είναι απενεργοποιημένο (δείτε plugin.safeMode)
 @msg	Couldn't save the disabled plug-ins for the next launch	Δεν ήταν δυνατή η αποθήκευση των απενεργοποιημένων πρόσθετων για την επόμενη εκκίνηση
@@ -9009,7 +9009,7 @@ breakText	Glyphs	Γλύφοι
 @msg	The 3D shadow is too complex; turn Shadows off or simplify the art	Η σκιά 3D είναι πολύ σύνθετη· απενεργοποιήστε τις «Σκιές» ή απλοποιήστε το σχέδιο
 @msg	The shape contains invalid coordinates	Το σχήμα περιέχει μη έγκυρες συντεταγμένες
 @msg	Too many Revolve faces for visibility evaluation	Πάρα πολλές έδρες περιστροφής για τον έλεγχο ορατότητας
-@msg	studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	Το studioMID Illustration διαβάζει το πολύ {ASE_MAX_ENTRIES} χρώματα και ομάδες από ένα αρχείο ανταλλαγής δειγμάτων, και αυτή η βιβλιοθήκη έχει {entries}
+@msg	MID Canvas reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	Το MID Canvas διαβάζει το πολύ {ASE_MAX_ENTRIES} χρώματα και ομάδες από ένα αρχείο ανταλλαγής δειγμάτων, και αυτή η βιβλιοθήκη έχει {entries}
 @msg	WebP encoding failed: {e}	Η κωδικοποίηση WebP απέτυχε: {e}
 @msg	WebP encoding failed: the image is too large for lossy WebP: lower the resolution or choose Lossless	Η κωδικοποίηση WebP απέτυχε: η εικόνα είναι πολύ μεγάλη για WebP με απώλειες: μειώστε την ανάλυση ή επιλέξτε Χωρίς απώλειες
 @msg	[{j}] `{_1}`: {why}	[{j}] `{_1}`: {why}

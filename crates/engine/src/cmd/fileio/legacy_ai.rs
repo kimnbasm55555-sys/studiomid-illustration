@@ -114,8 +114,8 @@ fn see_through(cmd: &str, p: &Value) -> Result<SeeThrough> {
     }
 }
 
-/// What the format loses against a studioMID Illustration document, reported with every save.
-const FIDELITY: &str = "a legacy .ai (version 7) keeps layers, groups, compound paths, clipping groups, type, colours, gradients and images, not the rest: save as studioMID Illustration to keep everything editable";
+/// What the format loses against a MID Canvas document, reported with every save.
+const FIDELITY: &str = "a legacy .ai (version 7) keeps layers, groups, compound paths, clipping groups, type, colours, gradients and images, not the rest: save as MID Canvas to keep everything editable";
 const FLATTENED: &str =
     "transparent images (see-through pixels, opacity or a blending mode) are flattened with the art under them into opaque images";
 const OMITTED: &str = "transparent images (see-through pixels, opacity or a blending mode) are left out";

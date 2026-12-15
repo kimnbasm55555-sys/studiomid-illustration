@@ -6,7 +6,7 @@
 //!
 //! Behavior reference: the help page
 //! <https://helpx.adobe.com/illustrator/desktop/design-with-text/edit-format-text/use-kinsoku-for-japanese-line-breaking.html>.
-//! The name rules, the limits and Hard as the set a deleted set's paragraphs take are studioMID Illustration's
+//! The name rules, the limits and Hard as the set a deleted set's paragraphs take are MID Canvas's
 //! own.
 
 use std::collections::HashMap;

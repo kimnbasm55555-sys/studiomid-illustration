@@ -19,7 +19,7 @@ use crate::{VectorcraftApp, script_runs, scripts_menu};
 fn ctx() -> egui::Context {
     thread_local!(static CTX: egui::Context = {
         let ctx = crate::testing::ui_context();
-        Host::builder(AppInfo { id: "vectorcraft", name: "studioMID Illustration", version: "0" }).jobs(Arc::new(ThreadJobs)).install(&ctx);
+        Host::builder(AppInfo { id: "vectorcraft", name: "MID Canvas", version: "0" }).jobs(Arc::new(ThreadJobs)).install(&ctx);
         ctx
     });
     CTX.with(Clone::clone)
@@ -263,7 +263,7 @@ fn the_read_after_a_script_that_left_the_folder_asks_for_a_frame() {
     // The reads' lanes wait until the test runs them, so the test knows when the read has ended.
     let jobs = Arc::new(ManualJobs::new());
     let held = crate::testing::ui_context();
-    Host::builder(AppInfo { id: "vectorcraft", name: "studioMID Illustration", version: "0" }).jobs(jobs.clone()).install(&held);
+    Host::builder(AppInfo { id: "vectorcraft", name: "MID Canvas", version: "0" }).jobs(jobs.clone()).install(&held);
     app.ui_ctx = Some(held.clone());
     let gone = write(&dir, "gone.js", DRAW);
     scripts_menu::refresh(&app, &held);

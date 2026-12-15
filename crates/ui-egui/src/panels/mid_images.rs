@@ -1,0 +1,156 @@
+//! studioMID: the Images panel, a tab beside Properties, Layers and Libraries: the MID image bank by category.
+//! Categories marked with a heart stand first; the others follow by group, a line between groups. A category shows
+//! its pictures; a click places one in the document. The catalog and the pictures come from the MID page
+//! ([`crate::mid_host`]).
+
+use craft::ui::buttons::Link;
+use craft::ui::contract::{Props as _, Show as _, clicked};
+use craft::ui::display::{Shade, Text};
+use craft::ui::style::TypeRole;
+use egui::Ui;
+use serde_json::json;
+
+use crate::VectorcraftApp;
+use crate::mid_host::{self, ImageCategory};
+
+/// A thumbnail's side in the category grid.
+const THUMB: f32 = 84.0;
+
+/// The panel's body.
+pub fn show(app: &mut VectorcraftApp, ui: &mut Ui) {
+    let (loaded, groups, open) = mid_host::with(|h| (h.images_loaded, h.groups.clone(), h.category.clone()));
+    ui.add_space(4.0);
+    if !loaded {
+        let _ = Text::new(tl!("The image bank opens with MID Canvas on the studioMID site. Its list is loading…")).shade(Shade::Muted).show(ui);
+        return;
+    }
+    let all: Vec<&ImageCategory> = groups.iter().flat_map(|g| &g.categories).collect();
+    if let Some(category) = open.as_deref().and_then(|id| all.iter().find(|c| c.id == id)) {
+        category_view(app, ui, category);
+        return;
+    }
+    let mut favorites = app.ui.mid_favorites.clone();
+    let mut chosen = None;
+    egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| {
+        let marked: Vec<&ImageCategory> =
+            favorites.iter().filter_map(|k| k.strip_prefix("image:")).filter_map(|id| all.iter().find(|c| c.id == id).copied()).collect();
+        if !marked.is_empty() {
+            let _ = Text::new(tl!("Favorites")).role(TypeRole::BodyStrong).show(ui);
+            for c in marked {
+                category_row(ui, c, &mut favorites, &mut chosen);
+            }
+            ui.add_space(6.0);
+        }
+        for group in &groups {
+            ui.separator();
+            let _ = Text::new(group.name.clone()).role(TypeRole::BodyStrong).show(ui);
+            for c in &group.categories {
+                category_row(ui, c, &mut favorites, &mut chosen);
+            }
+            ui.add_space(4.0);
+        }
+        if groups.is_empty() {
+            let _ = Text::new(tl!("The image bank has no categories yet.")).shade(Shade::Muted).show(ui);
+        }
+    });
+    app.ui.mid_favorites = favorites;
+    if let Some(id) = chosen {
+        mid_host::with(|h| h.category = Some(id));
+    }
+}
+
+/// A category's row: its heart, then its name and how many pictures it has, which opens it.
+fn category_row(ui: &mut Ui, c: &ImageCategory, favorites: &mut Vec<String>, chosen: &mut Option<String>) {
+    let key = mid_host::image_fav_key(&c.id);
+    let _ = ui.horizontal(|ui| {
+        let on = favorites.contains(&key);
+        let hover = if on { tl!("Remove from favorites") } else { tl!("Add to favorites: it moves to the top") };
+        if mid_host::heart(ui, on, 16.0, &hover) {
+            mid_host::toggle_favorite(favorites, &key);
+        }
+        let label = format!("{} ({})", c.name, c.items.len());
+        if clicked(&Link::new(label).id_salt(("mid-image-category", c.id.as_str())).show(ui)) {
+            *chosen = Some(c.id.clone());
+        }
+    });
+}
+
+/// An open category: a way back to the list, its name with its heart, then its pictures in a grid.
+fn category_view(app: &mut VectorcraftApp, ui: &mut Ui, c: &ImageCategory) {
+    mid_host::want_thumbs(&c.id);
+    let mut favorites = app.ui.mid_favorites.clone();
+    let mut back = false;
+    let _ = ui.horizontal(|ui| {
+        back = clicked(&Link::new(tl!("← All categories")).id_salt("mid-image-back").show(ui));
+    });
+    let _ = ui.horizontal(|ui| {
+        let key = mid_host::image_fav_key(&c.id);
+        let on = favorites.contains(&key);
+        let hover = if on { tl!("Remove from favorites") } else { tl!("Add to favorites: it moves to the top") };
+        if mid_host::heart(ui, on, 18.0, &hover) {
+            mid_host::toggle_favorite(&mut favorites, &key);
+        }
+        let _ = Text::new(c.name.clone()).role(TypeRole::BodyStrong).show(ui);
+    });
+    app.ui.mid_favorites = favorites;
+    ui.add_space(4.0);
+    if c.items.is_empty() {
+        let _ = Text::new(tl!("This category has no pictures yet.")).shade(Shade::Muted).show(ui);
+    } else {
+        let _ = Text::new(tl!("Click a picture to put it in the document.")).role(TypeRole::Caption).shade(Shade::Muted).show(ui);
+        ui.add_space(4.0);
+        let thumbs = mid_host::with(|h| c.items.iter().map(|i| h.thumbs.get(&i.id).cloned()).collect::<Vec<_>>());
+        let across = ((ui.available_width() + 6.0) / (THUMB + 6.0)).floor().max(1.0) as usize;
+        egui::ScrollArea::vertical().auto_shrink([false, false]).show(ui, |ui| {
+            for (row, items) in c.items.chunks(across).enumerate() {
+                let _ = ui.horizontal_top(|ui| {
+                    for (col, item) in items.iter().enumerate() {
+                        let bytes = &thumbs[row * across + col];
+                        let _ = ui.allocate_ui_with_layout(egui::vec2(THUMB, THUMB + 30.0), egui::Layout::top_down(egui::Align::Center), |ui| {
+                            let (rect, response) = ui.allocate_exact_size(egui::vec2(THUMB, THUMB), egui::Sense::click());
+                            let painter = ui.painter();
+                            painter.rect_filled(rect, 2.0, egui::Color32::WHITE);
+                            match bytes.as_deref().and_then(|b| mid_host::texture(ui.ctx(), &format!("image-{}", item.id), b)) {
+                                Some(t) => {
+                                    let [w, h] = t.size();
+                                    let scale = (THUMB - 8.0) / (w.max(h).max(1) as f32);
+                                    let size = egui::vec2(w as f32 * scale, h as f32 * scale);
+                                    let at = egui::Rect::from_center_size(rect.center(), size);
+                                    painter.image(
+                                        t.id(),
+                                        at,
+                                        egui::Rect::from_min_max(egui::pos2(0.0, 0.0), egui::pos2(1.0, 1.0)),
+                                        egui::Color32::WHITE,
+                                    );
+                                }
+                                None => {
+                                    painter.text(
+                                        rect.center(),
+                                        egui::Align2::CENTER_CENTER,
+                                        "…",
+                                        egui::FontId::proportional(14.0),
+                                        egui::Color32::GRAY,
+                                    );
+                                }
+                            }
+                            let stroke = if response.hovered() {
+                                ui.visuals().selection.stroke
+                            } else {
+                                egui::Stroke::new(1.0, egui::Color32::from_gray(110))
+                            };
+                            ui.painter().rect_stroke(rect, 2.0, stroke, egui::StrokeKind::Inside);
+                            if response.on_hover_text(&item.name).clicked() {
+                                mid_host::send(json!({ "act": "image-place", "category": c.id, "id": item.id }));
+                            }
+                            ui.add(egui::Label::new(egui::RichText::new(&item.name).small()).truncate());
+                        });
+                    }
+                });
+                ui.add_space(6.0);
+            }
+        });
+    }
+    if back {
+        mid_host::with(|h| h.category = None);
+    }
+}

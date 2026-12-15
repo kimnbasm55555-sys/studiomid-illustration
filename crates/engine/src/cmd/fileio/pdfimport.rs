@@ -56,7 +56,7 @@ pub struct LoadOptions {
     /// The encoding names in a `.ai` or EPS's editing data are read in when they aren't UTF-8
     /// (`legacyNameEncoding`).
     pub legacy_names: vectorcraft_eps::NameEncoding,
-    /// A PDF or `.ai` saved with Preserve Editing opens from the studioMID Illustration document it carries;
+    /// A PDF or `.ai` saved with Preserve Editing opens from the MID Canvas document it carries;
     /// off, it opens as another app would open it, from the editing copy of its art or its pages.
     pub native: bool,
     /// Each page of a PDF opens as a placed document linked to that page of its file, on an
@@ -167,7 +167,7 @@ impl LoadOptions {
             trust_editing_data,
             embedded_fonts,
             legacy_names,
-            // The command's opt-out also skips the embedded studioMID Illustration document.
+            // The command's opt-out also skips the embedded MID Canvas document.
             native: editing_data,
             link_pages,
             path: None,
@@ -175,7 +175,7 @@ impl LoadOptions {
     }
 
     /// Does the document read only part of the file, or read it differently (a page range, another
-    /// box, a password, without its hidden layers, without the studioMID Illustration document it carries, its
+    /// box, a password, without its hidden layers, without the MID Canvas document it carries, its
     /// pages linked)? Writing it back would lose the rest, so Save doesn't (it asks for a name).
     pub fn is_partial(&self) -> bool {
         self.pages.is_some()

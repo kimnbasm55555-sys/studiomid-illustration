@@ -70,7 +70,7 @@ pub fn about_info(app: &mut VectorcraftApp) -> AboutInfo {
     let discord = discord_url(app);
     let links = crate::community::link_urls(app).map(|(label, url)| AboutLink::new(tl!(label), url));
     let mut built_with =
-        tl!("studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).").to_string();
+        tl!("MID Canvas. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).").to_string();
     // The GPU the window renders with, for bug reports (Preferences › Performance picks it).
     if let Some(adapter) = &app.graphics_adapter {
         built_with.push('\n');

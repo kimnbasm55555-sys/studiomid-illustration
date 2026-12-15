@@ -1,14 +1,14 @@
-//! Host modes: a page that runs studioMID Illustration (in an `<iframe>`, or in its own document) opens files
+//! Host modes: a page that runs MID Canvas (in an `<iframe>`, or in its own document) opens files
 //! in it and stores what it saves instead of the browser downloading them. The messages and the
 //! two transports are `craft-web-host`'s (storytold/craft-libs#358), the contract every Craft app's
-//! web build speaks, with the `vectorcraft:` prefix; this module is studioMID Illustration's part of it. The
+//! web build speaks, with the `vectorcraft:` prefix; this module is MID Canvas's part of it. The
 //! protocol for page authors is `docs/web-embed.md`.
 //!
 //! - `?host=parent` (an `<iframe>`) talks to the same-origin parent over `postMessage`;
 //!   `data-host="page"` on the canvas (the page's own document) uses `CustomEvent`s on the canvas.
 //!   With no parent, or a parent on another origin, there is no bridge: the normal app, with
 //!   downloads.
-//! - `vectorcraft:ready` once the app runs: send a file now. studioMID Illustration reads bytes, so it says
+//! - `vectorcraft:ready` once the app runs: send a file now. MID Canvas reads bytes, so it says
 //!   `file: false`.
 //! - `vectorcraft:open` (from the host) opens the file as `window.vectorcraft.openFile` does: as the
 //!   page's script, so what needs the person (installing a plug-in) still waits for them. One with
@@ -16,7 +16,7 @@
 //!   `vectorcraft:failed` before it is copied, and so is one the app hasn't the memory to copy or
 //!   whose bytes it couldn't read (`craft_web_host`'s `FileData::bytes`). An `ArrayBuffer` the
 //!   page had already transferred away isn't heard at all.
-//! - `vectorcraft:save` (to the host) carries every file studioMID Illustration would otherwise download
+//! - `vectorcraft:save` (to the host) carries every file MID Canvas would otherwise download
 //!   (Save, Save As, exports), each under its own name; a save is done once it is posted. The
 //!   shell's downloads and the file service's page saves (`BrowserFiles::page_saves`) both send it
 //!   through `web::page_save`, where the page's own `window.vectorcraft.captureDownloads(true)`
@@ -34,7 +34,7 @@ pub(crate) const MAX_OPEN_BYTES: usize = 512 << 20;
 /// Why a file the host sent wasn't opened.
 #[derive(Debug, Clone, Copy, PartialEq)]
 pub(crate) enum Refusal {
-    /// Sent as a `File` or `Blob`, which studioMID Illustration doesn't read.
+    /// Sent as a `File` or `Blob`, which MID Canvas doesn't read.
     NotBytes,
     /// Longer than [`MAX_OPEN_BYTES`]: `size` bytes.
     TooLarge { size: f64 },
@@ -48,10 +48,10 @@ pub(crate) enum Refusal {
 /// start `fonts:`, which the host contract keeps for a refused font list.
 pub(crate) fn refused_text(name: &str, why: Refusal) -> String {
     let why = match why {
-        Refusal::NotBytes => "studioMID Illustration opens a file sent as `bytes`, not as `file`".to_string(),
+        Refusal::NotBytes => "MID Canvas opens a file sent as `bytes`, not as `file`".to_string(),
         Refusal::TooLarge { size } => format!("its {size} bytes are over the {} MiB a host can open", MAX_OPEN_BYTES >> 20),
-        Refusal::NoMemory { size } => format!("studioMID Illustration hasn't the memory for its {size} bytes"),
-        Refusal::Unreadable => "studioMID Illustration couldn't read its `bytes`".to_string(),
+        Refusal::NoMemory { size } => format!("MID Canvas hasn't the memory for its {size} bytes"),
+        Refusal::Unreadable => "MID Canvas couldn't read its `bytes`".to_string(),
     };
     format!("vectorcraft:open {name}: {why}")
 }
@@ -71,7 +71,7 @@ mod bridge {
     use super::{MAX_OPEN_BYTES, Refusal, refused_text};
     use crate::web::Inbox;
 
-    /// The page hosting studioMID Illustration, kept across graphics restarts.
+    /// The page hosting MID Canvas, kept across graphics restarts.
     #[derive(Clone)]
     pub(crate) struct Bridge {
         /// Made again on the new canvas after a graphics restart, in page mode ([`Self::move_to`]).
@@ -84,7 +84,7 @@ mod bridge {
 
     impl Bridge {
         /// The bridge for this page, hearing the host's files into `inbox`, or `None` when
-        /// studioMID Illustration isn't hosted ([`Host::connect`]). Connecting also routes the file service's
+        /// MID Canvas isn't hosted ([`Host::connect`]). Connecting also routes the file service's
         /// saves to the page (`craft_web_host::files::page_save`).
         pub(crate) fn connect(canvas: &web_sys::HtmlCanvasElement, inbox: Inbox) -> Option<Self> {
             let bridge = Self { host: Rc::new(RefCell::new(Host::connect(super::APP, canvas)?)), inbox, ctx: Rc::default() };
@@ -101,9 +101,9 @@ mod bridge {
             self.host().listen(move |message| match message {
                 Message::Open { name, data } => bridge.open(name.as_deref(), &data),
                 Message::AttachPdf { name, .. } => {
-                    bridge.refuse(&format!("vectorcraft:attach-pdf {name}: studioMID Illustration opens a PDF with vectorcraft:open; it attaches no pages"))
+                    bridge.refuse(&format!("vectorcraft:attach-pdf {name}: MID Canvas opens a PDF with vectorcraft:open; it attaches no pages"))
                 }
-                // `host` (what the host supports) changes nothing. studioMID Illustration takes no host fonts,
+                // `host` (what the host supports) changes nothing. MID Canvas takes no host fonts,
                 // and the contract lets such an app ignore `fonts`. It hands nothing off and
                 // sends no save ids, so no `saved` or `handoff-done` answers anything.
                 Message::Host { .. } | Message::Fonts { .. } | Message::Saved { .. } | Message::HandoffDone { .. } => {}
@@ -126,7 +126,7 @@ mod bridge {
 
         fn open(&self, name: Option<&str>, data: &FileData) {
             let Some(name) = name else {
-                self.refuse("vectorcraft:open needs the file's `name`: studioMID Illustration opens a file by its extension");
+                self.refuse("vectorcraft:open needs the file's `name`: MID Canvas opens a file by its extension");
                 return;
             };
             // Copied before the inbox is locked: the lock is never held across a call into the page.

@@ -1,7 +1,7 @@
 # Czech (cs) catalog. Same format as zh-hant.tsv:  context <TAB> source <TAB> translation
 # (empty context = a plain UI string; `@id` = a command id; `@plural` = "one|few|other" forms).
 #
-# Clean-room: every entry is written from the meaning of studioMID Illustration's English label, following
+# Clean-room: every entry is written from the meaning of MID Canvas's English label, following
 # common Czech desktop-software conventions (commands in the infinitive, menus as nouns); no other
 # application's Czech localisation was consulted or copied.
 #
@@ -23,7 +23,7 @@
 	Paste Design	Vložit návrh
 	Select Unused	Vybrat nepoužité
 	Glowing Edges…	Zářící okraje…
-	About studioMID Illustration	O aplikaci studioMID Illustration
+	About MID Canvas	O aplikaci MID Canvas
 	Align to Path	Zarovnat k cestě
 	Cut Path at Selected Anchor Points	Rozdělit cestu ve vybraných kotevních bodech
 	Join Our Discord	Připojit se k našemu Discordu
@@ -33,7 +33,7 @@
 	Medium Dark	Středně tmavý
 	Medium Light	Středně světlý
 	Light	Světlý
-	Quit studioMID Illustration	Ukončit studioMID Illustration
+	Quit MID Canvas	Ukončit MID Canvas
 # Artwork drag between document tabs.
 	Drop Artwork	Umístit grafiku
 @id	language.name	Čeština
@@ -140,7 +140,7 @@
 # Import Shortcut Set (Keyboard Shortcuts › Import…, File › Open of a .kys file) and its commands.
 	Import Shortcut Set	Importovat sadu klávesových zkratek
 	Import Shortcut Set…	Importovat sadu klávesových zkratek…
-	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	Každá položka souboru je přiřazena k nástroji, příkazu nebo panelu VectorCraftu. Zkontrolujte přiřazení a doplňte, co zbývá.
+	Each entry of the file is matched to a MID Canvas tool, command or panel. Check the matches and answer what is left.	Každá položka souboru je přiřazena k nástroji, příkazu nebo panelu VectorCraftu. Zkontrolujte přiřazení a doplňte, co zbývá.
 	Keys	Klávesy
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	Soubor ukládá klávesy a modifikátory jako kódy. Zkontrolujte navržené významy a doplňte ty, které zatím nejsou známé.
 	Click, then press the key this code stands for (Esc cancels)	Klikněte a stiskněte klávesu, kterou tento kód označuje (Esc zruší)
@@ -150,7 +150,7 @@
 	not known yet	zatím není známo
 	Shortcuts	Zkratky
 	In the File	V souboru
-	In studioMID Illustration	Ve VectorCraftu
+	In MID Canvas	Ve VectorCraftu
 	Needs Attention Only	Jen řádky vyžadující pozornost
 	Ready	Připraveno
 	Needs a choice	Vyžaduje volbu
@@ -159,7 +159,7 @@
 	Tools take a single key (optionally with Shift)	Nástroje používají jedinou klávesu (volitelně se Shift)
 	A later row takes this shortcut	Tuto zkratku přebírá pozdější řádek
 	Same item as a later row	Stejná položka jako v pozdějším řádku
-	Start from studioMID Illustration Defaults	Vycházet z výchozích zkratek VectorCraftu
+	Start from MID Canvas Defaults	Vycházet z výchozích zkratek VectorCraftu
 	Add to the Current Shortcuts	Přidat k aktuálním zkratkám
 	Remember My Choices	Zapamatovat si moje volby
 	{ready} of {total} ready	Připraveno {ready} z {total}
@@ -174,7 +174,7 @@
 	Forget Import Matches	Zapomenout přiřazení z importů
 @plural	agrees with {n} default shortcut|agrees with {n} default shortcuts	shoduje se s {n} výchozí zkratkou|shoduje se s {n} výchozími zkratkami|shoduje se s {n} výchozími zkratkami
 @plural	{n} part of the file wasn't read|{n} parts of the file weren't read	{n} část souboru nebyla přečtena|{n} části souboru nebyly přečteny|{n} částí souboru nebylo přečteno
-@msg	This shortcut file is in a form studioMID Illustration can't read.	Tento soubor klávesových zkratek je ve formátu, který studioMID Illustration neumí přečíst.
+@msg	This shortcut file is in a form MID Canvas can't read.	Tento soubor klávesových zkratek je ve formátu, který MID Canvas neumí přečíst.
 @msg	not a shortcut set: the text doesn't start with a slash name and an opening brace	nejde o sadu klávesových zkratek: text nezačíná názvem s lomítkem a otevírací složenou závorkou
 	Preferences…	Předvolby…
 	Object	Objekt
@@ -674,9 +674,9 @@
 	Working CMYK	Pracovní CMYK
 	RGB	RGB
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
-	studioMID Illustration Generic CMYK (SWOP-like)	studioMID Illustration obecný CMYK (podobný SWOP)
-	studioMID Illustration Coated CMYK (FOGRA51)	studioMID Illustration natíraný CMYK (FOGRA51)
-	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration nenatíraný CMYK (FOGRA52)
+	MID Canvas Generic CMYK (SWOP-like)	MID Canvas obecný CMYK (podobný SWOP)
+	MID Canvas Coated CMYK (FOGRA51)	MID Canvas natíraný CMYK (FOGRA51)
+	MID Canvas Uncoated CMYK (FOGRA52)	MID Canvas nenatíraný CMYK (FOGRA52)
 	Legacy Macintosh RGB (Gamma 1.8)	Starší Macintosh RGB (gama 1,8)
 	Internet Standard RGB (sRGB)	Standardní internetové RGB (sRGB)
 	Monitor RGB	RGB monitoru
@@ -982,10 +982,10 @@
 	Symbol Libraries	Knihovny symbolů
 	Help	Nápověda
 	studioMID Website	Web ArtCraft
-	studioMID Illustration Beta	studioMID Illustration na getartcraft.com
-	Source code	studioMID Illustration na GitHubu
+	MID Canvas	MID Canvas na getartcraft.com
+	Source code	MID Canvas na GitHubu
 	Search Commands…	Hledat příkazy…
-	studioMID Illustration Help…	Nápověda studioMID Illustration…
+	MID Canvas Help…	Nápověda MID Canvas…
 	Auto Color	Automatická barva
 	Automatic	Automaticky
 	Isolate Selected Group	Izolovat vybranou skupinu
@@ -1054,7 +1054,7 @@
 
 # The macOS menu bar (native_menu): the app and Window menus' system items, Settings pages.
 	Services	Služby
-	Hide studioMID Illustration	Skrýt studioMID Illustration
+	Hide MID Canvas	Skrýt MID Canvas
 	Hide Others	Skrýt ostatní
 	Minimize	Minimalizovat
 	Zoom	Zvětšení
@@ -1136,10 +1136,10 @@
 	Stained Glass…	Vitráž…
 	Texturizer…	Texturovač…
 	System Title Bar	Systémové záhlaví okna
-	studioMID Illustration Title Bar on Every Desktop	Záhlaví okna VectorCraftu v každém desktopovém prostředí
+	MID Canvas Title Bar on Every Desktop	Záhlaví okna VectorCraftu v každém desktopovém prostředí
 	The VECTORCRAFT_TITLEBAR environment variable chooses the title bar while it is set.	Dokud je proměnná prostředí VECTORCRAFT_TITLEBAR nastavena, záhlaví okna volí ona.
 	System Title Bar takes precedence over this option while it is on.	Dokud je Systémové záhlaví okna zapnuté, má přednost před touto volbou.
-	This desktop draws the window's title bar with this option on or off while studioMID Illustration Title Bar on Every Desktop is off.	Dokud je Záhlaví okna VectorCraftu v každém desktopovém prostředí vypnuté, toto desktopové prostředí kreslí záhlaví okna bez ohledu na to, zda je tato volba zapnutá.
+	This desktop draws the window's title bar with this option on or off while MID Canvas Title Bar on Every Desktop is off.	Dokud je Záhlaví okna VectorCraftu v každém desktopovém prostředí vypnuté, toto desktopové prostředí kreslí záhlaví okna bez ohledu na to, zda je tato volba zapnutá.
 	Exit	Ukončit
 	Distort	Zkreslení
 	Diffuse Glow…	Rozptýlená záře…
@@ -2612,8 +2612,8 @@ digits	Malayalam	Malajálamské
 
 # Dialogs
 	Graphics: {adapter}	Grafika: {adapter}
-	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Součást ArtCraft. MIT OR Apache-2.0. Písma: Source Sans 3, Inter, JetBrains Mono (OFL). Ikony: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Součást ArtCraft. MIT OR Apache-2.0. Písma: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikony: Lucide (ISC) + studioMID Illustration.
+	MID Canvas. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Součást ArtCraft. MIT OR Apache-2.0. Písma: Source Sans 3, Inter, JetBrains Mono (OFL). Ikony: Lucide (ISC) + MID Canvas.
+	MID Canvas, based on MID Canvas by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + MID Canvas.	Součást ArtCraft. MIT OR Apache-2.0. Písma: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikony: Lucide (ISC) + MID Canvas.
 	Version {version} — open-source vector illustration in pure Rust.	Verze {version} — open-source vektorová ilustrace v čistém Rustu.
 	Align to Page	Zarovnat ke stránce
 	Smooth Color	Plynulá barva
@@ -2987,7 +2987,7 @@ digits	Malayalam	Malajálamské
 @plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read	Nepodařilo se přečíst {n} složku nebo soubor|Nepodařilo se přečíst {n} složky nebo soubory|Nepodařilo se přečíst {n} složek nebo souborů
 	The search stopped at its limit: search a smaller folder.	Hledání se zastavilo na limitu: prohledejte menší složku.
 	Copy only fonts you own or are licensed to install.	Kopírujte jen písma, která vlastníte nebo máte licenci instalovat.
-	studioMID Illustration copies the fonts to {folder}.	studioMID Illustration zkopíruje písma do {folder}.
+	MID Canvas copies the fonts to {folder}.	MID Canvas zkopíruje písma do {folder}.
 @plural	Apply to All ({n} more missing)|Apply to All ({n} more missing)	Použít na všechny (chybí ještě {n})|Použít na všechny (chybí ještě {n})|Použít na všechny (chybí ještě {n})
 	Ignore	Ignorovat
 	Linked File Not Found	Propojený soubor nebyl nalezen
@@ -3081,7 +3081,7 @@ digits	Malayalam	Malajálamské
 	On: one locked object showing the document, updated when it changes.	Zapnuto: jeden zamčený objekt zobrazující dokument, aktualizovaný při jeho změně.
 	Off: an editable copy of its art, embedded in this document.	Vypnuto: upravitelná kopie jeho kresby vložená do tohoto dokumentu.
 	Images: link to the file instead of only embedding it.	Obrázky: propojit se souborem místo pouhého vložení.
-	studioMID Illustration documents: one locked object, updated when the file changes.	Dokumenty studioMID Illustration: jeden zamčený objekt, aktualizovaný při změně souboru.
+	MID Canvas documents: one locked object, updated when the file changes.	Dokumenty MID Canvas: jeden zamčený objekt, aktualizovaný při změně souboru.
 	Alignment:	Zarovnání:
 	Applies when the linked file is relinked or updated.	Platí při opětovném propojení nebo aktualizaci propojeného souboru.
 	Bounds (Fill Proportionally)	Hranice (vyplnit proporcionálně)
@@ -3184,7 +3184,7 @@ digits	Malayalam	Malajálamské
 	A new preset starting from the selected one	Nové přednastavení vycházející z vybraného
 	Differences from {preset}:	Rozdíly oproti {preset}:
 	Differences from [Default]:	Rozdíly oproti [Výchozí]:
-	Differences from studioMID Illustration Default:	Rozdíly oproti přednastavení Výchozí studioMID Illustration:
+	Differences from MID Canvas Default:	Rozdíly oproti přednastavení Výchozí MID Canvas:
 	Edit…	Upravit…
 	None.	Žádné.
 	Presets:	Přednastavení:
@@ -3262,7 +3262,7 @@ digits	Malayalam	Malajálamské
 	3 Color Job	Zakázka se 3 barvami
 	Recover Documents	Obnovit dokumenty
 	Restored documents open unsaved: save them to keep them.	Obnovené dokumenty se otevřou neuložené: pokud je chcete zachovat, uložte je.
-	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration se minule neukončil normálně. Tyto dokumenty měly neuložené změny:
+	MID Canvas didn't quit normally last time. These documents had unsaved changes:	MID Canvas se minule neukončil normálně. Tyto dokumenty měly neuložené změny:
 	Do you want to save the changes you made to “{name}”?	Chcete uložit změny provedené v dokumentu „{name}“?
 	Don't Save	Neukládat
 	Your changes will be lost if you don't save them.	Pokud změny neuložíte, budou ztraceny.
@@ -3332,7 +3332,7 @@ antiAlias	Sharp	Ostré
 	Color images	Barevné obrazy
 	Compatibility:	Kompatibilita:
 	PDF 1.7	PDF 1.7
-	studioMID Illustration Default	Výchozí studioMID Illustration
+	MID Canvas Default	Výchozí MID Canvas
 	High Quality Print	Tisk ve vysoké kvalitě
 	[High Quality Print]	[Tisk ve vysoké kvalitě]
 	Press Quality	Kvalita pro tiskový stroj
@@ -3345,7 +3345,7 @@ antiAlias	Sharp	Ostré
 	[PDF/X-3:2002]	[PDF/X-3:2002]
 	PDF/X-4:2010	PDF/X-4:2010
 	[PDF/X-4:2010]	[PDF/X-4:2010]
-	Keeps the document editable: studioMID Illustration reopens the PDF with nothing lost. For files you'll edit again.	Zachová možnost úprav dokumentu: studioMID Illustration znovu otevře PDF bez ztráty dat. Pro soubory, které budete znovu upravovat.
+	Keeps the document editable: MID Canvas reopens the PDF with nothing lost. For files you'll edit again.	Zachová možnost úprav dokumentu: MID Canvas znovu otevře PDF bez ztráty dat. Pro soubory, které budete znovu upravovat.
 	Compress text and line art	Komprimovat text a perokresbu
 	Compression	Komprese
 	Compression › Color › Above Ppi	Komprese › Barevné › Nad ppi
@@ -3426,14 +3426,14 @@ antiAlias	Sharp	Ostré
 	A File…	Soubor…
 	GPL palettes keep solid colours only, as RGB.	Palety GPL uchovávají pouze plné barvy, a to jako RGB.
 	Save Swatch Library	Uložit knihovnu vzorníku
-	studioMID Illustration Swatches (.vcswatches)	Vzorník studioMID Illustration (.vcswatches)
+	MID Canvas Swatches (.vcswatches)	Vzorník MID Canvas (.vcswatches)
 	Save To:	Uložit do:
 	Saved to User Defined: {}	Uloženo do uživatelských knihoven: {}
 	Selected Swatches Only	Pouze vybrané položky vzorníku
 	Selected Swatches Only (0)	Pouze vybrané položky vzorníku (0)
 	User Defined Libraries	Uživatelské knihovny
 	Copy Report	Kopírovat zprávu
-	studioMID Illustration read this script without running it.	studioMID Illustration tento skript přečetl, aniž by ho spustil.
+	MID Canvas read this script without running it.	MID Canvas tento skript přečetl, aniž by ho spustil.
 	Needs nothing beyond plain JavaScript	Nepotřebuje nic kromě běžného JavaScriptu
 	Needs the script language's own objects or directives	Potřebuje vlastní objekty nebo direktivy skriptovacího jazyka
 	Needs the document model	Potřebuje model dokumentu
@@ -4626,7 +4626,7 @@ axis	Both	Obě
 	Print as Bitmap	Tisknout jako bitmapu
 	Draft	Koncept
 	Default	Výchozí
-	[studioMID Illustration Default]	[Výchozí studioMID Illustration]
+	[MID Canvas Default]	[Výchozí MID Canvas]
 	Magenta	Purpurová
 	Page	Stránka
 	Print Tiling	Dlaždice tisku
@@ -4746,7 +4746,7 @@ effect	Regular	Pravidelný
 	Quickly start a new file	Rychle začít nový soubor
 	Recent Files	Nedávné soubory
 	Vector illustration — fast, open, scriptable.	Vektorová ilustrace — rychlá, otevřená, skriptovatelná.
-	Welcome to studioMID Illustration	Vítejte ve VectorCraftu
+	Welcome to MID Canvas	Vítejte ve VectorCraftu
 	studioMID website	Web ArtCraft
 	Discord	Discord
 	Join our Discord	Připojit se k našemu Discordu
@@ -4794,9 +4794,9 @@ font-technology	Variable	Variabilní
 	Installed plug-in {}	Nainstalován zásuvný modul {}
 	Revert to the saved version of “{name}”?	Vrátit se k uložené verzi dokumentu „{name}“?
 	Replace “{name}”, the file this document was opened from?	Nahradit „{name}“, soubor, ze kterého byl tento dokument otevřen?
-	Opening it left out what studioMID Illustration can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Při otevírání bylo vynecháno, co studioMID Illustration zatím neumí přečíst ({what}), takže nahrazením se to nenávratně ztratí. Chcete-li to zachovat, uložte dokument pod jiným názvem.
+	Opening it left out what MID Canvas can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Při otevírání bylo vynecháno, co MID Canvas zatím neumí přečíst ({what}), takže nahrazením se to nenávratně ztratí. Chcete-li to zachovat, uložte dokument pod jiným názvem.
 	“{name}” already exists. Replace it?	„{name}“ již existuje. Nahradit?
-	The name in the save panel was “{typed}”; studioMID Illustration added the file type's extension. Replacing the file overwrites its contents.	Název v panelu ukládání byl „{typed}“ a studioMID Illustration přidal příponu typu souboru. Nahrazením souboru se přepíše jeho obsah.
+	The name in the save panel was “{typed}”; MID Canvas added the file type's extension. Replacing the file overwrites its contents.	Název v panelu ukládání byl „{typed}“ a MID Canvas přidal příponu typu souboru. Nahrazením souboru se přepíše jeho obsah.
 	Saved {path}	Uloženo: {path}
 	Saving	Ukládání
 	Saving {}	Ukládání {}
@@ -4818,7 +4818,7 @@ font-technology	Variable	Variabilní
 	Dashed Line	Čárkovaná čára
 	Panel menu	Nabídka panelu
 	Unembed…	Zrušit vložení…
-	Applies the next time studioMID Illustration starts.	Projeví se při příštím spuštění VectorCraftu.
+	Applies the next time MID Canvas starts.	Projeví se při příštím spuštění VectorCraftu.
 	Enable Contextual Task Bar	Povolit kontextový panel úloh
 	Next	Další
 	OK	OK
@@ -4908,11 +4908,11 @@ font-technology	Variable	Variabilní
 	Snaps drawing, moving and scaling to the grid's subdivisions, even while the grid is hidden; while it is on, Snap to Pixel does not apply.	Přichytává kreslení, přesouvání a změnu velikosti k dělení mřížky, i když je mřížka skrytá; dokud je zapnuto, Přichytávat k obrazovým bodům se neuplatní.
 	The color of guides that are not selected; an artboard with a Guide Label draws its own guides in the label's color instead.	Barva vodítek, která nejsou vybraná; pracovní plocha se Štítkem vodítek kreslí svá vodítka v barvě štítku.
 	Draws guides as solid lines or as dots, including the guides already in the document.	Kreslí vodítka jako plné čáry nebo jako tečky, včetně vodítek, která už v dokumentu jsou.
-	With this on, guides are locked when studioMID Illustration starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Je-li zapnuto, vodítka jsou při spuštění VectorCraftu zamknutá; změna této volby je hned zamkne nebo odemkne a Zobrazení › Vodítka › Zamknout vodítka zámek dál mění.
+	With this on, guides are locked when MID Canvas starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Je-li zapnuto, vodítka jsou při spuštění VectorCraftu zamknutá; změna této volby je hned zamkne nebo odemkne a Zobrazení › Vodítka › Zamknout vodítka zámek dál mění.
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	Je-li zapnuto, podržení Cmd/Ctrl na začátku tažení z pravítka vytvoří vodítko jen na aktivní pracovní ploše, nebo s nástrojem Pracovní plocha vodítko celého plátna.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	Barva mřížky; čáry mezi hlavními čarami mřížky se kreslí ve slabším odstínu této barvy.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	Kreslí mřížku jako čáry, nebo jako tečky podél hlavních čar mřížky v každém dělení.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	Vzdálenost mezi hlavními čarami mřížky ve všech otevřených dokumentech i v nových; dokument VectorCraftu se otevře s mřížkou, se kterou byl uložen.
+	The distance between major gridlines, in every open document and in new ones; a MID Canvas document opens with the grid it was saved with.	Vzdálenost mezi hlavními čarami mřížky ve všech otevřených dokumentech i v nových; dokument VectorCraftu se otevře s mřížkou, se kterou byl uložen.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Na kolik dílů se dělí každý hlavní čtverec mřížky; Přichytávat k mřížce přichytává k těmto dílům, i když jejich čáry při daném zvětšení nejsou vidět.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	Kreslí mřížku za kresbou; je-li vypnuto, kreslí se mřížka přes ni.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	V náhledu obrazových bodů při zvětšení 600 % a více ukazuje aktivní zobrazení přes kresbu čáru na okraji každého obrazového bodu dokumentu.
@@ -4943,8 +4943,8 @@ font-technology	Variable	Variabilní
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	V desktopové verzi se zásuvné moduly .wasm z této složky načtou při spuštění a po klepnutí na OK s novou složkou zde, kromě nouzového režimu; webová verze je nenačítá.
 	Normal keeps each plug-in's own limits; with Large, a plug-in filter or command may run at least 250 million instructions besides those for its input. The time limit stays the same.	Normální zachová vlastní limity každého zásuvného modulu; s volbou Velké může filtr nebo příkaz zásuvného modulu provést nejméně 250 milionů instrukcí navíc k těm pro svůj vstup. Časový limit zůstává stejný.
 	How many instructions each run of a plug-in object filter may use; Large allows more than Normal with the same 60-second limit. Heavy filters keep their own budget.	Kolik instrukcí smí použít každé spuštění filtru objektů ze zásuvného modulu; Velké povoluje víc než Normální při stejném limitu 60 sekund. Náročné filtry si ponechají vlastní rozpočet.
-	The first scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	První volba odkládacího disku: Startup, None nebo cesta ke složce; studioMID Illustration ji uloží, ale odkládací disky zatím nepoužívá.
-	The second scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	Druhá volba odkládacího disku: Startup, None nebo cesta ke složce; studioMID Illustration ji uloží, ale odkládací disky zatím nepoužívá.
+	The first scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	První volba odkládacího disku: Startup, None nebo cesta ke složce; MID Canvas ji uloží, ale odkládací disky zatím nepoužívá.
+	The second scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	Druhá volba odkládacího disku: Startup, None nebo cesta ke složce; MID Canvas ji uloží, ale odkládací disky zatím nepoužívá.
 	How light or dark the interface is.	Jak světlé nebo tmavé je rozhraní.
 	The set of colors the interface is drawn in.	Sada barev, kterými se rozhraní vykresluje.
 	The color of controls that are on, chosen or focused; the menu is dimmed while the Color Scheme has an accent of its own.	Barva ovládacích prvků, které jsou zapnuté, zvolené nebo mají fokus; nabídka je ztlumená, dokud má Barevné schéma vlastní barvu zvýraznění.
@@ -4953,10 +4953,10 @@ font-technology	Variable	Variabilní
 	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.	Zobrazuje název každé skupiny nástrojů nad jejími nástroji v panelu nástrojů; při vypnutí skupiny následují jedna za druhou bez ničeho mezi nimi.
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	Dokumenty, které od teď otevřete nebo vytvoříte, se otevírají jako karty; při vypnutí se každý otevře v plovoucím okně. Už otevřené dokumenty zůstanou, kde jsou.
 	Makes the document tabs taller and their names larger.	Karty dokumentů budou vyšší a jejich názvy větší.
-	From the next start, the system draws the window's title bar where studioMID Illustration would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	Od příštího spuštění kreslí záhlaví okna systém tam, kde by jinak studioMID Illustration kreslil své vlastní; v Linuxu a systémech BSD má přednost proměnná VECTORCRAFT_TITLEBAR.
-	From the next start, studioMID Illustration draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	Od příštího spuštění kreslí studioMID Illustration záhlaví okna i tam, kde by ho kreslilo pracovní prostředí, pokud není zapnuté Systémové záhlaví okna nebo ho nevolí proměnná VECTORCRAFT_TITLEBAR.
+	From the next start, the system draws the window's title bar where MID Canvas would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	Od příštího spuštění kreslí záhlaví okna systém tam, kde by jinak MID Canvas kreslil své vlastní; v Linuxu a systémech BSD má přednost proměnná VECTORCRAFT_TITLEBAR.
+	From the next start, MID Canvas draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	Od příštího spuštění kreslí MID Canvas záhlaví okna i tam, kde by ho kreslilo pracovní prostředí, pokud není zapnuté Systémové záhlaví okna nebo ho nevolí proměnná VECTORCRAFT_TITLEBAR.
 	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.	Zvětší nebo zmenší rozhraní; kresba na plátně si při stejném zvětšení zachová velikost.
-	The tool pointers studioMID Illustration draws grow and shrink with UI Scaling; off, they keep their size.	Ukazatele nástrojů, které kreslí studioMID Illustration, se zvětšují a zmenšují s Měřítkem rozhraní; při vypnutí si zachovají velikost.
+	The tool pointers MID Canvas draws grow and shrink with UI Scaling; off, they keep their size.	Ukazatele nástrojů, které kreslí MID Canvas, se zvětšují a zmenšují s Měřítkem rozhraní; při vypnutí si zachovají velikost.
 	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	Jazyk rozhraní; Automaticky použije jazyk systému. Dialog přepne jazyk, jakmile nějaký zvolíte.
 	Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate.	Animované zvětšení funguje, jen když je toto zapnuto; při vypnutí je Animované zvětšení zašedlé a zvětšování není animované.
 	The wheel's zoom glides in, and the Zoom tool zooms as you drag sideways or hold it down; off, the Zoom tool zooms to the area you drag across.	Zvětšení kolečkem plynule dojede a Nástroj Lupa zvětšuje, když táhnete do strany nebo ho podržíte; při vypnutí Nástroj Lupa zvětší oblast, přes kterou táhnete.
@@ -4966,7 +4966,7 @@ font-technology	Variable	Variabilní
 	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.	Od příštího spuštění okno zobrazuje snímky bez čekání na obnovení displeje, nejvýše 240 za sekundu; vypnuto, tempo určuje displej. Režim zobrazení nastavený při spuštění má přednost.
 	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.	Nejvyšší počet kroků zpět, které si každý dokument ponechá; nižší číslo po klepnutí na OK odstraní nejstarší kroky. Kroky mohou zmizet i dříve, když zabírají příliš paměti.
 	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.	Ukazuje, jak se kresba mění, zatímco táhnete; při vypnutí sledují tažení obrysy a kresba se změní, až pustíte. Vodítko z pravítka se při tažení pohybuje vždy.
-	How many worker threads draw the artwork; -1 uses one fewer than the cores studioMID Illustration may use, at most 8, and 0 uses none. The web version always uses none.	Kolik pracovních vláken kreslí kresbu; -1 použije o jedno méně, než je jader, která studioMID Illustration smí použít, nejvýše 8, a 0 žádné. Webová verze nepoužívá žádné.
+	How many worker threads draw the artwork; -1 uses one fewer than the cores MID Canvas may use, at most 8, and 0 uses none. The web version always uses none.	Kolik pracovních vláken kreslí kresbu; -1 použije o jedno méně, než je jader, která MID Canvas smí použít, nejvýše 8, a 0 žádné. Webová verze nepoužívá žádné.
 	From the next start on a Wayland desktop, X11 (XWayland) opens the window through XWayland; the other choices do so only when a pen is attached.	Od příštího spuštění na ploše Wayland otevře X11 (XWayland) okno přes XWayland; ostatní volby tak učiní, jen když je připojeno pero.
 	From the next start, the desktop version shows frames without waiting for the display's refresh, at most 240 a second; off, the display paces them.	Od příštího spuštění zobrazuje desktopová verze snímky bez čekání na obnovení displeje, nejvýše 240 za sekundu; při vypnutí určuje tempo displej.
 	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	Větší rozpočet pětinásobně zvyšuje základní počet instrukcí každého spuštění filtru objektů a ponechává stejný příděl na bajt vstupu; těžké filtry, živé efekty, exportéry a importéry si ponechávají vlastní limity.
@@ -4975,24 +4975,24 @@ font-technology	Variable	Variabilní
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	V desktopové verzi se exporty do souborů a balíčky zapisují na pozadí, zatímco dál upravujete, kromě 3D exportů; při vypnutí na ně čekáte.
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	Každých pár minut uloží kopii pro obnovení každého dokumentu s neuloženými změnami od jeho poslední kopie; při vypnutí se pravidelné kopie nedělají.
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	Kolik minut uplyne mezi kopiemi pro obnovení, dokud je zapnuto Automaticky ukládat data pro obnovení.
-	On the desktop, the folder recovery copies are kept in; leave it blank for studioMID Illustration's own folder. The web version keeps them in the browser.	V desktopové verzi složka, kde se kopie pro obnovení uchovávají; nechte ji prázdnou pro vlastní složku VectorCraftu. Webová verze je uchovává v prohlížeči.
+	On the desktop, the folder recovery copies are kept in; leave it blank for MID Canvas's own folder. The web version keeps them in the browser.	V desktopové verzi složka, kde se kopie pro obnovení uchovávají; nechte ji prázdnou pro vlastní složku VectorCraftu. Webová verze je uchovává v prohlížeči.
 	No timed recovery copies are made of documents with more than 20,000 objects.	Z dokumentů s více než 20 000 objekty se pravidelné kopie pro obnovení nedělají.
-	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and studioMID Illustration still remembers up to 30.	Otevřít nedávné soubory a obrazovka Domů uvádějí nejvýše tolik nedávných souborů; 0 neuvádí žádný a studioMID Illustration si i tak pamatuje až 30.
+	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and MID Canvas still remembers up to 30.	Otevřít nedávné soubory a obrazovka Domů uvádějí nejvýše tolik nedávných souborů; 0 neuvádí žádný a MID Canvas si i tak pamatuje až 30.
 	When a document opens, a linked EPS image that shows its saved preview keeps it instead of reading the EPS file again; changed files still follow Update Links.	Při otevření dokumentu si propojený obraz EPS, který ukazuje svůj uložený náhled, tento náhled ponechá a soubor EPS znovu nečte; změněné soubory se dál řídí volbou Aktualizovat propojení.
 	In Pixel Preview, images are drawn smoothed; off, their pixels show with hard edges. Outside Pixel Preview, images are always smoothed.	V Náhledu obrazových bodů se obrazy kreslí vyhlazené; při vypnutí mají jejich obrazové body ostré hrany. Mimo Náhled obrazových bodů se obrazy vyhlazují vždy.
 	PDF Text	Text PDF
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Text PDF, který otevřete nebo vložíte, se načte jako upravitelný text nebo jako obrysy, které vypadají stejně i na počítači bez jeho písem.
 	Linked pages show the file's own text.	Propojené stránky zobrazují vlastní text souboru.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Když se propojený soubor změní, Automaticky ho načte znovu, Při změně se zeptat se vás nejdřív zeptá a Ručně ho nechá být a zobrazí upozornění ve stavovém řádku.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	V desktopové verzi složka, ve které začínají Nový ze šablony… a Uložit jako šablonu…; nechte ji prázdnou pro studioMID Illustration Templates ve vaší složce dokumentů.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for MID Canvas Templates in your documents folder.	V desktopové verzi složka, ve které začínají Nový ze šablony… a Uložit jako šablonu…; nechte ji prázdnou pro MID Canvas Templates ve vaší složce dokumentů.
 	Edit Original opens a linked file in the system's default app for its type.	Upravit originál otevře propojený soubor ve výchozí aplikaci systému pro jeho typ; při vypnutí se propojený rastrový obraz otevře v PhotoCraftu, pokud je nainstalován.
-	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Soubor uložený starší verzí VectorCraftu se otevře s [Converted] za názvem a Uložit se zeptá, kam ho uložit; při vypnutí Uložit soubor nahradí.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Soubory a šablony VectorCraftu se ukládají komprimované, a proto menší, pokud uložení neurčí jinak; uložení pro verze, které komprimované soubory neotevřou, zůstávají nekomprimovaná.
+	A file saved by an older MID Canvas version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Soubor uložený starší verzí VectorCraftu se otevře s [Converted] za názvem a Uložit se zeptá, kam ho uložit; při vypnutí Uložit soubor nahradí.
+	MID Canvas files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Soubory a šablony VectorCraftu se ukládají komprimované, a proto menší, pokud uložení neurčí jinak; uložení pro verze, které komprimované soubory neotevřou, zůstávají nekomprimovaná.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Kopírovat a Vyjmout předají ostatním aplikacím i kód SVG kresby; na desktopu se kód nekopíruje jako text, když kresba vkládá obrazy o více než 1 MiB.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	Ve Windows Kopírovat a Vyjmout předají ostatním aplikacím i PDF kresby; ostatní platformy PDF zatím nekopírují.
-	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	studioMID Illustration tuto volbu uloží, ale Kopírovat a Vyjmout zatím nepoužívají formát starší vektorové schránky.
-	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; studioMID Illustration stores the choice but does not use it yet.	Zachovat cesty nebo Zachovat vzhled a přetisky pro starší vektorovou schránku; studioMID Illustration volbu uloží, ale zatím ji nepoužívá.
-	Keep Formatting keeps the styles of text copied from studioMID Illustration type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Zachovat formátování ponechá styly textu zkopírovaného z textového objektu ve VectorCraftu při vložení do textového objektu; Zachovat prostý text mu dá styl místa, kam se vloží.
+	MID Canvas stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	MID Canvas tuto volbu uloží, ale Kopírovat a Vyjmout zatím nepoužívají formát starší vektorové schránky.
+	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; MID Canvas stores the choice but does not use it yet.	Zachovat cesty nebo Zachovat vzhled a přetisky pro starší vektorovou schránku; MID Canvas volbu uloží, ale zatím ji nepoužívá.
+	Keep Formatting keeps the styles of text copied from MID Canvas type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Zachovat formátování ponechá styly textu zkopírovaného z textového objektu ve VectorCraftu při vložení do textového objektu; Zachovat prostý text mu dá styl místa, kam se vloží.
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	Volba „Zobrazovat všechny černé jako sytou černou“ zobrazí na plátně čistou černou CMYK (jen černou barvu na 100 %) jako černou RGB; volba „Zobrazovat všechny černé přesně“ ji převede přes pracovní prostor CMYK.
 	Output All Blacks as Rich Black draws pure CMYK black as RGB black in RGB and grayscale raster exports and Print as Bitmap; it does not change vector exports, CMYK JPEG, TIFF and PSD, or other printing.	Volba „Ve výstupu všechny černé jako sytou černou“ vykreslí čistou černou CMYK jako černou RGB v rastrových exportech RGB a ve stupních šedi a při Tisknout jako bitmapu; nemění vektorové exporty, CMYK JPEG, TIFF a PSD ani jiný tisk.
 	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.	Na dotykové obrazovce přepne do dotykového pracovního prostoru; vypnutí volby nebo ztráta dotykové obrazovky vrátí pracovní prostor, ze kterého přepnul.
@@ -5682,7 +5682,7 @@ liquify-list-end	{0}, {1}	{0} a {1}
 @msg	can't encode the document: {0}	dokument nelze zakódovat: {0}
 @msg	can't parse shortcut `{c}`	klávesovou zkratku `{c}` nelze analyzovat
 @msg	can't parse shortcut `{s}` for `{k}`	klávesovou zkratku `{s}` pro `{k}` nelze analyzovat
-@msg	can't save version {0}: studioMID Illustration writes versions {MIN_VERSION} to {VERSION}	verzi {0} nelze uložit: studioMID Illustration zapisuje verze {MIN_VERSION} až {VERSION}
+@msg	can't save version {0}: MID Canvas writes versions {MIN_VERSION} to {VERSION}	verzi {0} nelze uložit: MID Canvas zapisuje verze {MIN_VERSION} až {VERSION}
 @msg	can't write .{ext} images	obrázky .{ext} nelze zapisovat
 @msg	cannot distort a zero-size bounding box	ohraničovací rámeček nulové velikosti nelze deformovat
 @msg	cannot read PDF: {0}	PDF nelze přečíst: {0}
@@ -5712,7 +5712,7 @@ liquify-list-end	{0}, {1}	{0} a {1}
 @msg	empty brush stroke	prázdný tah štětcem
 @msg	empty cutter	prázdný řezací objekt
 @msg	empty path	prázdná cesta
-@msg	file version {0} is newer than this studioMID Illustration supports ({VERSION})	verze souboru {0} je novější, než tento studioMID Illustration podporuje ({VERSION})
+@msg	file version {0} is newer than this MID Canvas supports ({VERSION})	verze souboru {0} je novější, než tento MID Canvas podporuje ({VERSION})
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	volný bod {i} potřebuje `at` [x, y] a platnou `color`
 @msg	freeform line {i} must be an array of point indices	volná čára {i} musí být pole indexů bodů
 @msg	give both `start` and `end` [x, y] (or neither)	zadejte `start` i `end` [x, y] (nebo ani jedno)
@@ -5740,9 +5740,9 @@ liquify-list-end	{0}, {1}	{0} a {1}
 @msg	{label} files hold real numbers up to {max}, and the page of artboard {n}, {side} pt long, needs larger ones: choose PDF 1.6 or later without a PDF/X standard, or a smaller artboard	soubory {label} pojmou reálná čísla nejvýše {max} a stránka pracovní plochy {n}, dlouhá {side} pt, potřebuje větší: zvolte PDF 1.6 nebo novější bez standardu PDF/X, nebo menší pracovní plochu
 @msg	invalid image data for `{0}`	neplatná obrazová data pro `{0}`
 @msg	invalid parameters for `{cmd}`: {msg}	neplatné parametry pro `{cmd}`: {msg}
-@msg	is not an image studioMID Illustration reads	není obraz, který studioMID Illustration umí přečíst
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know	používá `{at}`, které čtečka PostScriptu ve VectorCraftu nezná
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know, in {procs}	používá `{at}`, které čtečka PostScriptu ve VectorCraftu nezná, v {procs}
+@msg	is not an image MID Canvas reads	není obraz, který MID Canvas umí přečíst
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know	používá `{at}`, které čtečka PostScriptu ve VectorCraftu nezná
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know, in {procs}	používá `{at}`, které čtečka PostScriptu ve VectorCraftu nezná, v {procs}
 @msg	its Windows metafile preview was opened instead, which may simplify the art	místo něj byl otevřen jeho náhled ve formátu Windows metafile, který může kresbu zjednodušit
 @msg	its preview was placed instead, at screen resolution	místo něj byl umístěn jeho náhled v rozlišení obrazovky
 @msg	join needs open paths	spojení vyžaduje otevřené cesty
@@ -5817,7 +5817,7 @@ liquify-list-end	{0}, {1}	{0} a {1}
 @msg	no file system here	zde není souborový systém
 @msg	no file writer	chybí zápis souborů
 @msg	no files to place	žádné soubory k umístění
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` není dokument studioMID Illustration, PDF ani soubor .ai kompatibilní s PDF
+@msg	`{file}` isn't a MID Canvas document, a PDF or a PDF-compatible .ai file	`{file}` není dokument MID Canvas, PDF ani soubor .ai kompatibilní s PDF
 @msg	no format to export to	žádný formát pro export
 @msg	no free recovery area	žádná volná oblast pro obnovení
 @msg	no gradient stop or freeform point is selected	není vybrána žádná zarážka přechodu ani volný bod
@@ -5865,7 +5865,7 @@ liquify-list-end	{0}, {1}	{0} a {1}
 @msg	the action set file is larger than 8 MiB	soubor sady akcí je větší než 8 MiB
 @msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes	`{ID}`: reference by byla větší než {MAX_BYTES} bajtů
 @msg	the action set file holds more than 1,000 actions	soubor sady akcí obsahuje více než 1 000 akcí
-@msg	the action set file needs a later version of studioMID Illustration	soubor sady akcí vyžaduje novější verzi aplikace studioMID Illustration
+@msg	the action set file needs a later version of MID Canvas	soubor sady akcí vyžaduje novější verzi aplikace MID Canvas
 @msg	an action in the action set file has more than 10,000 steps	akce v souboru sady akcí má více než 10 000 kroků
 @msg	no such anchor	takový kotevní bod neexistuje
 @msg	no such artboard	taková pracovní plocha neexistuje
@@ -5905,8 +5905,8 @@ liquify-list-end	{0}, {1}	{0} a {1}
 @msg	node {_1} is not text	uzel {_1} není text
 @msg	node {_1} is on a locked artboard	uzel {_1} je na zamčené pracovní ploše
 @msg	not a DXF drawing	nejde o výkres DXF
-@msg	not a studioMID Illustration file: {0}	nejde o soubor studioMID Illustration: {0}
-@msg	not a studioMID Illustration shortcut set (missing `overrides`)	nejde o sadu klávesových zkratek studioMID Illustration (chybí `overrides`)
+@msg	not a MID Canvas file: {0}	nejde o soubor MID Canvas: {0}
+@msg	not a MID Canvas shortcut set (missing `overrides`)	nejde o sadu klávesových zkratek MID Canvas (chybí `overrides`)
 @msg	not a blend	nejde o prolnutí
 @msg	not a graphic style library (format `{_1}`)	nejde o knihovnu grafických stylů (formát `{_1}`)
 @msg	not a stored central record	nejde o uložený centrální záznam
@@ -6143,7 +6143,7 @@ liquify-list-end	{0}, {1}	{0} a {1}
 @msg	not a preferences file: no `format`	nejde o soubor předvoleb: chybí `format`
 @msg	not a preferences file: no `version`	nejde o soubor předvoleb: chybí `version`
 @msg	not a preferences file: no `prefs`	nejde o soubor předvoleb: chybí `prefs`
-@msg	the file was saved by a newer version of studioMID Illustration (version {v})	soubor byl uložen novější verzí aplikace studioMID Illustration (verze {v})
+@msg	the file was saved by a newer version of MID Canvas (version {v})	soubor byl uložen novější verzí aplikace MID Canvas (verze {v})
 @msg	the file holds no preferences	soubor neobsahuje žádné předvolby
 @msg	`{key}` names a folder, which preferences files leave out	`{key}` určuje složku a soubory předvoleb složky neobsahují
 @msg	the file is larger than 1 MB	soubor je větší než 1 MB
@@ -6261,11 +6261,11 @@ variable-list-end	{0}, {1}	{0} a {1}
 @msg	Sent to {_1}	Odesláno do {_1}
 @msg	{_1} files	Soubory {_1}
 @msg	The graphics were lost and have been restarted	Grafika byla ztracena a byla restartována
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary}	Grafický procesor zkoušený jako první nedokázal zobrazit okno, proto se studioMID Illustration znovu spustil na {summary}
-@msg	The last start of studioMID Illustration ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Poslední spuštění aplikace studioMID Illustration skončilo na {name} dřív, než se zobrazilo okno, proto se spustila na {summary}. Chcete-li tento grafický procesor zkusit znovu, změňte Předvolby › Výkon › Grafický procesor nebo ji spusťte s nastavenou proměnnou WGPU_BACKEND
-@msg	The last start of studioMID Illustration ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Poslední spuštění aplikace studioMID Illustration skončilo během zjišťování grafických procesorů, proto se spustila na {summary} jen s OpenGL. Chcete-li znovu zkusit ostatní grafická rozhraní, změňte Předvolby › Výkon › Grafický procesor nebo ji spusťte s nastavenou proměnnou WGPU_BACKEND
-@msg	Loading studioMID Illustration…	Načítání VectorCraftu…
-@msg	studioMID Illustration failed to start: {e}	studioMID Illustration se nepodařilo spustit: {e}
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary}	Grafický procesor zkoušený jako první nedokázal zobrazit okno, proto se MID Canvas znovu spustil na {summary}
+@msg	The last start of MID Canvas ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Poslední spuštění aplikace MID Canvas skončilo na {name} dřív, než se zobrazilo okno, proto se spustila na {summary}. Chcete-li tento grafický procesor zkusit znovu, změňte Předvolby › Výkon › Grafický procesor nebo ji spusťte s nastavenou proměnnou WGPU_BACKEND
+@msg	The last start of MID Canvas ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Poslední spuštění aplikace MID Canvas skončilo během zjišťování grafických procesorů, proto se spustila na {summary} jen s OpenGL. Chcete-li znovu zkusit ostatní grafická rozhraní, změňte Předvolby › Výkon › Grafický procesor nebo ji spusťte s nastavenou proměnnou WGPU_BACKEND
+@msg	Loading MID Canvas…	Načítání VectorCraftu…
+@msg	MID Canvas failed to start: {e}	MID Canvas se nepodařilo spustit: {e}
 @msg	A browser with WebGPU or WebGL2 is required.	Je potřeba prohlížeč s WebGPU nebo WebGL2.
 @msg	The graphics were lost and couldn't be restarted.	Grafika byla ztracena a nepodařilo se ji restartovat.
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Vaše neuložené změny zůstávají v tomto prohlížeči: obnovte stránku a získáte je zpět.
@@ -6299,21 +6299,21 @@ variable-list-end	{0}, {1}	{0} a {1}
 @msg	it has more than {MAX_NODES} objects	má více než {MAX_NODES} objektů
 @msg	it has no layers	nemá žádné vrstvy
 @msg	it has too many values in a row	má příliš mnoho hodnot v řadě
-@msg	it has {_1}, which studioMID Illustration doesn't read from it yet	obsahuje {_1}, což z něj studioMID Illustration zatím nečte
+@msg	it has {_1}, which MID Canvas doesn't read from it yet	obsahuje {_1}, což z něj MID Canvas zatím nečte
 @msg	its objects are nested too deeply	jeho objekty jsou vnořené příliš hluboko
 @msg	its section ending with `%{end}` doesn't end	jeho oddíl končící `%{end}` nemá konec
-@msg	brushes studioMID Illustration can't read yet were left out of the Brushes panel ({_1})	štětce, které studioMID Illustration zatím neumí načíst, byly vynechány z panelu Štětce ({_1})
+@msg	brushes MID Canvas can't read yet were left out of the Brushes panel ({_1})	štětce, které MID Canvas zatím neumí načíst, byly vynechány z panelu Štětce ({_1})
 @msg	objects with several fills or strokes, variable-width strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	objekty s více výplněmi nebo tahy, tahy s proměnnou šířkou, efekty či štětci byly načteny jako vykreslený vzhled ({_1}): jejich vzhled zatím nelze upravovat
 @msg	the name `{name}` isn't UTF-8 and was read as {label}: if it looks wrong, open the file with another legacyNameEncoding	název `{name}` není v UTF-8 a byl načten jako {label}: pokud vypadá špatně, otevřete soubor s jiným legacyNameEncoding
 @msg	the name `{name}` isn't UTF-8, and parts of it aren't valid {label} either: open the file with another legacyNameEncoding	název `{name}` není v UTF-8 a jeho části nejsou platné ani v {label}: otevřete soubor s jiným legacyNameEncoding
 @msg	more names that aren't UTF-8 were read as {label} ({count})	další názvy, které nejsou v UTF-8, byly načteny jako {label} ({count})
 @msg	gradient “{name}” isn't defined in the file: a plain colour stands in for it	přechod „{name}“ není v souboru definován: zastupuje ho plná barva
-@msg	an image studioMID Illustration can't read was left out	obrázek, který studioMID Illustration neumí přečíst, byl vynechán
+@msg	an image MID Canvas can't read was left out	obrázek, který MID Canvas neumí přečíst, byl vynechán
 @msg	graphs come in as plain art, without their data or settings	grafy se načtou jako obyčejná grafika, bez svých dat a nastavení
 @msg	an image whose data is cut short was left out	obrázek s useknutými daty byl vynechán
 @msg	an embedded image of {_1} × {_2} pixels was reduced to {_3} × {_4} pixels to keep the layers	vložený obrázek o rozměrech {_1} × {_2} pixelů byl zmenšen na {_3} × {_4} pixelů, aby se zachovaly vrstvy
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	propojené obrázky se zobrazují jako náhled v nízkém rozlišení uložený v souboru, dokud se nenajdou jejich soubory: znovu je propojte v panelu Propojení
-@msg	linked type areas past studioMID Illustration's limits were left out	propojené textové oblasti nad limity aplikace studioMID Illustration byly vynechány
+@msg	linked type areas past MID Canvas's limits were left out	propojené textové oblasti nad limity aplikace MID Canvas byly vynechány
 @msg	the Line Breaking setting of legacy type was left out	nastavení zalamování řádků textu ve starém formátu bylo vynecháno
 @msg	the Japanese layout rules of legacy type were left out	japonská pravidla sazby textu ve starém formátu byla vynechána
 @msg	type that changes writing direction inside a text object opens in the direction of its first character	text, který mění směr psaní uvnitř textového objektu, se otevře ve směru svého prvního znaku
@@ -6324,13 +6324,13 @@ variable-list-end	{0}, {1}	{0} a {1}
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	tento soubor byl uložen bez kompatibility s PDF a jeho data pro úpravy nelze přečíst ({why})
 @msg	the PDF part couldn't be read ({_1}): the file opened from its editing data	část PDF nelze přečíst ({_1}): soubor byl otevřen z jeho dat pro úpravy
 @msg	No fonts are missing in this document	V tomto dokumentu nechybí žádná písma
-@msg	studioMID Illustration doesn't search other apps' or the system's folders: {path}	studioMID Illustration neprohledává složky jiných aplikací ani systému: {path}
-@msg	studioMID Illustration doesn't search the Shared or Public folder in Users: {path}	studioMID Illustration neprohledává složku Shared ani Public ve složce Users: {path}
+@msg	MID Canvas doesn't search other apps' or the system's folders: {path}	MID Canvas neprohledává složky jiných aplikací ani systému: {path}
+@msg	MID Canvas doesn't search the Shared or Public folder in Users: {path}	MID Canvas neprohledává složku Shared ani Public ve složce Users: {path}
 @msg	{path} is not a folder	{path} není složka
 @msg	the search couldn't start: try again in a moment	hledání nelze spustit: zkuste to za chvíli znovu
 @msg	searching a folder isn't available on the web	prohledávání složky není na webu k dispozici
 @msg	every search thread stopped on an internal error (please report this bug)	všechna vlákna hledání se zastavila na vnitřní chybě (nahlaste prosím tuto chybu)
-@msg	studioMID Illustration's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	složka Fonts VectorCraftu zde není nastavena: nastavuje ji desktopová aplikace a vectorcraft-cli
+@msg	MID Canvas's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	složka Fonts VectorCraftu zde není nastavena: nastavuje ji desktopová aplikace a vectorcraft-cli
 @msg	choose the font files to add	vyberte soubory písem, které chcete přidat
 @msg	not a file	nejde o soubor
 @msg	not a font file	nejde o soubor písma
@@ -6388,11 +6388,11 @@ variable-list-end	{0}, {1}	{0} a {1}
 @msg	the HEIC or HEIF file can't be read	soubor HEIC nebo HEIF nelze přečíst
 @msg	the HEIC or HEIF file holds a kind of image that can't be read	soubor HEIC nebo HEIF obsahuje druh obrázku, který nelze přečíst
 @msg	HEIC and HEIF images can't be opened in this build	obrázky HEIC a HEIF nelze v tomto sestavení otevřít
-@msg	CDR {version} drawings can't be opened: studioMID Illustration reads versions 1 to 27	výkresy CDR {version} nelze otevřít: studioMID Illustration čte verze 1 až 27
+@msg	CDR {version} drawings can't be opened: MID Canvas reads versions 1 to 27	výkresy CDR {version} nelze otevřít: MID Canvas čte verze 1 až 27
 @msg	this CDR drawing can't be read ({why})	tento výkres CDR nelze přečíst ({why})
-@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects studioMID Illustration doesn't read yet were left out	texty, bitmapy, prolnutí, kontury, tahy štětcem a další objekty CDR, které studioMID Illustration zatím nečte, byly vynechány
+@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects MID Canvas doesn't read yet were left out	texty, bitmapy, prolnutí, kontury, tahy štětcem a další objekty CDR, které MID Canvas zatím nečte, byly vynechány
 @msg	CDR fountain, pattern, texture and PostScript fills were left out	přechodové, vzorkové, texturové a PostScriptové výplně CDR byly vynechány
-@msg	colors in CDR color models studioMID Illustration doesn't read were opened as black	barvy v barevných modelech CDR, které studioMID Illustration nečte, byly otevřeny jako černé
+@msg	colors in CDR color models MID Canvas doesn't read were opened as black	barvy v barevných modelech CDR, které MID Canvas nečte, byly otevřeny jako černé
 @msg	CDR library colors that the drawing stores only by number were opened as black spot colors	knihovní barvy CDR, které výkres ukládá jen číslem, byly otevřeny jako černé přímé barvy
 @msg	CDR outline arrowheads were left out	šipky na obrysových čarách CDR byly vynechány
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	obálky CDR nebyly použity a tvary pod nimi si ponechávají své obrysy
@@ -6401,9 +6401,9 @@ variable-list-end	{0}, {1}	{0} a {1}
 @msg	damaged parts of the drawing were left out	poškozené části výkresu byly vynechány
 @msg	CDR pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	stránky CDR delší než 163 830 pt byly otevřeny v této délce a kresba u jejich okrajů leží mimo pracovní plochu
 @msg	this CMX file can't be read ({why})	tento soubor CMX nelze přečíst ({why})
-@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects studioMID Illustration doesn't read yet were left out	texty, obrázky, obdélníky, elipsy, ořezové cesty a další objekty CMX, které studioMID Illustration zatím nečte, byly vynechány
+@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects MID Canvas doesn't read yet were left out	texty, obrázky, obdélníky, elipsy, ořezové cesty a další objekty CMX, které MID Canvas zatím nečte, byly vynechány
 @msg	CMX fills other than uniform colors were left out	výplně CMX jiné než jednolité barvy byly vynechány
-@msg	colors in CMX color models studioMID Illustration doesn't read were opened as black	barvy v barevných modelech CMX, které studioMID Illustration nečte, byly otevřeny jako černé
+@msg	colors in CMX color models MID Canvas doesn't read were opened as black	barvy v barevných modelech CMX, které MID Canvas nečte, byly otevřeny jako černé
 @msg	CMX library colors that the file stores only by number were opened as black spot colors	knihovní barvy CMX, které soubor ukládá jen číslem, byly otevřeny jako černé přímé barvy
 @msg	CMX outline arrowheads were left out	šipky na obrysových čarách CMX byly vynechány
 @msg	CMX lenses were not applied	čočky CMX nebyly použity
@@ -6433,9 +6433,9 @@ variable-list-end	{0}, {1}	{0} a {1}
 @msg	{n} layers were left out (hidden layers and the layers clipped to them)	vynechané vrstvy: {n} (skryté vrstvy a vrstvy k nim oříznuté)
 @msg	1 layer clipped to a fill layer that wasn't drawn was left out	1 vrstva oříznutá k nevykreslené vrstvě výplně byla vynechána
 @msg	{n} layers clipped to fill layers that weren't drawn were left out	vynechané vrstvy oříznuté k nevykresleným vrstvám výplně: {n}
-@msg	layers in blend modes studioMID Illustration doesn't have ({modes}) were merged with the layers below them	vrstvy v režimech prolnutí, které studioMID Illustration nemá ({modes}), byly sloučeny s vrstvami pod nimi
-@msg	1 layer in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	1 vrstva v režimu prolnutí, který studioMID Illustration nemá, byla načtena jako Normální: sloučení potřebuje víc paměti, než je povoleno
-@msg	{n} layers in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	vrstvy v režimech prolnutí, které studioMID Illustration nemá, načtené jako Normální: {n}; sloučení potřebuje víc paměti, než je povoleno
+@msg	layers in blend modes MID Canvas doesn't have ({modes}) were merged with the layers below them	vrstvy v režimech prolnutí, které MID Canvas nemá ({modes}), byly sloučeny s vrstvami pod nimi
+@msg	1 layer in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	1 vrstva v režimu prolnutí, který MID Canvas nemá, byla načtena jako Normální: sloučení potřebuje víc paměti, než je povoleno
+@msg	{n} layers in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	vrstvy v režimech prolnutí, které MID Canvas nemá, načtené jako Normální: {n}; sloučení potřebuje víc paměti, než je povoleno
 @msg	1 layer clipped to the layer below came in unclipped: the merge needs more memory than allowed	1 vrstva oříznutá k vrstvě pod ní byla načtena bez oříznutí: sloučení potřebuje víc paměti, než je povoleno
 @msg	{n} layers clipped to the layer below came in unclipped: the merge needs more memory than allowed	vrstvy oříznuté k vrstvě pod nimi načtené bez oříznutí: {n}; sloučení potřebuje víc paměti, než je povoleno
 @msg	hiddenLayers applies to a PSD file placed with layers: true	hiddenLayers platí pro soubor PSD umístěný s layers: true
@@ -6567,7 +6567,7 @@ variable-list-end	{0}, {1}	{0} a {1}
 	All shortcuts reset to defaults.	Všechny zkratky byly obnoveny na výchozí hodnoty.
 	Imported. Press OK to keep the imported set.	Importováno. Importovanou sadu zachováte stisknutím OK.
 	⚠ {chord} was already used by {names} — it has been removed there.	Pozor: zkratka {chord} už byla použita pro {names} — tam byla odebrána.
-	studioMID Illustration Defaults	Výchozí studioMID Illustration
+	MID Canvas Defaults	Výchozí MID Canvas
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} zkratka je přiřazena více než jednou|{n} zkratky jsou přiřazeny více než jednou|{n} zkratek je přiřazeno více než jednou
 # Print dialog: overprints note and choice labels
 	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Možnost Simulovat vytiskne přetisky tak, jak je ukazuje Náhled přetisků; separace je vždy zachovávají. Přednastavení před tiskem sloučí průhlednost (soubory PostScript ji sloučí vždy).
@@ -6832,7 +6832,7 @@ file-filter	Preferences	Předvolby
 file-filter	Export presets	Přednastavení exportu
 file-filter	SVG Compressed	Komprimované SVG
 file-filter	PDF-compatible .ai	.ai kompatibilní s PDF
-file-filter	studioMID Illustration Template	Šablona studioMID Illustration
+file-filter	MID Canvas Template	Šablona MID Canvas
 file-filter	Templates	Šablony
 diagnostics	render	vykreslení
 diagnostics	ui	rozhraní
@@ -6843,7 +6843,7 @@ diagnostics	ui	rozhraní
 @plural	{n} commit|{n} commits	{n} commit|{n} commity|{n} commitů
 gradient-kind	Radial	Kruhový
 mark-style	Japanese	Japonské
-@msg	the compressed file unpacks to more than studioMID Illustration reads ({_1} MB of document, {_2} MB per image)	komprimovaný soubor se rozbalí na více, než studioMID Illustration přečte ({_1} MB dokumentu, {_2} MB na obrázek)
+@msg	the compressed file unpacks to more than MID Canvas reads ({_1} MB of document, {_2} MB per image)	komprimovaný soubor se rozbalí na více, než MID Canvas přečte ({_1} MB dokumentu, {_2} MB na obrázek)
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	dokument je příliš velký pro komprimované uložení ({0}): uložte ho s vypnutou volbou Použít kompresi
 @msg	the file stopped being read (please report this bug)	čtení souboru se přerušilo (nahlaste prosím tuto chybu)
 	Concentric Dividers:	Soustředné dělicí čáry:
@@ -6993,7 +6993,7 @@ mark-style	Japanese	Japonské
 @msg	EPS doesn't take it (see document.formats)	EPS jej nepřijímá (viz document.formats)
 @msg	DXF doesn't take it (see document.formats)	DXF jej nepřijímá (viz document.formats)
 @msg	{name} must be {range} (got {v})	{name} musí být {range} (zadáno {v})
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	Grafický procesor zkoušený jako první nedokázal zobrazit okno, proto se studioMID Illustration znovu spustil na {summary} (Nastavení › Výkon › Grafický procesor › Automaticky použije ten, který obsluhuje váš displej)
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	Grafický procesor zkoušený jako první nedokázal zobrazit okno, proto se MID Canvas znovu spustil na {summary} (Nastavení › Výkon › Grafický procesor › Automaticky použije ten, který obsluhuje váš displej)
 @msg	Sent “{title}” to {to}	“{title}” odesláno do {to}
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	“{title}” odesláno do {to}. Odpověď tiskové fronty: {note}
 @msg	the default printer	výchozí tiskárny
@@ -8644,7 +8644,7 @@ breakText	Glyphs	Glyfy
 	Assamese	Ásámština
 	Konkani	Konkánština
 	Sindhi	Sindhština
-	studioMID Illustration {release} and later (version {n})	studioMID Illustration {release} a novější (verze {n})
+	MID Canvas {release} and later (version {n})	MID Canvas {release} a novější (verze {n})
 # Document Tools add-on: Export All Open Documents (#4920).
 	Export All Open Documents as PDF	Exportovat všechny otevřené dokumenty jako PDF
 	Export All Open Documents as SVG	Exportovat všechny otevřené dokumenty jako SVG
@@ -8817,21 +8817,21 @@ breakText	Glyphs	Glyfy
 # Copy Troubleshooting Info
 	Copy Troubleshooting Info	Kopírovat informace pro řešení potíží
 @msg	Copied the troubleshooting info	Informace pro řešení potíží zkopírovány
-@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Poslední relace VectorCraftu přestala odpovídat, než se zavřela. Nápověda › Kopírovat informace pro řešení potíží zkopíruje podrobnosti pro hlášení chyby
+@msg	The last session of MID Canvas stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Poslední relace VectorCraftu přestala odpovídat, než se zavřela. Nápověda › Kopírovat informace pro řešení potíží zkopíruje podrobnosti pro hlášení chyby
 
 # Safe Mode
 	Safe Mode…	Nouzový režim…
 	Safe Mode	Nouzový režim
 	Help › Safe Mode…	Nápověda › Nouzový režim…
 	Enable on Re-launch	Povolit při příštím spuštění
-	The last launch of studioMID Illustration stopped while the plug-in {name} was loading. It may not be what stopped it.	Poslední spuštění aplikace studioMID Illustration se zastavilo během načítání zásuvného modulu {name}. Tento modul nemusí být příčinou.
+	The last launch of MID Canvas stopped while the plug-in {name} was loading. It may not be what stopped it.	Poslední spuštění aplikace MID Canvas se zastavilo během načítání zásuvného modulu {name}. Tento modul nemusí být příčinou.
 	Disable and Continue	Zakázat a pokračovat
 	Start Normally	Spustit normálně
 	Start in Safe Mode	Spustit v nouzovém režimu
-	studioMID Illustration is in Safe Mode: no plug-ins load or run until it starts normally.	studioMID Illustration je v nouzovém režimu: zásuvné moduly se nenačítají ani nespouštějí, dokud se aplikace nespustí normálně.
+	MID Canvas is in Safe Mode: no plug-ins load or run until it starts normally.	MID Canvas je v nouzovém režimu: zásuvné moduly se nenačítají ani nespouštějí, dokud se aplikace nespustí normálně.
 	Disabled plug-ins	Zakázané zásuvné moduly
 	No plug-ins are disabled.	Žádné zásuvné moduly nejsou zakázány.
-@msg	Safe Mode is on: plug-ins don't load or run until studioMID Illustration starts normally	Nouzový režim je zapnutý: zásuvné moduly se nenačítají ani nespouštějí, dokud se studioMID Illustration nespustí normálně
+@msg	Safe Mode is on: plug-ins don't load or run until MID Canvas starts normally	Nouzový režim je zapnutý: zásuvné moduly se nenačítají ani nespouštějí, dokud se MID Canvas nespustí normálně
 @msg	give `id` or `file` (see plugin.safeMode)	zadejte `id` nebo `file` (viz plugin.safeMode)
 @msg	that plug-in isn't disabled (see plugin.safeMode)	tento zásuvný modul není zakázán (viz plugin.safeMode)
 @msg	Couldn't save the disabled plug-ins for the next launch	Zakázané zásuvné moduly nebylo možné uložit pro příští spuštění
@@ -8913,7 +8913,7 @@ breakText	Glyphs	Glyfy
 @msg	The 3D shadow is too complex; turn Shadows off or simplify the art	3D stín je příliš složitý; vypněte Stíny nebo zjednodušte kresbu
 @msg	The shape contains invalid coordinates	Tvar obsahuje neplatné souřadnice
 @msg	Too many Revolve faces for visibility evaluation	Rotační těleso má příliš mnoho stěn pro výpočet viditelnosti
-@msg	studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	studioMID Illustration čte ze souboru pro výměnu vzorníku nejvýše {ASE_MAX_ENTRIES} barev a skupin a tato knihovna jich má {entries}
+@msg	MID Canvas reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	MID Canvas čte ze souboru pro výměnu vzorníku nejvýše {ASE_MAX_ENTRIES} barev a skupin a tato knihovna jich má {entries}
 @msg	WebP encoding failed: {e}	kódování WebP selhalo: {e}
 @msg	WebP encoding failed: the image is too large for lossy WebP: lower the resolution or choose Lossless	kódování WebP selhalo: obrázek je pro ztrátový WebP příliš velký: snižte rozlišení nebo zvolte Bezeztrátový
 @msg	[{j}] `{_1}`: {why}	[{j}] `{_1}`: {why}
@@ -9112,7 +9112,7 @@ breakText	Glyphs	Glyfy
 @msg	JSON.stringify cannot write a structure that contains itself	JSON.stringify nemůže zapsat strukturu, která obsahuje sama sebe
 @msg	Join: a subpath went missing	Spojit: jedna dílčí cesta se ztratila
 @msg	Line Gap must be a number	Mezera řádků musí být číslo
-@msg	Lock Workspace is not available in studioMID Illustration	Zamknout pracovní prostor není ve studioMID Illustration dostupné
+@msg	Lock Workspace is not available in MID Canvas	Zamknout pracovní prostor není ve MID Canvas dostupné
 @msg	Move Panel to New Window is not available: floating panels stay in the main window	Přesunout panel do nového okna není dostupné: plovoucí panely zůstávají v hlavním okně
 @msg	Namespace.prototype.toString needs a Namespace	Namespace.prototype.toString vyžaduje Namespace
 @msg	New Document profiles need the preferences folder, which this run doesn't have	Profily nového dokumentu vyžadují složku předvoleb, kterou toto spuštění nemá
@@ -9385,7 +9385,7 @@ breakText	Glyphs	Glyfy
 @msg	`{base}` is not in the DCS file's folder	`{base}` není ve složce souboru DCS
 @msg	`{file}` has no art to place	`{file}` nemá žádnou kresbu k umístění
 @msg	`{file}` is over {_1} MB	`{file}` má více než {_1} MB
-@msg	`{f}` belongs to a studioMID Illustration that is running	`{f}` patří běžící aplikaci studioMID Illustration
+@msg	`{f}` belongs to a MID Canvas that is running	`{f}` patří běžící aplikaci MID Canvas
 @msg	`{f}` is the copy of a document open now	`{f}` je kopie právě otevřeného dokumentu
 @msg	`{id}` is no writable format (see document.formats)	`{id}` není formát, který lze zapisovat (viz document.formats)
 @msg	`{id}` isn't a loaded library	`{id}` není načtená knihovna
@@ -9652,8 +9652,8 @@ breakText	Glyphs	Glyfy
 @msg	can't linearise the PDF: {why}	PDF nelze linearizovat: {why}
 @msg	can't open `{_1}`: {_2}	`{_1}` nelze otevřít: {_2}
 @msg	can't open `{_1}`: {e}	`{_1}` nelze otevřít: {e}
-@msg	can't open `{name}`: not a format studioMID Illustration reads (see document.formats)	`{name}` nelze otevřít: nejde o formát, který studioMID Illustration čte (viz document.formats)
-@msg	can't place `{name}`: not a format studioMID Illustration reads (see document.formats)	`{name}` nelze umístit: nejde o formát, který studioMID Illustration čte (viz document.formats)
+@msg	can't open `{name}`: not a format MID Canvas reads (see document.formats)	`{name}` nelze otevřít: nejde o formát, který MID Canvas čte (viz document.formats)
+@msg	can't place `{name}`: not a format MID Canvas reads (see document.formats)	`{name}` nelze umístit: nejde o formát, který MID Canvas čte (viz document.formats)
 @msg	can't read back the written PDF: {e}	zapsané PDF nelze znovu načíst: {e}
 @msg	can't read this Word document: {why}	tento dokument Word nelze přečíst: {why}
 @msg	can't write .{e} images: use .png, .jpg, .gif, .webp, .tif or .bmp	obrázky .{e} nelze zapisovat: použijte .png, .jpg, .gif, .webp, .tif nebo .bmp
@@ -10200,7 +10200,7 @@ breakText	Glyphs	Glyfy
 @msg	not a valid SVGZ file: {e}	nejde o platný soubor SVGZ: {e}
 @msg	not an RTF file: it doesn't start with {\\rtf	nejde o soubor RTF: nezačíná na {\\rtf
 @msg	not an action set: the text doesn't start with /version and a number	nejde o sadu akcí: text nezačíná na /version a číslo
-@msg	not an image studioMID Illustration reads (see document.formats)	nejde o obrázek, který studioMID Illustration čte (viz document.formats)
+@msg	not an image MID Canvas reads (see document.formats)	nejde o obrázek, který MID Canvas čte (viz document.formats)
 @msg	not area type (text in a frame) outside perspective	nejde o text v oblasti (text v rámci) mimo perspektivu
 @msg	not editing an opacity mask	maska krytí se neupravuje
 @msg	not type on a path outside perspective	nejde o text na cestě mimo perspektivu
@@ -10479,8 +10479,8 @@ breakText	Glyphs	Glyfy
 @msg	the Word document has too much text to place as type (at most {_1} MB)	dokument Word má příliš mnoho textu na umístění jako text (nejvýše {_1} MB)
 @msg	the Word document is encrypted or protected with a password; save it without one to place it	dokument Word je zašifrovaný nebo chráněný heslem; chcete-li ho umístit, uložte ho bez hesla
 @msg	the Word document is too large to place (its {name} stream holds more than {_1} MB)	dokument Word je příliš velký na umístění (jeho proud {name} obsahuje více než {_1} MB)
-@msg	the Word document was last saved with fast save, which studioMID Illustration doesn't read; save it again with fast save turned off	dokument Word byl naposledy uložen rychlým ukládáním, které studioMID Illustration nečte; uložte ho znovu s vypnutým rychlým ukládáním
-@msg	the Word document was saved by Word 6.0 or Word 95, which studioMID Illustration doesn't read; save it as a Word 97-2003 document	dokument Word byl uložen ve Wordu 6.0 nebo Wordu 95, což studioMID Illustration nečte; uložte ho jako dokument Word 97-2003
+@msg	the Word document was last saved with fast save, which MID Canvas doesn't read; save it again with fast save turned off	dokument Word byl naposledy uložen rychlým ukládáním, které MID Canvas nečte; uložte ho znovu s vypnutým rychlým ukládáním
+@msg	the Word document was saved by Word 6.0 or Word 95, which MID Canvas doesn't read; save it as a Word 97-2003 document	dokument Word byl uložen ve Wordu 6.0 nebo Wordu 95, což MID Canvas nečte; uložte ho jako dokument Word 97-2003
 @msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place	text dokumentu Word se skládá z více než {MAX_PIECES} částí, což je na umístění příliš mnoho
 @msg	the XML operation needs an XML or XMLList value	operace XML vyžaduje hodnotu XML nebo XMLList
 @msg	the XPath expression does not evaluate to a node-set	výraz XPath se nevyhodnotí na množinu uzlů

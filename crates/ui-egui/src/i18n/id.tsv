@@ -1,7 +1,7 @@
 # Indonesian (id) catalog. Same format as zh-hant.tsv:  context <TAB> source <TAB> translation
 # (empty context = a plain UI string; `@id` = a command id; `@plural` = a single form, the count reading the same)
 #
-# Clean-room: written from the meaning of studioMID Illustration's English labels in neutral, international
+# Clean-room: written from the meaning of MID Canvas's English labels in neutral, international
 # Indonesian, using the feature names Indonesian speakers of vector illustration software know. No other
 # localisation was copied. Labels use sentence case (only the first word capitalised).
 	New Design	Desain baru
@@ -9,7 +9,7 @@
 	Paste Design	Tempel desain
 	Select Unused	Seleksi yang tidak digunakan
 	Glowing Edges…	Tepi berpendar…
-	About studioMID Illustration	Tentang studioMID Illustration
+	About MID Canvas	Tentang MID Canvas
 	Align to Path	Sejajarkan ke jalur
 	Cut Path at Selected Anchor Points	Potong jalur pada titik jangkar terseleksi
 	Join Our Discord	Gabung ke Discord kami
@@ -19,7 +19,7 @@
 	Medium Dark	Agak gelap
 	Medium Light	Agak terang
 	Light	Terang
-	Quit studioMID Illustration	Keluar dari studioMID Illustration
+	Quit MID Canvas	Keluar dari MID Canvas
 # Artwork drag between document tabs.
 	Drop Artwork	Letakkan karya
 @id	language.name	Bahasa Indonesia
@@ -216,7 +216,7 @@
 @msg	line {line}: value for `{var}` must be true or false	baris {line}: nilai untuk `{var}` harus true atau false
 @msg	line {line}: value for `{var}` is longer than {MAX_GRAPH_CSV} bytes	baris {line}: nilai untuk `{var}` lebih panjang dari {MAX_GRAPH_CSV} byte
 @msg	a bristle brush name can have at most {max} characters: `{name}` has {count}	nama kuas bulu paling banyak {max} karakter: `{name}` memiliki {count}
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` bukan dokumen studioMID Illustration, PDF, atau berkas .ai yang kompatibel dengan PDF
+@msg	`{file}` isn't a MID Canvas document, a PDF or a PDF-compatible .ai file	`{file}` bukan dokumen MID Canvas, PDF, atau berkas .ai yang kompatibel dengan PDF
 @msg	no saved preset named `{name}`	tidak ada preset tersimpan bernama `{name}`
 @msg	no saved preset named `{name}` to rename	tidak ada preset tersimpan bernama `{name}` untuk diganti namanya
 @msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes	`{ID}`: referensi akan lebih besar dari {MAX_BYTES} byte
@@ -876,7 +876,7 @@
 	Keyboard Shortcuts…	Pintasan papan tik…
 	Import Shortcut Set	Impor set pintasan
 	Import Shortcut Set…	Impor set pintasan…
-	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	Setiap entri dalam berkas dicocokkan dengan alat, perintah, atau panel studioMID Illustration. Periksa kecocokannya dan jawab sisanya.
+	Each entry of the file is matched to a MID Canvas tool, command or panel. Check the matches and answer what is left.	Setiap entri dalam berkas dicocokkan dengan alat, perintah, atau panel MID Canvas. Periksa kecocokannya dan jawab sisanya.
 	Keys	Tombol
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	Berkas menulis tombol dan pengubah sebagai kode. Periksa makna yang diusulkan dan jawab kode yang belum diketahui.
 	Click, then press the key this code stands for (Esc cancels)	Klik, lalu tekan tombol yang diwakili kode ini (Esc membatalkan)
@@ -886,7 +886,7 @@
 	not known yet	belum diketahui
 	Shortcuts	Pintasan
 	In the File	Dalam berkas
-	In studioMID Illustration	Dalam studioMID Illustration
+	In MID Canvas	Dalam MID Canvas
 	Needs Attention Only	Perlu perhatian saja
 	Ready	Siap
 	Needs a choice	Perlu pilihan
@@ -895,7 +895,7 @@
 	Tools take a single key (optionally with Shift)	Alat menggunakan satu tombol (opsional dengan Shift)
 	A later row takes this shortcut	Baris selanjutnya menggunakan pintasan ini
 	Same item as a later row	Item yang sama dengan baris selanjutnya
-	Start from studioMID Illustration Defaults	Mulai dari default studioMID Illustration
+	Start from MID Canvas Defaults	Mulai dari default MID Canvas
 	Add to the Current Shortcuts	Tambahkan ke pintasan saat ini
 	Remember My Choices	Ingat pilihan saya
 	{ready} of {total} ready	{ready} dari {total} siap
@@ -910,7 +910,7 @@
 	Forget Import Matches	Lupakan kecocokan impor
 @plural	agrees with {n} default shortcut|agrees with {n} default shortcuts	sesuai dengan {n} pintasan default
 @plural	{n} part of the file wasn't read|{n} parts of the file weren't read	{n} bagian berkas tidak dibaca
-@msg	This shortcut file is in a form studioMID Illustration can't read.	Berkas pintasan ini dalam bentuk yang tidak dapat dibaca oleh studioMID Illustration.
+@msg	This shortcut file is in a form MID Canvas can't read.	Berkas pintasan ini dalam bentuk yang tidak dapat dibaca oleh MID Canvas.
 @msg	not a shortcut set: the text doesn't start with a slash name and an opening brace	bukan set pintasan: teks tidak diawali dengan nama garis miring dan kurung kurawal buka
 	Preferences…	Preferensi…
 	Object	Objek
@@ -1376,9 +1376,9 @@
 	Working CMYK	CMYK kerja
 	RGB	RGB
 	sRGB IEC61966-2.1	sRGB IEC61966-2.1
-	studioMID Illustration Generic CMYK (SWOP-like)	CMYK generik studioMID Illustration (mirip SWOP)
-	studioMID Illustration Coated CMYK (FOGRA51)	CMYK kertas berlapis studioMID Illustration (FOGRA51)
-	studioMID Illustration Uncoated CMYK (FOGRA52)	CMYK kertas tanpa lapisan studioMID Illustration (FOGRA52)
+	MID Canvas Generic CMYK (SWOP-like)	CMYK generik MID Canvas (mirip SWOP)
+	MID Canvas Coated CMYK (FOGRA51)	CMYK kertas berlapis MID Canvas (FOGRA51)
+	MID Canvas Uncoated CMYK (FOGRA52)	CMYK kertas tanpa lapisan MID Canvas (FOGRA52)
 	Legacy Macintosh RGB (Gamma 1.8)	RGB Macintosh lama (Gamma 1.8)
 	Internet Standard RGB (sRGB)	RGB standar Internet (sRGB)
 	Monitor RGB	RGB monitor
@@ -1661,10 +1661,10 @@
 	Symbol Libraries	Pustaka simbol
 	Help	Bantuan
 	studioMID Website	Situs web ArtCraft
-	studioMID Illustration Beta	studioMID Illustration di getartcraft.com
-	Source code	studioMID Illustration di GitHub
+	MID Canvas	MID Canvas di getartcraft.com
+	Source code	MID Canvas di GitHub
 	Search Commands…	Cari perintah…
-	studioMID Illustration Help…	Bantuan studioMID Illustration…
+	MID Canvas Help…	Bantuan MID Canvas…
 	Auto Color	Warna otomatis
 	Automatic	Otomatis
 	Isolate Selected Group	Isolasi grup terseleksi
@@ -1728,7 +1728,7 @@
 	Dock Control Bar	Tambatkan bilah kontrol
 	Float Tool Group	Mengambangkan grup alat
 	Services	Layanan
-	Hide studioMID Illustration	Sembunyikan studioMID Illustration
+	Hide MID Canvas	Sembunyikan MID Canvas
 	Hide Others	Sembunyikan yang lain
 	Minimize	Minimalkan
 	Zoom	Zum
@@ -1805,10 +1805,10 @@
 	Stained Glass…	Kaca patri…
 	Texturizer…	Texturizer…
 	System Title Bar	Bilah judul sistem
-	studioMID Illustration Title Bar on Every Desktop	Bilah judul studioMID Illustration di setiap desktop
+	MID Canvas Title Bar on Every Desktop	Bilah judul MID Canvas di setiap desktop
 	The VECTORCRAFT_TITLEBAR environment variable chooses the title bar while it is set.	Selama ditetapkan, variabel lingkungan VECTORCRAFT_TITLEBAR memilih bilah judul.
 	System Title Bar takes precedence over this option while it is on.	Selama aktif, Bilah judul sistem lebih diutamakan daripada opsi ini.
-	This desktop draws the window's title bar with this option on or off while studioMID Illustration Title Bar on Every Desktop is off.	Selama Bilah judul studioMID Illustration di setiap desktop nonaktif, desktop ini menggambar bilah judul jendela, baik opsi ini aktif maupun tidak.
+	This desktop draws the window's title bar with this option on or off while MID Canvas Title Bar on Every Desktop is off.	Selama Bilah judul MID Canvas di setiap desktop nonaktif, desktop ini menggambar bilah judul jendela, baik opsi ini aktif maupun tidak.
 	Exit	Keluar
 	Distort	Distorsi
 	Diffuse Glow…	Pendar difusi…
@@ -3148,8 +3148,8 @@ digits	Malayalam	Malayalam
 	Select All Bound Objects	Pilih semua objek terikat
 	Multiple objects	Beberapa objek
 	Graphics: {adapter}	Grafis: {adapter}
-	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Bagian dari ArtCraft. MIT OR Apache-2.0. Font: Source Sans 3, Inter, JetBrains Mono (OFL). Ikon: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Bagian dari ArtCraft. MIT OR Apache-2.0. Font: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikon: Lucide (ISC) + studioMID Illustration.
+	MID Canvas. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Bagian dari ArtCraft. MIT OR Apache-2.0. Font: Source Sans 3, Inter, JetBrains Mono (OFL). Ikon: Lucide (ISC) + MID Canvas.
+	MID Canvas, based on MID Canvas by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + MID Canvas.	Bagian dari ArtCraft. MIT OR Apache-2.0. Font: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikon: Lucide (ISC) + MID Canvas.
 	Version {version} — open-source vector illustration in pure Rust.	Versi {version} — ilustrasi vektor sumber terbuka dalam Rust murni.
 	Align to Page	Ratakan ke halaman
 	Smooth Color	Warna mulus
@@ -3500,7 +3500,7 @@ digits	Malayalam	Malayalam
 @plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read	{n} folder atau file tidak dapat dibaca
 	The search stopped at its limit: search a smaller folder.	Pencarian berhenti pada batasnya: cari folder yang lebih kecil.
 	Copy only fonts you own or are licensed to install.	Salin hanya font yang Anda miliki atau yang dilisensikan untuk dipasang.
-	studioMID Illustration copies the fonts to {folder}.	studioMID Illustration menyalin font ke {folder}.
+	MID Canvas copies the fonts to {folder}.	MID Canvas menyalin font ke {folder}.
 @plural	Apply to All ({n} more missing)|Apply to All ({n} more missing)	Terapkan ke semua ({n} lagi hilang)
 	Ignore	Abaikan
 	Linked File Not Found	File tertaut tidak ditemukan
@@ -3594,7 +3594,7 @@ digits	Malayalam	Malayalam
 	On: one locked object showing the document, updated when it changes.	Aktif: satu objek terkunci yang menampilkan dokumen, diperbarui saat dokumen berubah.
 	Off: an editable copy of its art, embedded in this document.	Nonaktif: salinan karya seninya yang dapat diedit, tersemat dalam dokumen ini.
 	Images: link to the file instead of only embedding it.	Gambar: tautkan ke file alih-alih hanya menyematkannya.
-	studioMID Illustration documents: one locked object, updated when the file changes.	Dokumen studioMID Illustration: satu objek terkunci, diperbarui saat file berubah.
+	MID Canvas documents: one locked object, updated when the file changes.	Dokumen MID Canvas: satu objek terkunci, diperbarui saat file berubah.
 	Alignment:	Perataan:
 	Applies when the linked file is relinked or updated.	Berlaku saat file tertaut ditautkan ulang atau diperbarui.
 	Bounds (Fill Proportionally)	Batas (isi proporsional)
@@ -3697,7 +3697,7 @@ digits	Malayalam	Malayalam
 	A new preset starting from the selected one	Preset baru yang dimulai dari preset terpilih
 	Differences from {preset}:	Perbedaan dari {preset}:
 	Differences from [Default]:	Perbedaan dari [Default]:
-	Differences from studioMID Illustration Default:	Perbedaan dari studioMID Illustration Default:
+	Differences from MID Canvas Default:	Perbedaan dari MID Canvas Default:
 	Edit…	Edit…
 	None.	Tidak ada.
 	Presets:	Preset:
@@ -3775,7 +3775,7 @@ digits	Malayalam	Malayalam
 	3 Color Job	Pekerjaan 3 warna
 	Recover Documents	Pulihkan dokumen
 	Restored documents open unsaved: save them to keep them.	Dokumen yang dipulihkan terbuka dalam keadaan belum disimpan: simpan untuk mempertahankannya.
-	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration terakhir kali tidak keluar secara normal. Dokumen berikut memiliki perubahan yang belum disimpan:
+	MID Canvas didn't quit normally last time. These documents had unsaved changes:	MID Canvas terakhir kali tidak keluar secara normal. Dokumen berikut memiliki perubahan yang belum disimpan:
 	Do you want to save the changes you made to “{name}”?	Apakah Anda ingin menyimpan perubahan yang Anda buat pada “{name}”?
 	Don't Save	Jangan Simpan
 	Your changes will be lost if you don't save them.	Perubahan Anda akan hilang jika tidak disimpan.
@@ -3845,7 +3845,7 @@ antiAlias	Sharp	Tajam
 	Color images	Gambar berwarna
 	Compatibility:	Kompatibilitas:
 	PDF 1.7	PDF 1.7
-	studioMID Illustration Default	studioMID Illustration Default
+	MID Canvas Default	MID Canvas Default
 	High Quality Print	Cetak kualitas tinggi
 	[High Quality Print]	[Cetak kualitas tinggi]
 	Press Quality	Kualitas cetak
@@ -3858,7 +3858,7 @@ antiAlias	Sharp	Tajam
 	[PDF/X-3:2002]	[PDF/X-3:2002]
 	PDF/X-4:2010	PDF/X-4:2010
 	[PDF/X-4:2010]	[PDF/X-4:2010]
-	Keeps the document editable: studioMID Illustration reopens the PDF with nothing lost. For files you'll edit again.	Menjaga dokumen tetap dapat diedit: studioMID Illustration membuka kembali PDF tanpa kehilangan apa pun. Untuk file yang akan Anda edit lagi.
+	Keeps the document editable: MID Canvas reopens the PDF with nothing lost. For files you'll edit again.	Menjaga dokumen tetap dapat diedit: MID Canvas membuka kembali PDF tanpa kehilangan apa pun. Untuk file yang akan Anda edit lagi.
 	Compress text and line art	Kompres teks dan seni garis
 	Compression	Kompresi
 	Compression › Color › Above Ppi	Kompresi › Warna › Di atas Ppi
@@ -3939,14 +3939,14 @@ antiAlias	Sharp	Tajam
 	A File…	File…
 	GPL palettes keep solid colours only, as RGB.	Palet GPL hanya menyimpan warna solid, sebagai RGB.
 	Save Swatch Library	Simpan pustaka swatch
-	studioMID Illustration Swatches (.vcswatches)	studioMID Illustration Swatches (.vcswatches)
+	MID Canvas Swatches (.vcswatches)	MID Canvas Swatches (.vcswatches)
 	Save To:	Simpan ke:
 	Saved to User Defined: {}	Disimpan ke Buatan Pengguna: {}
 	Selected Swatches Only	Hanya swatch terpilih
 	Selected Swatches Only (0)	Hanya swatch terpilih (0)
 	User Defined Libraries	Pustaka buatan pengguna
 	Copy Report	Salin laporan
-	studioMID Illustration read this script without running it.	studioMID Illustration membaca skrip ini tanpa menjalankannya.
+	MID Canvas read this script without running it.	MID Canvas membaca skrip ini tanpa menjalankannya.
 	Needs nothing beyond plain JavaScript	Tidak memerlukan apa pun selain JavaScript biasa
 	Needs the script language's own objects or directives	Memerlukan objek atau direktif milik bahasa skrip itu sendiri
 	Needs the document model	Memerlukan model dokumen
@@ -5063,7 +5063,7 @@ axis	Both	Keduanya
 	Print as Bitmap	Cetak sebagai bitmap
 	Draft	Draf
 	Default	Default
-	[studioMID Illustration Default]	[Default studioMID Illustration]
+	[MID Canvas Default]	[Default MID Canvas]
 	Magenta	Magenta
 	Page	Halaman
 	Print Tiling	Pengubinan cetak
@@ -5174,7 +5174,7 @@ effect	Regular	Reguler
 	Quickly start a new file	Mulai file baru dengan cepat
 	Recent Files	File terkini
 	Vector illustration — fast, open, scriptable.	Ilustrasi vektor — cepat, terbuka, mendukung skrip.
-	Welcome to studioMID Illustration	Selamat datang di studioMID Illustration
+	Welcome to MID Canvas	Selamat datang di MID Canvas
 	studioMID website	Situs web ArtCraft
 	Discord	Discord
 	Join our Discord	Gabung ke Discord kami
@@ -5222,7 +5222,7 @@ font-technology	Variable	Variabel
 	Installed plug-in {}	Berhasil memasang plug-in {}
 	Revert to the saved version of “{name}”?	Kembalikan ke versi tersimpan dari “{name}”?
 	Replace “{name}”, the file this document was opened from?	Ganti “{name}”, file asal dokumen ini?
-	Opening it left out what studioMID Illustration can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Saat membukanya, studioMID Illustration meninggalkan bagian yang belum dapat dibacanya ({what}), sehingga mengganti file akan membuat bagian itu hilang permanen. Simpan dengan nama lain untuk mempertahankannya.
+	Opening it left out what MID Canvas can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Saat membukanya, MID Canvas meninggalkan bagian yang belum dapat dibacanya ({what}), sehingga mengganti file akan membuat bagian itu hilang permanen. Simpan dengan nama lain untuk mempertahankannya.
 	Saved {path}	Berhasil menyimpan {path}
 	Saving	Menyimpan
 	Saving {}	Menyimpan {}
@@ -5244,7 +5244,7 @@ font-technology	Variable	Variabel
 	Dashed Line	Garis putus-putus
 	Panel menu	Menu panel
 	Unembed…	Lepaskan sematan…
-	Applies the next time studioMID Illustration starts.	Berlaku saat studioMID Illustration dimulai berikutnya.
+	Applies the next time MID Canvas starts.	Berlaku saat MID Canvas dimulai berikutnya.
 	Enable Contextual Task Bar	Aktifkan bilah tugas kontekstual
 	Next	Berikutnya
 	OK	OK
@@ -5334,11 +5334,11 @@ font-technology	Variable	Variabel
 	Snaps drawing, moving and scaling to the grid's subdivisions, even while the grid is hidden; while it is on, Snap to Pixel does not apply.	Menempelkan penggambaran, pemindahan, dan penskalaan ke subdivisi kisi, bahkan saat kisi disembunyikan; selama opsi ini aktif, Snap ke piksel tidak berlaku.
 	The color of guides that are not selected; an artboard with a Guide Label draws its own guides in the label's color instead.	Warna panduan yang tidak dipilih; artboard yang memiliki Label panduan menggambar panduannya sendiri dengan warna label tersebut.
 	Draws guides as solid lines or as dots, including the guides already in the document.	Menggambar panduan sebagai garis utuh atau sebagai titik, termasuk panduan yang sudah ada di dokumen.
-	With this on, guides are locked when studioMID Illustration starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Jika aktif, panduan terkunci saat studioMID Illustration dimulai; mengubah opsi ini langsung mengunci atau membuka kuncinya, dan Tampilan › Panduan › Kunci panduan tetap dapat mengubah kunci.
+	With this on, guides are locked when MID Canvas starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Jika aktif, panduan terkunci saat MID Canvas dimulai; mengubah opsi ini langsung mengunci atau membuka kuncinya, dan Tampilan › Panduan › Kunci panduan tetap dapat mengubah kunci.
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	Jika aktif, menahan Cmd/Ctrl saat mulai menyeret dari penggaris membuat panduan hanya di artboard aktif, atau panduan seluruh kanvas dengan alat artboard.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	Warna kisi; garis di antara garis kisi utama digambar dengan nuansa yang lebih pudar dari warna itu.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	Menggambar kisi sebagai garis, atau sebagai titik di sepanjang garis kisi utama pada setiap subdivisi.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	Jarak antara garis kisi utama di setiap dokumen yang terbuka dan di dokumen baru; dokumen studioMID Illustration dibuka dengan kisi yang disimpan bersamanya.
+	The distance between major gridlines, in every open document and in new ones; a MID Canvas document opens with the grid it was saved with.	Jarak antara garis kisi utama di setiap dokumen yang terbuka dan di dokumen baru; dokumen MID Canvas dibuka dengan kisi yang disimpan bersamanya.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Berapa bagian setiap kotak kisi utama dibagi; Snap ke kisi menempel ke bagian-bagian ini, bahkan saat zoom menyembunyikan garisnya.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	Menggambar kisi di belakang karya seni; jika nonaktif, kisi digambar di atasnya.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	Di Pratinjau piksel dengan zoom 600% atau lebih, tampilan aktif menunjukkan garis di tepi setiap piksel dokumen di atas karya seni.
@@ -5370,8 +5370,8 @@ font-technology	Variable	Variabel
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	Di versi desktop, plug-in .wasm di folder ini dimuat saat memulai dan saat Anda mengeklik OK dengan folder baru di sini, kecuali dalam Mode aman; versi web tidak memuatnya.
 	Normal keeps each plug-in's own limits; with Large, a plug-in filter or command may run at least 250 million instructions besides those for its input. The time limit stays the same.	Normal mempertahankan batas setiap plug-in sendiri; dengan Besar, filter atau perintah plug-in dapat menjalankan setidaknya 250 juta instruksi selain instruksi untuk masukannya. Batas waktu tetap sama.
 	How many instructions each run of a plug-in object filter may use; Large allows more than Normal with the same 60-second limit. Heavy filters keep their own budget.	Berapa banyak instruksi yang boleh dipakai setiap jalannya filter objek dari plug-in; Besar mengizinkan lebih banyak daripada Normal dengan batas 60 detik yang sama. Filter berat mempertahankan anggarannya sendiri.
-	The first scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	Pilihan disk scratch pertama: Startup, None, atau jalur folder; studioMID Illustration menyimpannya, tetapi belum menggunakan disk scratch.
-	The second scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	Pilihan disk scratch kedua: Startup, None, atau jalur folder; studioMID Illustration menyimpannya, tetapi belum menggunakan disk scratch.
+	The first scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	Pilihan disk scratch pertama: Startup, None, atau jalur folder; MID Canvas menyimpannya, tetapi belum menggunakan disk scratch.
+	The second scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	Pilihan disk scratch kedua: Startup, None, atau jalur folder; MID Canvas menyimpannya, tetapi belum menggunakan disk scratch.
 	How light or dark the interface is.	Seberapa terang atau gelap antarmuka.
 	The set of colors the interface is drawn in.	Kumpulan warna yang digunakan untuk menggambar antarmuka.
 	The color of controls that are on, chosen or focused; the menu is dimmed while the Color Scheme has an accent of its own.	Warna kontrol yang aktif, dipilih, atau difokuskan; menu diredupkan selama Skema warna memiliki warna aksen sendiri.
@@ -5380,10 +5380,10 @@ font-technology	Variable	Variabel
 	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.	Menampilkan nama setiap grup alat di atas alat-alatnya di bilah alat; jika nonaktif, grup-grup berurutan tanpa apa pun di antaranya.
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	Mulai sekarang, dokumen yang Anda buka atau buat terbuka sebagai tab; jika nonaktif, masing-masing terbuka di jendela mengambang. Dokumen yang sudah terbuka tetap di tempatnya.
 	Makes the document tabs taller and their names larger.	Membuat tab dokumen lebih tinggi dan namanya lebih besar.
-	From the next start, the system draws the window's title bar where studioMID Illustration would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	Mulai dari peluncuran berikutnya, sistem menggambar bilah judul jendela di tempat studioMID Illustration biasanya menggambar miliknya sendiri; di Linux dan BSD, variabel VECTORCRAFT_TITLEBAR lebih diutamakan.
-	From the next start, studioMID Illustration draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	Mulai dari peluncuran berikutnya, studioMID Illustration menggambar bilah judul jendela bahkan di tempat desktop akan menggambarnya, kecuali Bilah judul sistem aktif atau variabel VECTORCRAFT_TITLEBAR memilihnya.
+	From the next start, the system draws the window's title bar where MID Canvas would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	Mulai dari peluncuran berikutnya, sistem menggambar bilah judul jendela di tempat MID Canvas biasanya menggambar miliknya sendiri; di Linux dan BSD, variabel VECTORCRAFT_TITLEBAR lebih diutamakan.
+	From the next start, MID Canvas draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	Mulai dari peluncuran berikutnya, MID Canvas menggambar bilah judul jendela bahkan di tempat desktop akan menggambarnya, kecuali Bilah judul sistem aktif atau variabel VECTORCRAFT_TITLEBAR memilihnya.
 	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.	Memperbesar atau memperkecil antarmuka; gambar di kanvas mempertahankan ukurannya pada zoom yang sama.
-	The tool pointers studioMID Illustration draws grow and shrink with UI Scaling; off, they keep their size.	Penunjuk alat yang digambar studioMID Illustration membesar dan mengecil mengikuti Penskalaan UI; jika nonaktif, ukurannya tetap.
+	The tool pointers MID Canvas draws grow and shrink with UI Scaling; off, they keep their size.	Penunjuk alat yang digambar MID Canvas membesar dan mengecil mengikuti Penskalaan UI; jika nonaktif, ukurannya tetap.
 	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	Bahasa antarmuka; Otomatis menggunakan bahasa sistem. Dialog berganti bahasa begitu Anda memilih salah satunya.
 	Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate.	Zoom animasi hanya berfungsi selama ini aktif; jika nonaktif, Zoom animasi diredupkan dan zoom tidak dianimasikan.
 	The wheel's zoom glides in, and the Zoom tool zooms as you drag sideways or hold it down; off, the Zoom tool zooms to the area you drag across.	Zoom dengan roda meluncur halus, dan Alat zoom memperbesar saat Anda menyeret ke samping atau menahannya; jika nonaktif, Alat zoom memperbesar ke area yang Anda seret.
@@ -5393,7 +5393,7 @@ font-technology	Variable	Variabel
 	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.	Mulai dari peluncuran berikutnya, jendela menampilkan bingkai tanpa menunggu layar menyegarkan, paling banyak 240 per detik; jika nonaktif, layar mengatur lajunya. Mode presentasi yang diatur saat peluncuran menggantikannya.
 	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.	Jumlah maksimum langkah urungkan yang disimpan setiap dokumen; angka yang lebih kecil menghapus langkah terlama saat Anda mengeklik OK. Langkah juga dapat hilang lebih awal jika memakai terlalu banyak memori.
 	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.	Menampilkan gambar yang berubah saat Anda menyeret; jika nonaktif, garis luar mengikuti seretan dan gambar berubah saat Anda melepas. Panduan penggaris selalu bergerak saat Anda menyeret.
-	How many worker threads draw the artwork; -1 uses one fewer than the cores studioMID Illustration may use, at most 8, and 0 uses none. The web version always uses none.	Berapa banyak thread pekerja yang menggambar; -1 memakai satu lebih sedikit dari inti yang boleh dipakai studioMID Illustration, paling banyak 8, dan 0 tidak memakai sama sekali. Versi web tidak pernah memakainya.
+	How many worker threads draw the artwork; -1 uses one fewer than the cores MID Canvas may use, at most 8, and 0 uses none. The web version always uses none.	Berapa banyak thread pekerja yang menggambar; -1 memakai satu lebih sedikit dari inti yang boleh dipakai MID Canvas, paling banyak 8, dan 0 tidak memakai sama sekali. Versi web tidak pernah memakainya.
 	From the next start on a Wayland desktop, X11 (XWayland) opens the window through XWayland; the other choices do so only when a pen is attached.	Mulai dari peluncuran berikutnya di desktop Wayland, X11 (XWayland) membuka jendela melalui XWayland; pilihan lain melakukannya hanya saat pena terpasang.
 	From the next start, the desktop version shows frames without waiting for the display's refresh, at most 240 a second; off, the display paces them.	Mulai peluncuran berikutnya, versi desktop menampilkan bingkai tanpa menunggu penyegaran layar, paling banyak 240 per detik; jika nonaktif, layar mengatur temponya.
 	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	Anggaran yang lebih besar menaikkan instruksi dasar setiap jalannya filter objek menjadi lima kali lipat dan mempertahankan jatah yang sama per byte masukan; filter berat, efek langsung, pengekspor, dan pengimpor tetap memakai batasnya sendiri.
@@ -5402,24 +5402,24 @@ font-technology	Variable	Variabel
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	Di versi desktop, ekspor ke berkas dan paket ditulis di latar belakang selagi Anda terus menyunting, kecuali ekspor 3D; jika nonaktif, Anda menunggunya.
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	Setiap beberapa menit, menyimpan salinan pemulihan setiap dokumen yang memiliki perubahan belum disimpan sejak salinan terakhirnya; jika nonaktif, tidak ada salinan berkala.
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	Berapa menit jeda antara salinan pemulihan selama Simpan otomatis data pemulihan aktif.
-	On the desktop, the folder recovery copies are kept in; leave it blank for studioMID Illustration's own folder. The web version keeps them in the browser.	Di versi desktop, folder tempat salinan pemulihan disimpan; biarkan kosong untuk folder milik studioMID Illustration. Versi web menyimpannya di browser.
+	On the desktop, the folder recovery copies are kept in; leave it blank for MID Canvas's own folder. The web version keeps them in the browser.	Di versi desktop, folder tempat salinan pemulihan disimpan; biarkan kosong untuk folder milik MID Canvas. Versi web menyimpannya di browser.
 	No timed recovery copies are made of documents with more than 20,000 objects.	Dokumen dengan lebih dari 20.000 objek tidak mendapat salinan pemulihan berkala.
-	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and studioMID Illustration still remembers up to 30.	Buka berkas terbaru dan layar Home menampilkan paling banyak sejumlah ini berkas terbaru; 0 tidak menampilkan satu pun, dan studioMID Illustration tetap mengingat hingga 30.
+	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and MID Canvas still remembers up to 30.	Buka berkas terbaru dan layar Home menampilkan paling banyak sejumlah ini berkas terbaru; 0 tidak menampilkan satu pun, dan MID Canvas tetap mengingat hingga 30.
 	When a document opens, a linked EPS image that shows its saved preview keeps it instead of reading the EPS file again; changed files still follow Update Links.	Saat dokumen dibuka, gambar EPS tertaut yang menampilkan pratinjau tersimpannya mempertahankannya alih-alih membaca berkas EPS lagi; berkas yang berubah tetap mengikuti Perbarui tautan.
 	In Pixel Preview, images are drawn smoothed; off, their pixels show with hard edges. Outside Pixel Preview, images are always smoothed.	Dalam Pratinjau piksel, gambar digambar halus; jika nonaktif, pikselnya tampil dengan tepi tajam. Di luar Pratinjau piksel, gambar selalu dihaluskan.
 	PDF Text	Teks PDF
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	Teks PDF yang Anda buka atau sematkan masuk sebagai teks yang dapat diedit, atau sebagai outline yang tampak sama di komputer tanpa fontnya.
 	Linked pages show the file's own text.	Halaman tertaut menampilkan teks milik berkas itu sendiri.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Saat berkas tertaut berubah, Otomatis membacanya lagi, Tanya saat diubah bertanya dulu kepada Anda, dan Secara manual membiarkannya lalu menampilkan catatan di bilah status.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Di versi desktop, folder tempat Baru dari templat… dan Simpan sebagai templat… dimulai; biarkan kosong untuk studioMID Illustration Templates di folder dokumen Anda.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for MID Canvas Templates in your documents folder.	Di versi desktop, folder tempat Baru dari templat… dan Simpan sebagai templat… dimulai; biarkan kosong untuk MID Canvas Templates di folder dokumen Anda.
 	Edit Original opens a linked file in the system's default app for its type.	Edit asli membuka berkas tertaut di aplikasi bawaan sistem untuk jenisnya; jika nonaktif, gambar raster tertaut terbuka di PhotoCraft jika terpasang.
-	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Berkas yang disimpan oleh versi studioMID Illustration lama terbuka dengan [Converted] di belakang namanya, dan Simpan menanyakan tempat menyimpannya; jika nonaktif, Simpan menimpa berkas itu.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Berkas dan templat studioMID Illustration disimpan terkompresi sehingga lebih kecil, kecuali penyimpanan menentukan lain; penyimpanan untuk versi yang tidak bisa membuka berkas terkompresi tetap tidak terkompresi.
+	A file saved by an older MID Canvas version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Berkas yang disimpan oleh versi MID Canvas lama terbuka dengan [Converted] di belakang namanya, dan Simpan menanyakan tempat menyimpannya; jika nonaktif, Simpan menimpa berkas itu.
+	MID Canvas files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Berkas dan templat MID Canvas disimpan terkompresi sehingga lebih kecil, kecuali penyimpanan menentukan lain; penyimpanan untuk versi yang tidak bisa membuka berkas terkompresi tetap tidak terkompresi.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Salin dan Potong juga memberi aplikasi lain kode SVG dari karya; di desktop, kode tidak disalin sebagai teks jika karya menyematkan gambar lebih dari 1 MiB.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	Di Windows, Salin dan Potong juga memberi aplikasi lain PDF dari karya; platform lain belum menyalin PDF.
-	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	studioMID Illustration menyimpan pilihan ini, tetapi Salin dan Potong belum memakai format clipboard vektor lama.
-	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; studioMID Illustration stores the choice but does not use it yet.	Pertahankan jalur atau Pertahankan tampilan dan overprint untuk clipboard vektor lama; studioMID Illustration menyimpan pilihan itu tetapi belum memakainya.
-	Keep Formatting keeps the styles of text copied from studioMID Illustration type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Pertahankan pemformatan menjaga gaya teks yang disalin dari objek teks studioMID Illustration saat ditempel ke objek teks; Pertahankan teks polos memberinya gaya di tempat teks itu ditempel.
+	MID Canvas stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	MID Canvas menyimpan pilihan ini, tetapi Salin dan Potong belum memakai format clipboard vektor lama.
+	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; MID Canvas stores the choice but does not use it yet.	Pertahankan jalur atau Pertahankan tampilan dan overprint untuk clipboard vektor lama; MID Canvas menyimpan pilihan itu tetapi belum memakainya.
+	Keep Formatting keeps the styles of text copied from MID Canvas type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Pertahankan pemformatan menjaga gaya teks yang disalin dari objek teks MID Canvas saat ditempel ke objek teks; Pertahankan teks polos memberinya gaya di tempat teks itu ditempel.
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	Tampilkan semua warna hitam sebagai rich black menampilkan hitam CMYK murni (hanya tinta hitam 100%) sebagai hitam RGB di kanvas; Tampilkan semua warna hitam secara akurat mengonversinya melalui ruang CMYK kerja.
 	Output All Blacks as Rich Black draws pure CMYK black as RGB black in RGB and grayscale raster exports and Print as Bitmap; it does not change vector exports, CMYK JPEG, TIFF and PSD, or other printing.	Keluarkan semua warna hitam sebagai rich black menggambar hitam CMYK murni sebagai hitam RGB dalam ekspor raster RGB dan skala abu-abu serta Cetak sebagai bitmap; opsi ini tidak mengubah ekspor vektor, JPEG, TIFF, dan PSD CMYK, atau pencetakan lain.
 	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.	Pada layar sentuh, beralih ke ruang kerja sentuh; mematikan opsi ini atau hilangnya layar sentuh mengembalikan ruang kerja sebelum peralihan.
@@ -5870,7 +5870,7 @@ imageTrace	Outline	Kontur
 @msg	can't encode the document: {0}	tidak dapat mengodekan dokumen: {0}
 @msg	can't parse shortcut `{c}`	tidak dapat mengurai pintasan `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	tidak dapat mengurai pintasan `{s}` untuk `{k}`
-@msg	can't save version {0}: studioMID Illustration writes versions {MIN_VERSION} to {VERSION}	tidak dapat menyimpan versi {0}: studioMID Illustration menulis versi {MIN_VERSION} hingga {VERSION}
+@msg	can't save version {0}: MID Canvas writes versions {MIN_VERSION} to {VERSION}	tidak dapat menyimpan versi {0}: MID Canvas menulis versi {MIN_VERSION} hingga {VERSION}
 @msg	can't write .{ext} images	tidak dapat menulis gambar .{ext}
 @msg	cannot distort a zero-size bounding box	tidak dapat mendistorsi kotak pembatas berukuran nol
 @msg	cannot read PDF: {0}	tidak dapat membaca PDF: {0}
@@ -5898,7 +5898,7 @@ imageTrace	Outline	Kontur
 @msg	empty brush stroke	sapuan kuas kosong
 @msg	empty cutter	pemotong kosong
 @msg	empty path	jalur kosong
-@msg	file version {0} is newer than this studioMID Illustration supports ({VERSION})	versi file {0} lebih baru daripada yang didukung studioMID Illustration ini ({VERSION})
+@msg	file version {0} is newer than this MID Canvas supports ({VERSION})	versi file {0} lebih baru daripada yang didukung MID Canvas ini ({VERSION})
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	titik bentuk bebas {i} memerlukan `at` [x, y] dan `color` yang valid
 @msg	freeform line {i} must be an array of point indices	garis bentuk bebas {i} harus berupa larik indeks titik
 @msg	give both `start` and `end` [x, y] (or neither)	berikan `start` dan `end` [x, y] keduanya (atau tidak sama sekali)
@@ -5917,9 +5917,9 @@ imageTrace	Outline	Kontur
 @msg	invalid PDF setting: {0}	pengaturan PDF tidak valid: {0}
 @msg	invalid image data for `{0}`	data gambar tidak valid untuk `{0}`
 @msg	invalid parameters for `{cmd}`: {msg}	parameter tidak valid untuk `{cmd}`: {msg}
-@msg	is not an image studioMID Illustration reads	bukan gambar yang dapat dibaca studioMID Illustration
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know	menggunakan `{at}`, yang tidak dikenali pembaca PostScript studioMID Illustration
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know, in {procs}	menggunakan `{at}`, yang tidak dikenali pembaca PostScript studioMID Illustration, dalam {procs}
+@msg	is not an image MID Canvas reads	bukan gambar yang dapat dibaca MID Canvas
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know	menggunakan `{at}`, yang tidak dikenali pembaca PostScript MID Canvas
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know, in {procs}	menggunakan `{at}`, yang tidak dikenali pembaca PostScript MID Canvas, dalam {procs}
 @msg	its Windows metafile preview was opened instead, which may simplify the art	yang dibuka adalah pratinjau metafile Windows-nya, yang mungkin menyederhanakan karya seni
 @msg	its preview was placed instead, at screen resolution	yang ditempatkan adalah pratinjaunya, pada resolusi layar
 @msg	join needs open paths	penggabungan memerlukan jalur terbuka
@@ -6014,7 +6014,7 @@ imageTrace	Outline	Kontur
 @msg	not an action set file	bukan file set tindakan
 @msg	the action set file is larger than 8 MiB	file set tindakan lebih besar dari 8 MiB
 @msg	the action set file holds more than 1,000 actions	file set tindakan berisi lebih dari 1.000 tindakan
-@msg	the action set file needs a later version of studioMID Illustration	file set tindakan memerlukan versi studioMID Illustration yang lebih baru
+@msg	the action set file needs a later version of MID Canvas	file set tindakan memerlukan versi MID Canvas yang lebih baru
 @msg	an action in the action set file has more than 10,000 steps	sebuah tindakan dalam file set tindakan memiliki lebih dari 10.000 langkah
 @msg	no such anchor	tidak ada jangkar seperti itu
 @msg	no such artboard	tidak ada artboard seperti itu
@@ -6043,8 +6043,8 @@ imageTrace	Outline	Kontur
 @msg	no user workspace `{from}`	tidak ada ruang kerja pengguna `{from}`
 @msg	node {_1} is not text	simpul {_1} bukan teks
 @msg	not a DXF drawing	bukan gambar DXF
-@msg	not a studioMID Illustration file: {0}	bukan berkas studioMID Illustration: {0}
-@msg	not a studioMID Illustration shortcut set (missing `overrides`)	bukan set pintasan studioMID Illustration (tidak ada `overrides`)
+@msg	not a MID Canvas file: {0}	bukan berkas MID Canvas: {0}
+@msg	not a MID Canvas shortcut set (missing `overrides`)	bukan set pintasan MID Canvas (tidak ada `overrides`)
 @msg	not a graphic style library (format `{_1}`)	bukan pustaka gaya grafis (format `{_1}`)
 @msg	not a stored central record	bukan rekaman pusat yang tersimpan
 @msg	not a valid plug-in module: {0}	bukan modul plug-in yang valid: {0}
@@ -6240,7 +6240,7 @@ imageTrace	Outline	Kontur
 @msg	not a preferences file: no `format`	bukan file preferensi: tidak ada `format`
 @msg	not a preferences file: no `version`	bukan file preferensi: tidak ada `version`
 @msg	not a preferences file: no `prefs`	bukan file preferensi: tidak ada `prefs`
-@msg	the file was saved by a newer version of studioMID Illustration (version {v})	file disimpan oleh versi studioMID Illustration yang lebih baru (versi {v})
+@msg	the file was saved by a newer version of MID Canvas (version {v})	file disimpan oleh versi MID Canvas yang lebih baru (versi {v})
 @msg	the file holds no preferences	file tidak berisi preferensi
 @msg	`{key}` names a folder, which preferences files leave out	`{key}` menunjuk folder, dan file preferensi tidak menyertakan folder
 @msg	the file is larger than 1 MB	file lebih besar dari 1 MB
@@ -6335,9 +6335,9 @@ imageTrace	Outline	Kontur
 @msg	Sent to {_1}	Dikirim ke {_1}
 @msg	{_1} files	berkas {_1}
 @msg	The graphics were lost and have been restarted	Grafis hilang dan telah dimulai ulang
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary}	Prosesor grafis yang dicoba pertama kali tidak dapat menampilkan jendela, jadi studioMID Illustration memulai ulang dengan {summary}
-@msg	Loading studioMID Illustration…	Memuat studioMID Illustration…
-@msg	studioMID Illustration failed to start: {e}	studioMID Illustration gagal dimulai: {e}
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary}	Prosesor grafis yang dicoba pertama kali tidak dapat menampilkan jendela, jadi MID Canvas memulai ulang dengan {summary}
+@msg	Loading MID Canvas…	Memuat MID Canvas…
+@msg	MID Canvas failed to start: {e}	MID Canvas gagal dimulai: {e}
 @msg	A browser with WebGPU or WebGL2 is required.	Diperlukan browser dengan WebGPU atau WebGL2.
 @msg	The graphics were lost and couldn't be restarted.	Grafis hilang dan tidak dapat dimulai ulang.
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Perubahan Anda yang belum disimpan tetap ada di browser ini: muat ulang halaman untuk mengambilnya kembali.
@@ -6368,20 +6368,20 @@ imageTrace	Outline	Kontur
 @msg	it has more than {MAX_NODES} objects	memiliki lebih dari {MAX_NODES} objek
 @msg	it has no layers	tidak memiliki lapisan
 @msg	it has too many values in a row	memiliki terlalu banyak nilai berturut-turut
-@msg	it has {_1}, which studioMID Illustration doesn't read from it yet	memiliki {_1}, yang belum dibaca studioMID Illustration dari berkas tersebut
+@msg	it has {_1}, which MID Canvas doesn't read from it yet	memiliki {_1}, yang belum dibaca MID Canvas dari berkas tersebut
 @msg	its objects are nested too deeply	objeknya bersarang terlalu dalam
 @msg	its section ending with `%{end}` doesn't end	bagian yang berakhir dengan `%{end}` tidak berakhir
-@msg	brushes studioMID Illustration can't read yet were left out of the Brushes panel ({_1})	kuas yang belum dapat dibaca studioMID Illustration tidak dimasukkan ke panel Kuas ({_1})
+@msg	brushes MID Canvas can't read yet were left out of the Brushes panel ({_1})	kuas yang belum dapat dibaca MID Canvas tidak dimasukkan ke panel Kuas ({_1})
 @msg	objects with several fills or strokes, variable-width strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	objek dengan beberapa isian atau goresan, goresan dengan lebar bervariasi, efek, atau kuas masuk sebagai tampilan gambarnya ({_1}): penampilannya belum dapat diedit
 @msg	the name `{name}` isn't UTF-8 and was read as {label}: if it looks wrong, open the file with another legacyNameEncoding	nama `{name}` bukan UTF-8 dan dibaca sebagai {label}: jika terlihat salah, buka file dengan legacyNameEncoding lain
 @msg	the name `{name}` isn't UTF-8, and parts of it aren't valid {label} either: open the file with another legacyNameEncoding	nama `{name}` bukan UTF-8, dan sebagiannya juga bukan {label} yang valid: buka file dengan legacyNameEncoding lain
 @msg	more names that aren't UTF-8 were read as {label} ({count})	nama lain yang bukan UTF-8 dibaca sebagai {label} ({count})
 @msg	gradient “{name}” isn't defined in the file: a plain colour stands in for it	gradien “{name}” tidak didefinisikan dalam berkas: warna polos dipakai sebagai pengganti
-@msg	an image studioMID Illustration can't read was left out	gambar yang tidak dapat dibaca studioMID Illustration tidak disertakan
+@msg	an image MID Canvas can't read was left out	gambar yang tidak dapat dibaca MID Canvas tidak disertakan
 @msg	an image whose data is cut short was left out	gambar yang datanya terpotong tidak disertakan
 @msg	an embedded image of {_1} × {_2} pixels was reduced to {_3} × {_4} pixels to keep the layers	gambar tersemat berukuran {_1} × {_2} piksel diperkecil menjadi {_3} × {_4} piksel agar lapisannya tetap terjaga
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	gambar tertaut menampilkan pratinjau resolusi rendah yang tersimpan dalam berkas sampai berkasnya ditemukan: tautkan ulang di panel Tautan
-@msg	linked type areas past studioMID Illustration's limits were left out	area teks tertaut di luar batas studioMID Illustration dihilangkan
+@msg	linked type areas past MID Canvas's limits were left out	area teks tertaut di luar batas MID Canvas dihilangkan
 @msg	the Line Breaking setting of legacy type was left out	pengaturan pemisah baris teks format lama dihilangkan
 @msg	the Japanese layout rules of legacy type were left out	aturan tata letak Jepang teks format lama dihilangkan
 @msg	type that changes writing direction inside a text object opens in the direction of its first character	teks yang mengubah arah penulisan di dalam objek teks dibuka dengan arah karakter pertamanya
@@ -6392,13 +6392,13 @@ imageTrace	Outline	Kontur
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	berkas ini disimpan tanpa kompatibilitas PDF, dan data pengeditannya tidak dapat dibaca ({why})
 @msg	the PDF part couldn't be read ({_1}): the file opened from its editing data	bagian PDF tidak dapat dibaca ({_1}): file dibuka dari data pengeditannya
 @msg	No fonts are missing in this document	Tidak ada font yang hilang dalam dokumen ini
-@msg	studioMID Illustration doesn't search other apps' or the system's folders: {path}	studioMID Illustration tidak mencari di folder aplikasi lain atau folder sistem: {path}
-@msg	studioMID Illustration doesn't search the Shared or Public folder in Users: {path}	studioMID Illustration tidak mencari di folder Shared atau Public di Users: {path}
+@msg	MID Canvas doesn't search other apps' or the system's folders: {path}	MID Canvas tidak mencari di folder aplikasi lain atau folder sistem: {path}
+@msg	MID Canvas doesn't search the Shared or Public folder in Users: {path}	MID Canvas tidak mencari di folder Shared atau Public di Users: {path}
 @msg	{path} is not a folder	{path} bukan folder
 @msg	the search couldn't start: try again in a moment	pencarian tidak dapat dimulai: coba lagi sebentar lagi
 @msg	searching a folder isn't available on the web	mencari di folder tidak tersedia di web
 @msg	every search thread stopped on an internal error (please report this bug)	semua utas pencarian berhenti karena kesalahan internal (mohon laporkan bug ini)
-@msg	studioMID Illustration's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	folder Fonts studioMID Illustration tidak diatur di sini: aplikasi desktop dan vectorcraft-cli yang mengaturnya
+@msg	MID Canvas's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	folder Fonts MID Canvas tidak diatur di sini: aplikasi desktop dan vectorcraft-cli yang mengaturnya
 @msg	choose the font files to add	pilih berkas font yang akan ditambahkan
 @msg	not a file	bukan berkas
 @msg	not a font file	bukan berkas font
@@ -6547,7 +6547,7 @@ imageTrace	Outline	Kontur
 	All shortcuts reset to defaults.	Semua pintasan diatur ulang ke default.
 	Imported. Press OK to keep the imported set.	Terimpor. Tekan OK untuk mempertahankan set yang diimpor.
 	⚠ {chord} was already used by {names} — it has been removed there.	Peringatan: {chord} sudah digunakan oleh {names} — pintasan tersebut telah dihapus di sana.
-	studioMID Illustration Defaults	Default studioMID Illustration
+	MID Canvas Defaults	Default MID Canvas
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} pintasan ditetapkan lebih dari satu kali
 	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Simulasi mencetak overprint sebagaimana ditampilkan Pratinjau Overprint; separasi selalu mempertahankannya. Preset meratakan transparansi sebelum mencetak (berkas PostScript selalu meratakannya).
 	Preserve	Pertahankan
@@ -6771,7 +6771,7 @@ file-filter	Preferences	Preferensi
 file-filter	Export presets	Preset ekspor
 file-filter	SVG Compressed	SVG terkompresi
 file-filter	PDF-compatible .ai	.ai kompatibel PDF
-file-filter	studioMID Illustration Template	Templat studioMID Illustration
+file-filter	MID Canvas Template	Templat MID Canvas
 file-filter	Templates	Templat
 diagnostics	render	Render
 diagnostics	ui	UI
@@ -6782,7 +6782,7 @@ diagnostics	ui	UI
 @plural	{n} commit|{n} commits	{n} commit
 gradient-kind	Radial	Radial
 mark-style	Japanese	Jepang
-@msg	the compressed file unpacks to more than studioMID Illustration reads ({_1} MB of document, {_2} MB per image)	berkas terkompresi ini hasil ekstraksinya melebihi yang dibaca studioMID Illustration ({_1} MB dokumen, {_2} MB per gambar)
+@msg	the compressed file unpacks to more than MID Canvas reads ({_1} MB of document, {_2} MB per image)	berkas terkompresi ini hasil ekstraksinya melebihi yang dibaca MID Canvas ({_1} MB dokumen, {_2} MB per gambar)
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	dokumen terlalu besar untuk disimpan terkompresi ({0}): simpan dengan Gunakan Kompresi nonaktif
 @msg	the file stopped being read (please report this bug)	pembacaan berkas terhenti (mohon laporkan bug ini)
 	Concentric Dividers:	Pembagi konsentris:
@@ -6844,7 +6844,7 @@ mark-style	Japanese	Jepang
 @msg	EPS doesn't take it (see document.formats)	EPS tidak menerimanya (lihat document.formats)
 @msg	DXF doesn't take it (see document.formats)	DXF tidak menerimanya (lihat document.formats)
 @msg	{name} must be {range} (got {v})	{name} harus {range} (diperoleh {v})
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	Prosesor grafis yang dicoba pertama kali tidak dapat menampilkan jendela, jadi studioMID Illustration memulai ulang dengan {summary} (Pengaturan › Kinerja › Prosesor grafis › Otomatis menggunakan prosesor yang menjalankan layar Anda)
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	Prosesor grafis yang dicoba pertama kali tidak dapat menampilkan jendela, jadi MID Canvas memulai ulang dengan {summary} (Pengaturan › Kinerja › Prosesor grafis › Otomatis menggunakan prosesor yang menjalankan layar Anda)
 @msg	Sent “{title}” to {to}	“{title}” dikirim ke {to}
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	“{title}” dikirim ke {to}. Balasan antrean cetak: {note}
 @msg	the default printer	printer bawaan
@@ -6930,7 +6930,6 @@ mark-style	Japanese	Jepang
 	Tracing	Tracing
 	Touch	Touch
 	Typography	Typography
-	studioMID Illustration	studioMID Illustration
 	Web	Web
 	Decrease Font Size by Five Steps	Perkecil ukuran font lima langkah
 	Increase Font Size by Five Steps	Perbesar ukuran font lima langkah
@@ -6939,8 +6938,8 @@ mark-style	Japanese	Jepang
 	Rotate View to Selection	Putar tampilan ke seleksi
 @msg	select an Intertwine group	pilih grup jalin
 @msg	this is a PostScript file (an .ai saved in an older format or without PDF compatibility, or an EPS file), not a PDF: File › Open and File › Place read it as EPS	ini adalah file PostScript (file .ai yang disimpan dalam format lama atau tanpa kompatibilitas PDF, atau file EPS), bukan PDF: File › Open dan File › Place membacanya sebagai EPS
-@msg	The last start of studioMID Illustration ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Peluncuran terakhir studioMID Illustration berakhir pada {name} sebelum jendelanya muncul, sehingga dimulai pada {summary}. Untuk mencoba prosesor grafis itu lagi, ubah Preferences › Performance › Graphics Processor atau mulai dengan WGPU_BACKEND diatur
-@msg	The last start of studioMID Illustration ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Peluncuran terakhir studioMID Illustration berakhir saat mencantumkan prosesor grafis, sehingga dimulai pada {summary} dengan OpenGL saja. Untuk mencoba backend grafis lainnya lagi, ubah Preferences › Performance › Graphics Processor atau mulai dengan WGPU_BACKEND diatur
+@msg	The last start of MID Canvas ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Peluncuran terakhir MID Canvas berakhir pada {name} sebelum jendelanya muncul, sehingga dimulai pada {summary}. Untuk mencoba prosesor grafis itu lagi, ubah Preferences › Performance › Graphics Processor atau mulai dengan WGPU_BACKEND diatur
+@msg	The last start of MID Canvas ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	Peluncuran terakhir MID Canvas berakhir saat mencantumkan prosesor grafis, sehingga dimulai pada {summary} dengan OpenGL saja. Untuk mencoba backend grafis lainnya lagi, ubah Preferences › Performance › Graphics Processor atau mulai dengan WGPU_BACKEND diatur
 	Loaded Texture	Tekstur yang dimuat
 	Load Texture…	Muat tekstur…
 	Texture Image	Gambar tekstur
@@ -7298,7 +7297,7 @@ swatch	Bright Violet	Violet cerah
 	Resize	Ubah ukuran
 	Scale Design	Skalakan desain
 	Sliding	Bergeser
-	The name in the save panel was “{typed}”; studioMID Illustration added the file type's extension. Replacing the file overwrites its contents.	Nama di dialog simpan adalah “{typed}”, lalu studioMID Illustration menambahkan ekstensi jenis file. Mengganti file akan menimpa kontennya.
+	The name in the save panel was “{typed}”; MID Canvas added the file type's extension. Replacing the file overwrites its contents.	Nama di dialog simpan adalah “{typed}”, lalu MID Canvas menambahkan ekstensi jenis file. Mengganti file akan menimpa kontennya.
 	Uniformly Scaled	Diskalakan seragam
 	Vertically Scaled	Diskalakan vertikal
 	“{name}” already exists. Replace it?	“{name}” sudah ada. Ganti?
@@ -8503,7 +8502,7 @@ breakText	Glyphs	Glif
 	Assamese	Assam
 	Konkani	Konkani
 	Sindhi	Sindhi
-	studioMID Illustration {release} and later (version {n})	studioMID Illustration {release} dan yang lebih baru (versi {n})
+	MID Canvas {release} and later (version {n})	MID Canvas {release} dan yang lebih baru (versi {n})
 # Document Tools add-on: Export All Open Documents (#4920).
 	Export All Open Documents as PDF	Ekspor Semua Dokumen Terbuka sebagai PDF
 	Export All Open Documents as SVG	Ekspor Semua Dokumen Terbuka sebagai SVG
@@ -8640,21 +8639,21 @@ breakText	Glyphs	Glif
 # Copy Troubleshooting Info
 	Copy Troubleshooting Info	Salin info pemecahan masalah
 @msg	Copied the troubleshooting info	Berhasil menyalin info pemecahan masalah
-@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Sesi terakhir studioMID Illustration berhenti merespons sebelum ditutup. Bantuan › Salin info pemecahan masalah menyalin detailnya untuk laporan bug
+@msg	The last session of MID Canvas stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	Sesi terakhir MID Canvas berhenti merespons sebelum ditutup. Bantuan › Salin info pemecahan masalah menyalin detailnya untuk laporan bug
 
 # Safe Mode
 	Safe Mode…	Mode aman…
 	Safe Mode	Mode aman
 	Help › Safe Mode…	Bantuan › Mode aman…
 	Enable on Re-launch	Aktifkan saat dijalankan berikutnya
-	The last launch of studioMID Illustration stopped while the plug-in {name} was loading. It may not be what stopped it.	Peluncuran terakhir studioMID Illustration berhenti saat plug-in {name} sedang dimuat. Plug-in itu mungkin bukan penyebabnya.
+	The last launch of MID Canvas stopped while the plug-in {name} was loading. It may not be what stopped it.	Peluncuran terakhir MID Canvas berhenti saat plug-in {name} sedang dimuat. Plug-in itu mungkin bukan penyebabnya.
 	Disable and Continue	Nonaktifkan dan lanjutkan
 	Start Normally	Mulai secara normal
 	Start in Safe Mode	Mulai dalam mode aman
-	studioMID Illustration is in Safe Mode: no plug-ins load or run until it starts normally.	studioMID Illustration dalam mode aman: tidak ada plug-in yang dimuat atau dijalankan sampai aplikasi dimulai secara normal.
+	MID Canvas is in Safe Mode: no plug-ins load or run until it starts normally.	MID Canvas dalam mode aman: tidak ada plug-in yang dimuat atau dijalankan sampai aplikasi dimulai secara normal.
 	Disabled plug-ins	Plug-in yang dinonaktifkan
 	No plug-ins are disabled.	Tidak ada plug-in yang dinonaktifkan.
-@msg	Safe Mode is on: plug-ins don't load or run until studioMID Illustration starts normally	Mode aman aktif: plug-in tidak dimuat atau dijalankan sampai studioMID Illustration dimulai secara normal
+@msg	Safe Mode is on: plug-ins don't load or run until MID Canvas starts normally	Mode aman aktif: plug-in tidak dimuat atau dijalankan sampai MID Canvas dimulai secara normal
 @msg	give `id` or `file` (see plugin.safeMode)	berikan `id` atau `file` (lihat plugin.safeMode)
 @msg	that plug-in isn't disabled (see plugin.safeMode)	plug-in itu tidak dinonaktifkan (lihat plugin.safeMode)
 @msg	Couldn't save the disabled plug-ins for the next launch	Plug-in yang dinonaktifkan tidak dapat disimpan untuk peluncuran berikutnya
@@ -9070,7 +9069,7 @@ liquify-list-end	{0}, {1}	{0}, dan {1}
 @msg	The 3D shadow is too complex; turn Shadows off or simplify the art	Bayangan 3D terlalu rumit; nonaktifkan Bayangan atau sederhanakan karya
 @msg	The shape contains invalid coordinates	Bentuk berisi koordinat yang tidak valid
 @msg	Too many Revolve faces for visibility evaluation	Terlalu banyak sisi Revolusi untuk evaluasi visibilitas
-@msg	studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	studioMID Illustration membaca paling banyak {ASE_MAX_ENTRIES} warna dan grup dari file swatch exchange, dan pustaka ini memiliki {entries}
+@msg	MID Canvas reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	MID Canvas membaca paling banyak {ASE_MAX_ENTRIES} warna dan grup dari file swatch exchange, dan pustaka ini memiliki {entries}
 @msg	WebP encoding failed: {e}	Pengodean WebP gagal: {e}
 @msg	WebP encoding failed: the image is too large for lossy WebP: lower the resolution or choose Lossless	Pengodean WebP gagal: gambar terlalu besar untuk WebP lossy: turunkan resolusi atau pilih Tanpa kehilangan
 @msg	`scope` must be "document", {{artboards: [index, …]}} or {{layers: [id, …]}}	`scope` harus "document", {{artboards: [index, …]}}, atau {{layers: [id, …]}}
@@ -9205,9 +9204,9 @@ variable-list-end	{0}, {1}	{0}, dan {1}
 file-filter	Applications	Aplikasi
 
 # .cdr and .cmx import notes.
-@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects studioMID Illustration doesn't read yet were left out	teks, bitmap, blend, kontur, goresan kuas, dan objek CDR lain yang belum dibaca studioMID Illustration tidak disertakan
+@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects MID Canvas doesn't read yet were left out	teks, bitmap, blend, kontur, goresan kuas, dan objek CDR lain yang belum dibaca MID Canvas tidak disertakan
 @msg	CDR fountain, pattern, texture and PostScript fills were left out	isian fountain, pola, tekstur, dan PostScript CDR tidak disertakan
-@msg	colors in CDR color models studioMID Illustration doesn't read were opened as black	warna dalam model warna CDR yang tidak dibaca studioMID Illustration dibuka sebagai hitam
+@msg	colors in CDR color models MID Canvas doesn't read were opened as black	warna dalam model warna CDR yang tidak dibaca MID Canvas dibuka sebagai hitam
 @msg	CDR library colors that the drawing stores only by number were opened as black spot colors	warna pustaka CDR yang disimpan gambar hanya berdasarkan nomor dibuka sebagai warna spot hitam
 @msg	CDR outline arrowheads were left out	kepala panah garis luar CDR tidak disertakan
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	amplop CDR tidak diterapkan, dan bentuk di bawahnya mempertahankan garis luarnya
@@ -9215,9 +9214,9 @@ file-filter	Applications	Aplikasi
 @msg	parts of the drawing nested too deeply, or past the import limits, were left out	bagian gambar yang bersarang terlalu dalam, atau melewati batas impor, tidak disertakan
 @msg	damaged parts of the drawing were left out	bagian gambar yang rusak tidak disertakan
 @msg	CDR pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	halaman CDR yang lebih panjang dari 163.830 pt dibuka dengan panjang tersebut, dan karya di dekat tepinya berada di luar artboard
-@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects studioMID Illustration doesn't read yet were left out	teks, gambar, persegi panjang, elips, jalur kliping, dan objek CMX lain yang belum dibaca studioMID Illustration tidak disertakan
+@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects MID Canvas doesn't read yet were left out	teks, gambar, persegi panjang, elips, jalur kliping, dan objek CMX lain yang belum dibaca MID Canvas tidak disertakan
 @msg	CMX fills other than uniform colors were left out	isian CMX selain warna seragam tidak disertakan
-@msg	colors in CMX color models studioMID Illustration doesn't read were opened as black	warna dalam model warna CMX yang tidak dibaca studioMID Illustration dibuka sebagai hitam
+@msg	colors in CMX color models MID Canvas doesn't read were opened as black	warna dalam model warna CMX yang tidak dibaca MID Canvas dibuka sebagai hitam
 @msg	CMX library colors that the file stores only by number were opened as black spot colors	warna pustaka CMX yang disimpan berkas hanya berdasarkan nomor dibuka sebagai warna spot hitam
 @msg	CMX outline arrowheads were left out	kepala panah garis luar CMX tidak disertakan
 @msg	CMX lenses were not applied	lensa CMX tidak diterapkan
@@ -9242,9 +9241,9 @@ file-filter	Applications	Aplikasi
 @msg	{n} layers were left out (hidden layers and the layers clipped to them)	{n} lapisan tidak disertakan (lapisan tersembunyi dan lapisan yang dikliping padanya)
 @msg	1 layer clipped to a fill layer that wasn't drawn was left out	1 lapisan yang dikliping ke lapisan isian yang tidak digambar tidak disertakan
 @msg	{n} layers clipped to fill layers that weren't drawn were left out	{n} lapisan yang dikliping ke lapisan isian yang tidak digambar tidak disertakan
-@msg	layers in blend modes studioMID Illustration doesn't have ({modes}) were merged with the layers below them	lapisan dalam mode campuran yang tidak dimiliki studioMID Illustration ({modes}) digabungkan dengan lapisan di bawahnya
-@msg	1 layer in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	1 lapisan dalam mode campuran yang tidak dimiliki studioMID Illustration masuk sebagai Normal: penggabungan memerlukan memori lebih dari yang diizinkan
-@msg	{n} layers in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	{n} lapisan dalam mode campuran yang tidak dimiliki studioMID Illustration masuk sebagai Normal: penggabungan memerlukan memori lebih dari yang diizinkan
+@msg	layers in blend modes MID Canvas doesn't have ({modes}) were merged with the layers below them	lapisan dalam mode campuran yang tidak dimiliki MID Canvas ({modes}) digabungkan dengan lapisan di bawahnya
+@msg	1 layer in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	1 lapisan dalam mode campuran yang tidak dimiliki MID Canvas masuk sebagai Normal: penggabungan memerlukan memori lebih dari yang diizinkan
+@msg	{n} layers in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	{n} lapisan dalam mode campuran yang tidak dimiliki MID Canvas masuk sebagai Normal: penggabungan memerlukan memori lebih dari yang diizinkan
 @msg	1 layer clipped to the layer below came in unclipped: the merge needs more memory than allowed	1 lapisan yang dikliping ke lapisan di bawahnya masuk tanpa kliping: penggabungan memerlukan memori lebih dari yang diizinkan
 @msg	{n} layers clipped to the layer below came in unclipped: the merge needs more memory than allowed	{n} lapisan yang dikliping ke lapisan di bawahnya masuk tanpa kliping: penggabungan memerlukan memori lebih dari yang diizinkan
 @msg	hiddenLayers applies to a PSD file placed with layers: true	hiddenLayers berlaku untuk berkas PSD yang ditempatkan dengan layers: true

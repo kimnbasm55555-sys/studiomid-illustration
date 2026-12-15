@@ -10,7 +10,7 @@
 //! Glyphs panel for the rest ("Replace a character with on-canvas alternate glyphs",
 //! <https://web.archive.org/web/20210601162814/https://helpx.adobe.com/pdf/illustrator_reference.pdf#page=479>;
 //! [Replace characters with alternate glyphs](https://helpx.adobe.com/illustrator/desktop/design-with-text/special-characters-glyphs/replace-characters-with-alternate-glyphs.html)).
-//! The row's place, its size and the preference are studioMID Illustration's own.
+//! The row's place, its size and the preference are MID Canvas's own.
 
 use craft::behavior::overlay::{Align, Side};
 use craft::behavior::{DisplayOrder, IconId, ItemSource};

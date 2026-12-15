@@ -34,6 +34,7 @@ pub mod library_panel;
 pub mod links;
 pub mod magic_wand;
 pub(crate) mod memo;
+pub mod mid_images;
 pub mod navigator;
 pub mod opentype;
 pub mod paragraph;

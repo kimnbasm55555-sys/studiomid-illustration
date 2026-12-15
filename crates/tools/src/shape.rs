@@ -53,11 +53,11 @@ use crate::{Action, Cursor, Mods, Overlay, PointerEvent, PointerKind, Tool, Tool
 pub const MAX_CORNER_RADIUS: f64 = 1296.0;
 
 /// How far (screen points) the pointer travels with Backtick held between two copies a shape drag
-/// leaves: studioMID Illustration's own spacing.
+/// leaves: MID Canvas's own spacing.
 pub const COPY_SPACING: f64 = 8.0;
 
 /// The most copies one shape drag with Backtick held leaves, besides the shape it ends with:
-/// studioMID Illustration's own limit.
+/// MID Canvas's own limit.
 pub const MAX_COPIES: usize = 128;
 
 /// How far (screen points, along each axis) from a bounding-box handle's centre a shape tool's

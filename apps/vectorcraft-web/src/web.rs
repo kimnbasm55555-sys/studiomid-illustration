@@ -171,7 +171,7 @@ async fn run(host: Host, canvas: web_sys::HtmlCanvasElement, moving: Option<Movi
                     if host.bridge.is_some() { files.page_saves(page_save) } else { files }
                 };
                 // The web saves no preferences: the host keeps its default in-memory sections.
-                craft::host::Host::builder(AppInfo { id: "vectorcraft", name: "studioMID Illustration", version: env!("CARGO_PKG_VERSION") })
+                craft::host::Host::builder(AppInfo { id: "vectorcraft", name: "MID Canvas", version: env!("CARGO_PKG_VERSION") })
                     // PLAN: assumed `vectorcraft_ui_egui::i18n::shared() -> Arc<I18n>`
                     .i18n(i18n::shared())
                     .jobs(Arc::new(InlineJobs))
@@ -214,7 +214,7 @@ async fn run(host: Host, canvas: web_sys::HtmlCanvasElement, moving: Option<Movi
             }
         }
         (Err(e), None) => {
-            let error = format!("studioMID Illustration failed to start: {}", js_err(e));
+            let error = format!("MID Canvas failed to start: {}", js_err(e));
             if let Some(bridge) = &bridge {
                 bridge.post_failed(&error);
             }
@@ -250,7 +250,7 @@ fn detect_language() {
     i18n::set_system_locales(tags.as_slice());
     // 로고와 이름은 그대로 두고 '불러오는 중' 줄만 그 나라 말로 바꿈
     if let Some(el) = element("vectorcraft_loading_text") {
-        el.set_text_content(Some(i18n::message(i18n::system_lang(), "Loading studioMID Illustration…").as_str()));
+        el.set_text_content(Some(i18n::message(i18n::system_lang(), "Loading MID Canvas…").as_str()));
     }
 }
 
@@ -452,6 +452,8 @@ impl eframe::App for WebShell {
             self.restart(&why);
         }
         let Some(app) = &mut self.app else { return };
+        // studioMID: what the MID page sent (work files, the image bank, pictures to place) and what the app asks of it.
+        crate::mid_page::exchange(ctx, app);
         app.tick(ctx);
         embed::logic(ctx, || app.close_decision());
         // A hidden tab runs no UI pass, but its control requests and the host's files still

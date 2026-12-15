@@ -5,7 +5,7 @@
 //! (<https://helpx.adobe.com/illustrator/desktop/add-and-import-files/import-from-other-apps/photoshop-import-options.html>).
 //! A linked file shows its flat image, so placing with Link doesn't ask. The two-layer threshold,
 //! the starting choices, Import Slices applying to both conversions and remembering the choices
-//! are studioMID Illustration's own.
+//! are MID Canvas's own.
 //!
 //! Fields: `convert` (`objects` | `flatten`), `hiddenLayers` and `importSlices`, and `hasSlices`,
 //! which no row shows and which enables Import Slices. The file, its name and path and the other

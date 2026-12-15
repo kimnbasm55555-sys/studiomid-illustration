@@ -73,7 +73,7 @@ pub(crate) fn set_file(app: &VectorcraftApp, set: usize) -> String {
 
 /// Changes the actions of set `set` as `edit` changes a copy of them, and keeps the order of the
 /// sets and of every other action: for what no command makes, such as a set at a file limit or an
-/// exclusion past an action's last step. studioMID Illustration keeps every action in a set, so the list holds
+/// exclusion past an action's last step. MID Canvas keeps every action in a set, so the list holds
 /// no action outside one.
 pub(crate) fn edit_set(app: &mut VectorcraftApp, set: usize, edit: impl FnOnce(&mut Vec<Action>)) {
     let list = &app.ui.actions;

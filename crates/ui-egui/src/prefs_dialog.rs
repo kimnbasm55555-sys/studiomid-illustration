@@ -35,7 +35,7 @@ pub const UI_FIELDS: &[(&str, &str, &str)] = &[
     ("__taskBar", "General", "Enable Contextual Task Bar"),
 ];
 
-/// Whether User Interface shows studioMID Illustration Title Bar on Every Desktop (`appTitleBar`): Linux and the
+/// Whether User Interface shows MID Canvas Title Bar on Every Desktop (`appTitleBar`): Linux and the
 /// BSDs, where the desktop may draw the window's frame. macOS and Windows never read it.
 const APP_TITLE_BAR_SHOWN: bool = cfg!(not(any(target_arch = "wasm32", target_os = "macos", target_os = "windows")));
 
@@ -394,7 +394,7 @@ pub(crate) fn answer_reset(app: &mut VectorcraftApp, choice: PromptChoice) -> bo
 }
 
 /// The file name Export Preferences… suggests.
-const PREFS_FILE_NAME: &str = "studioMID Illustration Preferences.json";
+const PREFS_FILE_NAME: &str = "studioMID Illustration Preferences.json"; // brand-ok: 예전 설정 파일 이름 그대로
 
 /// Export Preferences…: the applied preferences (`prefs.export`) go to a file picked in a save
 /// dialog (the web downloads it). Changes in the window not yet applied with OK are not in it.

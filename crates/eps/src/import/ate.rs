@@ -534,7 +534,7 @@ const KINSOKU_SOFT: &str = "PhotoshopKinsokuSoft";
 pub(crate) const KINSOKU_SETS_LEFT_OUT: &str = "custom Kinsoku sets were left out: their paragraphs take the set their paragraph style has";
 /// The warning when a paragraph's Mojikumi set is one VectorCraft doesn't have.
 pub(crate) const MOJIKUMI_SETS_LEFT_OUT: &str =
-    "Mojikumi sets studioMID Illustration doesn't have were left out: their paragraphs take the set their paragraph style has";
+    "Mojikumi sets MID Canvas doesn't have were left out: their paragraphs take the set their paragraph style has";
 
 /// The sets at key `key` of the resources of text document `doc` (the list at its key 0), in
 /// order, each by its name (key 0 of the set) as `by_name` knows it, `None` for a set it doesn't
@@ -574,7 +574,7 @@ const MAX_TAB_POSITION: f64 = 100_000.0;
 /// every paragraph that has them. The paragraphs past it take the default stops, with a warning.
 const MAX_STORY_TABS: usize = 1 << 20;
 /// The warning when [`MAX_STORY_TABS`] leaves tab stops out.
-pub(crate) const TABS_LEFT_OUT: &str = "tab stops past studioMID Illustration's limits were left out";
+pub(crate) const TABS_LEFT_OUT: &str = "tab stops past MID Canvas's limits were left out";
 
 /// The text of one story, in the units of the text document.
 #[derive(Debug)]

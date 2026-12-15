@@ -295,7 +295,7 @@ pub(super) fn members(link: &Link, info: RunInfo, localization: &Rc<Localization
             Ok(Data::Undefined)
         })
     };
-    let about = text(format!("studioMID Illustration script engine {version}"));
+    let about = text(format!("MID Canvas script engine {version}"));
 
     vec![
         ("about".into(), HostItem::Function(function(move |_| Ok(about.clone())))),
@@ -305,7 +305,7 @@ pub(super) fn members(link: &Link, info: RunInfo, localization: &Rc<Localization
         ("buildDate".into(), value(Data::Null)),
         ("colorPicker".into(), fail("$.colorPicker: scripts cannot show a dialog yet")),
         ("decimalPoint".into(), decimal),
-        ("engineName".into(), value(text(info.engine.unwrap_or_else(|| "studioMID Illustration".into())))),
+        ("engineName".into(), value(text(info.engine.unwrap_or_else(|| "MID Canvas".into())))),
         ("error".into(), HostItem::Script(ScriptItem::LastError)),
         ("flags".into(), flags),
         ("gc".into(), HostItem::Function(function(|_| Ok(Data::Undefined)))),

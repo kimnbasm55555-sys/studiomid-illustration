@@ -2,7 +2,7 @@
 # (empty context = a plain UI string; `@id` = a command id; `@plural` = "one|other" source, and a
 # translation for each of the one and other forms, the same text twice where Hungarian uses the singular after a number).
 #
-# Clean-room: every entry was written from the meaning of studioMID Illustration's English label, using the
+# Clean-room: every entry was written from the meaning of MID Canvas's English label, using the
 # general Hungarian vocabulary of vector illustration (rajztábla, útvonal, horgonypont, fogantyú,
 # körvonal, kitöltés, színátmenet, színminta, mintázat, réteg, vágómaszk, átlátszatlanság,
 # keverési mód, összemosás, Útvonalkezelő, előbeállítás, effektus). No proprietary localisation
@@ -150,7 +150,7 @@
 	[Press Quality]	[Nyomdai minőség]
 	[Smallest File Size]	[Legkisebb fájlméret]
 	[Unnamed]	[Névtelen]
-	[studioMID Illustration Default]	[studioMID Illustration alapértelmezés]
+	[MID Canvas Default]	[MID Canvas alapértelmezés]
 	A file dialog is open: choose there first	Egy fájlválasztó ablak nyitva van: előbb ott válassz
 	A File…	Fájlba…
 	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	Kisebb értéknél az útvonal szorosan követi a vonást, nagyobbnál kevesebb pont és simább görbék keletkeznek.
@@ -161,7 +161,7 @@
 	A5	A5
 	A6	A6
 	About	Névjegy
-	About studioMID Illustration	A studioMID Illustration névjegye
+	About MID Canvas	A MID Canvas névjegye
 	above	fölötte
 	Above Text	Szöveg fölött
 	Absolute	Abszolút
@@ -304,7 +304,7 @@ font-technology	Variable	Változó
 	Appearance of Black	A fekete megjelenése
 	Appearance panel	Megjelenés panel
 	Appearance Panel	Megjelenés panel
-	Applies the next time studioMID Illustration starts.	A studioMID Illustration következő indításakor lép életbe.
+	Applies the next time MID Canvas starts.	A MID Canvas következő indításakor lép életbe.
 	Applies when the linked file is relinked or updated.	A csatolt fájl újracsatolásakor vagy frissítésekor érvényes.
 	Apply	Alkalmaz
 	Apply Brush	Ecset alkalmazása
@@ -615,7 +615,7 @@ arrowhead	Target	Céltábla
 	Check Script	Szkript ellenőrzése
 	Check Script…	Szkript ellenőrzése…
 	Copy Report	Jelentés másolása
-	studioMID Illustration read this script without running it.	A studioMID Illustration futtatás nélkül olvasta be ezt a szkriptet.
+	MID Canvas read this script without running it.	A MID Canvas futtatás nélkül olvasta be ezt a szkriptet.
 	Needs nothing beyond plain JavaScript	Csak egyszerű JavaScript kell hozzá
 	Needs the script language's own objects or directives	A szkriptnyelv saját objektumai vagy direktívái kellenek hozzá
 	Needs the document model	A dokumentummodell kell hozzá
@@ -1180,7 +1180,7 @@ arrowhead	Target	Céltábla
 	Diamond (open)	Rombusz (nyitott)
 	Difference	Különbség
 	Differences from [Default]:	Eltérések az [Alapértelmezett] beállítástól:
-	Differences from studioMID Illustration Default:	Eltérések a studioMID Illustration alapértelmezésétől:
+	Differences from MID Canvas Default:	Eltérések a MID Canvas alapértelmezésétől:
 	Differences from {preset}:	Eltérések ettől: {preset}:
 	Diffuse Glow	Szórt ragyogás
 	Diffuse Glow…	Szórt ragyogás…
@@ -1811,7 +1811,7 @@ file-filter	Preferences	Beállítások
 file-filter	Export presets	Exportálási előbeállítások
 file-filter	SVG Compressed	Tömörített SVG
 file-filter	PDF-compatible .ai	PDF-kompatibilis .ai
-file-filter	studioMID Illustration Template	studioMID Illustration-sablon
+file-filter	MID Canvas Template	MID Canvas-sablon
 file-filter	Templates	Sablonok
 	Flattener Preview	Lapítás előnézete
 	Flip	Tükrözés
@@ -2193,7 +2193,7 @@ file-filter	Templates	Sablonok
 	Hide Thumbnail	Bélyegkép elrejtése
 	Hide Thumbnails	Bélyegképek elrejtése
 	Hide Transparency Grid	Átlátszósági rács elrejtése
-	Hide studioMID Illustration	studioMID Illustration elrejtése
+	Hide MID Canvas	MID Canvas elrejtése
 	High	Magas
 	High (300 ppi)	Magas (300 ppi)
 	High Contrast	Erős kontraszt
@@ -2481,7 +2481,7 @@ file-filter	Templates	Sablonok
 	Keep this row's colors (exclude)	A sor színeinek megtartása (kizárás)
 	Keep visible surfaces only when expanding	Kibontáskor csak a látható felületek megtartása
 	Keep:	Megtartás:
-	Keeps the document editable: studioMID Illustration reopens the PDF with nothing lost. For files you'll edit again.	Szerkeszthető marad a dokumentum: a studioMID Illustration veszteség nélkül nyitja meg újra a PDF-et. Azokhoz a fájlokhoz, amelyeket még szerkesztesz.
+	Keeps the document editable: MID Canvas reopens the PDF with nothing lost. For files you'll edit again.	Szerkeszthető marad a dokumentum: a MID Canvas veszteség nélkül nyitja meg újra a PDF-et. Azokhoz a fájlokhoz, amelyeket még szerkesztesz.
 	Key Color:	Kulcsszín:
 	Kerning	Alávágás
 	Keyboard Increment	Billentyűzetes lépésköz
@@ -2492,7 +2492,7 @@ file-filter	Templates	Sablonok
 # Import Shortcut Set (Keyboard Shortcuts › Import…, File › Open of a .kys file) and its commands.
 	Import Shortcut Set	Billentyűparancs-készlet importálása
 	Import Shortcut Set…	Billentyűparancs-készlet importálása…
-	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	A studioMID Illustration a fájl minden bejegyzését megfelelteti valamelyik eszközének, parancsának vagy paneljének. Ellenőrizd a megfeleltetéseket, és válaszolj a még nyitott kérdésekre.
+	Each entry of the file is matched to a MID Canvas tool, command or panel. Check the matches and answer what is left.	A MID Canvas a fájl minden bejegyzését megfelelteti valamelyik eszközének, parancsának vagy paneljének. Ellenőrizd a megfeleltetéseket, és válaszolj a még nyitott kérdésekre.
 	Keys	Billentyűk
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	A fájl a billentyűket és a módosítóbillentyűket kódként tárolja. Ellenőrizd a javasolt jelentéseket, és add meg a még ismeretlen kódok jelentését.
 	Click, then press the key this code stands for (Esc cancels)	Kattints, majd nyomd le azt a billentyűt, amelyet ez a kód jelöl (Esc: mégse)
@@ -2503,7 +2503,7 @@ file-filter	Templates	Sablonok
 	not known yet	még ismeretlen
 	Shortcuts	Billentyűparancsok
 	In the File	A fájlban
-	In studioMID Illustration	A VectorCraftban
+	In MID Canvas	A VectorCraftban
 	Needs Attention Only	Csak a figyelmet igénylő sorok
 	Ready	Kész
 	Needs a choice	Választás szükséges
@@ -2512,7 +2512,7 @@ file-filter	Templates	Sablonok
 	Tools take a single key (optionally with Shift)	Eszközhöz egyetlen billentyű rendelhető (Shifttel vagy anélkül)
 	A later row takes this shortcut	Ezt a billentyűparancsot egy későbbi sor kapja meg
 	Same item as a later row	Ugyanaz az elem, mint egy későbbi sorban
-	Start from studioMID Illustration Defaults	Kiindulás a studioMID Illustration-alapértékekből
+	Start from MID Canvas Defaults	Kiindulás a MID Canvas-alapértékekből
 	Add to the Current Shortcuts	Hozzáadás a jelenlegi billentyűparancsokhoz
 	Remember My Choices	Választásaim megjegyzése
 	{ready} of {total} ready	Kész: {ready}/{total}
@@ -2527,7 +2527,7 @@ file-filter	Templates	Sablonok
 	Forget Import Matches	Importálási megfeleltetések elfelejtése
 @plural	agrees with {n} default shortcut|agrees with {n} default shortcuts	{n} alapértelmezett billentyűparanccsal egyezik|{n} alapértelmezett billentyűparanccsal egyezik
 @plural	{n} part of the file wasn't read|{n} parts of the file weren't read	Be nem olvasott fájlrész: {n}|Be nem olvasott fájlrész: {n}
-@msg	This shortcut file is in a form studioMID Illustration can't read.	Ez a billentyűparancsfájl olyan formátumú, amelyet a studioMID Illustration nem tud beolvasni.
+@msg	This shortcut file is in a form MID Canvas can't read.	Ez a billentyűparancsfájl olyan formátumú, amelyet a MID Canvas nem tud beolvasni.
 @msg	not a shortcut set: the text doesn't start with a slash name and an opening brace	nem billentyűparancs-készlet: a szöveg nem perjeles névvel és nyitó kapcsos zárójellel kezdődik
 	Keywords:	Kulcsszavak:
 	Kind	Típus
@@ -3186,9 +3186,9 @@ file-filter	Templates	Sablonok
 	Open Recent Files	Legutóbbi fájlok megnyitása
 	Open Swatch Library	Színminta-könyvtár megnyitása
 	Open the URL in the web browser	URL megnyitása a böngészőben
-	Opening it left out what studioMID Illustration can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Megnyitáskor kimaradt, amit a studioMID Illustration még nem tud beolvasni ({what}), ezért a fájl felülírásával ez végleg elvész. A megtartásához mentsd más néven.
+	Opening it left out what MID Canvas can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Megnyitáskor kimaradt, amit a MID Canvas még nem tud beolvasni ({what}), ezért a fájl felülírásával ez végleg elvész. A megtartásához mentsd más néven.
 	“{name}” already exists. Replace it?	„{name}” már létezik. Felülírod?
-	The name in the save panel was “{typed}”; studioMID Illustration added the file type's extension. Replacing the file overwrites its contents.	A mentési panelen megadott név ez volt: „{typed}”, a studioMID Illustration pedig hozzáadta a fájltípus kiterjesztését. A fájl felülírásakor a tartalma elvész.
+	The name in the save panel was “{typed}”; MID Canvas added the file type's extension. Replacing the file overwrites its contents.	A mentési panelen megadott név ez volt: „{typed}”, a MID Canvas pedig hozzáadta a fájltípus kiterjesztését. A fájl felülírásakor a tartalma elvész.
 	Open…	Megnyitás…
 	Optical	Optikai
 	Optical Margin Alignment	Optikai margóigazítás
@@ -3291,8 +3291,8 @@ file-filter	Templates	Sablonok
 	Paragraph Style Options	Bekezdésstílus beállításai
 	Paragraph Styles	Bekezdésstílusok
 	Paragraph Symbol	Bekezdésjel
-	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Az ArtCraft része. MIT OR Apache-2.0. Betűtípusok: Source Sans 3, Inter, JetBrains Mono (OFL). Ikonok: Lucide (ISC) + studioMID Illustration.
-	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Az ArtCraft része. MIT OR Apache-2.0. Betűtípusok: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikonok: Lucide (ISC) + studioMID Illustration.
+	MID Canvas. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Az ArtCraft része. MIT OR Apache-2.0. Betűtípusok: Source Sans 3, Inter, JetBrains Mono (OFL). Ikonok: Lucide (ISC) + MID Canvas.
+	MID Canvas, based on MID Canvas by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + MID Canvas.	Az ArtCraft része. MIT OR Apache-2.0. Betűtípusok: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ikonok: Lucide (ISC) + MID Canvas.
 	Password	Jelszó
 	Paste	Beillesztés
 	Paste in Back	Beillesztés mögé
@@ -3615,7 +3615,7 @@ mark-style	Japanese	Japán
 	Quarter Space	Negyedkvirt-szóköz
 	Quick Actions	Gyorsműveletek
 	Quickly start a new file	Új fájl gyors létrehozása
-	Quit studioMID Illustration	Kilépés a VectorCraftból
+	Quit MID Canvas	Kilépés a VectorCraftból
 	Radar Graph Tool	Sugárdiagram
 	Radial	Körkörös
 	Radial Blur	Körkörös elmosás
@@ -4007,11 +4007,11 @@ mark-style	Japanese	Japán
 	Snaps drawing, moving and scaling to the grid's subdivisions, even while the grid is hidden; while it is on, Snap to Pixel does not apply.	A rajzolást, mozgatást és méretezést a rács osztásaihoz illeszti, akkor is, ha a rács rejtve van; amíg be van kapcsolva, az Illesztés pixelhez nem érvényes.
 	The color of guides that are not selected; an artboard with a Guide Label draws its own guides in the label's color instead.	A nem kijelölt segédvonalak színe; a Segédvonalak címkéjével rendelkező rajztábla a saját segédvonalait a címke színével rajzolja.
 	Draws guides as solid lines or as dots, including the guides already in the document.	A segédvonalakat folytonos vonalként vagy pontokként rajzolja, a dokumentumban már meglévőket is.
-	With this on, guides are locked when studioMID Illustration starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Bekapcsolva a segédvonalak a studioMID Illustration indulásakor zárolva vannak; a beállítás módosítása azonnal zárolja vagy feloldja őket, és a Nézet › Segédvonalak › Segédvonalak zárolása továbbra is módosítja a zárolást.
+	With this on, guides are locked when MID Canvas starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Bekapcsolva a segédvonalak a MID Canvas indulásakor zárolva vannak; a beállítás módosítása azonnal zárolja vagy feloldja őket, és a Nézet › Segédvonalak › Segédvonalak zárolása továbbra is módosítja a zárolást.
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	Bekapcsolva a vonalzóból való húzás kezdetén lenyomva tartott Cmd/Ctrl csak az aktív rajztáblán hoz létre segédvonalat, a Rajztábla eszközzel pedig a teljes vászonra kiterjedőt.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	A rács színe; a fő rácsvonalak közötti vonalak ennek halványabb árnyalatával jelennek meg.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	A rácsot vonalakként, vagy a fő rácsvonalak mentén minden osztásnál pontokként rajzolja.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	A fő rácsvonalak távolsága minden megnyitott dokumentumban és az újakban; a studioMID Illustration-dokumentum azzal a ráccsal nyílik meg, amellyel mentették.
+	The distance between major gridlines, in every open document and in new ones; a MID Canvas document opens with the grid it was saved with.	A fő rácsvonalak távolsága minden megnyitott dokumentumban és az újakban; a MID Canvas-dokumentum azzal a ráccsal nyílik meg, amellyel mentették.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Hány részre oszlik a rács minden fő négyzete; az Illesztés a rácshoz ezekhez a részekhez illeszt, akkor is, ha a nagyítás elrejti a vonalaikat.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	A rácsot a grafika mögé rajzolja; kikapcsolva a rács a grafika fölé kerül.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	Pixeles előnézetben 600% vagy nagyobb nagyításnál az aktív nézet a grafika fölött vonalat mutat a dokumentum minden pixelének szélén.
@@ -4042,8 +4042,8 @@ mark-style	Japanese	Japán
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	Az asztali változatban a mappa .wasm bővítményei indításkor töltődnek be, és amikor itt új mappával az OK gombra kattint, kivéve csökkentett módban; a webes változat nem tölti be őket.
 	Normal keeps each plug-in's own limits; with Large, a plug-in filter or command may run at least 250 million instructions besides those for its input. The time limit stays the same.	A Normál megtartja minden bővítmény saját korlátait; a Nagy beállítással egy bővítményszűrő vagy -parancs legalább 250 millió utasítást futtathat a bemenetéhez tartozókon felül. Az időkorlát nem változik.
 	How many instructions each run of a plug-in object filter may use; Large allows more than Normal with the same 60-second limit. Heavy filters keep their own budget.	Hány utasítást használhat egy bővítmény objektumszűrőjének egy-egy futása; a Nagy többet enged, mint a Normál, ugyanazzal a 60 másodperces korláttal. A nehéz szűrők megtartják saját keretüket.
-	The first scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	Az első munkalemez-választás: Startup, None vagy egy mappa elérési útja; a studioMID Illustration tárolja, de munkalemezeket még nem használ.
-	The second scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	A második munkalemez-választás: Startup, None vagy egy mappa elérési útja; a studioMID Illustration tárolja, de munkalemezeket még nem használ.
+	The first scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	Az első munkalemez-választás: Startup, None vagy egy mappa elérési útja; a MID Canvas tárolja, de munkalemezeket még nem használ.
+	The second scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	A második munkalemez-választás: Startup, None vagy egy mappa elérési útja; a MID Canvas tárolja, de munkalemezeket még nem használ.
 	How light or dark the interface is.	Milyen világos vagy sötét a felület.
 	The set of colors the interface is drawn in.	A színek, amelyekkel a felület rajzolódik.
 	The color of controls that are on, chosen or focused; the menu is dimmed while the Color Scheme has an accent of its own.	A bekapcsolt, kiválasztott vagy fókuszban lévő vezérlők színe; a menü halvány, amíg a Színsémának saját kiemelőszíne van.
@@ -4052,10 +4052,10 @@ mark-style	Japanese	Japán
 	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.	Az eszköztárban minden eszközcsoport nevét az eszközei fölött mutatja; kikapcsolva a csoportok egymás után következnek, semmi sincs köztük.
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	Mostantól a megnyitott vagy létrehozott dokumentumok lapfülön nyílnak meg; kikapcsolva mindegyik lebegő ablakban nyílik meg. A már megnyitott dokumentumok a helyükön maradnak.
 	Makes the document tabs taller and their names larger.	Magasabbá teszi a dokumentumok lapfüleit, a nevüket pedig nagyobbá.
-	From the next start, the system draws the window's title bar where studioMID Illustration would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	A következő indítástól a rendszer rajzolja az ablak címsorát ott, ahol a studioMID Illustration egyébként a sajátját rajzolná; Linuxon és a BSD-rendszereken a VECTORCRAFT_TITLEBAR változó élvez elsőbbséget.
-	From the next start, studioMID Illustration draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	A következő indítástól a studioMID Illustration rajzolja az ablak címsorát ott is, ahol az asztali környezet rajzolná, hacsak nincs bekapcsolva a Rendszer címsora, vagy a VECTORCRAFT_TITLEBAR változó nem választja ki.
+	From the next start, the system draws the window's title bar where MID Canvas would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	A következő indítástól a rendszer rajzolja az ablak címsorát ott, ahol a MID Canvas egyébként a sajátját rajzolná; Linuxon és a BSD-rendszereken a VECTORCRAFT_TITLEBAR változó élvez elsőbbséget.
+	From the next start, MID Canvas draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	A következő indítástól a MID Canvas rajzolja az ablak címsorát ott is, ahol az asztali környezet rajzolná, hacsak nincs bekapcsolva a Rendszer címsora, vagy a VECTORCRAFT_TITLEBAR változó nem választja ki.
 	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.	Nagyobbá vagy kisebbé teszi a felületet; a vásznon lévő grafika azonos nagyításnál megtartja a méretét.
-	The tool pointers studioMID Illustration draws grow and shrink with UI Scaling; off, they keep their size.	A studioMID Illustration által rajzolt eszközmutatók a Felület méretezésével együtt nőnek és kisebbednek; kikapcsolva megtartják a méretüket.
+	The tool pointers MID Canvas draws grow and shrink with UI Scaling; off, they keep their size.	A MID Canvas által rajzolt eszközmutatók a Felület méretezésével együtt nőnek és kisebbednek; kikapcsolva megtartják a méretüket.
 	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	A felület nyelve; az Automatikus a rendszer nyelvét használja. A párbeszédablak azonnal nyelvet vált, amint választ egyet.
 	Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate.	Az Animált nagyítás csak akkor működik, ha ez be van kapcsolva; kikapcsolva az Animált nagyítás halvány, és a nagyítás nem animált.
 	The wheel's zoom glides in, and the Zoom tool zooms as you drag sideways or hold it down; off, the Zoom tool zooms to the area you drag across.	A görgős nagyítás simán úszik be, a Nagyító pedig akkor nagyít, amikor oldalra húz vagy lenyomva tartja; kikapcsolva a Nagyító arra a területre nagyít, amelyen áthúz.
@@ -4065,7 +4065,7 @@ mark-style	Japanese	Japán
 	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.	A következő indítástól az ablak a képkockákat a kijelző frissítésére várás nélkül jeleníti meg, legfeljebb másodpercenként 240-et; kikapcsolva a kijelző diktálja az ütemet. Az indításkor megadott megjelenítési mód felülírja.
 	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.	A dokumentumonként megőrzött visszavonási lépések legnagyobb száma; kisebb szám az OK gombra kattintáskor törli a legrégebbi lépéseket. A lépések korábban is törlődhetnek, ha túl sok memóriát foglalnak.
 	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.	Húzás közben mutatja a grafika változását; kikapcsolva körvonalak követik a húzást, és a grafika elengedéskor változik. A vonalzó segédvonala húzás közben mindig mozog.
-	How many worker threads draw the artwork; -1 uses one fewer than the cores studioMID Illustration may use, at most 8, and 0 uses none. The web version always uses none.	Hány munkaszál rajzolja a grafikát; a -1 eggyel kevesebbet használ, mint ahány magot a studioMID Illustration használhat, legfeljebb 8-at, a 0 egyet sem. A webes változat soha nem használ egyet sem.
+	How many worker threads draw the artwork; -1 uses one fewer than the cores MID Canvas may use, at most 8, and 0 uses none. The web version always uses none.	Hány munkaszál rajzolja a grafikát; a -1 eggyel kevesebbet használ, mint ahány magot a MID Canvas használhat, legfeljebb 8-at, a 0 egyet sem. A webes változat soha nem használ egyet sem.
 	From the next start on a Wayland desktop, X11 (XWayland) opens the window through XWayland; the other choices do so only when a pen is attached.	A következő indítástól Wayland asztalon az X11 (XWayland) az XWaylanden át nyitja meg az ablakot; a többi lehetőség csak akkor, ha toll van csatlakoztatva.
 	From the next start, the desktop version shows frames without waiting for the display's refresh, at most 240 a second; off, the display paces them.	A következő indítástól az asztali verzió a kijelző frissítésére való várakozás nélkül jeleníti meg a képkockákat, legfeljebb 240-et másodpercenként; kikapcsolva a kijelző diktálja az ütemüket.
 	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	A nagyobb keret az objektumszűrők minden futtatásának alap utasításszámát ötszörösére emeli, a bemeneti bájtonkénti többletet pedig változatlanul hagyja; a nehéz szűrők, az élő effektusok, az exportálók és az importálók megtartják saját korlátaikat.
@@ -4074,24 +4074,24 @@ mark-style	Japanese	Japán
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	Az asztali változatban a fájlokba exportálás és a csomagok a háttérben íródnak ki, miközben tovább szerkeszt, kivéve a 3D-exportokat; kikapcsolva megvárja őket.
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	Néhány percenként helyreállítási másolatot készít minden dokumentumról, amelyben az előző másolata óta mentetlen változások vannak; kikapcsolva nem készülnek időzített másolatok.
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	Hány perc telik el két helyreállítási másolat között, amíg a Helyreállítási adatok automatikus mentése be van kapcsolva.
-	On the desktop, the folder recovery copies are kept in; leave it blank for studioMID Illustration's own folder. The web version keeps them in the browser.	Az asztali változatban a mappa, ahol a helyreállítási másolatok vannak; hagyja üresen a studioMID Illustration saját mappájához. A webes változat a böngészőben tárolja őket.
+	On the desktop, the folder recovery copies are kept in; leave it blank for MID Canvas's own folder. The web version keeps them in the browser.	Az asztali változatban a mappa, ahol a helyreállítási másolatok vannak; hagyja üresen a MID Canvas saját mappájához. A webes változat a böngészőben tárolja őket.
 	No timed recovery copies are made of documents with more than 20,000 objects.	A 20 000-nél több objektumot tartalmazó dokumentumokról nem készülnek időzített helyreállítási másolatok.
-	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and studioMID Illustration still remembers up to 30.	A Legutóbbi fájlok megnyitása és a Kezdőképernyő legfeljebb ennyi legutóbbi fájlt sorol fel; 0 esetén egyet sem, és a studioMID Illustration ekkor is megjegyez legfeljebb 30-at.
+	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and MID Canvas still remembers up to 30.	A Legutóbbi fájlok megnyitása és a Kezdőképernyő legfeljebb ennyi legutóbbi fájlt sorol fel; 0 esetén egyet sem, és a MID Canvas ekkor is megjegyez legfeljebb 30-at.
 	When a document opens, a linked EPS image that shows its saved preview keeps it instead of reading the EPS file again; changed files still follow Update Links.	Dokumentum megnyitásakor a mentett előnézetét mutató csatolt EPS-kép megtartja azt, ahelyett hogy újra beolvasná az EPS-fájlt; a módosult fájlokra továbbra is a Csatolások frissítése érvényes.
 	In Pixel Preview, images are drawn smoothed; off, their pixels show with hard edges. Outside Pixel Preview, images are always smoothed.	Pixeles előnézetben a képek simítva jelennek meg; kikapcsolva a képpontjaik éles szélűek. A Pixeles előnézeten kívül a képek mindig simítottak.
 	PDF Text	PDF-szöveg
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	A megnyitott vagy beágyazott PDF szövege szerkeszthető szövegként érkezik, vagy vázlatként, amely a betűkészletei nélküli számítógépen is ugyanúgy néz ki.
 	Linked pages show the file's own text.	A csatolt oldalak a fájl saját szövegét mutatják.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Ha egy csatolt fájl megváltozik, az Automatikusan újra beolvassa, a Kérdés módosításkor előbb rákérdez, a Kézzel pedig változatlanul hagyja, és megjegyzést mutat az állapotsoron.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Az asztali változatban a mappa, amelyből az Új sablonból… és a Mentés sablonként… indul; hagyja üresen a dokumentumok mappájában lévő studioMID Illustration Templates mappához.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for MID Canvas Templates in your documents folder.	Az asztali változatban a mappa, amelyből az Új sablonból… és a Mentés sablonként… indul; hagyja üresen a dokumentumok mappájában lévő MID Canvas Templates mappához.
 	Edit Original opens a linked file in the system's default app for its type.	Az Eredeti szerkesztése a csatolt fájlt a rendszer adott típushoz tartozó alapértelmezett alkalmazásában nyitja meg; kikapcsolva a csatolt raszterkép a PhotoCraftban nyílik meg, ha telepítve van.
-	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	A studioMID Illustration egy régebbi verziójával mentett fájl a neve után [Converted] jelöléssel nyílik meg, és a Mentés megkérdezi, hova mentse; kikapcsolva a Mentés felülírja a fájlt.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	A studioMID Illustration-fájlok és -sablonok tömörítve, így kisebb méretben mentődnek, hacsak a mentés mást nem ad meg; a tömörített fájlokat meg nem nyitó verziókhoz készülő mentések tömörítetlenek maradnak.
+	A file saved by an older MID Canvas version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	A MID Canvas egy régebbi verziójával mentett fájl a neve után [Converted] jelöléssel nyílik meg, és a Mentés megkérdezi, hova mentse; kikapcsolva a Mentés felülírja a fájlt.
+	MID Canvas files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	A MID Canvas-fájlok és -sablonok tömörítve, így kisebb méretben mentődnek, hacsak a mentés mást nem ad meg; a tömörített fájlokat meg nem nyitó verziókhoz készülő mentések tömörítetlenek maradnak.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	A Másolás és a Kivágás a grafika SVG-kódját is átadja más alkalmazásoknak; asztali gépen a kód nem másolódik szövegként, ha a grafika 1 MiB-nál több képet ágyaz be.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	Windowson a Másolás és a Kivágás a grafika PDF-jét is átadja más alkalmazásoknak; a többi platform még nem másol PDF-et.
-	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	A studioMID Illustration menti ezt a választást, de a Másolás és a Kivágás még nem használ régi vektoros vágólapformátumot.
-	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; studioMID Illustration stores the choice but does not use it yet.	Útvonalak megtartása vagy Megjelenés és felülnyomások megtartása a régi vektoros vágólaphoz; a studioMID Illustration menti a választást, de még nem használja.
-	Keep Formatting keeps the styles of text copied from studioMID Illustration type when it is pasted into type; Keep Plain Text gives it the style where it lands.	A Formázás megtartása megőrzi a studioMID Illustration szövegobjektumából másolt szöveg stílusait, amikor szövegobjektumba illesztik; a Csak a szöveg megtartása a beillesztés helyének stílusát adja neki.
+	MID Canvas stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	A MID Canvas menti ezt a választást, de a Másolás és a Kivágás még nem használ régi vektoros vágólapformátumot.
+	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; MID Canvas stores the choice but does not use it yet.	Útvonalak megtartása vagy Megjelenés és felülnyomások megtartása a régi vektoros vágólaphoz; a MID Canvas menti a választást, de még nem használja.
+	Keep Formatting keeps the styles of text copied from MID Canvas type when it is pasted into type; Keep Plain Text gives it the style where it lands.	A Formázás megtartása megőrzi a MID Canvas szövegobjektumából másolt szöveg stílusait, amikor szövegobjektumba illesztik; a Csak a szöveg megtartása a beillesztés helyének stílusát adja neki.
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	A Minden fekete megjelenítése mélyfeketeként a tiszta CMYK feketét (csak fekete festék 100%-on) RGB feketeként mutatja a vásznon; a Minden fekete pontos megjelenítése a munka-CMYK színtéren keresztül alakítja át.
 	Output All Blacks as Rich Black draws pure CMYK black as RGB black in RGB and grayscale raster exports and Print as Bitmap; it does not change vector exports, CMYK JPEG, TIFF and PSD, or other printing.	A Minden fekete kimenete mélyfeketeként a tiszta CMYK feketét RGB feketeként rajzolja az RGB és szürkeárnyalatos raszteres exportokban és a Nyomtatás bitképként beállítással; nem változtatja meg a vektoros exportokat, a CMYK JPEG, TIFF és PSD fájlokat és a többi nyomtatást.
 	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.	Bekapcsolva érintőképernyőn az érintéses munkaterületre vált; kikapcsolásakor, vagy ha az érintőképernyő már nem érhető el, visszavált az előző munkaterületre.
@@ -4926,10 +4926,10 @@ mark-style	Japanese	Japán
 	Symbols	Szimbólumok
 	System Layout	Rendszerszintű elrendezés
 	System Title Bar	Rendszer címsora
-	studioMID Illustration Title Bar on Every Desktop	A studioMID Illustration címsora minden asztali környezetben
+	MID Canvas Title Bar on Every Desktop	A MID Canvas címsora minden asztali környezetben
 	The VECTORCRAFT_TITLEBAR environment variable chooses the title bar while it is set.	Amíg a VECTORCRAFT_TITLEBAR környezeti változó be van állítva, az választja ki a címsort.
 	System Title Bar takes precedence over this option while it is on.	Amíg a Rendszer címsora be van kapcsolva, elsőbbséget élvez ezzel a beállítással szemben.
-	This desktop draws the window's title bar with this option on or off while studioMID Illustration Title Bar on Every Desktop is off.	Amíg a studioMID Illustration címsora minden asztali környezetben beállítás ki van kapcsolva, ez az asztali környezet rajzolja az ablak címsorát, akár be van kapcsolva ez a beállítás, akár nem.
+	This desktop draws the window's title bar with this option on or off while MID Canvas Title Bar on Every Desktop is off.	Amíg a MID Canvas címsora minden asztali környezetben beállítás ki van kapcsolva, ez az asztali környezet rajzolja az ablak címsorát, akár be van kapcsolva ez a beállítás, akár nem.
 	Tab	Tabulátor
 	Tab Stops	Tabulátorpontok
 	Table	Táblázat
@@ -5346,18 +5346,18 @@ mark-style	Japanese	Japán
 	Vector Halftone	Vektoros rácspontos raszter
 	Vector Halftone…	Vektoros rácspontos raszter…
 	Vector illustration — fast, open, scriptable.	Vektoros illusztráció – gyors, nyílt, szkriptelhető.
-	studioMID Illustration copies the fonts to {folder}.	A studioMID Illustration ide másolja a betűtípusokat: {folder}.
-	studioMID Illustration Default	studioMID Illustration alapértelmezés
-	studioMID Illustration Defaults	studioMID Illustration-alapértékek
-	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	A studioMID Illustration legutóbb nem szabályosan lépett ki. Ezekben a dokumentumokban mentetlen módosítások voltak:
-	studioMID Illustration documents: one locked object, updated when the file changes.	studioMID Illustration-dokumentumok: egyetlen zárolt objektum, amely a fájl változásakor frissül.
-	studioMID Illustration Generic CMYK (SWOP-like)	studioMID Illustration általános CMYK (SWOP-szerű)
-	studioMID Illustration Coated CMYK (FOGRA51)	studioMID Illustration mázolt CMYK (FOGRA51)
-	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration mázolatlan CMYK (FOGRA52)
-	studioMID Illustration Help…	studioMID Illustration súgó…
-	studioMID Illustration Beta	A studioMID Illustration a getartcraft.com oldalon
-	Source code	A studioMID Illustration a GitHubon
-	studioMID Illustration Swatches (.vcswatches)	studioMID Illustration-színminták (.vcswatches)
+	MID Canvas copies the fonts to {folder}.	A MID Canvas ide másolja a betűtípusokat: {folder}.
+	MID Canvas Default	MID Canvas alapértelmezés
+	MID Canvas Defaults	MID Canvas-alapértékek
+	MID Canvas didn't quit normally last time. These documents had unsaved changes:	A MID Canvas legutóbb nem szabályosan lépett ki. Ezekben a dokumentumokban mentetlen módosítások voltak:
+	MID Canvas documents: one locked object, updated when the file changes.	MID Canvas-dokumentumok: egyetlen zárolt objektum, amely a fájl változásakor frissül.
+	MID Canvas Generic CMYK (SWOP-like)	MID Canvas általános CMYK (SWOP-szerű)
+	MID Canvas Coated CMYK (FOGRA51)	MID Canvas mázolt CMYK (FOGRA51)
+	MID Canvas Uncoated CMYK (FOGRA52)	MID Canvas mázolatlan CMYK (FOGRA52)
+	MID Canvas Help…	MID Canvas súgó…
+	MID Canvas	A MID Canvas a getartcraft.com oldalon
+	Source code	A MID Canvas a GitHubon
+	MID Canvas Swatches (.vcswatches)	MID Canvas-színminták (.vcswatches)
 	Vectors	Vektorok
 	Version	Verzió
 	Version {version} — open-source vector illustration in pure Rust.	Verzió: {version} – nyílt forráskódú vektoros illusztráció, tisztán Rustban.
@@ -5423,7 +5423,7 @@ mark-style	Japanese	Japán
 	WebP	WebP
 	Weight	Vastagság
 	Weight:	Vastagság:
-	Welcome to studioMID Illustration	Üdvözöl a studioMID Illustration
+	Welcome to MID Canvas	Üdvözöl a MID Canvas
 	When pasting text	Szöveg beillesztésekor
 	White	Fehér
 	White Intensity	Fehér erőssége
@@ -5684,12 +5684,12 @@ imageTrace	Outline	Körvonal
 @msg	action is required	az action kötelező
 @msg	add a format to export	adj meg egy exportálási formátumot
 @msg	already editing a pattern	már folyik egy mintázat szerkesztése
-@msg	an image studioMID Illustration can't read was left out	kimaradt egy kép, amelyet a studioMID Illustration nem tud olvasni
+@msg	an image MID Canvas can't read was left out	kimaradt egy kép, amelyet a MID Canvas nem tud olvasni
 @msg	graphs come in as plain art, without their data or settings	a diagramok egyszerű grafikaként kerülnek be, adataik és beállításaik nélkül
 @msg	an image whose data is cut short was left out	kimaradt egy csonka adatú kép
 @msg	an embedded image of {_1} × {_2} pixels was reduced to {_3} × {_4} pixels to keep the layers	egy {_1} × {_2} képpontos beágyazott kép {_3} × {_4} képpontosra lett kicsinyítve, hogy a rétegek megmaradjanak
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	a csatolt képek a fájlban mentett kis felbontású előnézetet mutatják, amíg a fájljaik elő nem kerülnek: csatold őket újra a Csatolások panelen
-@msg	linked type areas past studioMID Illustration's limits were left out	a studioMID Illustration korlátain túli csatolt szövegterületek kimaradtak
+@msg	linked type areas past MID Canvas's limits were left out	a MID Canvas korlátain túli csatolt szövegterületek kimaradtak
 @msg	the Line Breaking setting of legacy type was left out	a régi formátumú szöveg sortörési beállítása kimaradt
 @msg	the Japanese layout rules of legacy type were left out	a régi formátumú szöveg japán tördelési szabályai kimaradtak
 @msg	type that changes writing direction inside a text object opens in the direction of its first character	a szövegobjektumon belül írásirányt váltó szöveg az első karakterének irányában nyílik meg
@@ -5745,7 +5745,7 @@ imageTrace	Outline	Körvonal
 @msg	can't encode the document: {0}	a dokumentum nem kódolható: {0}
 @msg	can't parse shortcut `{c}`	a billentyűparancs nem értelmezhető: `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	a billentyűparancs nem értelmezhető: `{s}` (ehhez: `{k}`)
-@msg	can't save version {0}: studioMID Illustration writes versions {MIN_VERSION} to {VERSION}	ez a verzió nem menthető: {0}; a studioMID Illustration ezeket a verziókat írja: {MIN_VERSION}–{VERSION}
+@msg	can't save version {0}: MID Canvas writes versions {MIN_VERSION} to {VERSION}	ez a verzió nem menthető: {0}; a MID Canvas ezeket a verziókat írja: {MIN_VERSION}–{VERSION}
 @msg	can't write .{ext} images	ilyen kép nem írható: .{ext}
 @msg	cannot distort a zero-size bounding box	nulla méretű befoglaló keret nem torzítható
 @msg	cannot read PDF: {0}	a PDF nem olvasható: {0}
@@ -6030,7 +6030,7 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	Packaging {_1}	Csomagolás: {_1}
 @msg	Placing {_1}	Elhelyezés: {_1}
 @msg	Pasting	Beillesztés
-@msg	file version {0} is newer than this studioMID Illustration supports ({VERSION})	a fájl verziója újabb, mint amit ez a studioMID Illustration támogat: {0} (támogatott: {VERSION})
+@msg	file version {0} is newer than this MID Canvas supports ({VERSION})	a fájl verziója újabb, mint amit ez a MID Canvas támogat: {0} (támogatott: {VERSION})
 @msg	Flatten Transparency: select objects to flatten	Átlátszóság lapítása: jelöld ki a lapítandó objektumokat
 @msg	Flatten Transparency: {e}	Átlátszóság lapítása: {e}
 @msg	freeform line {i} must be an array of point indices	a szabad formájú vonal pontindexek tömbje kell legyen: {i}
@@ -6079,7 +6079,7 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	the page of artboard {n} is {size}, too long and narrow for PDF's page sides of 3 to 14,400 units: it is written with a UserUnit of {unit}, which keeps the short side at 3 units or more, and apps that keep to the limit cut the long side to 14,400 units	a(z) {n}. rajztábla oldala {size}, túl hosszú és keskeny a PDF 3 és 14 400 egység közötti oldalaihoz: {unit} UserUnit értékkel íródik, amely a rövid oldalt legalább 3 egységen tartja, és a korlátot betartó alkalmazások a hosszú oldalt 14 400 egységre vágják
 @msg	{label} files hold real numbers up to {max}, and the page of artboard {n}, {side} pt long, needs larger ones: choose PDF 1.6 or later without a PDF/X standard, or a smaller artboard	a(z) {label} fájlok legfeljebb {max} értékű valós számokat tárolnak, a(z) {n}. rajztábla {side} pt hosszú oldalához pedig nagyobbak kellenek: válassza a PDF 1.6-os vagy újabb verziót PDF/X szabvány nélkül, vagy egy kisebb rajztáblát
 @msg	invalid restored panel group	érvénytelen visszaállított panelcsoport
-@msg	is not an image studioMID Illustration reads	nem olyan kép, amelyet a studioMID Illustration olvas
+@msg	is not an image MID Canvas reads	nem olyan kép, amelyet a MID Canvas olvas
 @msg	it ends inside a group or compound path	egy csoporton vagy összetett útvonalon belül ér véget
 @msg	it ends inside a layer	egy rétegen belül ér véget
 @msg	it ends inside a multi-layer mask	egy többrétegű maszkon belül ér véget
@@ -6094,9 +6094,9 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	it has too many text objects	túl sok szövegobjektumot tartalmaz
 @msg	it has too many values in a row	túl sok érték áll benne egymás után
 @msg	it has too much text	túl sok szöveget tartalmaz
-@msg	it has {_1}, which studioMID Illustration doesn't read from it yet	olyat tartalmaz, amelyet a studioMID Illustration még nem olvas be belőle: {_1}
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know	olyan elemet használ, amelyet a studioMID Illustration PostScript-olvasója nem ismer: `{at}`
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know, in {procs}	olyan elemet használ, amelyet a studioMID Illustration PostScript-olvasója nem ismer: `{at}` (itt: {procs})
+@msg	it has {_1}, which MID Canvas doesn't read from it yet	olyat tartalmaz, amelyet a MID Canvas még nem olvas be belőle: {_1}
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know	olyan elemet használ, amelyet a MID Canvas PostScript-olvasója nem ismer: `{at}`
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know, in {procs}	olyan elemet használ, amelyet a MID Canvas PostScript-olvasója nem ismer: `{at}` (itt: {procs})
 @msg	its editing data doesn't say where its art is	a szerkesztési adataiból nem derül ki, hol van a grafikája
 @msg	its editing data doesn't say where its artboard is	a szerkesztési adataiból nem derül ki, hol van a rajztáblája
 @msg	its editing data has no layers	a szerkesztési adataiban nincsenek rétegek
@@ -6125,7 +6125,7 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	Live Paint takes paths and compound paths: convert type, images and other objects to paths first	Az élő festés útvonalakat és összetett útvonalakat fogad: előbb alakítsd útvonallá a szöveget, a képeket és a többi objektumot
 @msg	Live Paint: select paths or compound paths	Élő festés: jelölj ki útvonalakat vagy összetett útvonalakat
 @msg	Live Paint: these paths are too degenerate to paint	Élő festés: ezek az útvonalak túlságosan elfajultak a festéshez
-@msg	Loading studioMID Illustration…	A studioMID Illustration betöltése…
+@msg	Loading MID Canvas…	A MID Canvas betöltése…
 @msg	Make Guides: select paths	Segédvonalak létrehozása: jelölj ki útvonalakat
 @msg	missing `folder`	hiányzik: `folder`
 @msg	missing `id` (see plugin.list)	hiányzik: `id` (lásd: plugin.list)
@@ -6195,7 +6195,7 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	no file system here	itt nincs fájlrendszer
 @msg	no file writer	nincs fájlíró
 @msg	no files to place	nincs elhelyezendő fájl
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	nem studioMID Illustration-dokumentum, PDF- vagy PDF-kompatibilis .ai-fájl: `{file}`
+@msg	`{file}` isn't a MID Canvas document, a PDF or a PDF-compatible .ai file	nem MID Canvas-dokumentum, PDF- vagy PDF-kompatibilis .ai-fájl: `{file}`
 @msg	No fonts are missing in this document	Ebből a dokumentumból nem hiányzik betűtípus
 @msg	no format to export to	nincs exportálási formátum
 @msg	no free recovery area	nincs szabad helyreállítási terület
@@ -6251,7 +6251,7 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	the action set file is larger than 8 MiB	a műveletkészlet-fájl nagyobb 8 MiB-nál
 @msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes	`{ID}`: a referencia nagyobb lenne {MAX_BYTES} bájtnál
 @msg	the action set file holds more than 1,000 actions	a műveletkészlet-fájl több mint 1000 műveletet tartalmaz
-@msg	the action set file needs a later version of studioMID Illustration	a műveletkészlet-fájlhoz a studioMID Illustration újabb verziója kell
+@msg	the action set file needs a later version of MID Canvas	a műveletkészlet-fájlhoz a MID Canvas újabb verziója kell
 @msg	an action in the action set file has more than 10,000 steps	a műveletkészlet-fájl egyik műveletében több mint 10 000 lépés van
 @msg	no such anchor	nincs ilyen horgonypont
 @msg	no such artboard	nincs ilyen rajztábla
@@ -6297,8 +6297,8 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	not a PSD file	nem PSD-fájl
 @msg	not a stored central record	nem tárolt központi rekord
 @msg	not a valid plug-in module: {0}	nem érvényes bővítménymodul: {0}
-@msg	not a studioMID Illustration file: {0}	nem studioMID Illustration-fájl: {0}
-@msg	not a studioMID Illustration shortcut set (missing `overrides`)	nem studioMID Illustration-billentyűparancskészlet (hiányzik: `overrides`)
+@msg	not a MID Canvas file: {0}	nem MID Canvas-fájl: {0}
+@msg	not a MID Canvas shortcut set (missing `overrides`)	nem MID Canvas-billentyűparancskészlet (hiányzik: `overrides`)
 @msg	not a blend	nem összemosás
 @msg	not an EMF or WMF file	nem EMF- vagy WMF-fájl
 @msg	not an HP-GL file	nem HP-GL-fájl
@@ -6340,7 +6340,7 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	object {0} cannot have children	ennek az objektumnak nem lehetnek gyermekei: {0}
 @msg	object {id} is not a path	az objektum nem útvonal: {id}
 @msg	object {id} is not a selected top-level object	az objektum nem kijelölt legfelső szintű objektum: {id}
-@msg	brushes studioMID Illustration can't read yet were left out of the Brushes panel ({_1})	a studioMID Illustration által még nem olvasható ecsetek kimaradtak az Ecsetek panelről ({_1})
+@msg	brushes MID Canvas can't read yet were left out of the Brushes panel ({_1})	a MID Canvas által még nem olvasható ecsetek kimaradtak az Ecsetek panelről ({_1})
 @msg	objects with several fills or strokes, variable-width strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	a több kitöltésű vagy körvonalú, változó szélességű körvonalú, effektusos vagy ecsetes objektumok a megrajzolt kinézetükkel kerültek be ({_1}): a megjelenésük még nem szerkeszthető
 @msg	the name `{name}` isn't UTF-8 and was read as {label}: if it looks wrong, open the file with another legacyNameEncoding	a(z) `{name}` név nem UTF-8, ezért {label} kódolással lett beolvasva: ha hibásnak tűnik, nyissa meg a fájlt másik legacyNameEncoding értékkel
 @msg	the name `{name}` isn't UTF-8, and parts of it aren't valid {label} either: open the file with another legacyNameEncoding	a(z) `{name}` név nem UTF-8, és egyes részei {label} kódolásban sem érvényesek: nyissa meg a fájlt másik legacyNameEncoding értékkel
@@ -6566,9 +6566,9 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	the file was read up to an error ({why}): what follows it was left out	a fájl beolvasása egy hibáig jutott ({why}): az utána következő rész kimaradt
 @msg	the file's preview header points outside the file	a fájl előnézeti fejléce a fájlon kívülre mutat
 @msg	the files come to more than 1 GB: add fewer at a time	a fájlok együtt nagyobbak 1 GB-nál: egyszerre kevesebbet adj hozzá
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary}	Az először kipróbált grafikus processzor nem tudta megjeleníteni az ablakot, ezért a studioMID Illustration újraindult ezen: {summary}
-@msg	The last start of studioMID Illustration ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A studioMID Illustration legutóbbi indítása még az ablak megjelenése előtt véget ért ezen: {name}, ezért most ezen indult el: {summary}. Ha újra ki szeretnéd próbálni ezt a grafikus processzort, módosítsd a Beállítások › Teljesítmény › Grafikus processzor értékét, vagy indítsd a WGPU_BACKEND változó beállításával
-@msg	The last start of studioMID Illustration ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A studioMID Illustration legutóbbi indítása a grafikus processzorok listázása közben ért véget, ezért most csak OpenGL-lel indult el ezen: {summary}. Ha újra ki szeretnéd próbálni a többi grafikus felületet, módosítsd a Beállítások › Teljesítmény › Grafikus processzor értékét, vagy indítsd a WGPU_BACKEND változó beállításával
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary}	Az először kipróbált grafikus processzor nem tudta megjeleníteni az ablakot, ezért a MID Canvas újraindult ezen: {summary}
+@msg	The last start of MID Canvas ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A MID Canvas legutóbbi indítása még az ablak megjelenése előtt véget ért ezen: {name}, ezért most ezen indult el: {summary}. Ha újra ki szeretnéd próbálni ezt a grafikus processzort, módosítsd a Beállítások › Teljesítmény › Grafikus processzor értékét, vagy indítsd a WGPU_BACKEND változó beállításával
+@msg	The last start of MID Canvas ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A MID Canvas legutóbbi indítása a grafikus processzorok listázása közben ért véget, ezért most csak OpenGL-lel indult el ezen: {summary}. Ha újra ki szeretnéd próbálni a többi grafikus felületet, módosítsd a Beállítások › Teljesítmény › Grafikus processzor értékét, vagy indítsd a WGPU_BACKEND változó beállításával
 @msg	The graphics were lost and couldn't be restarted.	A grafikus megjelenítés megszakadt, és nem sikerült újraindítani.
 @msg	The graphics were lost and have been restarted	A grafikus megjelenítés megszakadt, és újraindult
 @msg	the guide is on a hidden or locked layer	a segédvonal rejtett vagy zárolt rétegen van
@@ -6615,11 +6615,11 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	the HEIC or HEIF file can't be read	a HEIC- vagy HEIF-fájl nem olvasható
 @msg	the HEIC or HEIF file holds a kind of image that can't be read	a HEIC- vagy HEIF-fájl olyan képtípust tartalmaz, amely nem olvasható
 @msg	HEIC and HEIF images can't be opened in this build	a HEIC- és HEIF-képek ebben a buildben nem nyithatók meg
-@msg	CDR {version} drawings can't be opened: studioMID Illustration reads versions 1 to 27	a CDR {version} rajzai nem nyithatók meg; a studioMID Illustration ezeket a verziókat olvassa: 1–27
+@msg	CDR {version} drawings can't be opened: MID Canvas reads versions 1 to 27	a CDR {version} rajzai nem nyithatók meg; a MID Canvas ezeket a verziókat olvassa: 1–27
 @msg	this CDR drawing can't be read ({why})	ez a CDR-rajz nem olvasható ({why})
-@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects studioMID Illustration doesn't read yet were left out	kimaradtak a CDR szövegei, bitképei, összemosásai, kontúrjai, ecsetvonásai és egyéb objektumai, amelyeket a studioMID Illustration még nem olvas
+@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects MID Canvas doesn't read yet were left out	kimaradtak a CDR szövegei, bitképei, összemosásai, kontúrjai, ecsetvonásai és egyéb objektumai, amelyeket a MID Canvas még nem olvas
 @msg	CDR fountain, pattern, texture and PostScript fills were left out	kimaradtak a CDR színátmenetes, mintázatos, textúrás és PostScript-kitöltései
-@msg	colors in CDR color models studioMID Illustration doesn't read were opened as black	a CDR olyan színmodelljeiben megadott színek, amelyeket a studioMID Illustration nem olvas, feketeként nyíltak meg
+@msg	colors in CDR color models MID Canvas doesn't read were opened as black	a CDR olyan színmodelljeiben megadott színek, amelyeket a MID Canvas nem olvas, feketeként nyíltak meg
 @msg	CDR library colors that the drawing stores only by number were opened as black spot colors	a CDR könyvtári színei, amelyeket a rajz csak számként tárol, fekete direktszínként nyíltak meg
 @msg	CDR outline arrowheads were left out	kimaradtak a CDR körvonalainak nyílhegyei
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	a CDR burkolók nem lettek alkalmazva, és az alattuk lévő alakzatok megtartják a körvonalukat
@@ -6628,9 +6628,9 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	damaged parts of the drawing were left out	kimaradtak a rajz sérült részei
 @msg	CDR pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	a 163 830 pt-nál hosszabb CDR-oldalak ekkora hosszal nyíltak meg, és a szélük közelében lévő grafika a rajztáblán kívül esik
 @msg	this CMX file can't be read ({why})	ez a CMX-fájl nem olvasható ({why})
-@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects studioMID Illustration doesn't read yet were left out	kimaradtak a CMX szövegei, képei, téglalapjai, ellipszisei, vágógörbéi és egyéb objektumai, amelyeket a studioMID Illustration még nem olvas
+@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects MID Canvas doesn't read yet were left out	kimaradtak a CMX szövegei, képei, téglalapjai, ellipszisei, vágógörbéi és egyéb objektumai, amelyeket a MID Canvas még nem olvas
 @msg	CMX fills other than uniform colors were left out	kimaradtak a CMX kitöltései, amelyek nem egyszínűek
-@msg	colors in CMX color models studioMID Illustration doesn't read were opened as black	a CMX olyan színmodelljeiben megadott színek, amelyeket a studioMID Illustration nem olvas, feketeként nyíltak meg
+@msg	colors in CMX color models MID Canvas doesn't read were opened as black	a CMX olyan színmodelljeiben megadott színek, amelyeket a MID Canvas nem olvas, feketeként nyíltak meg
 @msg	CMX library colors that the file stores only by number were opened as black spot colors	a CMX könyvtári színei, amelyeket a fájl csak számként tárol, fekete direktszínként nyíltak meg
 @msg	CMX outline arrowheads were left out	kimaradtak a CMX körvonalainak nyílhegyei
 @msg	CMX lenses were not applied	a CMX lencsék nem lettek alkalmazva
@@ -6695,7 +6695,7 @@ liquify-list-end	{0}, {1}	{0} és {1}
 @msg	not a preferences file: no `format`	nem beállításfájl: nincs `format`
 @msg	not a preferences file: no `version`	nem beállításfájl: nincs `version`
 @msg	not a preferences file: no `prefs`	nem beállításfájl: nincs `prefs`
-@msg	the file was saved by a newer version of studioMID Illustration (version {v})	a fájlt a studioMID Illustration újabb verziója mentette (verzió: {v})
+@msg	the file was saved by a newer version of MID Canvas (version {v})	a fájlt a MID Canvas újabb verziója mentette (verzió: {v})
 @msg	the file holds no preferences	a fájl nem tartalmaz beállításokat
 @msg	`{key}` names a folder, which preferences files leave out	a(z) `{key}` mappát ad meg, a beállításfájlok pedig nem tartalmaznak mappákat
 @msg	the file is larger than 1 MB	a fájl nagyobb 1 MB-nál
@@ -6728,10 +6728,10 @@ variable-list-end	{0}, {1}	{0} és {1}
 @msg	a new document won't read these variables back with their kind: {names}	egy új dokumentum nem a fajtájukkal olvassa vissza ezeket a változókat: {names}
 @msg	a new document refuses this file because of these variables: {names}	egy új dokumentum ezen változók miatt elutasítja ezt a fájlt: {names}
 @msg	the header `{header}` for `{name}` would read back as the variable `{other}`: rename one of them	a(z) `{name}` változó `{header}` fejléce a(z) `{other}` változóként olvasódna vissza: nevezze át az egyiket
-@msg	studioMID Illustration doesn't search other apps' or the system's folders: {path}	a studioMID Illustration nem keres más alkalmazások és a rendszer mappáiban: {path}
-@msg	studioMID Illustration doesn't search the Shared or Public folder in Users: {path}	a studioMID Illustration nem keres a Users alatti Shared és Public mappában: {path}
-@msg	studioMID Illustration failed to start: {e}	A studioMID Illustration nem tudott elindulni: {e}
-@msg	studioMID Illustration's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	a studioMID Illustration Fonts mappája itt nincs beállítva: az asztali alkalmazás és a vectorcraft-cli állítja be
+@msg	MID Canvas doesn't search other apps' or the system's folders: {path}	a MID Canvas nem keres más alkalmazások és a rendszer mappáiban: {path}
+@msg	MID Canvas doesn't search the Shared or Public folder in Users: {path}	a MID Canvas nem keres a Users alatti Shared és Public mappában: {path}
+@msg	MID Canvas failed to start: {e}	A MID Canvas nem tudott elindulni: {e}
+@msg	MID Canvas's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	a MID Canvas Fonts mappája itt nincs beállítva: az asztali alkalmazás és a vectorcraft-cli állítja be
 @msg	`{key}: {top}` and `options.{key}: {inner}` disagree: give the option once	`{key}: {top}` és `options.{key}: {inner}` ellentmond egymásnak: a beállítást csak egyszer adja meg
 @msg	version {0} files can't be compressed: only version {COMPRESSED_SINCE} and later open compressed files	ilyen verziójú fájl nem tömöríthető: {0}; tömörített fájlt csak ez a verzió és az újabbak nyitnak meg: {COMPRESSED_SINCE}
 @msg	width and height are at least 1 pixel	a szélesség és a magasság legalább 1 pixel
@@ -6764,9 +6764,9 @@ variable-list-end	{0}, {1}	{0} és {1}
 @msg	{n} layers were left out (hidden layers and the layers clipped to them)	{n} réteg kimaradt (rejtett rétegek és a hozzájuk vágott rétegek)
 @msg	1 layer clipped to a fill layer that wasn't drawn was left out	kimaradt 1 réteg, amely egy meg nem rajzolt kitöltőréteghez van vágva
 @msg	{n} layers clipped to fill layers that weren't drawn were left out	kimaradt {n} réteg, amely meg nem rajzolt kitöltőrétegekhez van vágva
-@msg	layers in blend modes studioMID Illustration doesn't have ({modes}) were merged with the layers below them	a VectorCraftban nem létező keverési módú rétegek ({modes}) egyesítve lettek az alattuk lévő rétegekkel
-@msg	1 layer in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	1 réteg a VectorCraftban nem létező keverési módban Normál módban érkezett: az egyesítéshez több memória kell a megengedettnél
-@msg	{n} layers in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	{n} réteg a VectorCraftban nem létező keverési módokban Normál módban érkezett: az egyesítéshez több memória kell a megengedettnél
+@msg	layers in blend modes MID Canvas doesn't have ({modes}) were merged with the layers below them	a VectorCraftban nem létező keverési módú rétegek ({modes}) egyesítve lettek az alattuk lévő rétegekkel
+@msg	1 layer in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	1 réteg a VectorCraftban nem létező keverési módban Normál módban érkezett: az egyesítéshez több memória kell a megengedettnél
+@msg	{n} layers in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	{n} réteg a VectorCraftban nem létező keverési módokban Normál módban érkezett: az egyesítéshez több memória kell a megengedettnél
 @msg	1 layer clipped to the layer below came in unclipped: the merge needs more memory than allowed	1 alatta lévő réteghez vágott réteg vágás nélkül érkezett: az egyesítéshez több memória kell a megengedettnél
 @msg	{n} layers clipped to the layer below came in unclipped: the merge needs more memory than allowed	{n} alatta lévő réteghez vágott réteg vágás nélkül érkezett: az egyesítéshez több memória kell a megengedettnél
 @msg	hiddenLayers applies to a PSD file placed with layers: true	a hiddenLayers a layers: true beállítással elhelyezett PSD-fájlra vonatkozik
@@ -6828,7 +6828,7 @@ variable-list-end	{0}, {1}	{0} és {1}
 @msg	{tool} isn't in a toolbar group of several tools	az eszköz nincs többeszközös eszköztár-csoportban: {tool}
 @msg	Presentation Mode hides the toolbars: change the screen mode to show them	a Bemutató mód elrejti az eszköztárakat: a megjelenítésükhöz váltson képernyőmódot
 @msg	Tab has hidden the toolbars: press Tab to show them	a Tab elrejtette az eszköztárakat: a megjelenítésükhöz nyomja meg a Tab billentyűt
-@msg	the compressed file unpacks to more than studioMID Illustration reads ({_1} MB of document, {_2} MB per image)	a tömörített fájl kicsomagolva nagyobb lenne, mint amennyit a studioMID Illustration beolvas ({_1} MB dokumentum, képenként {_2} MB)
+@msg	the compressed file unpacks to more than MID Canvas reads ({_1} MB of document, {_2} MB per image)	a tömörített fájl kicsomagolva nagyobb lenne, mint amennyit a MID Canvas beolvas ({_1} MB dokumentum, képenként {_2} MB)
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	a dokumentum túl nagy a tömörített mentéshez ({0}): mentsd a Tömörítés használata beállítás kikapcsolásával
 @msg	the file stopped being read (please report this bug)	a fájl beolvasása megszakadt (kérjük, jelentsd ezt a hibát)
 	Concentric Dividers:	Koncentrikus osztók:
@@ -6978,7 +6978,7 @@ variable-list-end	{0}, {1}	{0} és {1}
 @msg	EPS doesn't take it (see document.formats)	az EPS nem fogadja el (lásd: document.formats)
 @msg	DXF doesn't take it (see document.formats)	a DXF nem fogadja el (lásd: document.formats)
 @msg	{name} must be {range} (got {v})	a(z) {name} értéke {range} lehet (kapott érték: {v})
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	Az először kipróbált grafikus processzor nem tudta megjeleníteni az ablakot, ezért a studioMID Illustration újraindult ezen: {summary} (Beállítások › Teljesítmény › Grafikus processzor › Automatikus: azt használja, amelyik a kijelzőt hajtja)
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	Az először kipróbált grafikus processzor nem tudta megjeleníteni az ablakot, ezért a MID Canvas újraindult ezen: {summary} (Beállítások › Teljesítmény › Grafikus processzor › Automatikus: azt használja, amelyik a kijelzőt hajtja)
 @msg	Sent “{title}” to {to}	“{title}” elküldve ide: {to}
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	“{title}” elküldve ide: {to}. A nyomtatási sor válasza: {note}
 @msg	the default printer	alapértelmezett nyomtató
@@ -8630,7 +8630,7 @@ breakText	Glyphs	Glifák
 	Assamese	Asszámi
 	Konkani	Konkani
 	Sindhi	Szindhi
-	studioMID Illustration {release} and later (version {n})	studioMID Illustration {release} és újabb (verzió: {n})
+	MID Canvas {release} and later (version {n})	MID Canvas {release} és újabb (verzió: {n})
 # Document Tools add-on: Export All Open Documents (#4920).
 	Export All Open Documents as PDF	Az összes megnyitott dokumentum exportálása PDF-ként
 	Export All Open Documents as SVG	Az összes megnyitott dokumentum exportálása SVG-ként
@@ -8803,21 +8803,21 @@ breakText	Glyphs	Glifák
 # Copy Troubleshooting Info
 	Copy Troubleshooting Info	Hibaelhárítási adatok másolása
 @msg	Copied the troubleshooting info	Hibaelhárítási adatok másolva
-@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	A studioMID Illustration legutóbbi munkamenete nem válaszolt, mielőtt bezárult. A Súgó › Hibaelhárítási adatok másolása kimásolja a részleteket egy hibajelentéshez
+@msg	The last session of MID Canvas stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	A MID Canvas legutóbbi munkamenete nem válaszolt, mielőtt bezárult. A Súgó › Hibaelhárítási adatok másolása kimásolja a részleteket egy hibajelentéshez
 
 # Safe Mode
 	Safe Mode…	Csökkentett mód…
 	Safe Mode	Csökkentett mód
 	Help › Safe Mode…	Súgó › Csökkentett mód…
 	Enable on Re-launch	Engedélyezés a következő indításkor
-	The last launch of studioMID Illustration stopped while the plug-in {name} was loading. It may not be what stopped it.	A studioMID Illustration legutóbbi indítása leállt, miközben a(z) {name} bővítmény betöltődött. Lehet, hogy nem ez okozta.
+	The last launch of MID Canvas stopped while the plug-in {name} was loading. It may not be what stopped it.	A MID Canvas legutóbbi indítása leállt, miközben a(z) {name} bővítmény betöltődött. Lehet, hogy nem ez okozta.
 	Disable and Continue	Letiltás és folytatás
 	Start Normally	Normál indítás
 	Start in Safe Mode	Indítás csökkentett módban
-	studioMID Illustration is in Safe Mode: no plug-ins load or run until it starts normally.	A studioMID Illustration csökkentett módban fut: a bővítmények nem töltődnek be és nem futnak, amíg normál módban el nem indul.
+	MID Canvas is in Safe Mode: no plug-ins load or run until it starts normally.	A MID Canvas csökkentett módban fut: a bővítmények nem töltődnek be és nem futnak, amíg normál módban el nem indul.
 	Disabled plug-ins	Letiltott bővítmények
 	No plug-ins are disabled.	Nincs letiltott bővítmény.
-@msg	Safe Mode is on: plug-ins don't load or run until studioMID Illustration starts normally	A csökkentett mód be van kapcsolva: a bővítmények nem töltődnek be és nem futnak, amíg a studioMID Illustration normál módban el nem indul
+@msg	Safe Mode is on: plug-ins don't load or run until MID Canvas starts normally	A csökkentett mód be van kapcsolva: a bővítmények nem töltődnek be és nem futnak, amíg a MID Canvas normál módban el nem indul
 @msg	give `id` or `file` (see plugin.safeMode)	adja meg: `id` vagy `file` (lásd: plugin.safeMode)
 @msg	that plug-in isn't disabled (see plugin.safeMode)	ez a bővítmény nincs letiltva (lásd: plugin.safeMode)
 @msg	Couldn't save the disabled plug-ins for the next launch	A letiltott bővítményeket nem sikerült menteni a következő indításhoz
@@ -8983,7 +8983,7 @@ breakText	Glyphs	Glifák
 @msg	JSON.stringify cannot write a structure that contains itself	a JSON.stringify nem tud olyan szerkezetet kiírni, amely önmagát tartalmazza
 @msg	Join: a subpath went missing	Összekapcsolás: egy részútvonal eltűnt
 @msg	Line Gap must be a number	A Sorköz szám kell legyen
-@msg	Lock Workspace is not available in studioMID Illustration	A Munkaterület zárolása nem érhető el a VectorCraftban
+@msg	Lock Workspace is not available in MID Canvas	A Munkaterület zárolása nem érhető el a VectorCraftban
 @msg	Move Panel to New Window is not available: floating panels stay in the main window	A Panel áthelyezése új ablakba nem érhető el: a lebegő panelek a főablakban maradnak
 @msg	Namespace.prototype.toString needs a Namespace	a Namespace.prototype.toString hívásához Namespace kell
 @msg	New Document profiles need the preferences folder, which this run doesn't have	Az új dokumentumok profiljaihoz a beállítások mappája kell, amely ebben a futásban nincs meg
@@ -9256,7 +9256,7 @@ breakText	Glyphs	Glifák
 @msg	`{base}` is not in the DCS file's folder	nincs a DCS-fájl mappájában: `{base}`
 @msg	`{file}` has no art to place	nincs benne elhelyezhető grafika: `{file}`
 @msg	`{file}` is over {_1} MB	nagyobb, mint {_1} MB: `{file}`
-@msg	`{f}` belongs to a studioMID Illustration that is running	egy futó VectorCrafthoz tartozik: `{f}`
+@msg	`{f}` belongs to a MID Canvas that is running	egy futó VectorCrafthoz tartozik: `{f}`
 @msg	`{f}` is the copy of a document open now	egy most megnyitott dokumentum másolata: `{f}`
 @msg	`{id}` is no writable format (see document.formats)	nem írható formátum: `{id}` (lásd: document.formats)
 @msg	`{id}` isn't a loaded library	nem betöltött könyvtár: `{id}`
@@ -9523,8 +9523,8 @@ breakText	Glyphs	Glifák
 @msg	can't linearise the PDF: {why}	a PDF nem linearizálható: {why}
 @msg	can't open `{_1}`: {_2}	nem nyitható meg: `{_1}`: {_2}
 @msg	can't open `{_1}`: {e}	nem nyitható meg: `{_1}`: {e}
-@msg	can't open `{name}`: not a format studioMID Illustration reads (see document.formats)	nem nyitható meg: `{name}`; ezt a formátumot a studioMID Illustration nem olvassa (lásd: document.formats)
-@msg	can't place `{name}`: not a format studioMID Illustration reads (see document.formats)	nem helyezhető el: `{name}`; ezt a formátumot a studioMID Illustration nem olvassa (lásd: document.formats)
+@msg	can't open `{name}`: not a format MID Canvas reads (see document.formats)	nem nyitható meg: `{name}`; ezt a formátumot a MID Canvas nem olvassa (lásd: document.formats)
+@msg	can't place `{name}`: not a format MID Canvas reads (see document.formats)	nem helyezhető el: `{name}`; ezt a formátumot a MID Canvas nem olvassa (lásd: document.formats)
 @msg	can't read back the written PDF: {e}	a kiírt PDF nem olvasható vissza: {e}
 @msg	can't read this Word document: {why}	ez a Word-dokumentum nem olvasható: {why}
 @msg	can't write .{e} images: use .png, .jpg, .gif, .webp, .tif or .bmp	.{e} képek nem írhatók: használd a .png, .jpg, .gif, .webp, .tif vagy .bmp formátumot
@@ -10070,7 +10070,7 @@ breakText	Glyphs	Glifák
 @msg	not a valid SVGZ file: {e}	nem érvényes SVGZ-fájl: {e}
 @msg	not an RTF file: it doesn't start with {\\rtf	nem RTF-fájl: nem ezzel kezdődik: {\\rtf
 @msg	not an action set: the text doesn't start with /version and a number	nem műveletkészlet: a szöveg nem a /version szóval és egy számmal kezdődik
-@msg	not an image studioMID Illustration reads (see document.formats)	nem olyan kép, amelyet a studioMID Illustration olvas (lásd: document.formats)
+@msg	not an image MID Canvas reads (see document.formats)	nem olyan kép, amelyet a MID Canvas olvas (lásd: document.formats)
 @msg	not area type (text in a frame) outside perspective	nem perspektíván kívüli területszöveg (keretben lévő szöveg)
 @msg	not editing an opacity mask	nem folyik átlátszósági maszk szerkesztése
 @msg	not type on a path outside perspective	nem perspektíván kívüli útvonalszöveg
@@ -10349,8 +10349,8 @@ breakText	Glyphs	Glifák
 @msg	the Word document has too much text to place as type (at most {_1} MB)	a Word-dokumentumban túl sok a szöveg ahhoz, hogy szövegként elhelyezhető legyen (legfeljebb {_1} MB)
 @msg	the Word document is encrypted or protected with a password; save it without one to place it	a Word-dokumentum titkosított vagy jelszóval védett; az elhelyezéshez mentsd jelszó nélkül
 @msg	the Word document is too large to place (its {name} stream holds more than {_1} MB)	a Word-dokumentum túl nagy az elhelyezéshez (a(z) {name} adatfolyama több mint {_1} MB)
-@msg	the Word document was last saved with fast save, which studioMID Illustration doesn't read; save it again with fast save turned off	a Word-dokumentum utoljára gyorsmentéssel lett mentve, amelyet a studioMID Illustration nem olvas; mentsd újra kikapcsolt gyorsmentéssel
-@msg	the Word document was saved by Word 6.0 or Word 95, which studioMID Illustration doesn't read; save it as a Word 97-2003 document	a Word-dokumentumot a Word 6.0 vagy a Word 95 mentette, ezt a studioMID Illustration nem olvassa; mentsd Word 97-2003 dokumentumként
+@msg	the Word document was last saved with fast save, which MID Canvas doesn't read; save it again with fast save turned off	a Word-dokumentum utoljára gyorsmentéssel lett mentve, amelyet a MID Canvas nem olvas; mentsd újra kikapcsolt gyorsmentéssel
+@msg	the Word document was saved by Word 6.0 or Word 95, which MID Canvas doesn't read; save it as a Word 97-2003 document	a Word-dokumentumot a Word 6.0 vagy a Word 95 mentette, ezt a MID Canvas nem olvassa; mentsd Word 97-2003 dokumentumként
 @msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place	a Word-dokumentum szövege több mint {MAX_PIECES} darabból áll, ez túl sok az elhelyezéshez
 @msg	the XML operation needs an XML or XMLList value	az XML-művelethez XML vagy XMLList érték kell
 @msg	the XPath expression does not evaluate to a node-set	az XPath-kifejezés eredménye nem csomóponthalmaz
@@ -10807,7 +10807,7 @@ breakText	Glyphs	Glifák
 @msg	The 3D shadow is too complex; turn Shadows off or simplify the art	A 3D árnyék túl összetett; kapcsold ki az Árnyékok beállítást, vagy egyszerűsítsd a rajzot
 @msg	The shape contains invalid coordinates	Az alakzat érvénytelen koordinátákat tartalmaz
 @msg	Too many Revolve faces for visibility evaluation	Túl sok lap a láthatóság kiértékeléséhez (Forgatás tengely körül)
-@msg	studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	A studioMID Illustration legfeljebb {ASE_MAX_ENTRIES} színt és csoportot olvas be egy színmintacsere-fájlból, ebben a könyvtárban pedig ennyi van: {entries}
+@msg	MID Canvas reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	A MID Canvas legfeljebb {ASE_MAX_ENTRIES} színt és csoportot olvas be egy színmintacsere-fájlból, ebben a könyvtárban pedig ennyi van: {entries}
 @msg	WebP encoding failed: {e}	A WebP-kódolás sikertelen: {e}
 @msg	WebP encoding failed: the image is too large for lossy WebP: lower the resolution or choose Lossless	A WebP-kódolás sikertelen: a kép túl nagy a veszteséges WebP-hez: csökkentse a felbontást, vagy válassza a Veszteségmentes lehetőséget
 @msg	[{j}] `{_1}`: {why}	[{j}] `{_1}`: {why}

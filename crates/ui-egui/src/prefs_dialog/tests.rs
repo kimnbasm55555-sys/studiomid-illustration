@@ -1006,7 +1006,7 @@ fn app_with_files() -> VectorcraftApp {
 #[test]
 fn export_and_import_preferences_buttons_round_trip() {
     let dir = temp_folder("prefs-file");
-    let path = dir.join("studioMID Illustration Preferences.json").to_string_lossy().into_owned();
+    let path = dir.join("MID Canvas Preferences.json").to_string_lossy().into_owned();
     let mut a = app_with_files();
     a.run("file.new", json!({"width": 400, "height": 400})).unwrap();
     a.run("document.setUnits", json!({"units": "Millimeters"})).unwrap();
@@ -1050,7 +1050,7 @@ fn import_preferences_of_a_bad_file_changes_nothing() {
     open(&mut a, Some("General"));
     set_field(&mut a, "keyboardIncrement", json!(9)).unwrap();
     let err = a.run("prefs.import", json!({"path": path})).unwrap_err();
-    assert!(err.contains("newer version of studioMID Illustration"), "{err}");
+    assert!(err.contains("newer version of MID Canvas"), "{err}");
     assert_eq!(a.session.prefs.to_json(), before);
     assert!(same(&field(&a, "keyboardIncrement"), &json!(9)), "the window keeps its edits");
     let _ = std::fs::remove_dir_all(&dir);
@@ -1679,7 +1679,7 @@ fn ai_integrations_page_saves_the_agent_settings_on_ok() {
         into.lock().unwrap().push(s.clone());
         Ok(())
     });
-    let agents = crate::agents::Agents::new(None, "studioMID Illustration test".into(), AgentSwitch::fixed(true, false), AgentSettings::default(), save)
+    let agents = crate::agents::Agents::new(None, "MID Canvas test".into(), AgentSwitch::fixed(true, false), AgentSettings::default(), save)
         .with_default_folder(None);
     let mut a = app().with_agents(agents);
     open(&mut a, Some("ai integrations"));
@@ -1707,7 +1707,7 @@ fn ok_does_not_save_agent_settings_edited_while_automation_drove_the_window() {
         into.lock().unwrap().push(s.clone());
         Ok(())
     });
-    let agents = crate::agents::Agents::new(None, "studioMID Illustration test".into(), AgentSwitch::fixed(true, false), AgentSettings::default(), save)
+    let agents = crate::agents::Agents::new(None, "MID Canvas test".into(), AgentSwitch::fixed(true, false), AgentSettings::default(), save)
         .with_default_folder(None);
     let (tx, rx) = std::sync::mpsc::channel();
     let mut a = crate::testing::windowed(VectorcraftApp::new(Session::new(), Services::default()).with_control(rx)).with_agents(agents);
@@ -1754,7 +1754,7 @@ fn ok_sent_by_automation_keeps_the_persons_agent_edit_unsaved_in_the_window() {
         into.lock().unwrap().push(s.clone());
         Ok(())
     });
-    let agents = crate::agents::Agents::new(None, "studioMID Illustration test".into(), AgentSwitch::fixed(true, false), AgentSettings::default(), save)
+    let agents = crate::agents::Agents::new(None, "MID Canvas test".into(), AgentSwitch::fixed(true, false), AgentSettings::default(), save)
         .with_default_folder(None);
     let mut a = app().with_agents(agents);
     open(&mut a, Some(crate::agents::PAGE_TITLE));
@@ -1782,7 +1782,7 @@ fn ok_keeps_an_agent_setting_changed_while_preferences_is_open() {
         into.lock().unwrap().push(s.clone());
         Ok(())
     });
-    let agents = crate::agents::Agents::new(None, "studioMID Illustration test".into(), AgentSwitch::fixed(true, false), AgentSettings::default(), save)
+    let agents = crate::agents::Agents::new(None, "MID Canvas test".into(), AgentSwitch::fixed(true, false), AgentSettings::default(), save)
         .with_default_folder(None);
     let mut a = app().with_agents(agents);
     open(&mut a, Some(crate::agents::PAGE_TITLE));
@@ -1816,7 +1816,7 @@ fn only_the_persons_click_lets_agents_use_the_window() {
     }
     let on = |a: &VectorcraftApp| a.prefs.as_ref().and_then(|w| w.draft.get::<bool>("integrations.connectAgents")).unwrap_or(false);
     let save: crate::agents::SaveFn = Box::new(|_, _| Ok(()));
-    let agents = crate::agents::Agents::new(None, "studioMID Illustration test".into(), AgentSwitch::fixed(false, false), AgentSettings::default(), save)
+    let agents = crate::agents::Agents::new(None, "MID Canvas test".into(), AgentSwitch::fixed(false, false), AgentSettings::default(), save)
         .with_default_folder(None);
     let mut a = app().with_agents(agents);
     open(&mut a, Some(crate::agents::PAGE_TITLE));

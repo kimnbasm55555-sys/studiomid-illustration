@@ -104,7 +104,7 @@
 	A saved copy of the selected preset	પસંદ કરેલા પ્રીસેટની સાચવેલી નકલ
 	A script can change the open documents and can write files through the commands it runs. Run only scripts you trust.	સ્ક્રિપ્ટ ખુલ્લા દસ્તાવેજો બદલી શકે છે અને તે ચલાવે છે તે આદેશો દ્વારા ફાઇલો લખી શકે છે. ફક્ત વિશ્વસનીય સ્ક્રિપ્ટ ચલાવો.
 	About	વિશે
-	About studioMID Illustration	studioMID Illustration વિશે
+	About MID Canvas	MID Canvas વિશે
 	Absolute	સંપૂર્ણ
 	Absolute Position	સંપૂર્ણ સ્થાન
 	Accelerated	પ્રવેગિત
@@ -252,7 +252,7 @@
 	Appearance Panel	દેખાવ પેનલ
 	Appearance of Black	કાળાનો દેખાવ
 	Appearance panel	દેખાવ પેનલ
-	Applies the next time studioMID Illustration starts.	studioMID Illustration આગલી વખતે શરૂ થશે ત્યારે લાગુ થશે.
+	Applies the next time MID Canvas starts.	MID Canvas આગલી વખતે શરૂ થશે ત્યારે લાગુ થશે.
 	Applies when the linked file is relinked or updated.	લિંક કરેલી ફાઇલ ફરી લિંક અથવા અપડેટ થાય ત્યારે લાગુ થાય છે.
 	Apply	લાગુ કરો
 	Apply Brush	બ્રશ લાગુ કરો
@@ -1826,7 +1826,7 @@
 	Hide Thumbnail	થંબનેલ છુપાવો
 	Hide Thumbnails	થંબનેલ્સ છુપાવો
 	Hide Transparency Grid	પારદર્શિતા ગ્રિડ છુપાવો
-	Hide studioMID Illustration	studioMID Illustration છુપાવો
+	Hide MID Canvas	MID Canvas છુપાવો
 	Hide Video Rulers	વિડિઓ રૂલર છુપાવો
 	High Performance (discrete)	ઉચ્ચ પર્ફોર્મન્સ (અલગ)
 	Highlight	હાઇલાઇટ
@@ -1936,7 +1936,7 @@
 	Import…	આયાત કરો…
 	In Merge Mode, Clicking Stroke Splits the Path	મર્જ મોડમાં, સ્ટ્રોક પર ક્લિક કરવાથી પાથ વિભાજિત થાય છે
 	In Tangent Handles	ટેન્જન્ટ હેન્ડલમાં
-	In studioMID Illustration	studioMID Illustration માં
+	In MID Canvas	MID Canvas માં
 	In the File	ફાઇલમાં
 	In the selected objects	પસંદ કરેલી ઑબ્જેક્ટ્સમાં
 	Inches	ઇંચ
@@ -2705,7 +2705,7 @@
 	Open this setting's help page	આ સેટિંગનું મદદ પેજ ખોલો
 	OpenType	OpenType
 	OpenType Features	OpenType ફીચર્સ
-	Opening it left out what studioMID Illustration can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	ખોલતી વખતે studioMID Illustration હજી વાંચી ન શકે તે ({what}) છોડી દેવાયું, તેથી તેને બદલવાથી તે કાયમ માટે ખોવાઈ જશે. તેને રાખવા માટે બીજા નામથી સાચવો.
+	Opening it left out what MID Canvas can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	ખોલતી વખતે MID Canvas હજી વાંચી ન શકે તે ({what}) છોડી દેવાયું, તેથી તેને બદલવાથી તે કાયમ માટે ખોવાઈ જશે. તેને રાખવા માટે બીજા નામથી સાચવો.
 	Opens files in other apps	અન્ય ઍપમાં ફાઇલો ખોલે છે
 	Opens network connections	નેટવર્ક કનેક્શન ખોલે છે
 	Open…	ખોલો…
@@ -3051,7 +3051,7 @@
 	Quarter Space	ચોથા ભાગની જગ્યા
 	Quick Actions	ઝડપી ક્રિયાઓ
 	Quickly start a new file	નવી ફાઇલ ઝડપથી શરૂ કરો
-	Quit studioMID Illustration	studioMID Illustration બંધ કરો
+	Quit MID Canvas	MID Canvas બંધ કરો
 	RECENT	તાજેતરનાં
 	RGB Color	RGB રંગ
 	RGB Images	RGB છબીઓ
@@ -3464,11 +3464,11 @@ arrowhead	Feather	પીંછું
 	Snaps drawing, moving and scaling to the grid's subdivisions, even while the grid is hidden; while it is on, Snap to Pixel does not apply.	ગ્રિડ છુપાયેલી હોય ત્યારે પણ દોરવું, ખસેડવું અને સ્કેલ કરવું ગ્રિડના ઉપવિભાગો પર સ્નેપ કરે છે; આ ચાલુ હોય ત્યાં સુધી પિક્સેલ પર સ્નેપ લાગુ પડતું નથી.
 	The color of guides that are not selected; an artboard with a Guide Label draws its own guides in the label's color instead.	પસંદ ન કરેલી ગાઇડ્સનો રંગ; ગાઇડ લેબલવાળું આર્ટબોર્ડ પોતાની ગાઇડ્સ લેબલના રંગમાં દોરે છે.
 	Draws guides as solid lines or as dots, including the guides already in the document.	દસ્તાવેજમાં પહેલેથી રહેલી ગાઇડ્સ સહિત, ગાઇડ્સને ઘન રેખાઓ અથવા બિંદુઓ તરીકે દોરે છે.
-	With this on, guides are locked when studioMID Illustration starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	આ ચાલુ હોય ત્યારે studioMID Illustration શરૂ થાય ત્યારે ગાઇડ્સ લૉક હોય છે; આ વિકલ્પ બદલવાથી તે તરત લૉક કે અનલૉક થાય છે, અને વ્યૂ › ગાઇડ્સ › ગાઇડ લૉક કરો હજી પણ લૉક બદલે છે.
+	With this on, guides are locked when MID Canvas starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	આ ચાલુ હોય ત્યારે MID Canvas શરૂ થાય ત્યારે ગાઇડ્સ લૉક હોય છે; આ વિકલ્પ બદલવાથી તે તરત લૉક કે અનલૉક થાય છે, અને વ્યૂ › ગાઇડ્સ › ગાઇડ લૉક કરો હજી પણ લૉક બદલે છે.
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	આ ચાલુ હોય ત્યારે રૂલરમાંથી ખેંચવાનું શરૂ કરતી વખતે Cmd/Ctrl દબાવી રાખવાથી ફક્ત સક્રિય આર્ટબોર્ડ પર ગાઇડ બને છે, અથવા આર્ટબોર્ડ ટૂલ સાથે આખા કૅનવાસની ગાઇડ બને છે.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	ગ્રિડનો રંગ; મુખ્ય ગ્રિડલાઇન્સ વચ્ચેની રેખાઓ તેના વધુ ઝાંખા શેડમાં દોરાય છે.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	ગ્રિડને રેખાઓ તરીકે, અથવા દરેક ઉપવિભાગ પર મુખ્ય ગ્રિડલાઇન્સ સાથે બિંદુઓ તરીકે દોરે છે.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	દરેક ખુલ્લા દસ્તાવેજમાં અને નવા દસ્તાવેજોમાં મુખ્ય ગ્રિડલાઇન્સ વચ્ચેનું અંતર; studioMID Illustration દસ્તાવેજ જે ગ્રિડ સાથે સાચવાયો હતો તેની સાથે ખૂલે છે.
+	The distance between major gridlines, in every open document and in new ones; a MID Canvas document opens with the grid it was saved with.	દરેક ખુલ્લા દસ્તાવેજમાં અને નવા દસ્તાવેજોમાં મુખ્ય ગ્રિડલાઇન્સ વચ્ચેનું અંતર; MID Canvas દસ્તાવેજ જે ગ્રિડ સાથે સાચવાયો હતો તેની સાથે ખૂલે છે.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	દરેક મુખ્ય ગ્રિડ ચોરસના કેટલા ભાગ થાય છે; ઝૂમ તેમની રેખાઓ છુપાવે ત્યારે પણ ગ્રિડ પર સ્નેપ આ ભાગો પર સ્નેપ કરે છે.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	ગ્રિડને આર્ટવર્કની પાછળ દોરે છે; બંધ હોય ત્યારે ગ્રિડ તેની ઉપર દોરાય છે.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	પિક્સેલ પૂર્વાવલોકનમાં 600% કે વધુ ઝૂમ પર, સક્રિય વ્યૂ આર્ટવર્ક પર દસ્તાવેજના દરેક પિક્સેલની કિનારીએ રેખા બતાવે છે.
@@ -3498,8 +3498,8 @@ arrowhead	Feather	પીંછું
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	ડેસ્કટોપ સંસ્કરણમાં, આ ફોલ્ડરના .wasm પ્લગ-ઇન્સ શરૂઆતમાં અને અહીં નવા ફોલ્ડર સાથે ઠીક પર ક્લિક કરો ત્યારે લોડ થાય છે, સેફ મોડ સિવાય; વેબ સંસ્કરણ તેમને લોડ કરતું નથી.
 	Normal keeps each plug-in's own limits; with Large, a plug-in filter or command may run at least 250 million instructions besides those for its input. The time limit stays the same.	સામાન્ય દરેક પ્લગ-ઇનની પોતાની મર્યાદાઓ રાખે છે; મોટું સાથે, પ્લગ-ઇન ફિલ્ટર અથવા આદેશ તેના ઇનપુટ માટેની સૂચનાઓ ઉપરાંત ઓછામાં ઓછી 250 મિલિયન સૂચનાઓ ચલાવી શકે છે. સમય મર્યાદા એ જ રહે છે.
 	How many instructions each run of a plug-in object filter may use; Large allows more than Normal with the same 60-second limit. Heavy filters keep their own budget.	પ્લગ-ઇનના ઑબ્જેક્ટ ફિલ્ટરનું દરેક રન કેટલી સૂચનાઓ વાપરી શકે; મોટું સામાન્ય કરતાં વધુ મંજૂરી આપે છે, 60 સેકન્ડની એ જ મર્યાદા સાથે. ભારે ફિલ્ટર પોતાનું બજેટ રાખે છે.
-	The first scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	પ્રથમ સ્ક્રેચ ડિસ્ક પસંદગી: Startup, None અથવા ફોલ્ડરનો પાથ; studioMID Illustration તેને સાચવે છે, પરંતુ હજી સ્ક્રેચ ડિસ્કનો ઉપયોગ કરતું નથી.
-	The second scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	બીજી સ્ક્રેચ ડિસ્ક પસંદગી: Startup, None અથવા ફોલ્ડરનો પાથ; studioMID Illustration તેને સાચવે છે, પરંતુ હજી સ્ક્રેચ ડિસ્કનો ઉપયોગ કરતું નથી.
+	The first scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	પ્રથમ સ્ક્રેચ ડિસ્ક પસંદગી: Startup, None અથવા ફોલ્ડરનો પાથ; MID Canvas તેને સાચવે છે, પરંતુ હજી સ્ક્રેચ ડિસ્કનો ઉપયોગ કરતું નથી.
+	The second scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	બીજી સ્ક્રેચ ડિસ્ક પસંદગી: Startup, None અથવા ફોલ્ડરનો પાથ; MID Canvas તેને સાચવે છે, પરંતુ હજી સ્ક્રેચ ડિસ્કનો ઉપયોગ કરતું નથી.
 	How light or dark the interface is.	ઇન્ટરફેસ કેટલું આછું કે ઘેરું છે.
 	The set of colors the interface is drawn in.	ઇન્ટરફેસ જે રંગોના સમૂહમાં દોરાય છે તે.
 	The color of controls that are on, chosen or focused; the menu is dimmed while the Color Scheme has an accent of its own.	ચાલુ, પસંદ કરેલા અથવા ફોકસવાળા નિયંત્રણોનો રંગ; રંગ યોજનામાં પોતાનો ઍક્સેન્ટ રંગ હોય ત્યાં સુધી મેનૂ ઝાંખું રહે છે.
@@ -3508,10 +3508,10 @@ arrowhead	Feather	પીંછું
 	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.	ટૂલબારમાં દરેક ટૂલ ગ્રૂપનું નામ તેના ટૂલ્સની ઉપર બતાવે છે; બંધ હોય ત્યારે, ગ્રૂપ વચ્ચે કંઈ રાખ્યા વિના એક પછી એક આવે છે.
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	હવેથી તમે ખોલો કે બનાવો તે દસ્તાવેજો ટેબ તરીકે ખૂલે છે; બંધ હોય ત્યારે, દરેક એક ફ્લોટિંગ વિન્ડોમાં ખૂલે છે. પહેલેથી ખુલ્લા દસ્તાવેજો જ્યાં છે ત્યાં જ રહે છે.
 	Makes the document tabs taller and their names larger.	દસ્તાવેજના ટૅબને ઊંચા અને તેમનાં નામ મોટાં બનાવે છે.
-	From the next start, the system draws the window's title bar where studioMID Illustration would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	આગલી શરૂઆતથી, જ્યાં studioMID Illustration અન્યથા પોતાનો ટાઇટલ બાર દોરે ત્યાં સિસ્ટમ વિન્ડોનો ટાઇટલ બાર દોરે છે; Linux અને BSD પર VECTORCRAFT_TITLEBAR ચલને અગ્રતા મળે છે.
-	From the next start, studioMID Illustration draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	આગલી શરૂઆતથી, ડેસ્કટોપ વિન્ડોનો ટાઇટલ બાર દોરે ત્યાં પણ studioMID Illustration તેને દોરે છે, સિવાય કે સિસ્ટમ ટાઇટલ બાર ચાલુ હોય અથવા VECTORCRAFT_TITLEBAR ચલ તેને પસંદ કરે.
+	From the next start, the system draws the window's title bar where MID Canvas would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	આગલી શરૂઆતથી, જ્યાં MID Canvas અન્યથા પોતાનો ટાઇટલ બાર દોરે ત્યાં સિસ્ટમ વિન્ડોનો ટાઇટલ બાર દોરે છે; Linux અને BSD પર VECTORCRAFT_TITLEBAR ચલને અગ્રતા મળે છે.
+	From the next start, MID Canvas draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	આગલી શરૂઆતથી, ડેસ્કટોપ વિન્ડોનો ટાઇટલ બાર દોરે ત્યાં પણ MID Canvas તેને દોરે છે, સિવાય કે સિસ્ટમ ટાઇટલ બાર ચાલુ હોય અથવા VECTORCRAFT_TITLEBAR ચલ તેને પસંદ કરે.
 	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.	ઇન્ટરફેસને મોટું કે નાનું બનાવે છે; સમાન ઝૂમ પર કેનવાસ પરની આર્ટ પોતાનું કદ જાળવે છે.
-	The tool pointers studioMID Illustration draws grow and shrink with UI Scaling; off, they keep their size.	studioMID Illustration જે ટૂલ પોઇન્ટર દોરે છે તે UI સ્કેલિંગ સાથે મોટા અને નાના થાય છે; બંધ હોય ત્યારે, તે પોતાનું કદ જાળવે છે.
+	The tool pointers MID Canvas draws grow and shrink with UI Scaling; off, they keep their size.	MID Canvas જે ટૂલ પોઇન્ટર દોરે છે તે UI સ્કેલિંગ સાથે મોટા અને નાના થાય છે; બંધ હોય ત્યારે, તે પોતાનું કદ જાળવે છે.
 	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	ઇન્ટરફેસની ભાષા; ઑટો સિસ્ટમની ભાષા વાપરે છે. તમે ભાષા પસંદ કરો કે તરત જ ડાયલોગ તે ભાષામાં બદલાય છે.
 	Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate.	ઍનિમેટેડ ઝૂમ ફક્ત આ ચાલુ હોય ત્યારે જ કામ કરે છે; બંધ હોય ત્યારે, ઍનિમેટેડ ઝૂમ ઝાંખું થાય છે અને ઝૂમ ઍનિમેટ થતું નથી.
 	The wheel's zoom glides in, and the Zoom tool zooms as you drag sideways or hold it down; off, the Zoom tool zooms to the area you drag across.	વ્હીલથી ઝૂમ સરળતાથી સરકે છે, અને ઝૂમ ટૂલ તમે બાજુમાં ખેંચો અથવા દબાવી રાખો ત્યારે ઝૂમ કરે છે; બંધ હોય ત્યારે, ઝૂમ ટૂલ તમે ખેંચો તે વિસ્તાર પર ઝૂમ કરે છે.
@@ -3521,7 +3521,7 @@ arrowhead	Feather	પીંછું
 	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.	આગલી શરૂઆતથી, વિન્ડો ડિસ્પ્લે રિફ્રેશની રાહ જોયા વિના ફ્રેમ બતાવે છે, સેકન્ડમાં વધુમાં વધુ 240; બંધ હોય ત્યારે ગતિ ડિસ્પ્લે નક્કી કરે છે. શરૂઆતમાં સેટ કરેલો પ્રેઝન્ટ મોડ પ્રાથમિકતા ધરાવે છે.
 	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.	દરેક દસ્તાવેજ રાખે તે પૂર્વવત્ પગલાંની મહત્તમ સંખ્યા; ઓછી સંખ્યા ઠીક પર ક્લિક કરો ત્યારે સૌથી જૂનાં પગલાં દૂર કરે છે. પગલાં વધુ મેમરી લે ત્યારે વહેલાં પણ દૂર થઈ શકે છે.
 	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.	તમે ખેંચો ત્યારે આર્ટ બદલાતી બતાવે છે; બંધ હોય ત્યારે, રૂપરેખાઓ ખેંચાણને અનુસરે છે અને તમે છોડો ત્યારે આર્ટ બદલાય છે. રૂલરની માર્ગદર્શિકા ખેંચતી વખતે હંમેશા ખસે છે.
-	How many worker threads draw the artwork; -1 uses one fewer than the cores studioMID Illustration may use, at most 8, and 0 uses none. The web version always uses none.	કેટલા વર્કર થ્રેડ આર્ટ દોરે છે; -1 studioMID Illustration વાપરી શકે તે કોરથી એક ઓછો વાપરે છે, વધુમાં વધુ 8, અને 0 એક પણ નહીં. વેબ સંસ્કરણ ક્યારેય કોઈ વાપરતું નથી.
+	How many worker threads draw the artwork; -1 uses one fewer than the cores MID Canvas may use, at most 8, and 0 uses none. The web version always uses none.	કેટલા વર્કર થ્રેડ આર્ટ દોરે છે; -1 MID Canvas વાપરી શકે તે કોરથી એક ઓછો વાપરે છે, વધુમાં વધુ 8, અને 0 એક પણ નહીં. વેબ સંસ્કરણ ક્યારેય કોઈ વાપરતું નથી.
 	From the next start on a Wayland desktop, X11 (XWayland) opens the window through XWayland; the other choices do so only when a pen is attached.	આગલી શરૂઆતથી Wayland ડેસ્કટોપ પર, X11 (XWayland) વિન્ડોને XWayland દ્વારા ખોલે છે; અન્ય પસંદગીઓ ફક્ત પેન જોડાયેલી હોય ત્યારે જ આમ કરે છે.
 	From the next start, the desktop version shows frames without waiting for the display's refresh, at most 240 a second; off, the display paces them.	આગલી શરૂઆતથી, ડેસ્કટોપ સંસ્કરણ ડિસ્પ્લેના રિફ્રેશની રાહ જોયા વિના ફ્રેમ બતાવે છે, સેકન્ડમાં વધુમાં વધુ 240; બંધ હોય ત્યારે, ડિસ્પ્લે તેમની ગતિ નક્કી કરે છે.
 	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	મોટું બજેટ ઓબ્જેક્ટ ફિલ્ટરના દરેક રનની મૂળ સૂચનાઓ પાંચ ગણી કરે છે અને ઇનપુટના દરેક બાઇટ માટે એ જ વધારો રાખે છે; ભારે ફિલ્ટર, લાઇવ ઇફેક્ટ, એક્સપોર્ટર અને ઇમ્પોર્ટર પોતાની મર્યાદા રાખે છે.
@@ -3530,24 +3530,24 @@ arrowhead	Feather	પીંછું
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	ડેસ્કટોપ સંસ્કરણમાં, 3D એક્સપોર્ટ સિવાય, ફાઇલોમાં એક્સપોર્ટ અને પૅકેજ તમે સંપાદન ચાલુ રાખો ત્યારે પૃષ્ઠભૂમિમાં લખાય છે; બંધ હોય ત્યારે, તમે તેમની રાહ જુઓ છો.
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	દર થોડી મિનિટે, છેલ્લી નકલ પછી ન સાચવેલા ફેરફારોવાળા દરેક દસ્તાવેજની પુનઃપ્રાપ્તિ નકલ રાખે છે; બંધ હોય ત્યારે, સમયાંતરે નકલો બનતી નથી.
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	પુનઃપ્રાપ્તિ ડેટા આપમેળે સાચવો ચાલુ હોય ત્યાં સુધી પુનઃપ્રાપ્તિ નકલો વચ્ચે કેટલી મિનિટ પસાર થાય છે.
-	On the desktop, the folder recovery copies are kept in; leave it blank for studioMID Illustration's own folder. The web version keeps them in the browser.	ડેસ્કટોપ સંસ્કરણમાં, જે ફોલ્ડરમાં પુનઃપ્રાપ્તિ નકલો રાખવામાં આવે છે; studioMID Illustration ના પોતાના ફોલ્ડર માટે તેને ખાલી છોડો. વેબ સંસ્કરણ તેમને બ્રાઉઝરમાં રાખે છે.
+	On the desktop, the folder recovery copies are kept in; leave it blank for MID Canvas's own folder. The web version keeps them in the browser.	ડેસ્કટોપ સંસ્કરણમાં, જે ફોલ્ડરમાં પુનઃપ્રાપ્તિ નકલો રાખવામાં આવે છે; MID Canvas ના પોતાના ફોલ્ડર માટે તેને ખાલી છોડો. વેબ સંસ્કરણ તેમને બ્રાઉઝરમાં રાખે છે.
 	No timed recovery copies are made of documents with more than 20,000 objects.	20,000 થી વધુ ઑબ્જેક્ટ ધરાવતા દસ્તાવેજોની સમયાંતરે પુનઃપ્રાપ્તિ નકલો બનતી નથી.
-	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and studioMID Illustration still remembers up to 30.	તાજેતરની ફાઇલો ખોલો અને હોમ સ્ક્રીન વધુમાં વધુ આટલી તાજેતરની ફાઇલો બતાવે છે; 0 એક પણ બતાવતું નથી, અને studioMID Illustration તો પણ 30 સુધી યાદ રાખે છે.
+	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and MID Canvas still remembers up to 30.	તાજેતરની ફાઇલો ખોલો અને હોમ સ્ક્રીન વધુમાં વધુ આટલી તાજેતરની ફાઇલો બતાવે છે; 0 એક પણ બતાવતું નથી, અને MID Canvas તો પણ 30 સુધી યાદ રાખે છે.
 	When a document opens, a linked EPS image that shows its saved preview keeps it instead of reading the EPS file again; changed files still follow Update Links.	દસ્તાવેજ ખૂલે ત્યારે, પોતાનું સાચવેલું પૂર્વાવલોકન બતાવતી લિંક કરેલી EPS છબી EPS ફાઇલ ફરીથી વાંચવાને બદલે તે પૂર્વાવલોકન રાખે છે; બદલાયેલી ફાઇલો હજુ પણ લિંક અપડેટ કરો ને અનુસરે છે.
 	In Pixel Preview, images are drawn smoothed; off, their pixels show with hard edges. Outside Pixel Preview, images are always smoothed.	પિક્સેલ પૂર્વાવલોકનમાં, છબીઓ સુંવાળી દોરાય છે; બંધ હોય ત્યારે, તેમના પિક્સેલ તીક્ષ્ણ કિનારીઓ સાથે દેખાય છે. પિક્સેલ પૂર્વાવલોકનની બહાર, છબીઓ હંમેશા સુંવાળી હોય છે.
 	PDF Text	PDF ટેક્સ્ટ
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	તમે ખોલો કે એમ્બેડ કરો તે PDF નું ટેક્સ્ટ સંપાદનયોગ્ય ટેક્સ્ટ તરીકે આવે છે, અથવા આઉટલાઇન્સ તરીકે, જે તેના ફૉન્ટ વગરના કમ્પ્યુટર પર પણ એકસરખી દેખાય છે.
 	Linked pages show the file's own text.	લિંક કરેલાં પેજ ફાઇલનું પોતાનું ટેક્સ્ટ બતાવે છે.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	લિંક કરેલી ફાઇલ બદલાય ત્યારે, આપમેળે તેને ફરીથી વાંચે છે, ફેરફાર થાય ત્યારે પૂછો પહેલાં તમને પૂછે છે, અને જાતે તેને એમ જ રહેવા દે છે અને સ્ટેટસ બારમાં નોંધ બતાવે છે.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	ડેસ્કટોપ સંસ્કરણમાં, જે ફોલ્ડરમાં ટેમ્પ્લેટમાંથી નવું… અને ટેમ્પ્લેટ તરીકે સાચવો… શરૂ થાય છે; તમારા દસ્તાવેજ ફોલ્ડરમાંના studioMID Illustration Templates માટે તેને ખાલી છોડો.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for MID Canvas Templates in your documents folder.	ડેસ્કટોપ સંસ્કરણમાં, જે ફોલ્ડરમાં ટેમ્પ્લેટમાંથી નવું… અને ટેમ્પ્લેટ તરીકે સાચવો… શરૂ થાય છે; તમારા દસ્તાવેજ ફોલ્ડરમાંના MID Canvas Templates માટે તેને ખાલી છોડો.
 	Edit Original opens a linked file in the system's default app for its type.	મૂળ સંપાદિત કરો લિંક કરેલી ફાઇલને તેના પ્રકાર માટેની સિસ્ટમની ડિફૉલ્ટ ઍપમાં ખોલે છે; બંધ હોય ત્યારે, લિંક કરેલી રાસ્ટર છબી PhotoCraft ઇન્સ્ટોલ હોય તો તેમાં ખૂલે છે.
-	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	studioMID Illustration ના જૂના સંસ્કરણથી સાચવેલી ફાઇલ તેના નામ પછી [Converted] સાથે ખૂલે છે, અને સાચવો પૂછે છે કે તેને ક્યાં સાચવવી; બંધ હોય ત્યારે, સાચવો ફાઇલને બદલી નાખે છે.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	સાચવતી વખતે બીજું કંઈ જણાવ્યું ન હોય તો, studioMID Illustration ફાઇલો અને ટેમ્પ્લેટ સંકુચિત રીતે સચવાય છે, તેથી નાની હોય છે; સંકુચિત ફાઇલો ન ખોલી શકતાં સંસ્કરણો માટેના સેવ સંકુચિત થતા નથી.
+	A file saved by an older MID Canvas version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	MID Canvas ના જૂના સંસ્કરણથી સાચવેલી ફાઇલ તેના નામ પછી [Converted] સાથે ખૂલે છે, અને સાચવો પૂછે છે કે તેને ક્યાં સાચવવી; બંધ હોય ત્યારે, સાચવો ફાઇલને બદલી નાખે છે.
+	MID Canvas files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	સાચવતી વખતે બીજું કંઈ જણાવ્યું ન હોય તો, MID Canvas ફાઇલો અને ટેમ્પ્લેટ સંકુચિત રીતે સચવાય છે, તેથી નાની હોય છે; સંકુચિત ફાઇલો ન ખોલી શકતાં સંસ્કરણો માટેના સેવ સંકુચિત થતા નથી.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	નકલ અને કાપો બીજી એપ્સને આર્ટનો SVG કોડ પણ આપે છે; ડેસ્કટોપ પર, આર્ટમાં 1 MiB કરતાં વધુ છબીઓ જડેલી હોય ત્યારે કોડ ટેક્સ્ટ તરીકે નકલ થતો નથી.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	Windows પર નકલ અને કાપો બીજી એપ્સને આર્ટની PDF પણ આપે છે; બીજાં પ્લેટફોર્મ હજી PDF નકલ કરતાં નથી.
-	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	studioMID Illustration આ પસંદગી સાચવે છે, પણ નકલ અને કાપો હજી લેગસી વેક્ટર ક્લિપબોર્ડ ફોર્મેટ વાપરતા નથી.
-	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; studioMID Illustration stores the choice but does not use it yet.	લેગસી વેક્ટર ક્લિપબોર્ડ માટે પાથ જાળવો અથવા દેખાવ અને ઓવરપ્રિન્ટ જાળવો; studioMID Illustration પસંદગી સાચવે છે પણ હજી તેને વાપરતું નથી.
-	Keep Formatting keeps the styles of text copied from studioMID Illustration type when it is pasted into type; Keep Plain Text gives it the style where it lands.	ફોર્મેટિંગ રાખો VectorCraftના ટેક્સ્ટ ઑબ્જેક્ટમાંથી નકલ કરેલા ટેક્સ્ટને ટેક્સ્ટ ઑબ્જેક્ટમાં ચોંટાડતાં તેની શૈલીઓ રાખે છે; સાદો ટેક્સ્ટ રાખો તેને જ્યાં પડે ત્યાંની શૈલી આપે છે.
+	MID Canvas stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	MID Canvas આ પસંદગી સાચવે છે, પણ નકલ અને કાપો હજી લેગસી વેક્ટર ક્લિપબોર્ડ ફોર્મેટ વાપરતા નથી.
+	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; MID Canvas stores the choice but does not use it yet.	લેગસી વેક્ટર ક્લિપબોર્ડ માટે પાથ જાળવો અથવા દેખાવ અને ઓવરપ્રિન્ટ જાળવો; MID Canvas પસંદગી સાચવે છે પણ હજી તેને વાપરતું નથી.
+	Keep Formatting keeps the styles of text copied from MID Canvas type when it is pasted into type; Keep Plain Text gives it the style where it lands.	ફોર્મેટિંગ રાખો VectorCraftના ટેક્સ્ટ ઑબ્જેક્ટમાંથી નકલ કરેલા ટેક્સ્ટને ટેક્સ્ટ ઑબ્જેક્ટમાં ચોંટાડતાં તેની શૈલીઓ રાખે છે; સાદો ટેક્સ્ટ રાખો તેને જ્યાં પડે ત્યાંની શૈલી આપે છે.
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	બધા બ્લેક્સ રિચ બ્લેક તરીકે બતાવો કેનવાસ પર શુદ્ધ CMYK બ્લેક (માત્ર 100% બ્લેક શાહી)ને RGB બ્લેક તરીકે બતાવે છે; બધા બ્લેક્સ ચોક્કસ રીતે બતાવો તેને કાર્યકારી CMYK સ્પેસ દ્વારા રૂપાંતરિત કરે છે.
 	Output All Blacks as Rich Black draws pure CMYK black as RGB black in RGB and grayscale raster exports and Print as Bitmap; it does not change vector exports, CMYK JPEG, TIFF and PSD, or other printing.	બધા બ્લેકને રિચ બ્લેક તરીકે આઉટપુટ કરો RGB અને ગ્રેસ્કેલ રાસ્ટર એક્સપોર્ટમાં અને બિટમેપ તરીકે પ્રિન્ટ કરો સાથે શુદ્ધ CMYK બ્લેકને RGB બ્લેક તરીકે દોરે છે; તે વેક્ટર એક્સપોર્ટ, CMYK JPEG, TIFF અને PSD કે અન્ય પ્રિન્ટિંગ બદલતું નથી.
 	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.	ટચ સ્ક્રીન પર ટચ વર્કસ્પેસમાં બદલે છે; આ વિકલ્પ બંધ કરવાથી અથવા ટચ સ્ક્રીન ન મળે ત્યારે તે પહેલાંના વર્કસ્પેસમાં પાછું જાય છે.
@@ -4235,7 +4235,7 @@ arrowhead	Feather	પીંછું
 	Start Tile	શરૂઆતની ટાઇલ
 	Start arrowhead	શરૂઆતનું એરોહેડ
 	Start at:	આનાથી શરૂ કરો:
-	Start from studioMID Illustration Defaults	studioMID Illustration ડિફૉલ્ટથી શરૂ કરો
+	Start from MID Canvas Defaults	MID Canvas ડિફૉલ્ટથી શરૂ કરો
 	Start in Safe Mode	સેફ મોડમાં શરૂ કરો
 	Start:	શરૂ:
 	Static Symbol	સ્ટેટિક સિમ્બોલ
@@ -4420,8 +4420,8 @@ arrowhead	Feather	પીંછું
 	The edge of the paper the printer can't reach: the art goes inside it, and the preview shows it dashed.	પ્રિન્ટર પહોંચી ન શકે તે કાગળની કિનારી: આર્ટ તેની અંદર જાય છે, અને પૂર્વાવલોકનમાં તે ડૅશ સાથે દેખાય છે.
 	The file is too large to read in full, so only its first part is listed.	ફાઇલ પૂરી વાંચવા માટે ખૂબ મોટી છે, તેથી તેનો માત્ર પહેલો ભાગ દર્શાવ્યો છે.
 	The key color becomes the stroke color. The other colors shift their hue by the same amount and keep their saturation and brightness.	મુખ્ય રંગ સ્ટ્રોક રંગ બને છે. બીજા રંગોનો હ્યુ એટલો જ બદલાય છે અને તેમની સંતૃપ્તિ તથા તેજ જળવાય છે.
-	The last launch of studioMID Illustration stopped while the plug-in {name} was loading. It may not be what stopped it.	છેલ્લી વખત studioMID Illustration શરૂ થતાં પ્લગ-ઇન {name} લોડ થતું હતું ત્યારે બંધ પડ્યું. તે કારણ ન પણ હોય.
-	The name in the save panel was “{typed}”; studioMID Illustration added the file type's extension. Replacing the file overwrites its contents.	સાચવો પેનલમાં નામ “{typed}” હતું; studioMID Illustration એ ફાઇલ પ્રકારનું એક્સ્ટેન્શન ઉમેર્યું. ફાઇલ બદલવાથી તેની સામગ્રી ઓવરરાઇટ થશે.
+	The last launch of MID Canvas stopped while the plug-in {name} was loading. It may not be what stopped it.	છેલ્લી વખત MID Canvas શરૂ થતાં પ્લગ-ઇન {name} લોડ થતું હતું ત્યારે બંધ પડ્યું. તે કારણ ન પણ હોય.
+	The name in the save panel was “{typed}”; MID Canvas added the file type's extension. Replacing the file overwrites its contents.	સાચવો પેનલમાં નામ “{typed}” હતું; MID Canvas એ ફાઇલ પ્રકારનું એક્સ્ટેન્શન ઉમેર્યું. ફાઇલ બદલવાથી તેની સામગ્રી ઓવરરાઇટ થશે.
 	The page as it prints	છાપતી વખતે પૃષ્ઠ જેવું દેખાય છે
 	The plug-in is computing…	પ્લગ-ઇન ગણતરી કરી રહ્યું છે…
 	The plug-in writes the whole document.	પ્લગ-ઇન આખો દસ્તાવેજ લખે છે.
@@ -4710,18 +4710,17 @@ arrowhead	Feather	પીંછું
 	Vector Halftone	વેક્ટર હાફટોન
 	Vector Halftone…	વેક્ટર હાફટોન…
 	Vector illustration — fast, open, scriptable.	વેક્ટર ઇલસ્ટ્રેશન — ઝડપી, ખુલ્લું, સ્ક્રિપ્ટેબલ.
-	studioMID Illustration	studioMID Illustration
-	studioMID Illustration Help…	studioMID Illustration મદદ…
-	studioMID Illustration Title Bar on Every Desktop	દરેક ડેસ્કટૉપ પર studioMID Illustration ટાઇટલ બાર
-	studioMID Illustration Updates	studioMID Illustration અપડેટ્સ
-	studioMID Illustration copies the fonts to {folder}.	studioMID Illustration ફૉન્ટ્સ {folder} માં કૉપિ કરે છે.
-	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	છેલ્લી વખત studioMID Illustration સામાન્ય રીતે બંધ થયું નહોતું. આ દસ્તાવેજોમાં સાચવ્યા વગરના ફેરફારો હતા:
-	studioMID Illustration documents: one locked object, updated when the file changes.	studioMID Illustration દસ્તાવેજો: એક લૉક ઑબ્જેક્ટ, ફાઇલ બદલાય ત્યારે અપડેટ થાય છે.
-	studioMID Illustration is in Safe Mode: no plug-ins load or run until it starts normally.	studioMID Illustration સેફ મોડમાં છે: સામાન્ય રીતે શરૂ ન થાય ત્યાં સુધી કોઈ પ્લગ-ઇન લોડ કે ચાલતા નથી.
-	Source code	GitHub પર studioMID Illustration
-	studioMID Illustration Beta	getartcraft.com પર studioMID Illustration
-	studioMID Illustration read this script without running it.	studioMID Illustration એ સ્ક્રિપ્ટ ચલાવ્યા વગર વાંચી.
-	studioMID Illustration {release} and later (version {n})	studioMID Illustration {release} અને પછીનાં (સંસ્કરણ {n})
+	MID Canvas	MID Canvas
+	MID Canvas Help…	MID Canvas મદદ…
+	MID Canvas Title Bar on Every Desktop	દરેક ડેસ્કટૉપ પર MID Canvas ટાઇટલ બાર
+	MID Canvas Updates	MID Canvas અપડેટ્સ
+	MID Canvas copies the fonts to {folder}.	MID Canvas ફૉન્ટ્સ {folder} માં કૉપિ કરે છે.
+	MID Canvas didn't quit normally last time. These documents had unsaved changes:	છેલ્લી વખત MID Canvas સામાન્ય રીતે બંધ થયું નહોતું. આ દસ્તાવેજોમાં સાચવ્યા વગરના ફેરફારો હતા:
+	MID Canvas documents: one locked object, updated when the file changes.	MID Canvas દસ્તાવેજો: એક લૉક ઑબ્જેક્ટ, ફાઇલ બદલાય ત્યારે અપડેટ થાય છે.
+	MID Canvas is in Safe Mode: no plug-ins load or run until it starts normally.	MID Canvas સેફ મોડમાં છે: સામાન્ય રીતે શરૂ ન થાય ત્યાં સુધી કોઈ પ્લગ-ઇન લોડ કે ચાલતા નથી.
+	Source code	GitHub પર MID Canvas
+	MID Canvas read this script without running it.	MID Canvas એ સ્ક્રિપ્ટ ચલાવ્યા વગર વાંચી.
+	MID Canvas {release} and later (version {n})	MID Canvas {release} અને પછીનાં (સંસ્કરણ {n})
 	Vectors	વેક્ટર્સ
 	Version	સંસ્કરણ
 	Version {version} — open-source vector illustration in pure Rust.	સંસ્કરણ {version} — શુદ્ધ Rust માં ઓપન-સોર્સ વેક્ટર ઇલસ્ટ્રેશન.
@@ -4769,7 +4768,7 @@ arrowhead	Feather	પીંછું
 	Web Snap:	વેબ સ્નૅપ:
 	Weight	જાડાઈ
 	Weight:	જાડાઈ:
-	Welcome to studioMID Illustration	studioMID Illustration માં સ્વાગત છે
+	Welcome to MID Canvas	MID Canvas માં સ્વાગત છે
 	When pasting text	ટેક્સ્ટ ચોંટાડતી વખતે
 	White	સફેદ
 	Wide Blurry	પહોળું ઝાંખું
@@ -5319,7 +5318,7 @@ file-filter	SVG Compressed	સંકુચિત SVG
 file-filter	Swatch libraries	સ્વેચ લાઇબ્રેરીઓ
 file-filter	Templates	ટેમ્પ્લેટ્સ
 file-filter	Tracing presets	ટ્રેસિંગ પ્રીસેટ્સ
-file-filter	studioMID Illustration Template	studioMID Illustration ટેમ્પ્લેટ
+file-filter	MID Canvas Template	MID Canvas ટેમ્પ્લેટ
 gradient-kind	Radial	રેડિયલ
 lighting	Light	લાઇટ
 mark-style	Japanese	જાપાનીઝ
@@ -5935,7 +5934,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 	Outlines with Source Image	સ્રોત ઇમેજ સાથે આઉટલાઇન
 	Overlapping	ઓવરલેપિંગ
 	Palette:	પેલેટ:
-	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	ArtCraftનો ભાગ. MIT OR Apache-2.0. ફોન્ટ્સ: Source Sans 3, Inter, JetBrains Mono (OFL). આઇકન: Lucide (ISC) + studioMID Illustration.
+	MID Canvas. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	ArtCraftનો ભાગ. MIT OR Apache-2.0. ફોન્ટ્સ: Source Sans 3, Inter, JetBrains Mono (OFL). આઇકન: Lucide (ISC) + MID Canvas.
 	Paths: {paths}    Anchors: {anchors}    Colors: {colors}	પાથ: {paths}    એન્કર: {anchors}    રંગો: {colors}
 	Pen Table	પેન ટેબલ
 	Pens:	પેન:
@@ -6043,7 +6042,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	Blend Options is no longer open	બ્લેન્ડ વિકલ્પો હવે ખુલ્લું નથી
 @msg	Blend colors: select at least three objects with filled colours	રંગો બ્લેન્ડ કરો: ભરેલા રંગોવાળા ઓછામાં ઓછા ત્રણ ઑબ્જેક્ટ્સ પસંદ કરો
 @msg	Boolean.prototype.{name} was called on a value that is not a Boolean	Boolean.prototype.{name} ને એવી કિંમત પર કૉલ કરાયું જે Boolean નથી
-@msg	CDR {version} drawings can't be opened: studioMID Illustration reads versions 1 to 27	CDR {version} ડ્રૉઇંગ ખોલી શકાતાં નથી: studioMID Illustration વર્ઝન 1 થી 27 વાંચે છે
+@msg	CDR {version} drawings can't be opened: MID Canvas reads versions 1 to 27	CDR {version} ડ્રૉઇંગ ખોલી શકાતાં નથી: MID Canvas વર્ઝન 1 થી 27 વાંચે છે
 @msg	CMYK JPEG XL images can't be read	CMYK JPEG XL છબીઓ વાંચી શકાતી નથી
 @msg	CMYK images whose samples couldn't be read in CMYK were imported in RGB	જે CMYK છબીઓના સેમ્પલ CMYK માં વાંચી શકાયા નહીં તે RGB માં આયાત કરાઈ
 @msg	CSS options: {e}	CSS વિકલ્પો: {e}
@@ -6328,7 +6327,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	SVG is not UTF-8, UTF-16 or ISO 8859-1	SVG UTF-8, UTF-16 અથવા ISO 8859-1 નથી
 @msg	SVG options: {e}	SVG વિકલ્પો: {e}
 @msg	SVG parse error: {0}	SVG પાર્સ ભૂલ: {0}
-@msg	Safe Mode is on: plug-ins don't load or run until studioMID Illustration starts normally	સેફ મોડ ચાલુ છે: studioMID Illustration સામાન્ય રીતે શરૂ ન થાય ત્યાં સુધી પ્લગ-ઇન્સ લોડ થતા કે ચાલતા નથી
+@msg	Safe Mode is on: plug-ins don't load or run until MID Canvas starts normally	સેફ મોડ ચાલુ છે: MID Canvas સામાન્ય રીતે શરૂ ન થાય ત્યાં સુધી પ્લગ-ઇન્સ લોડ થતા કે ચાલતા નથી
 @msg	Save canceled	સાચવવાનું રદ કર્યું
 @msg	Save for Web settings: {e}	વેબ માટે સાચવો સેટિંગ્સ: {e}
 @msg	Save for Web: the image is empty	વેબ માટે સાચવો: છબી ખાલી છે
@@ -6432,7 +6431,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	The export returned no file contents	એક્સપોર્ટે ફાઇલની કોઈ સામગ્રી પરત કરી નહીં
 @msg	The graphics are too complex for this surface: simplify the symbols' art or reduce Segments	આ સપાટી માટે ગ્રાફિક્સ ખૂબ જટિલ છે: સિમ્બોલનું આર્ટ સરળ બનાવો અથવા સેગમેન્ટ્સ ઘટાડો
 @msg	The graphics are too complex: simplify the symbols' art	ગ્રાફિક્સ ખૂબ જટિલ છે: સિમ્બોલનું આર્ટ સરળ બનાવો
-@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	studioMID Illustration નું છેલ્લું સત્ર બંધ થતાં પહેલાં પ્રતિસાદ આપતું બંધ થઈ ગયું. મદદ › સમસ્યા નિવારણની માહિતી કૉપી કરો બગ રિપોર્ટ માટેની વિગતો કૉપી કરે છે
+@msg	The last session of MID Canvas stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	MID Canvas નું છેલ્લું સત્ર બંધ થતાં પહેલાં પ્રતિસાદ આપતું બંધ થઈ ગયું. મદદ › સમસ્યા નિવારણની માહિતી કૉપી કરો બગ રિપોર્ટ માટેની વિગતો કૉપી કરે છે
 @msg	The link is inside a symbol, graph design, pattern or opacity mask and has no place on the canvas	લિંક સિમ્બોલ, ગ્રાફ ડિઝાઇન, પેટર્ન અથવા અપારદર્શકતા માસ્કની અંદર છે અને કેનવાસ પર તેનું કોઈ સ્થાન નથી
 @msg	The point type has no transform to reset	પોઇન્ટ ટાઇપમાં રીસેટ કરવા માટે કોઈ ટ્રાન્સફોર્મ નથી
 @msg	The point type is aligned that way already	પોઇન્ટ ટાઇપ પહેલેથી જ એ રીતે સંરેખિત છે
@@ -6450,7 +6449,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	There is no default printer: set PrintOptions.printerName	કોઈ ડિફૉલ્ટ પ્રિન્ટર નથી: PrintOptions.printerName સેટ કરો
 @msg	There is no window to show the dialog in.	ડાયલૉગ બતાવવા માટે કોઈ વિન્ડો નથી.
 @msg	This name can't be used.	આ નામ વાપરી શકાતું નથી.
-@msg	This shortcut file is in a form studioMID Illustration can't read.	આ શૉર્ટકટ ફાઇલ એવા સ્વરૂપમાં છે જે studioMID Illustration વાંચી શકતું નથી.
+@msg	This shortcut file is in a form MID Canvas can't read.	આ શૉર્ટકટ ફાઇલ એવા સ્વરૂપમાં છે જે MID Canvas વાંચી શકતું નથી.
 @msg	Too many Revolve faces for visibility evaluation	દૃશ્યતા મૂલ્યાંકન માટે ઘણી બધી રિવોલ્વ સપાટીઓ છે
 @msg	Too many breaks to remove at once	એકસાથે દૂર કરવા માટે ઘણા બધા બ્રેક છે
 @msg	Too many pieces to make at once	એકસાથે બનાવવા માટે ઘણા બધા ટુકડા છે
@@ -6467,10 +6466,10 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	Unknown dimension mode	અજાણ્યો પરિમાણ મોડ
 @msg	Unknown dimension option {k}	અજાણ્યો પરિમાણ વિકલ્પ {k}
 @msg	Unknown dimension orientation	અજાણ્યું પરિમાણ ઓરિએન્ટેશન
-@msg	studioMID Illustration doesn't search other apps' or the system's folders: {path}	studioMID Illustration અન્ય ઍપ્સના અથવા સિસ્ટમના ફોલ્ડર્સમાં શોધતું નથી: {path}
-@msg	studioMID Illustration doesn't search the Shared or Public folder in Users: {path}	studioMID Illustration Users માંના Shared અથવા Public ફોલ્ડરમાં શોધતું નથી: {path}
-@msg	studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	studioMID Illustration સ્વેચ એક્સચેન્જ ફાઇલમાંથી વધુમાં વધુ {ASE_MAX_ENTRIES} રંગો અને ગ્રૂપ વાંચે છે, અને આ લાઇબ્રેરીમાં {entries} છે
-@msg	studioMID Illustration's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	studioMID Illustration નું Fonts ફોલ્ડર અહીં સેટ નથી: ડેસ્કટૉપ ઍપ અને vectorcraft-cli તેને સેટ કરે છે
+@msg	MID Canvas doesn't search other apps' or the system's folders: {path}	MID Canvas અન્ય ઍપ્સના અથવા સિસ્ટમના ફોલ્ડર્સમાં શોધતું નથી: {path}
+@msg	MID Canvas doesn't search the Shared or Public folder in Users: {path}	MID Canvas Users માંના Shared અથવા Public ફોલ્ડરમાં શોધતું નથી: {path}
+@msg	MID Canvas reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	MID Canvas સ્વેચ એક્સચેન્જ ફાઇલમાંથી વધુમાં વધુ {ASE_MAX_ENTRIES} રંગો અને ગ્રૂપ વાંચે છે, અને આ લાઇબ્રેરીમાં {entries} છે
+@msg	MID Canvas's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	MID Canvas નું Fonts ફોલ્ડર અહીં સેટ નથી: ડેસ્કટૉપ ઍપ અને vectorcraft-cli તેને સેટ કરે છે
 @msg	WebP encoding failed: the image is too large for lossy WebP: lower the resolution or choose Lossless	WebP એન્કોડિંગ નિષ્ફળ: lossy WebP માટે છબી ખૂબ મોટી છે: રિઝોલ્યુશન ઘટાડો અથવા લોસલેસ પસંદ કરો
 @msg	WebP encoding failed: {e}	WebP એન્કોડિંગ નિષ્ફળ: {e}
 @msg	Weed Box and Lines: no weeding line fits outside the art, and the weed box is off	વીડ બોક્સ અને રેખાઓ: આર્ટની બહાર કોઈ વીડિંગ રેખા બંધબેસતી નથી, અને વીડ બોક્સ બંધ છે
@@ -7091,7 +7090,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	`{file}` has no art to place	`{file}` પાસે મૂકવા માટે કોઈ આર્ટ નથી
 @msg	`{file}` has no swatches of its own	`{file}` પાસે પોતાના કોઈ સ્વેચ નથી
 @msg	`{file}` is over {_1} MB	`{file}` {_1} MB કરતાં મોટી છે
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` studioMID Illustration દસ્તાવેજ, PDF કે PDF-સુસંગત .ai ફાઇલ નથી
+@msg	`{file}` isn't a MID Canvas document, a PDF or a PDF-compatible .ai file	`{file}` MID Canvas દસ્તાવેજ, PDF કે PDF-સુસંગત .ai ફાઇલ નથી
 @msg	`{font}`: `{name}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters	`{font}`: `{name}`: અક્ષર સેટ વધુમાં વધુ {CUSTOM_CHARS_MAX} અક્ષરો રાખે છે
 @msg	`{font}`: `{name}`: characters must be a string	`{font}`: `{name}`: characters સ્ટ્રિંગ હોવી જોઈએ
 @msg	`{font}`: `{name}`: {e}	`{font}`: `{name}`: {e}
@@ -7099,7 +7098,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	`{font}`: each character set needs a name	`{font}`: દરેક અક્ષર સેટને નામ જોઈએ
 @msg	`{font}`: unknown key `{k}` in a character set	`{font}`: અક્ષર સેટમાં અજાણી કી `{k}`
 @msg	`{format}` has no color table: use gif or png8	`{format}` પાસે કલર ટેબલ નથી: gif અથવા png8 વાપરો
-@msg	`{f}` belongs to a studioMID Illustration that is running	`{f}` ચાલી રહેલા studioMID Illustration નું છે
+@msg	`{f}` belongs to a MID Canvas that is running	`{f}` ચાલી રહેલા MID Canvas નું છે
 @msg	`{f}` is the copy of a document open now	`{f}` હમણાં ખુલ્લા દસ્તાવેજની નકલ છે
 @msg	`{given}` isn't a library panel (see window.swatchLibrary)	`{given}` લાઇબ્રેરી પેનલ નથી (window.swatchLibrary જુઓ)
 @msg	`{id}` has no envelope dialog	`{id}` પાસે એન્વેલોપ ડાયલૉગ નથી
@@ -7793,15 +7792,15 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	can't open `{_1}`: not a PDF	`{_1}` ખોલી શકાતી નથી: PDF નથી
 @msg	can't open `{_1}`: {_2}	`{_1}` ખોલી શકાતી નથી: {_2}
 @msg	can't open `{_1}`: {e}	`{_1}` ખોલી શકાતી નથી: {e}
-@msg	can't open `{name}`: not a format studioMID Illustration reads (see document.formats)	`{name}` ખોલી શકાતી નથી: studioMID Illustration વાંચી શકે તેવું ફોર્મેટ નથી (document.formats જુઓ)
+@msg	can't open `{name}`: not a format MID Canvas reads (see document.formats)	`{name}` ખોલી શકાતી નથી: MID Canvas વાંચી શકે તેવું ફોર્મેટ નથી (document.formats જુઓ)
 @msg	can't open “{name}”: {e}	“{name}” ખોલી શકાતી નથી: {e}
 @msg	can't parse shortcut `{s}` for `{k}`	`{k}` માટેનો શોર્ટકટ `{s}` પાર્સ કરી શકાતો નથી
 @msg	can't parse shortcut `{text}`	શોર્ટકટ `{text}` પાર્સ કરી શકાતો નથી
 @msg	can't place `{_1}`: {e}	`{_1}` મૂકી શકાતી નથી: {e}
-@msg	can't place `{name}`: not a format studioMID Illustration reads (see document.formats)	`{name}` મૂકી શકાતી નથી: studioMID Illustration વાંચી શકે તેવું ફોર્મેટ નથી (document.formats જુઓ)
+@msg	can't place `{name}`: not a format MID Canvas reads (see document.formats)	`{name}` મૂકી શકાતી નથી: MID Canvas વાંચી શકે તેવું ફોર્મેટ નથી (document.formats જુઓ)
 @msg	can't read back the written PDF: {e}	લખેલી PDF પાછી વાંચી શકાતી નથી: {e}
 @msg	can't read this Word document: {why}	આ Word દસ્તાવેજ વાંચી શકાતો નથી: {why}
-@msg	can't save version {0}: studioMID Illustration writes versions {MIN_VERSION} to {VERSION}	આવૃત્તિ {0} સાચવી શકાતી નથી: studioMID Illustration આવૃત્તિ {MIN_VERSION} થી {VERSION} લખે છે
+@msg	can't save version {0}: MID Canvas writes versions {MIN_VERSION} to {VERSION}	આવૃત્તિ {0} સાચવી શકાતી નથી: MID Canvas આવૃત્તિ {MIN_VERSION} થી {VERSION} લખે છે
 @msg	can't write .{ext} images	.{ext} ઇમેજ લખી શકાતી નથી
 @msg	can't write .{e} images: use .png, .jpg, .gif, .webp, .tif or .bmp	.{e} ઇમેજ લખી શકાતી નથી: .png, .jpg, .gif, .webp, .tif અથવા .bmp વાપરો
 @msg	can't write PDF layers, overprint or invisible text: {why}	PDF લેયર, ઓવરપ્રિન્ટ અથવા અદૃશ્ય ટેક્સ્ટ લખી શકાતાં નથી: {why}
@@ -8071,7 +8070,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	field `{field}` takes true or false, got {value}	`{field}` ફીલ્ડ true અથવા false લે છે, મળ્યું {value}
 @msg	file name too long to zip: {_1}	zip કરવા માટે ફાઇલનું નામ ખૂબ લાંબું છે: {_1}
 @msg	file name too long to zip: {name}	zip કરવા માટે ફાઇલનું નામ ખૂબ લાંબું છે: {name}
-@msg	file version {0} is newer than this studioMID Illustration supports ({VERSION})	ફાઇલ આવૃત્તિ {0} આ studioMID Illustration જે સપોર્ટ કરે છે તેના કરતાં નવી છે ({VERSION})
+@msg	file version {0} is newer than this MID Canvas supports ({VERSION})	ફાઇલ આવૃત્તિ {0} આ MID Canvas જે સપોર્ટ કરે છે તેના કરતાં નવી છે ({VERSION})
 @msg	file.info gave no fields	file.info એ કોઈ ફીલ્ડ આપ્યાં નહીં
 @msg	files can't be read here	ફાઇલો અહીં વાંચી શકાતી નથી
 @msg	files must be {{name, dataBase64}}	files {{name, dataBase64}} હોવી જોઈએ
@@ -8347,7 +8346,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	it has too many text objects	તેમાં ઘણા બધા ટેક્સ્ટ ઑબ્જેક્ટ્સ છે
 @msg	it has too many values in a row	તેમાં એક પંક્તિમાં ઘણાં બધાં મૂલ્યો છે
 @msg	it has too much text	તેમાં ઘણું બધું ટેક્સ્ટ છે
-@msg	it has {_1}, which studioMID Illustration doesn't read from it yet	તેમાં {_1} છે, જે studioMID Illustration હજુ તેમાંથી વાંચતું નથી
+@msg	it has {_1}, which MID Canvas doesn't read from it yet	તેમાં {_1} છે, જે MID Canvas હજુ તેમાંથી વાંચતું નથી
 @msg	it is larger than {MAX_DICTIONARY_FILE_BYTES} bytes	તે {MAX_DICTIONARY_FILE_BYTES} બાઇટ્સ કરતાં મોટું છે
 @msg	it is read-only	તે ફક્ત વાંચવા માટે છે
 @msg	it isn't a file	તે ફાઇલ નથી
@@ -8934,9 +8933,9 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	not a PICT file	PICT ફાઇલ નથી
 @msg	not a PSD file	PSD ફાઇલ નથી
 @msg	not a RegExp object	RegExp ઑબ્જેક્ટ નથી
-@msg	not a studioMID Illustration file: {0}	studioMID Illustration ફાઇલ નથી: {0}
-@msg	not a studioMID Illustration proof setup file	studioMID Illustration પ્રૂફ સેટઅપ ફાઇલ નથી
-@msg	not a studioMID Illustration shortcut set (missing `overrides`)	studioMID Illustration શૉર્ટકટ સેટ નથી (`overrides` ખૂટે છે)
+@msg	not a MID Canvas file: {0}	MID Canvas ફાઇલ નથી: {0}
+@msg	not a MID Canvas proof setup file	MID Canvas પ્રૂફ સેટઅપ ફાઇલ નથી
+@msg	not a MID Canvas shortcut set (missing `overrides`)	MID Canvas શૉર્ટકટ સેટ નથી (`overrides` ખૂટે છે)
 @msg	not a WebAssembly binary (missing \\0asm header)	WebAssembly બાઇનરી નથી (\\0asm હેડર ખૂટે છે)
 @msg	not a Word document: its WordDocument stream doesn't start with a file information block	Word દસ્તાવેજ નથી: તેની WordDocument સ્ટ્રીમ ફાઇલ માહિતી બ્લોકથી શરૂ થતી નથી
 @msg	not a Word document: its compound file has no WordDocument stream	Word દસ્તાવેજ નથી: તેની કમ્પાઉન્ડ ફાઇલમાં કોઈ WordDocument સ્ટ્રીમ નથી
@@ -8988,7 +8987,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	not an action set: the text doesn't start with /version and a number	ક્રિયા સેટ નથી: ટેક્સ્ટ /version અને સંખ્યાથી શરૂ થતું નથી
 @msg	not an export presets file (format `{_1}`)	એક્સપોર્ટ પ્રીસેટ્સ ફાઇલ નથી (ફોર્મેટ `{_1}`)
 @msg	not an export presets file: {e}	એક્સપોર્ટ પ્રીસેટ્સ ફાઇલ નથી: {e}
-@msg	not an image studioMID Illustration reads (see document.formats)	studioMID Illustration વાંચી શકે તેવી ઇમેજ નથી (document.formats જુઓ)
+@msg	not an image MID Canvas reads (see document.formats)	MID Canvas વાંચી શકે તેવી ઇમેજ નથી (document.formats જુઓ)
 @msg	not area type (text in a frame) outside perspective	પરસ્પેક્ટિવની બહાર એરિયા ટાઇપ (ફ્રેમમાં ટેક્સ્ટ) નથી
 @msg	not editing an opacity mask	ઓપેસિટી માસ્ક સંપાદિત થઈ રહ્યો નથી
 @msg	not in pattern editing mode	પેટર્ન સંપાદન મોડમાં નથી
@@ -9612,8 +9611,8 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	the Word document has too much text to place as type (at most {_1} MB)	Word દસ્તાવેજમાં ટાઇપ તરીકે મૂકવા માટે ઘણું વધારે ટેક્સ્ટ છે (વધુમાં વધુ {_1} MB)
 @msg	the Word document is encrypted or protected with a password; save it without one to place it	Word દસ્તાવેજ એન્ક્રિપ્ટ થયેલો છે અથવા પાસવર્ડથી સુરક્ષિત છે; તેને મૂકવા માટે પાસવર્ડ વિના સાચવો
 @msg	the Word document is too large to place (its {name} stream holds more than {_1} MB)	Word દસ્તાવેજ મૂકવા માટે ખૂબ મોટો છે (તેની {name} સ્ટ્રીમમાં {_1} MB થી વધુ છે)
-@msg	the Word document was last saved with fast save, which studioMID Illustration doesn't read; save it again with fast save turned off	Word દસ્તાવેજ છેલ્લે fast save વડે સાચવાયો હતો, જે studioMID Illustration વાંચતું નથી; fast save બંધ કરીને તેને ફરીથી સાચવો
-@msg	the Word document was saved by Word 6.0 or Word 95, which studioMID Illustration doesn't read; save it as a Word 97-2003 document	Word દસ્તાવેજ Word 6.0 અથવા Word 95 વડે સાચવાયો હતો, જે studioMID Illustration વાંચતું નથી; તેને Word 97-2003 દસ્તાવેજ તરીકે સાચવો
+@msg	the Word document was last saved with fast save, which MID Canvas doesn't read; save it again with fast save turned off	Word દસ્તાવેજ છેલ્લે fast save વડે સાચવાયો હતો, જે MID Canvas વાંચતું નથી; fast save બંધ કરીને તેને ફરીથી સાચવો
+@msg	the Word document was saved by Word 6.0 or Word 95, which MID Canvas doesn't read; save it as a Word 97-2003 document	Word દસ્તાવેજ Word 6.0 અથવા Word 95 વડે સાચવાયો હતો, જે MID Canvas વાંચતું નથી; તેને Word 97-2003 દસ્તાવેજ તરીકે સાચવો
 @msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place	Word દસ્તાવેજનું ટેક્સ્ટ {MAX_PIECES} થી વધુ ટુકડાઓનું બનેલું છે, જે મૂકવા માટે ઘણા વધારે છે
 @msg	the XML operation needs an XML or XMLList value	XML ઑપરેશનને XML અથવા XMLList મૂલ્ય જોઈએ
 @msg	the XPath expression does not evaluate to a node-set	XPath એક્સપ્રેશનનું પરિણામ node-set નથી
@@ -9634,7 +9633,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	the action set file can't be read in full	ક્રિયા સેટ ફાઇલ પૂરી વાંચી શકાતી નથી
 @msg	the action set file holds more than 1,000 actions	ક્રિયા સેટ ફાઇલમાં 1,000 થી વધુ ક્રિયાઓ છે
 @msg	the action set file is larger than 8 MiB	ક્રિયા સેટ ફાઇલ 8 MiB કરતાં મોટી છે
-@msg	the action set file needs a later version of studioMID Illustration	ક્રિયા સેટ ફાઇલને studioMID Illustration નું નવું વર્ઝન જોઈએ
+@msg	the action set file needs a later version of MID Canvas	ક્રિયા સેટ ફાઇલને MID Canvas નું નવું વર્ઝન જોઈએ
 @msg	the action set names are not a list	ક્રિયા સેટનાં નામો યાદી નથી
 @msg	the action set would be larger than 8 MiB	ક્રિયા સેટ 8 MiB કરતાં મોટો થઈ જશે
 @msg	the action sets changed; nothing was deleted	ક્રિયા સેટ બદલાઈ ગયા; કંઈ કાઢી નખાયું નથી
@@ -9686,7 +9685,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	the command made no object	આદેશે કોઈ ઑબ્જેક્ટ બનાવ્યો નથી
 @msg	the composite fonts make a file larger than 4 MB, which Import can't read; export fewer of them	કમ્પોઝિટ ફોન્ટ્સથી 4 MB કરતાં મોટી ફાઇલ બને છે, જે ઇમ્પોર્ટ વાંચી શકતું નથી; તેમાંથી ઓછા એક્સપોર્ટ કરો
 @msg	the compound shape is too complex to expand	કમ્પાઉન્ડ શેપ વિસ્તૃત કરવા માટે ખૂબ જટિલ છે
-@msg	the compressed file unpacks to more than studioMID Illustration reads ({_1} MB of document, {_2} MB per image)	કમ્પ્રેસ કરેલી ફાઇલ ખોલતાં studioMID Illustration વાંચે તેના કરતાં વધુ થાય છે ({_1} MB દસ્તાવેજ, દરેક ઇમેજ દીઠ {_2} MB)
+@msg	the compressed file unpacks to more than MID Canvas reads ({_1} MB of document, {_2} MB per image)	કમ્પ્રેસ કરેલી ફાઇલ ખોલતાં MID Canvas વાંચે તેના કરતાં વધુ થાય છે ({_1} MB દસ્તાવેજ, દરેક ઇમેજ દીઠ {_2} MB)
 @msg	the container of the listed objects is gone	યાદીમાંના ઑબ્જેક્ટનું કન્ટેનર હવે નથી
 @msg	the control {_1} cannot be clicked	કંટ્રોલ {_1} ક્લિક કરી શકાતું નથી
 @msg	the control {_1} cannot take that change	કંટ્રોલ {_1} તે ફેરફાર સ્વીકારી શકતું નથી
@@ -9763,7 +9762,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	the export region is not finite	એક્સપોર્ટ વિસ્તાર સીમિત નથી
 @msg	the export returned unreadable data	એક્સપોર્ટે ન વાંચી શકાય તેવો ડેટા પાછો આપ્યો
 @msg	the export wrote no file	એક્સપોર્ટે કોઈ ફાઇલ લખી નથી
-@msg	the file has no version studioMID Illustration reads	ફાઇલમાં studioMID Illustration વાંચે તેવું કોઈ વર્ઝન નથી
+@msg	the file has no version MID Canvas reads	ફાઇલમાં MID Canvas વાંચે તેવું કોઈ વર્ઝન નથી
 @msg	the file has {count} slices, more than the {MAX_SLICES} read	ફાઇલમાં {count} સ્લાઇસ છે, જે વંચાતી {MAX_SLICES} કરતાં વધુ છે
 @msg	the file holds more than {COMPOSITE_FONTS_MAX} composite fonts	ફાઇલમાં {COMPOSITE_FONTS_MAX} થી વધુ કમ્પોઝિટ ફોન્ટ્સ છે
 @msg	the file holds no `variableSets` element	ફાઇલમાં કોઈ `variableSets` ઘટક નથી
@@ -9781,17 +9780,17 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	the file is no longer in the plug-in store	ફાઇલ હવે પ્લગ-ઇન સ્ટોરમાં નથી
 @msg	the file is not an XMP metadata template	ફાઇલ XMP મેટાડેટા ટેમ્પ્લેટ નથી
 @msg	the file is too large	ફાઇલ ખૂબ મોટી છે
-@msg	the file is version {n}, made by a newer studioMID Illustration	ફાઇલ વર્ઝન {n} છે, જે નવા studioMID Illustration વડે બનાવેલી છે
+@msg	the file is version {n}, made by a newer MID Canvas	ફાઇલ વર્ઝન {n} છે, જે નવા MID Canvas વડે બનાવેલી છે
 @msg	the file isn't valid SVG: {e}	ફાઇલ માન્ય SVG નથી: {e}
 @msg	the file names no device to simulate	ફાઇલમાં સિમ્યુલેટ કરવાના ડિવાઇસનું નામ નથી
 @msg	the file names no plate	ફાઇલમાં કોઈ પ્લેટનું નામ નથી
 @msg	the file names no rendering intent	ફાઇલમાં કોઈ રેન્ડરિંગ ઇન્ટેન્ટનું નામ નથી
 @msg	the file stopped being read (please report this bug)	ફાઇલનું વાંચન અટકી ગયું (કૃપા કરીને આ બગની જાણ કરો)
-@msg	the file was saved by a newer version of studioMID Illustration (version {v})	ફાઇલ studioMID Illustration ના નવા વર્ઝન વડે સાચવવામાં આવી હતી (વર્ઝન {v})
+@msg	the file was saved by a newer version of MID Canvas (version {v})	ફાઇલ MID Canvas ના નવા વર્ઝન વડે સાચવવામાં આવી હતી (વર્ઝન {v})
 @msg	the file was updated or encrypted already	ફાઇલ પહેલેથી અપડેટ અથવા એન્ક્રિપ્ટ થયેલી હતી
 @msg	the file would be larger than {_1} MiB: export fewer with `names`	ફાઇલ {_1} MiB કરતાં મોટી થઈ જશે: `names` વડે ઓછા એક્સપોર્ટ કરો
 @msg	the file's preview header points outside the file	ફાઇલનું પ્રીવ્યૂ હેડર ફાઇલની બહાર નિર્દેશ કરે છે
-@msg	the file's version {v} is newer than this version of studioMID Illustration reads ({TRACE_PRESET_VERSION})	ફાઇલનું વર્ઝન {v} studioMID Illustration નું આ વર્ઝન વાંચે છે તેના કરતાં નવું છે ({TRACE_PRESET_VERSION})
+@msg	the file's version {v} is newer than this version of MID Canvas reads ({TRACE_PRESET_VERSION})	ફાઇલનું વર્ઝન {v} MID Canvas નું આ વર્ઝન વાંચે છે તેના કરતાં નવું છે ({TRACE_PRESET_VERSION})
 @msg	the file's {added} new presets would make more than {TRACE_PRESET_MAX_COUNT} saved tracing presets: delete some first	ફાઇલના {added} નવા પ્રીસેટથી સાચવેલા ટ્રેસિંગ પ્રીસેટ્સ {TRACE_PRESET_MAX_COUNT} કરતાં વધુ થઈ જશે: પહેલાં કેટલાક કાઢી નાખો
 @msg	the files come to more than 1 GB: add fewer at a time	ફાઇલો કુલ 1 GB કરતાં વધુ થાય છે: એક સમયે ઓછી ઉમેરો
 @msg	the first argument of DataView must be an ArrayBuffer	DataView નું પહેલું આર્ગ્યુમેન્ટ ArrayBuffer હોવું જોઈએ
@@ -10280,7 +10279,7 @@ swatch	[Registration]	[રજિસ્ટ્રેશન]
 @msg	typing in progress isn't in what the plug-in was given: nothing was changed	ચાલુ ટાઇપિંગ પ્લગ-ઇનને આપેલી સામગ્રીમાં નથી: કંઈ બદલાયું નથી
 @msg	ui.character.set needs value	ui.character.set ને value જોઈએ
 @msg	ui.character.{action} needs {name}	ui.character.{action} ને {name} જોઈએ
-@msg	ui.dock `{operation}` is not available in studioMID Illustration	ui.dock `{operation}` studioMID Illustration માં ઉપલબ્ધ નથી
+@msg	ui.dock `{operation}` is not available in MID Canvas	ui.dock `{operation}` MID Canvas માં ઉપલબ્ધ નથી
 @msg	ui.glyphs.glyphForm needs a form	ui.glyphs.glyphForm ને form જોઈએ
 @msg	ui.glyphs.show needs a category	ui.glyphs.show ને category જોઈએ
 @msg	unexpected host trap	અનપેક્ષિત હોસ્ટ trap

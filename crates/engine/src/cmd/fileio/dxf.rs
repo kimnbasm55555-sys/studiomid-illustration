@@ -119,7 +119,7 @@ pub struct Unsupported {
     pub hint: &'static str,
 }
 
-/// Formats people ask for that studioMID Illustration doesn't read or write. Append-only.
+/// Formats people ask for that MID Canvas doesn't read or write. Append-only.
 pub const UNSUPPORTED: &[Unsupported] = &[Unsupported {
     id: "pmd",
     label: "PageMaker",
@@ -133,7 +133,7 @@ pub fn unsupported(id_or_ext: &str) -> Option<&'static Unsupported> {
     UNSUPPORTED.iter().find(|u| u.id == k || u.extensions.contains(&k.as_str()))
 }
 
-/// Ids and extensions studioMID Illustration opens but doesn't write, with what to export instead: `.dws`
+/// Ids and extensions MID Canvas opens but doesn't write, with what to export instead: `.dws`
 /// drawing standards files and `.dwt` templates are DWG drawings, and only `.dwg` is written.
 const READ_ONLY_HINTS: &[(&[&str], &str)] =
     &[(&["dws", "dwt"], ".dws and .dwt files open but can't be written: export DWG, or export DXF instead, which CAD apps open")];

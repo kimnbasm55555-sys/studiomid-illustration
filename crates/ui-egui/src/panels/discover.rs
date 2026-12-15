@@ -141,8 +141,8 @@ fn command_hits(app: &VectorcraftApp) -> Vec<(HelpEntry, Hit)> {
     let mut hits = Vec::new();
     for entry in menus::menu_entries(app) {
         let Some(id) = entry.command else { continue };
-        // The menu bar in the window has no studioMID Illustration menu; only the native macOS bar shows it.
-        if !cfg!(target_os = "macos") && entry.path.first().is_some_and(|title| title == "studioMID Illustration") {
+        // The menu bar in the window has no MID Canvas menu; only the native macOS bar shows it.
+        if !cfg!(target_os = "macos") && entry.path.first().is_some_and(|title| title == "MID Canvas") {
             continue;
         }
         let label = menus::shown_label(app, &id, &entry.params, &entry.label);

@@ -758,7 +758,7 @@ impl Mapper {
         let was = |n: u32| if n == 1 { "was" } else { "were" };
         let n = lost.skipped;
         if n > 0 {
-            self.warnings.push(format!("{n} record{} of kinds studioMID Illustration doesn't read {} skipped", s(n), was(n)));
+            self.warnings.push(format!("{n} record{} of kinds MID Canvas doesn't read {} skipped", s(n), was(n)));
         }
         let n = lost.images;
         if n > 0 {
@@ -1126,7 +1126,7 @@ pub(crate) fn convert(pic: craft_metafile::Picture) -> crate::Picture {
     let imported = m.finish(Kind::Wmf, lost);
     let mut p = crate::Picture { document: imported.document, warnings: imported.warnings };
     if p.document.layers.iter().all(|l| l.children().is_none_or(|c| c.is_empty())) {
-        p.warnings.push("the picture draws nothing studioMID Illustration reads".to_string());
+        p.warnings.push("the picture draws nothing MID Canvas reads".to_string());
     }
     p
 }

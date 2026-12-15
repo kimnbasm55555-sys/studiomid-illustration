@@ -11,9 +11,9 @@ use craft::update::stack_dialogs::{CheckChoice, UpdateCheckDialog, UpdatePromptD
 #[cfg(not(target_arch = "wasm32"))]
 use craft::update::updater::{Action, Status, Updater};
 
-/// Whether this build checks for, downloads and installs studioMID Illustration's releases itself. A nightly
+/// Whether this build checks for, downloads and installs MID Canvas's releases itself. A nightly
 /// does not: ArtCraft Launcher manages its updates, and the updater keeps its records, downloads
-/// and logs in the stable app's folders (`%LOCALAPPDATA%\studioMID Illustration` on Windows), which the
+/// and logs in the stable app's folders (`%LOCALAPPDATA%\MID Canvas` on Windows), which the
 /// profile fence refuses.
 #[cfg(not(target_arch = "wasm32"))]
 const fn app_updates_allowed_for(identity: crate::os_window::LaunchIdentity) -> bool {
@@ -123,8 +123,8 @@ pub(crate) fn check(app: &mut VectorcraftApp) -> Result<Value, String> {
                 // One notice is enough: a second Check while it is open shows nothing new.
                 if !h.is_open::<HostedAlert>() {
                     h.open(HostedAlert::new(Alert::new(
-                        tl!("studioMID Illustration Updates").to_string(),
-                        tl!("studioMID Illustration Nightly's updates come from ArtCraft Launcher.").to_string(),
+                        tl!("MID Canvas Updates").to_string(),
+                        tl!("MID Canvas Nightly's updates come from ArtCraft Launcher.").to_string(),
                     )));
                 }
             });
@@ -145,7 +145,7 @@ pub(crate) fn check(app: &mut VectorcraftApp) -> Result<Value, String> {
     #[cfg(target_arch = "wasm32")]
     dialogs.with(|h| {
         h.open(HostedAlert::new(Alert::new(
-            tl!("studioMID Illustration Updates").to_string(),
+            tl!("MID Canvas Updates").to_string(),
             tl!("Update check is not supported in the web browser.").to_string(),
         )));
     });
@@ -332,7 +332,7 @@ mod tests {
         craft::update::Release {
             tag: "v99.0.0".into(),
             version: craft::update::parse_version("99.0.0"),
-            name: "studioMID Illustration 99.0.0".into(),
+            name: "MID Canvas 99.0.0".into(),
             html_url: "https://github.com/storytold/vectorcraft/releases/tag/v99.0.0".into(),
             ..Default::default()
         }

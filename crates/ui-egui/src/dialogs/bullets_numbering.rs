@@ -16,7 +16,7 @@
 //! tab's Start At box) and `startNumber` (its number, 1 to 999999999). The dialog also keeps the
 //! values it opened with and the type and range it acts on, which are not fields.
 //!
-//! Start At is studioMID Illustration's own: on, OK gives the first numbered paragraph the number in the
+//! Start At is MID Canvas's own: on, OK gives the first numbered paragraph the number in the
 //! field (`text.setFormat` `startNumber`), and the numbered paragraphs after it count on from it;
 //! off, the paragraphs count on from the paragraph before (`restartNumbering` false). The box is on
 //! when the paragraphs have a number of their own, off when none has, and blank when they differ.

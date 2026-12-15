@@ -44,8 +44,7 @@ pub(crate) fn bar(_app: &mut VectorcraftApp, _ui: &mut Ui, _area: egui::Rect) {}
 /// with Remove, and the packs of the list with Install, each with its progress or its last failure.
 pub(crate) fn page(app: &mut VectorcraftApp, ui: &mut Ui) {
     Stack::new().show(ui, |ui, _| {
-        Text::new(tl!("Language packs add spelling and hyphenation for languages other than English."))
-            .show(ui);
+        Text::new(tl!("Language packs add spelling and hyphenation for languages other than English.")).show(ui);
         #[cfg(target_arch = "wasm32")]
         {
             let _ = &app;

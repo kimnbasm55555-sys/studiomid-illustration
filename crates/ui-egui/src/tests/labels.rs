@@ -1,4 +1,4 @@
-//! Neutral wording in menus and panels: what users read names studioMID Illustration's own features.
+//! Neutral wording in menus and panels: what users read names MID Canvas's own features.
 
 use craft::menu::Node;
 use craft::ui::menu::PanelRow;

@@ -83,7 +83,7 @@ fn what_is_left_out_is_named_in_the_warnings() {
     assert_eq!(
         w,
         [
-            "CMX text, images, rectangles, ellipses, clipping paths and other objects studioMID Illustration doesn't read yet were left out",
+            "CMX text, images, rectangles, ellipses, clipping paths and other objects MID Canvas doesn't read yet were left out",
             "CMX fills other than uniform colors were left out",
             "CMX outline arrowheads were left out",
             "CMX lenses were not applied",

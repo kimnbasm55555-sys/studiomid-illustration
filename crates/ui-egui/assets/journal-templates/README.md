@@ -1,4 +1,4 @@
-# Journal templates (studioMID Illustration)
+# Journal templates (MID Canvas)
 
 The Home screen's Templates section opens these. Each PDF is one slide of the journal's own graphical
 abstract template, converted from its PowerPoint file so it opens as an editable drawing:

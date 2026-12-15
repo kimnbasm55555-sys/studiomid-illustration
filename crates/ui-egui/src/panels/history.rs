@@ -36,7 +36,7 @@ pub fn step_name(lang: crate::i18n::Lang, label: &str) -> Option<String> {
 
 /// A step's name in `lang`. A name made from a template (`Apply {name}`,
 /// [`vectorcraft_engine::HistoryEntry::named`]) takes the template's plain row with the name in its
-/// placeholder. A name studioMID Illustration gives is shown in `lang`, and any other name is shown as the
+/// placeholder. A name MID Canvas gives is shown in `lang`, and any other name is shown as the
 /// document holds it. It returns `None` when the catalog has no row for the template. A step that
 /// applied or edited a built-in effect ([`vectorcraft_engine::HistoryEntry::effect`]) takes the
 /// effect's name as the Effect menu shows it ([`crate::i18n::effect_name`]), `None` when the

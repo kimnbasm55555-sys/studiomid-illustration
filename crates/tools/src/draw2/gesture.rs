@@ -86,7 +86,7 @@ const PREVIEW_FIDELITY_PX: f64 = 0.5;
 /// The Smooth tool's Fidelity (screen pixels) until Smooth Tool Options sets another.
 const SMOOTH_FIDELITY: f64 = 2.5;
 /// The Smooth tool's Smoothness (percent) until Smooth Tool Options sets another: the strength
-/// `path.smoothRegion` smooths with when a drag leaves it out. studioMID Illustration's own value.
+/// `path.smoothRegion` smooths with when a drag leaves it out. MID Canvas's own value.
 const SMOOTH_SMOOTHNESS: f64 = 50.0;
 /// How far the pointer goes from the press point, in screen pixels, before a Shift-drag of the
 /// Eraser takes the 45° step it lies nearest to.

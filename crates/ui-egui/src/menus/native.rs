@@ -9,7 +9,7 @@ use crate::VectorcraftApp;
 use crate::menus::model::{APP_NAME, item_title, last_press, recording_shortcut, refresh, state_key, translate_label};
 use crate::menus::{command_shortcuts, item_shortcut_in, unbound};
 
-/// The layout options every Mac layout of studioMID Illustration's menus uses: the app's name and its
+/// The layout options every Mac layout of MID Canvas's menus uses: the app's name and its
 /// translation of the labels the layout writes itself.
 pub(crate) fn options() -> LayoutOptions<'static> {
     LayoutOptions::new(APP_NAME).label(&translate_label)
@@ -61,7 +61,7 @@ pub(crate) fn sync(app: &mut VectorcraftApp, ctx: &egui::Context) {
     // Out of the app while the layout reads it.
     let Some(mut menu) = app.services.native_menu.take() else { return };
     for c in menu.sync_with(&state, || mac_layout(&stated(app), &options)) {
-        log::info!("menu: {} is {} on macOS and {} in studioMID Illustration, which keeps it", c.shortcut.portable(), c.system, c.command.id);
+        log::info!("menu: {} is {} on macOS and {} in MID Canvas, which keeps it", c.shortcut.portable(), c.system, c.command.id);
     }
     app.services.native_menu = Some(menu);
 }

@@ -35,7 +35,7 @@ pub(super) fn percent_param(key: &str, label: Label, default: f64) -> Param {
     Param::new(key, label, ParamKind::range(-100.0, 100.0, default, SliderScale::Linear)).unit(UnitKind::Percent)
 }
 
-/// An original three-by-three grid, bent by studioMID Illustration's own warp map. No reference icon artwork.
+/// An original three-by-three grid, bent by MID Canvas's own warp map. No reference icon artwork.
 #[derive(MemoProps)]
 pub(super) struct WarpGlyph(&'static str);
 

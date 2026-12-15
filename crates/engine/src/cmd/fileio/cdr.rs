@@ -1,7 +1,7 @@
 //! `.cdr` drawings of versions 1 to 27 (`.cdr`, and `.cdt` templates): the pages, layers,
 //! guidelines, groups, curves, rectangles, ellipses, arcs and polygons with uniform fills and
 //! outlines, bitmaps, their hidden and locked states, fill rules and uniform transparency that
-//! `craft-cdr` reads, mapped to editable studioMID Illustration art. Pages become
+//! `craft-cdr` reads, mapped to editable MID Canvas art. Pages become
 //! artboards side by side; layers of the same name on different pages become one layer where the
 //! pages stack them in the same order. What the
 //! reader leaves out is listed in the warnings, one line for each kind ([`note`]). `.cmx` exchange
@@ -21,9 +21,9 @@ use crate::Result;
 mod bitmaps;
 mod shapes;
 
-const UNSUPPORTED_OBJECTS: &str = "CDR text, blends, contours, brush strokes and other objects studioMID Illustration doesn't read yet were left out";
+const UNSUPPORTED_OBJECTS: &str = "CDR text, blends, contours, brush strokes and other objects MID Canvas doesn't read yet were left out";
 const UNSUPPORTED_FILLS: &str = "CDR fountain, pattern, texture and PostScript fills were left out";
-const UNKNOWN_COLORS: &str = "colors in CDR color models studioMID Illustration doesn't read were opened as black";
+const UNKNOWN_COLORS: &str = "colors in CDR color models MID Canvas doesn't read were opened as black";
 const SPOT_LOOKS: &str = "CDR library colors that the drawing stores only by number were opened as black spot colors";
 const ARROWHEADS: &str = "CDR outline arrowheads were left out";
 const ENVELOPES: &str = "CDR envelopes were not applied, and the shapes under them keep their outlines";
@@ -42,9 +42,9 @@ const PAGES_CUT: &str = "CDR pages longer than 163,830 pt were opened at that le
 const BITMAPS_CUT: &str = "CDR bitmaps past the import limits, placed outside the document's range or too large to store, were left out";
 
 const CMX_UNSUPPORTED_OBJECTS: &str =
-    "CMX text, images, rectangles, ellipses, clipping paths and other objects studioMID Illustration doesn't read yet were left out";
+    "CMX text, images, rectangles, ellipses, clipping paths and other objects MID Canvas doesn't read yet were left out";
 const CMX_UNSUPPORTED_FILLS: &str = "CMX fills other than uniform colors were left out";
-const CMX_UNKNOWN_COLORS: &str = "colors in CMX color models studioMID Illustration doesn't read were opened as black";
+const CMX_UNKNOWN_COLORS: &str = "colors in CMX color models MID Canvas doesn't read were opened as black";
 const CMX_SPOT_LOOKS: &str = "CMX library colors that the file stores only by number were opened as black spot colors";
 const CMX_ARROWHEADS: &str = "CMX outline arrowheads were left out";
 const CMX_LENSES: &str = "CMX lenses were not applied";
@@ -81,7 +81,7 @@ fn cmx_note(w: Warning) -> &'static str {
 }
 
 /// The page size used when neither the page nor the document settings give one: US Letter,
-/// studioMID Illustration's own choice.
+/// MID Canvas's own choice.
 const FALLBACK_PAGE: (f64, f64) = (612.0, 792.0);
 /// The layer that holds guidelines at angles other than horizontal and vertical, as guide paths.
 const GUIDES_LAYER: &str = "Guides";
@@ -98,7 +98,7 @@ const PAGE_GAP: f64 = 36.0;
 const MAX_MASTER_COPIES: usize = 1 << 23;
 /// The most guides and guide paths made, the master page's copied onto every page included.
 const MAX_GUIDES: usize = 100_000;
-/// The most layers made from the master page's and the pages' layers: studioMID Illustration's own limit.
+/// The most layers made from the master page's and the pages' layers: MID Canvas's own limit.
 const MAX_LAYERS: usize = 10_000;
 
 /// Is `bytes` a `.cdr` drawing this importer reads?
@@ -110,7 +110,7 @@ pub(super) fn import(bytes: &[u8]) -> Result<(Document, Vec<String>)> {
     let d = craft_cdr::read(bytes, Limits::default()).map_err(|e| match e {
         craft_cdr::Error::Version(v) => {
             let version = v / 100;
-            err(format!("CDR {version} drawings can't be opened: studioMID Illustration reads versions 1 to 27"))
+            err(format!("CDR {version} drawings can't be opened: MID Canvas reads versions 1 to 27"))
         }
         why => err(format!("this CDR drawing can't be read ({why})")),
     })?;

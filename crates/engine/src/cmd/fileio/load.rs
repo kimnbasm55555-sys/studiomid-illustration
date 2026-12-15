@@ -164,7 +164,7 @@ pub fn detect(name: &str, bytes: &[u8]) -> Option<&'static Format> {
         return format("svg");
     }
     // HP-GL has no signature: a file that starts with plotter instructions, named as one or with an
-    // extension no other format (text, the formats studioMID Illustration names as unsupported, and the files
+    // extension no other format (text, the formats MID Canvas names as unsupported, and the files
     // File › Open takes in other ways included) reads.
     let ext = super::extension(name);
     let other = by_name.is_some_and(|f| f.id != "hpgl")
@@ -440,7 +440,7 @@ pub fn load_with(name: &str, bytes: &[u8], opts: &LoadOptions) -> Result<Loaded>
     let fonts_generation = crate::cmd::fonts::generation();
     let format = detect(name, bytes).ok_or_else(|| match super::unsupported(&super::extension(name)) {
         Some(u) => err(format!("can't open `{}`: {}", file_name(name), u.hint)),
-        None => err(format!("can't open `{name}`: not a format studioMID Illustration reads (see document.formats)")),
+        None => err(format!("can't open `{name}`: not a format MID Canvas reads (see document.formats)")),
     })?;
     let title = file_name(name);
     // The File Info a PDF, `.ai` or `.ait` gives.
@@ -1294,7 +1294,7 @@ pub fn raster_image(bytes: &[u8]) -> Result<RasterImage> {
     if (detected.is_none() || detected == Some(craft_image_codecs::Format::Pcx)) && super::pcxread::is_pcx(bytes) {
         return as_png(super::pcxread::decode(bytes, MAX_RASTER_ALLOC).map_err(err)?, None, ppi);
     }
-    let kind = detected.ok_or_else(|| err("not an image studioMID Illustration reads (see document.formats)"))?;
+    let kind = detected.ok_or_else(|| err("not an image MID Canvas reads (see document.formats)"))?;
     let f = image_format(kind).ok_or_else(|| err(format!("{kind:?} images can't be opened (see document.formats)")))?;
     // A photo whose EXIF orientation turns or flips it (a camera held upright) is stored as it is
     // seen, so it places the way it was taken (#4284); the others keep their own bytes.
@@ -1450,7 +1450,7 @@ pub(super) fn stored(bytes: Vec<u8>, mime: &'static str, (width, height): (u32, 
 
 /// The keyword of the PNG text chunk holding the clipping path of the file a PNG was made from
 /// ([`png_with_clip`]).
-const CLIP_KEYWORD: &str = "studioMID Illustration clip";
+const CLIP_KEYWORD: &str = "MID Canvas clip";
 
 /// Longest clipping path a PNG keeps (bytes of its JSON).
 const MAX_PNG_CLIP: usize = 16 << 20;
@@ -1478,7 +1478,7 @@ pub(crate) fn png_clip(png: &[u8]) -> Option<craft_geom::PathData> {
 
 /// The keyword of the PNG text chunk in which a linked DCS image's preview keeps the clipping path
 /// of its file ([`preview_with_clip`]), drawn under the nonzero rule. Place and Open do not read it.
-const DCS_CLIP_KEYWORD: &str = "studioMID Illustration DCS clip";
+const DCS_CLIP_KEYWORD: &str = "MID Canvas DCS clip";
 
 /// The clipping path a linked DCS image's preview keeps ([`preview_with_clip`]), in the file's
 /// pixel space, while `blob` is that preview; `None` for other images, and past the limits

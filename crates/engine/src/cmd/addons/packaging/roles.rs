@@ -62,7 +62,7 @@ impl Role {
         Role::ALL.into_iter().find(|r| r.id() == id)
     }
 
-    /// The color a missing role swatch is made with (studioMID Illustration's own values): Cut 100% magenta,
+    /// The color a missing role swatch is made with (MID Canvas's own values): Cut 100% magenta,
     /// Crease 100% cyan, Partial Cut 100% yellow, Perforation 50% magenta and 50% cyan.
     fn color(self) -> Color {
         match self {

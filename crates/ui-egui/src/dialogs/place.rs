@@ -4,7 +4,7 @@
 //!
 //! Fields: `files` (`[{path} | {name}]`), `link`, `template`, `replace`, `showImportOptions` (each
 //! PDF, DXF or text file asks for its import options before it is placed), and `__replace` (one file
-//! and one selected object: Replace applies), `__documents` and `__others` (studioMID Illustration documents
+//! and one selected object: Replace applies), `__documents` and `__others` (MID Canvas documents
 //! from files are picked, other files are: what Link's tooltip explains), `__info` (a line per
 //! file; on the desktop the lines are read off the UI thread and are empty until they are read,
 //! [`crate::place::fill_lines`]).
@@ -48,7 +48,7 @@ pub(crate) struct PlaceDialog {
     options: PlaceOptions,
     /// One file and one selected object: Replace applies.
     replace_enabled: bool,
-    /// studioMID Illustration documents are among the files.
+    /// MID Canvas documents are among the files.
     documents: bool,
     /// Other files are among them.
     others: bool,
@@ -156,7 +156,7 @@ impl StackDialog for PlaceDialog {
     }
 }
 
-/// Link's tooltip: what it does for the files picked (images, studioMID Illustration documents, or both), a
+/// Link's tooltip: what it does for the files picked (images, MID Canvas documents, or both), a
 /// line each.
 pub(crate) fn link_tip(documents: bool, others: bool) -> String {
     let lines = match (documents, others) {
@@ -169,7 +169,7 @@ pub(crate) fn link_tip(documents: bool, others: bool) -> String {
         (true, true) => {
             vec![
                 tl!("Images: link to the file instead of only embedding it."),
-                tl!("studioMID Illustration documents: one locked object, updated when the file changes."),
+                tl!("MID Canvas documents: one locked object, updated when the file changes."),
             ]
         }
         _ => vec![tl!("Keep a link to an image file instead of only embedding it")],

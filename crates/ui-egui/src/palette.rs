@@ -379,7 +379,7 @@ fn params_texts(list: &[Draft]) -> Vec<&'static str> {
         .collect()
 }
 
-/// The most characters of a command's description the index reads (studioMID Illustration's own limit).
+/// The most characters of a command's description the index reads (MID Canvas's own limit).
 const DESCRIPTION_CHARS: usize = 300;
 
 /// A command's description, read from its params text: the text without each `{…}` group that is
@@ -422,7 +422,7 @@ struct Home {
     /// The menus that hold the item, `›`-separated, as the bar shows them.
     path: String,
     /// The item's label as the tree writes it (English), which may differ from the result's (File ›
-    /// Exit runs Quit studioMID Illustration).
+    /// Exit runs Quit MID Canvas).
     item: String,
 }
 
@@ -2159,7 +2159,7 @@ mod tests {
         assert!(!label("object.group").contains(" › "), "{}", label("object.group"));
         assert!(home("panel:layers").starts_with(&menu("Window")), "{}", home("panel:layers"));
         assert!(home("effect:stylize.roundCorners").starts_with(&menu("Effect")), "{}", home("effect:stylize.roundCorners"));
-        // Quit studioMID Illustration's item is File › Exit: the home names the item after the menu.
+        // Quit MID Canvas's item is File › Exit: the home names the item after the menu.
         let quit = home("app.quit");
         assert!(quit.starts_with(&menu("File")) && quit.split(" › ").count() > 1, "{quit}");
         // Window › Learn runs the Learn command as well as showing the Learn panel.

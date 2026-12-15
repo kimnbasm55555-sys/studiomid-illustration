@@ -15,16 +15,16 @@ use super::{
 /// refitting it at the default Smoothness ([`SMOOTH_SMOOTHNESS`]), as a share of the tool's reach: a
 /// third, so each point is averaged with the stretch of path within the reach on either side of it.
 /// The spread grows in proportion to the Smoothness, from none at 0% to twice this at 100%.
-/// studioMID Illustration's own value.
+/// MID Canvas's own value.
 const SMOOTH_SPREAD: f64 = 1.0 / 3.0;
 
-/// The Smoothness (percent) `path.smoothRegion` smooths with when the drag leaves it out. studioMID Illustration's
+/// The Smoothness (percent) `path.smoothRegion` smooths with when the drag leaves it out. MID Canvas's
 /// own value.
 const SMOOTH_SMOOTHNESS: f64 = 50.0;
 
 /// The degrees by which a path must turn at an anchor, and over the tool's reach and twice its reach
 /// on either side of it, for the Smooth tool to keep the anchor as a corner ([`smooth_corners`]): a
-/// turn of more than 57.5°, an angle inside the corner of less than 122.5°. studioMID Illustration's own value,
+/// turn of more than 57.5°, an angle inside the corner of less than 122.5°. MID Canvas's own value,
 /// the same on every drag and at any Fidelity.
 const SMOOTH_CORNER_DEG: f64 = 57.5;
 
@@ -646,7 +646,7 @@ fn mark_reached(sp: &SubPath, reach: &DragReach, (share, shared): (usize, &mut u
 
 /// `sp` with the anchors in the drag's reach smoothed and refitted, `None` when none are in reach.
 /// A closed path whose first anchor is in reach starts at the point of the refitted path nearest
-/// that anchor's place (studioMID Illustration's own rule). `search` is each curved segment's share of the
+/// that anchor's place (MID Canvas's own rule). `search` is each curved segment's share of the
 /// drag's search and the pieces the drag has left ([`mark_reached`]).
 fn smooth_subpath(sp: &SubPath, reach: &DragReach, search: (usize, &mut usize), tol: f64, sigma: f64) -> Option<SubPath> {
     if sp.anchors.len() < 2 {
@@ -724,7 +724,7 @@ enum Reach {
 }
 
 /// Share of the tool's reach that the part of a segment in reach must be longer than for
-/// [`split_at_reach`] to split the segment. studioMID Illustration's own value.
+/// [`split_at_reach`] to split the segment. MID Canvas's own value.
 const REACH_SLIVER: f64 = 1.0 / 64.0;
 
 /// The segment `c`, which ends in the drag's reach (`near`, `radius` points) and starts outside it,
@@ -933,7 +933,7 @@ fn roughness(sp: &SubPath, step: f64) -> Option<(f64, f64)> {
 }
 
 /// Whether the Smooth tool keeps `new`, the subpath `old` smoothed with the reach `radius`
-/// (studioMID Illustration's own rule). Both are measured with [`roughness`] at one spacing, an eighth of the
+/// (MID Canvas's own rule). Both are measured with [`roughness`] at one spacing, an eighth of the
 /// reach or 1/512 of the diagonal of `old`'s control points, whichever is smaller. `new` must turn
 /// no more than a thousandth more than `old` (counting a turn of less than 1 radian as 1), and it
 /// must have fewer anchors, turn less, or bend more than a ten-thousandth less. A result that would

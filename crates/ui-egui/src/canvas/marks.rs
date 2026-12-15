@@ -919,7 +919,7 @@ pub(in crate::canvas) fn live_paint_gap_overlays(app: &mut VectorcraftApp) -> Ve
 /// Teeth View → Show Curvature Comb draws on each segment.
 const COMB_SAMPLES: usize = 16;
 /// The comb's length at zoom 1, in screen points squared: a curve that bends with a radius of
-/// 100 screen points has teeth 20 screen points long at any zoom. studioMID Illustration's own value.
+/// 100 screen points has teeth 20 screen points long at any zoom. MID Canvas's own value.
 const COMB_SCALE: f64 = 2000.0;
 
 /// View → Show Curvature Comb: on each selected path, and each path of a selected compound path, a

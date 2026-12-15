@@ -813,7 +813,7 @@ fn the_warning_for_a_script_that_reaches_nothing_lists_nothing_more() {
     menus::run_ui_command(&mut app, "ui.runScript", &json!({"source": DRAW, "name": "draw.js"})).unwrap().unwrap();
     let texts = dialog_texts(&mut app);
     assert!(texts.iter().any(|t| t.starts_with("A script can change the open documents")), "{texts:?}");
-    for heading in ["Outside the document:", "Includes:", "studioMID Illustration read this script without running it."] {
+    for heading in ["Outside the document:", "Includes:", "MID Canvas read this script without running it."] {
         assert!(!texts.iter().any(|t| t == heading), "{heading}: {texts:?}");
     }
     assert!(confirm(&mut app, KIND));

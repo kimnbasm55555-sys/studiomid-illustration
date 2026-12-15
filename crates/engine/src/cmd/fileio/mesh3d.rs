@@ -375,7 +375,7 @@ fn gltf(stem: &str, scene: &Scene) -> String {
         })
         .collect();
     let mut doc = json!({
-        "asset": { "version": "2.0", "generator": "studioMID Illustration" },
+        "asset": { "version": "2.0", "generator": "MID Canvas" },
         "scene": 0,
         "scenes": [{ "nodes": [0] }],
         "nodes": [{ "name": stem, "mesh": 0 }],

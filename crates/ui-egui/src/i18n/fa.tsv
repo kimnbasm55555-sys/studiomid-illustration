@@ -113,7 +113,7 @@
 @msg	1 hidden object	۱ شیء پنهان
 @msg	1 layer clipped to a fill layer that wasn't drawn was left out	۱ لایهٔ بریده‌شده به یک لایهٔ پُرکننده که رسم نشد کنار گذاشته شد
 @msg	1 layer clipped to the layer below came in unclipped: the merge needs more memory than allowed	۱ لایهٔ بریده‌شده به لایهٔ زیرین بدون برش وارد شد: ادغام به حافظهٔ بیشتری از حد مجاز نیاز دارد
-@msg	1 layer in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	۱ لایه با حالت ترکیبی‌ای که studioMID Illustration ندارد به صورت عادی وارد شد: ادغام به حافظهٔ بیشتری از حد مجاز نیاز دارد
+@msg	1 layer in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	۱ لایه با حالت ترکیبی‌ای که MID Canvas ندارد به صورت عادی وارد شد: ادغام به حافظهٔ بیشتری از حد مجاز نیاز دارد
 @msg	1 layer was left out (hidden layers and the layers clipped to them)	۱ لایه کنار گذاشته شد (لایه‌های پنهان و لایه‌های بریده‌شده به آن‌ها)
 @msg	1 locked object	۱ شیء قفل‌شده
 @msg	1 slice lies outside the canvas or has no size and was left out	۱ برش بیرون از بوم است یا اندازه ندارد و کنار گذاشته شد
@@ -186,7 +186,7 @@
 @msg	A cut-out area holds other fold lines or another blank.	یک ناحیهٔ بریده‌شده خطوط تای دیگر یا یک بلنک دیگر را در خود دارد.
 @msg	A dimension's arrowhead is a built-in stroke arrowhead	سرپیکان اندازه‌گذاری یک سرپیکان ضربهٔ توکار است
 	A file dialog is open: choose there first	یک کادر گفتگوی فایل باز است: ابتدا آنجا انتخاب کنید
-	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	فایلی که با نسخهٔ قدیمی‌تر studioMID Illustration ذخیره شده با [Converted] پس از نامش باز می‌شود و «ذخیره» می‌پرسد کجا ذخیره شود؛ در حالت خاموش، «ذخیره» فایل را جایگزین می‌کند.
+	A file saved by an older MID Canvas version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	فایلی که با نسخهٔ قدیمی‌تر MID Canvas ذخیره شده با [Converted] پس از نامش باز می‌شود و «ذخیره» می‌پرسد کجا ذخیره شود؛ در حالت خاموش، «ذخیره» فایل را جایگزین می‌کند.
 @msg	A fold line is on a non-printing layer.	یک خط تا روی لایهٔ غیرچاپی است.
 @msg	A gap between cut lines is too narrow to tell apart.	فاصلهٔ میان خطوط برش آن‌قدر باریک است که از هم تشخیص داده نمی‌شوند.
 @msg	A gap between cut lines was closed.	فاصله‌ای میان خطوط برش بسته شد.
@@ -221,7 +221,7 @@
 	A5	A5
 	A6	A6
 	About	درباره
-	About studioMID Illustration	دربارهٔ studioMID Illustration
+	About MID Canvas	دربارهٔ MID Canvas
 	Above Text	بالای متن
 	Absolute	مطلق
 	Absolute Colorimetric	رنگ‌سنجی مطلق
@@ -451,7 +451,7 @@ theme	Appearance	ظاهر
 @msg	Application.printerList needs an open document	Application.printerList به یک سند باز نیاز دارد
 file-filter	Applications	برنامه‌ها
 	Applied Filters	پالایه‌های اعمال‌شده
-	Applies the next time studioMID Illustration starts.	دفعهٔ بعد که studioMID Illustration شروع شود اعمال می‌شود.
+	Applies the next time MID Canvas starts.	دفعهٔ بعد که MID Canvas شروع شود اعمال می‌شود.
 	Applies when the linked file is relinked or updated.	وقتی فایل پیوندشده دوباره پیوند یا به‌روزرسانی شود اعمال می‌شود.
 	Apply	اعمال
 	Apply Brush	اعمال قلم‌مو
@@ -867,14 +867,14 @@ swatch	Brown	قهوه‌ای
 @msg	CDR library colors that the drawing stores only by number were opened as black spot colors	رنگ‌های کتابخانهٔ CDR که طرح فقط با شماره ذخیره می‌کند به‌صورت رنگ‌های نقطه‌ای سیاه باز شدند
 @msg	CDR outline arrowheads were left out	سرپیکان‌های خط دور CDR کنار گذاشته شدند
 @msg	CDR pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	صفحه‌های CDR بلندتر از ۱۶۳٬۸۳۰ پوینت با همان طول باز شدند و طرح نزدیک لبه‌هایشان بیرون از بوم هنری قرار می‌گیرد
-@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects studioMID Illustration doesn't read yet were left out	متن، بیت‌مپ‌ها، ترکیب‌ها، کانتورها، ضربه‌های قلم‌مو و اشیای دیگری در CDR که studioMID Illustration هنوز نمی‌خواند کنار گذاشته شدند
-@msg	CDR {version} drawings can't be opened: studioMID Illustration reads versions 1 to 27	طرح‌های CDR {version} را نمی‌توان باز کرد: studioMID Illustration نسخه‌های ۱ تا ۲۷ را می‌خواند
+@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects MID Canvas doesn't read yet were left out	متن، بیت‌مپ‌ها، ترکیب‌ها، کانتورها، ضربه‌های قلم‌مو و اشیای دیگری در CDR که MID Canvas هنوز نمی‌خواند کنار گذاشته شدند
+@msg	CDR {version} drawings can't be opened: MID Canvas reads versions 1 to 27	طرح‌های CDR {version} را نمی‌توان باز کرد: MID Canvas نسخه‌های ۱ تا ۲۷ را می‌خواند
 @msg	CMX fills other than uniform colors were left out	پُرکننده‌های CMX به‌جز رنگ‌های یکنواخت کنار گذاشته شدند
 @msg	CMX lenses were not applied	لنزهای CMX اعمال نشدند
 @msg	CMX library colors that the file stores only by number were opened as black spot colors	رنگ‌های کتابخانهٔ CMX که فایل فقط با شماره ذخیره می‌کند به‌صورت رنگ‌های نقطه‌ای سیاه باز شدند
 @msg	CMX outline arrowheads were left out	سرپیکان‌های خط دور CMX کنار گذاشته شدند
 @msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	صفحه‌های CMX بلندتر از ۱۶۳٬۸۳۰ pt با همین طول باز شدند و طرح نزدیک لبه‌هایشان بیرون از بوم هنری است
-@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects studioMID Illustration doesn't read yet were left out	متن، تصاویر، مستطیل‌ها، بیضی‌ها، مسیرهای برشی و دیگر اشیای CMX که studioMID Illustration هنوز نمی‌خواند کنار گذاشته شدند
+@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects MID Canvas doesn't read yet were left out	متن، تصاویر، مستطیل‌ها، بیضی‌ها، مسیرهای برشی و دیگر اشیای CMX که MID Canvas هنوز نمی‌خواند کنار گذاشته شدند
 	CMYK	CMYK
 	CMYK Color	رنگ CMYK
 	CMYK Equivalents	معادل‌های CMYK
@@ -2024,7 +2024,7 @@ digits	Devanagari	دیوناگری
 	Each Link Separately	هر پیوند جداگانه
 	Each Slice	هر برش
 	Each data set saves over the same file, which keeps only the last data set.	هر مجموعهٔ داده روی همان فایل ذخیره می‌شود، و آن فایل فقط آخرین مجموعهٔ داده را نگه می‌دارد.
-	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	هر مدخل فایل با یک ابزار، فرمان یا پنل studioMID Illustration تطبیق داده می‌شود. تطبیق‌ها را بررسی کنید و به موارد باقی‌مانده پاسخ دهید.
+	Each entry of the file is matched to a MID Canvas tool, command or panel. Check the matches and answer what is left.	هر مدخل فایل با یک ابزار، فرمان یا پنل MID Canvas تطبیق داده می‌شود. تطبیق‌ها را بررسی کنید و به موارد باقی‌مانده پاسخ دهید.
 	Each page prints as one image, at the document's raster effects resolution.	هر صفحه به‌صورت یک تصویر، با وضوح جلوه‌های شطرنجی سند چاپ می‌شود.
 	Each run may take up to {minutes} minutes and do {times} times the work other plug-ins may. It runs in the background, and you can cancel it.	هر اجرا ممکن است تا {minutes} دقیقه طول بکشد و {times} برابر کاری را انجام دهد که افزونه‌های دیگر مجازند. در پس‌زمینه اجرا می‌شود و می‌توانید آن را لغو کنید.
 	Earth Tones	رنگ‌های خاکی
@@ -2606,11 +2606,11 @@ file-filter	Flattener presets	پیش‌تنظیم‌های تخت‌ساز
 	From Selection	از انتخاب
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	از این پس، سندهایی که باز می‌کنید یا می‌سازید به‌صورت زبانه باز می‌شوند؛ در حالت خاموش، هر کدام در یک پنجرهٔ شناور باز می‌شود. سندهایی که از قبل باز هستند در جای خود می‌مانند.
 	From the next start on a Wayland desktop, X11 (XWayland) opens the window through XWayland; the other choices do so only when a pen is attached.	از اجرای بعدی، روی میزکار Wayland، گزینهٔ X11 (XWayland) پنجره را از طریق XWayland باز می‌کند؛ گزینه‌های دیگر فقط وقتی قلم متصل باشد چنین می‌کنند.
-	From the next start, studioMID Illustration draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	از اجرای بعدی، studioMID Illustration نوار عنوان پنجره را حتی در جایی که میزکار آن را رسم می‌کرد رسم می‌کند، مگر اینکه «نوار عنوان سیستم» روشن باشد یا متغیر VECTORCRAFT_TITLEBAR آن را انتخاب کند.
+	From the next start, MID Canvas draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	از اجرای بعدی، MID Canvas نوار عنوان پنجره را حتی در جایی که میزکار آن را رسم می‌کرد رسم می‌کند، مگر اینکه «نوار عنوان سیستم» روشن باشد یا متغیر VECTORCRAFT_TITLEBAR آن را انتخاب کند.
 	From the next start, the desktop version draws with this kind of graphics processor; Automatic prefers the one that drives the display. The web version does not use it.	از اجرای بعدی، نسخهٔ دسکتاپ با این نوع پردازندهٔ گرافیکی رسم می‌کند؛ «خودکار» پردازنده‌ای را ترجیح می‌دهد که نمایشگر را راه می‌اندازد. نسخهٔ وب از آن استفاده نمی‌کند.
 	From the next start, the desktop version shows frames without waiting for the display's refresh, at most 240 a second; off, the display paces them.	از اجرای بعدی، نسخهٔ دسکتاپ فریم‌ها را بدون انتظار برای نوسازی نمایشگر، حداکثر ۲۴۰ فریم در ثانیه، نشان می‌دهد؛ در حالت خاموش، نمایشگر سرعت آن‌ها را تعیین می‌کند.
 	From the next start, the desktop version shows the canvas through this kind of graphics processor; the artwork is drawn on the CPU either way. Automatic prefers the integrated one on Windows and macOS. The web version does not use it.	از اجرای بعدی، نسخهٔ دسکتاپ بوم را از طریق این نوع پردازندهٔ گرافیکی نشان می‌دهد؛ طرح در هر صورت روی CPU رسم می‌شود. «خودکار» در Windows و macOS پردازندهٔ مجتمع را ترجیح می‌دهد. نسخهٔ وب از آن استفاده نمی‌کند.
-	From the next start, the system draws the window's title bar where studioMID Illustration would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	از اجرای بعدی، سیستم نوار عنوان پنجره را در جایی رسم می‌کند که در غیر این صورت studioMID Illustration نوار عنوان خود را رسم می‌کرد؛ در Linux و BSDها، متغیر VECTORCRAFT_TITLEBAR اولویت دارد.
+	From the next start, the system draws the window's title bar where MID Canvas would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	از اجرای بعدی، سیستم نوار عنوان پنجره را در جایی رسم می‌کند که در غیر این صورت MID Canvas نوار عنوان خود را رسم می‌کرد؛ در Linux و BSDها، متغیر VECTORCRAFT_TITLEBAR اولویت دارد.
 	From the next start, the window shows each frame without waiting for the display's refresh where the graphics driver allows, at most 240 frames a second.	از اجرای بعدی، پنجره هر فریم را بدون انتظار برای نوسازی نمایشگر، هر جا که درایور گرافیکی اجازه دهد، نشان می‌دهد، حداکثر ۲۴۰ فریم در ثانیه.
 	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.	از اجرای بعدی، پنجره فریم‌ها را بدون انتظار برای نوسازی نمایشگر، حداکثر ۲۴۰ فریم در ثانیه، نشان می‌دهد؛ در حالت خاموش، نمایشگر سرعت آن‌ها را تعیین می‌کند. حالت ارائه‌ای که هنگام اجرا تعیین شود بر آن مقدم است.
 	From:	از:
@@ -2894,7 +2894,7 @@ digits	Gurmukhi	گورموکی
 	Hide Toolbar	پنهان‌کردن نوار ابزار
 	Hide Transparency Grid	پنهان‌کردن شبکهٔ شفافیت
 	Hide Units	پنهان‌کردن واحدها
-	Hide studioMID Illustration	پنهان‌کردن studioMID Illustration
+	Hide MID Canvas	پنهان‌کردن MID Canvas
 	Hide Video Rulers	پنهان‌کردن خط‌کش‌های ویدئو
 	High	زیاد
 	High (300 ppi)	بالا (۳۰۰ ppi)
@@ -2973,7 +2973,7 @@ effect	Horizontal	افقی
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	فاصلهٔ زمانی میان رونوشت‌های بازیابی، به دقیقه، وقتی «ذخیرهٔ خودکار داده‌های بازیابی» روشن است.
 	How many of the fonts used last, from 1 to 15, Type › Recent Fonts and the font lists show, newest first.	تعداد قلم‌های اخیراً استفاده‌شده، از ۱ تا ۱۵، که نوع › قلم‌های اخیر و فهرست‌های قلم نشان می‌دهند، جدیدترین در ابتدا.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	تعداد بخش‌هایی که هر مربع اصلی شبکه به آن‌ها تقسیم می‌شود؛ «چسبیدن به شبکه» به این بخش‌ها می‌چسبد، حتی وقتی بزرگ‌نمایی خطوط آن‌ها را پنهان می‌کند.
-	How many worker threads draw the artwork; -1 uses one fewer than the cores studioMID Illustration may use, at most 8, and 0 uses none. The web version always uses none.	تعداد رشته‌های کاری که طرح را ترسیم می‌کنند؛ مقدار -۱ یکی کمتر از هسته‌هایی که studioMID Illustration می‌تواند به کار ببرد، حداکثر ۸، به کار می‌برد و ۰ هیچ رشته‌ای به کار نمی‌برد. نسخهٔ وب همیشه هیچ رشته‌ای به کار نمی‌برد.
+	How many worker threads draw the artwork; -1 uses one fewer than the cores MID Canvas may use, at most 8, and 0 uses none. The web version always uses none.	تعداد رشته‌های کاری که طرح را ترسیم می‌کنند؛ مقدار -۱ یکی کمتر از هسته‌هایی که MID Canvas می‌تواند به کار ببرد، حداکثر ۸، به کار می‌برد و ۰ هیچ رشته‌ای به کار نمی‌برد. نسخهٔ وب همیشه هیچ رشته‌ای به کار نمی‌برد.
 	How near on screen the pointer or a dragged point must come to art for Smart Guides to snap to it; the distance is the same at every zoom.	اشاره‌گر یا نقطهٔ در حال کشیدن باید روی صفحه تا چه اندازه به طرح نزدیک شود تا راهنماهای هوشمند به آن بچسبند؛ این فاصله در هر بزرگ‌نمایی یکسان است.
 	How near, in pixels, a point must come to an anchor or ruler guide for Snap to Point to snap it; with Smart Guides on, Smart Guides' Snapping Tolerance applies instead.	نقطه باید تا چند پیکسل به یک لنگر یا راهنمای خط‌کش نزدیک شود تا «چسبیدن به نقطه» آن را بچسباند؛ وقتی راهنماهای هوشمند روشن است، به جای آن تلورانس چسبیدن راهنماهای هوشمند اعمال می‌شود.
 	How near, in pixels, the pointer must be to an object, anchor or handle for a click to select it.	اشاره‌گر باید تا چند پیکسل به یک شیء، لنگر یا دستگیره نزدیک باشد تا کلیک آن را انتخاب کند.
@@ -3066,7 +3066,7 @@ effect	Horizontal	افقی
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	در پیش‌نمایش پیکسلی با بزرگ‌نمایی ۶۰۰٪ یا بیشتر، نمای فعال روی طرح در لبهٔ هر پیکسل سند خطی نشان می‌دهد.
 	In Pixel Preview, images are drawn smoothed; off, their pixels show with hard edges. Outside Pixel Preview, images are always smoothed.	در پیش‌نمایش پیکسلی، تصاویر نرم‌شده ترسیم می‌شوند؛ اگر خاموش باشد، پیکسل‌هایشان با لبه‌های تیز نمایش داده می‌شوند. بیرون از پیش‌نمایش پیکسلی، تصاویر همیشه نرم‌شده‌اند.
 	In Tangent Handles	دستگیره‌های مماس ورودی
-	In studioMID Illustration	در studioMID Illustration
+	In MID Canvas	در MID Canvas
 	In paragraphs with Hyphenate on, a listed word breaks only at the hyphens typed in it, or nowhere when it has none, whatever its case; Korean words take no hyphen, and Indian-language words do not break inside a character cluster.	در پاراگراف‌هایی که خط‌تیره‌گذاری در آن‌ها روشن است، واژهٔ فهرست‌شده فقط در خط‌تیره‌هایی که در آن تایپ شده شکسته می‌شود، یا اگر خط‌تیره‌ای نداشته باشد هیچ‌جا شکسته نمی‌شود، صرف‌نظر از بزرگی یا کوچکی حروفش؛ واژه‌های کره‌ای خط‌تیره نمی‌گیرند و واژه‌های زبان‌های هندی درون یک خوشهٔ کاراکتری شکسته نمی‌شوند.
 	In paragraphs with Hyphenate on, a listed word breaks only at the hyphens typed in it, or nowhere when it has none, whatever its language or case.	در پاراگراف‌هایی که خط‌تیره‌گذاری در آن‌ها روشن است، واژهٔ فهرست‌شده فقط در خط‌تیره‌هایی که در آن تایپ شده شکسته می‌شود، یا اگر خط‌تیره‌ای نداشته باشد هیچ‌جا شکسته نمی‌شود، صرف‌نظر از زبان یا بزرگی و کوچکی حروفش.
 	In paragraphs with Hyphenate on, a listed word is hyphenated only at the hyphens typed in it, or never when it has none, whatever its language or case.	در پاراگراف‌هایی که خط‌تیره‌گذاری در آن‌ها روشن است، واژهٔ فهرست‌شده فقط در خط‌تیره‌هایی که در آن تایپ شده خط‌تیره‌گذاری می‌شود، یا اگر خط‌تیره‌ای نداشته باشد هرگز خط‌تیره‌گذاری نمی‌شود، صرف‌نظر از زبان یا بزرگی و کوچکی حروفش.
@@ -3246,7 +3246,7 @@ mark-style	Japanese	ژاپنی
 digits	Kannada	کانادا
 	Kashidas	کشیده‌ها
 	Keep Formatting	حفظ قالب‌بندی
-	Keep Formatting keeps the styles of text copied from studioMID Illustration type when it is pasted into type; Keep Plain Text gives it the style where it lands.	«حفظ قالب‌بندی» سبک‌های متنی را که از متن studioMID Illustration کپی شده، هنگام چسباندن در متن حفظ می‌کند؛ «حفظ متن ساده» سبکِ جایی را که در آن چسبانده می‌شود به آن می‌دهد.
+	Keep Formatting keeps the styles of text copied from MID Canvas type when it is pasted into type; Keep Plain Text gives it the style where it lands.	«حفظ قالب‌بندی» سبک‌های متنی را که از متن MID Canvas کپی شده، هنگام چسباندن در متن حفظ می‌کند؛ «حفظ متن ساده» سبکِ جایی را که در آن چسبانده می‌شود به آن می‌دهد.
 	Keep Handles	حفظ دستگیره‌ها
 	Keep Original	حفظ اصلی
 	Keep Originals	حفظ اصلی‌ها
@@ -3526,7 +3526,7 @@ variable-kind	Linked File	فایل پیوندشده
 	Loaded Texture	بافت بارگذاری‌شده
 @msgplural	Loaded “{name}”: {n} step has an unknown command and was kept: “{action}”, step {step}, `{command}`|Loaded “{name}”: {n} steps have unknown commands and were kept; the first: “{action}”, step {step}, `{command}`	«{name}» بارگذاری شد: {n} گام فرمان ناشناخته دارد و نگه داشته شد: «{action}»، گام {step}، `{command}`|«{name}» بارگذاری شد: {n} گام فرمان ناشناخته دارند و نگه داشته شدند؛ نخستین آن‌ها: «{action}»، گام {step}، `{command}`
 @msgplural	Loaded “{name}”: {n} step was left out|Loaded “{name}”: {n} steps were left out	«{name}» بارگذاری شد: {n} گام کنار گذاشته شد|«{name}» بارگذاری شد: {n} گام کنار گذاشته شد
-@msg	Loading studioMID Illustration…	در حال بارگذاری studioMID Illustration…
+@msg	Loading MID Canvas…	در حال بارگذاری MID Canvas…
 	Loading scripts…	در حال بارگذاری اسکریپت‌ها…
 	Loads native code	کد بومی را بارگذاری می‌کند
 	Load…	بارگذاری…
@@ -3550,7 +3550,7 @@ variable-kind	Linked File	فایل پیوندشده
 	Lock Slices	قفل برش‌ها
 	Lock Station Point	قفل نقطهٔ ایستگاه
 	Lock Variables	قفل متغیرها
-@msg	Lock Workspace is not available in studioMID Illustration	قفل فضای کار در studioMID Illustration در دسترس نیست
+@msg	Lock Workspace is not available in MID Canvas	قفل فضای کار در MID Canvas در دسترس نیست
 	Locked	قفل‌شده
 	Locked and hidden artwork inside an artboard moves, scales and is copied with the artboard, as the other artwork does.	طرح قفل‌شده و پنهانِ درون یک بوم هنری، مانند دیگر طرح‌ها، همراه با بوم هنری جابه‌جا می‌شود، مقیاس می‌گیرد و رونوشت می‌شود.
 	Logo 1000×1000	لوگو ۱۰۰۰×۱۰۰۰
@@ -4183,8 +4183,8 @@ digits	Odia	اودیا
 	On the desktop, a save to a file is written in the background while you keep editing; off, you wait until it is written.	در نسخهٔ رومیزی، ذخیره در فایل در پس‌زمینه نوشته می‌شود و شما به ویرایش ادامه می‌دهید؛ وقتی خاموش است، تا پایان نوشتن منتظر می‌مانید.
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	در نسخهٔ رومیزی، برون‌بری به فایل‌ها و بسته‌ها در پس‌زمینه نوشته می‌شود و شما به ویرایش ادامه می‌دهید، به‌جز برون‌بری‌های سه‌بعدی؛ وقتی خاموش است، منتظر آن‌ها می‌مانید.
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	در نسخهٔ رومیزی، افزونه‌های .wasm این پوشه هنگام راه‌اندازی و وقتی با پوشهٔ جدیدی در اینجا روی تأیید کلیک می‌کنید بارگذاری می‌شوند، به‌جز در حالت امن؛ نسخهٔ وب آن‌ها را بارگذاری نمی‌کند.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	در نسخهٔ رومیزی، پوشه‌ای که «جدید از قالب…» و «ذخیره به‌عنوان قالب…» در آن باز می‌شوند؛ برای studioMID Illustration Templates در پوشهٔ اسناد خود، آن را خالی بگذارید.
-	On the desktop, the folder recovery copies are kept in; leave it blank for studioMID Illustration's own folder. The web version keeps them in the browser.	در نسخهٔ رومیزی، پوشه‌ای که نسخه‌های بازیابی در آن نگهداری می‌شوند؛ برای پوشهٔ خود studioMID Illustration آن را خالی بگذارید. نسخهٔ وب آن‌ها را در مرورگر نگه می‌دارد.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for MID Canvas Templates in your documents folder.	در نسخهٔ رومیزی، پوشه‌ای که «جدید از قالب…» و «ذخیره به‌عنوان قالب…» در آن باز می‌شوند؛ برای MID Canvas Templates در پوشهٔ اسناد خود، آن را خالی بگذارید.
+	On the desktop, the folder recovery copies are kept in; leave it blank for MID Canvas's own folder. The web version keeps them in the browser.	در نسخهٔ رومیزی، پوشه‌ای که نسخه‌های بازیابی در آن نگهداری می‌شوند؛ برای پوشهٔ خود MID Canvas آن را خالی بگذارید. نسخهٔ وب آن‌ها را در مرورگر نگه می‌دارد.
 	On the desktop, this folder's .wasm plug-ins load at startup and when OK sets a new folder, except in Safe Mode; one that asks for permissions loads only after you grant them. The web version loads none.	در نسخهٔ رومیزی، افزونه‌های .wasm این پوشه هنگام راه‌اندازی و وقتی تأیید پوشهٔ جدیدی تعیین می‌کند بارگذاری می‌شوند، به‌جز در حالت امن؛ افزونه‌ای که مجوز می‌خواهد فقط پس از اعطای مجوز بارگذاری می‌شود. نسخهٔ وب هیچ‌کدام را بارگذاری نمی‌کند.
 	On: one locked object showing the document, updated when it changes.	روشن: یک شیء قفل‌شده که سند را نشان می‌دهد و با تغییر آن به‌روز می‌شود.
 	One File of the Selection	یک فایل از انتخاب
@@ -4260,7 +4260,7 @@ shape	Open	باز
 	Open Recent File 8	باز کردن فایل اخیر ۸
 	Open Recent File 9	باز کردن فایل اخیر ۹
 	Open Recent Files	باز کردن فایل‌های اخیر
-	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and studioMID Illustration still remembers up to 30.	«باز کردن فایل‌های اخیر» و صفحهٔ خانه حداکثر این تعداد فایل اخیر را فهرست می‌کنند؛ با ۰ هیچ فایلی فهرست نمی‌شود و studioMID Illustration همچنان تا ۳۰ فایل را به خاطر می‌سپارد.
+	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and MID Canvas still remembers up to 30.	«باز کردن فایل‌های اخیر» و صفحهٔ خانه حداکثر این تعداد فایل اخیر را فهرست می‌کنند؛ با ۰ هیچ فایلی فهرست نمی‌شود و MID Canvas همچنان تا ۳۰ فایل را به خاطر می‌سپارد.
 	Open Swatch Library	باز کردن کتابخانهٔ نمونه‌رنگ
 	Open Symbol Library	باز کردن کتابخانهٔ نماد
 	Open Tutorial Sample	باز کردن نمونهٔ آموزشی
@@ -4291,7 +4291,7 @@ shape	Open	باز
 @msgplural	Opened with {n} note: {first}|Opened with {n} notes: {first}	با {n} یادداشت باز شد: {first}|با {n} یادداشت باز شد: {first}
 @msgplural	Opened with {n} plug-in effect deferred. Effect › Refresh Deferred Effects runs it.|Opened with {n} plug-in effects deferred. Effect › Refresh Deferred Effects runs them.	با {n} جلوهٔ افزونهٔ به‌تعویق‌افتاده باز شد. جلوه › تازه‌سازی جلوه‌های به‌تعویق‌افتاده آن را اجرا می‌کند.|با {n} جلوهٔ افزونهٔ به‌تعویق‌افتاده باز شد. جلوه › تازه‌سازی جلوه‌های به‌تعویق‌افتاده آن‌ها را اجرا می‌کند.
 @msg	Opened {url}	{url} باز شد
-	Opening it left out what studioMID Illustration can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	هنگام باز کردن، آنچه studioMID Illustration هنوز نمی‌تواند بخواند ({what}) کنار گذاشته شد، پس جایگزین کردن فایل آن را برای همیشه از بین می‌برد. برای نگه داشتن آن، با نام دیگری ذخیره کنید.
+	Opening it left out what MID Canvas can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	هنگام باز کردن، آنچه MID Canvas هنوز نمی‌تواند بخواند ({what}) کنار گذاشته شد، پس جایگزین کردن فایل آن را برای همیشه از بین می‌برد. برای نگه داشتن آن، با نام دیگری ذخیره کنید.
 	Opens files in other apps	فایل‌ها را در برنامه‌های دیگر باز می‌کند
 	Opens network connections	اتصال‌های شبکه باز می‌کند
 	Open…	باز کردن…
@@ -4488,7 +4488,7 @@ file-filter	PDF-compatible .ai	فایل .ai سازگار با PDF
 	Parametric Shape	شکل پارامتری
 	Parametric Shape Tool	ابزار شکل پارامتری
 	Parse Color	تجزیهٔ رنگ
-	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	بخشی از ArtCraft. MIT OR Apache-2.0. قلم‌ها: Source Sans 3، Inter، JetBrains Mono (OFL). آیکون‌ها: Lucide (ISC) + studioMID Illustration.
+	MID Canvas. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	بخشی از ArtCraft. MIT OR Apache-2.0. قلم‌ها: Source Sans 3، Inter، JetBrains Mono (OFL). آیکون‌ها: Lucide (ISC) + MID Canvas.
 	Partial Cut Line	خط برش ناقص
 	Pass	گذر
 	Password	گذرواژه
@@ -4738,7 +4738,7 @@ file-filter	Preferences	تنظیمات
 	Preserve Numbers	حفظ اعداد
 	Preserve Overprints and Spot Colors	حفظ چاپ‌های رویهم و رنگ‌های اسپات
 	Preserve Paths	حفظ مسیرها
-	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; studioMID Illustration stores the choice but does not use it yet.	حفظ مسیرها یا حفظ ظاهر و چاپ‌های رویهم برای کلیپ‌بورد برداری قدیمی؛ studioMID Illustration این انتخاب را ذخیره می‌کند اما هنوز از آن استفاده نمی‌کند.
+	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; MID Canvas stores the choice but does not use it yet.	حفظ مسیرها یا حفظ ظاهر و چاپ‌های رویهم برای کلیپ‌بورد برداری قدیمی؛ MID Canvas این انتخاب را ذخیره می‌کند اما هنوز از آن استفاده نمی‌کند.
 	Preserve RGB Numbers	حفظ اعداد RGB
 	Preserve Shape Using:	حفظ شکل با استفاده از:
 	Preserve Spot Colors	حفظ رنگ‌های اسپات
@@ -4879,7 +4879,7 @@ swatch	Purple	بنفش
 	Quick skill guide	راهنمای سریع مهارت‌ها
 	Quickly start a new file	شروع سریع یک فایل جدید
 	Quilted Squares	مربع‌های لحافی
-	Quit studioMID Illustration	خروج از studioMID Illustration
+	Quit MID Canvas	خروج از MID Canvas
 	RECENT	اخیر
 	RGB	RGB
 	RGB Color	رنگ RGB
@@ -5426,7 +5426,7 @@ file-filter	SVG Compressed	SVG فشرده
 @msg	SVG options: {e}	گزینه‌های SVG: {e}
 @msg	SVG parse error: {0}	خطای تجزیهٔ SVG: {0}
 	Safe Mode	حالت امن
-@msg	Safe Mode is on: plug-ins don't load or run until studioMID Illustration starts normally	حالت امن روشن است: تا وقتی studioMID Illustration به‌طور عادی راه‌اندازی نشود، افزونه‌ها بارگذاری یا اجرا نمی‌شوند
+@msg	Safe Mode is on: plug-ins don't load or run until MID Canvas starts normally	حالت امن روشن است: تا وقتی MID Canvas به‌طور عادی راه‌اندازی نشود، افزونه‌ها بارگذاری یا اجرا نمی‌شوند
 	Safe Mode…	حالت امن…
 	Same	یکسان
 	Same As Source	همانند مبدأ
@@ -6368,7 +6368,7 @@ effect	Soft	نرم
 	Start With:	شروع با:
 	Start arrowhead	سرفلش آغازین
 	Start at:	شروع از:
-	Start from studioMID Illustration Defaults	شروع از پیش‌فرض‌های studioMID Illustration
+	Start from MID Canvas Defaults	شروع از پیش‌فرض‌های MID Canvas
 	Start in Safe Mode	شروع در حالت امن
 	Start:	شروع:
 	Static Symbol	نماد ایستا
@@ -6679,7 +6679,7 @@ file-filter	Templates	الگوها
 @msg	The cut lines do not enclose an area.	خطوط برش ناحیه‌ای را محصور نمی‌کنند.
 	The defaults are applied when you click OK in Preferences. Cancel there keeps your current preferences.	پیش‌فرض‌ها وقتی در تنظیمات روی «تأیید» کلیک کنید اعمال می‌شوند. «لغو» در آنجا تنظیمات فعلی شما را نگه می‌دارد.
 	The dialog was closed before its file dialog answered	کادر گفتگو پیش از پاسخ کادر گفتگوی فایلش بسته شد
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	فاصلهٔ میان خطوط اصلی شبکه، در همهٔ سندهای باز و سندهای جدید؛ سند studioMID Illustration با شبکه‌ای باز می‌شود که با آن ذخیره شده است.
+	The distance between major gridlines, in every open document and in new ones; a MID Canvas document opens with the grid it was saved with.	فاصلهٔ میان خطوط اصلی شبکه، در همهٔ سندهای باز و سندهای جدید؛ سند MID Canvas با شبکه‌ای باز می‌شود که با آن ذخیره شده است.
 	The document has no colour swatches.	سند هیچ نمونه‌رنگی ندارد.
 	The document was closed while its file dialog was open	سند هنگامی که کادر گفتگوی فایلش باز بود بسته شد
 @msg	The document was reverted. Reopen this dialog to continue.	سند به آخرین نسخهٔ ذخیره‌شده برگردانده شد. برای ادامه، این کادر گفتگو را دوباره باز کنید.
@@ -6687,12 +6687,12 @@ file-filter	Templates	الگوها
 @msg	The export returned no file contents	برون‌بری هیچ محتوای فایلی برنگرداند
 	The file is too large to read in full, so only its first part is listed.	فایل برای خواندن کامل بیش از حد بزرگ است، پس فقط بخش نخست آن فهرست شده است.
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	فایل کلیدها و کلیدهای اصلاح‌گر را به‌صورت کد می‌نویسد. معناهای پیشنهادی را بررسی کنید و به کدهایی که هنوز شناخته نشده‌اند پاسخ دهید.
-	The first scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	نخستین گزینهٔ دیسک موقت: «راه‌اندازی»، «هیچ‌کدام» یا مسیر یک پوشه؛ studioMID Illustration آن را ذخیره می‌کند اما هنوز از دیسک‌های موقت استفاده نمی‌کند.
+	The first scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	نخستین گزینهٔ دیسک موقت: «راه‌اندازی»، «هیچ‌کدام» یا مسیر یک پوشه؛ MID Canvas آن را ذخیره می‌کند اما هنوز از دیسک‌های موقت استفاده نمی‌کند.
 @msg	The fold lines are too complex to check.	خطوط تا برای بررسی بیش از حد پیچیده‌اند.
 @msg	The graphics are too complex for this surface: simplify the symbols' art or reduce Segments	نگاره‌ها برای این سطح بیش از حد پیچیده‌اند: طرح نمادها را ساده کنید یا «قطعه‌ها» را کاهش دهید
 @msg	The graphics are too complex: simplify the symbols' art	نگاره‌ها بیش از حد پیچیده‌اند: طرح نمادها را ساده کنید
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary}	پردازندهٔ گرافیکی‌ای که ابتدا امتحان شد نتوانست پنجره را نمایش دهد، پس studioMID Illustration دوباره روی {summary} شروع شد
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	پردازندهٔ گرافیکی‌ای که ابتدا امتحان شد نتوانست پنجره را نمایش دهد، پس studioMID Illustration دوباره روی {summary} شروع شد (تنظیمات › کارایی › پردازندهٔ گرافیکی › خودکار از پردازنده‌ای استفاده می‌کند که نمایشگر شما را می‌راند)
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary}	پردازندهٔ گرافیکی‌ای که ابتدا امتحان شد نتوانست پنجره را نمایش دهد، پس MID Canvas دوباره روی {summary} شروع شد
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	پردازندهٔ گرافیکی‌ای که ابتدا امتحان شد نتوانست پنجره را نمایش دهد، پس MID Canvas دوباره روی {summary} شروع شد (تنظیمات › کارایی › پردازندهٔ گرافیکی › خودکار از پردازنده‌ای استفاده می‌کند که نمایشگر شما را می‌راند)
 @msg	The graphics were lost and couldn't be restarted.	گرافیک از دست رفت و دوباره راه‌اندازی نشد.
 @msg	The graphics were lost and have been restarted	گرافیک از دست رفت و دوباره راه‌اندازی شد
 @msg	The image is {_1} × {_2} pixels, more than {LARGE_TRACE_SIDE} on a side: it is traced, but more slowly. A lower-fidelity preset or a smaller copy of the image traces faster.	تصویر {_1} × {_2} پیکسل است، بیش از {LARGE_TRACE_SIDE} در یک ضلع: ردیابی می‌شود، اما کندتر. یک پیش‌تنظیم با وفاداری کمتر یا رونوشتی کوچک‌تر از تصویر سریع‌تر ردیابی می‌شود.
@@ -6701,16 +6701,16 @@ file-filter	Templates	الگوها
 	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	زبان رابط کاربری؛ «خودکار» از زبان سیستم استفاده می‌کند. کادر گفتگو به‌محض انتخاب یک زبان، به آن زبان تغییر می‌کند.
 	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	بودجهٔ بزرگ‌تر دستورالعمل‌های پایهٔ هر اجرای پالایهٔ شیء را پنج برابر می‌کند و سهمیهٔ هر بایت ورودی را ثابت نگه می‌دارد؛ پالایه‌های سنگین، جلوه‌های زنده، برون‌برها و درون‌ریزها حدهای خود را حفظ می‌کنند.
 	The largest chroma sRGB holds at this lightness and hue	بیشترین کرومایی که sRGB در این روشنایی و فام در خود دارد
-	The last launch of studioMID Illustration stopped while the plug-in {name} was loading. It may not be what stopped it.	آخرین اجرای studioMID Illustration هنگام بارگذاری افزونهٔ {name} متوقف شد. ممکن است این افزونه علت توقف نباشد.
-@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	آخرین نشست studioMID Illustration پیش از بسته شدن از پاسخ دادن بازماند. راهنما › رونوشت اطلاعات عیب‌یابی جزئیات را برای گزارش اشکال رونوشت می‌کند
-@msg	The last start of studioMID Illustration ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	آخرین راه‌اندازی studioMID Illustration پیش از ظاهر شدن پنجره‌اش روی {name} پایان یافت، پس روی {summary} شروع شد. برای امتحان دوبارهٔ آن پردازندهٔ گرافیکی، تنظیمات › کارایی › پردازندهٔ گرافیکی را تغییر دهید یا با WGPU_BACKEND تنظیم‌شده شروع کنید
-@msg	The last start of studioMID Illustration ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	آخرین راه‌اندازی studioMID Illustration هنگام فهرست کردن پردازنده‌های گرافیکی پایان یافت، پس فقط با OpenGL روی {summary} شروع شد. برای امتحان دوبارهٔ پشتیبان‌های گرافیکی دیگر، تنظیمات › کارایی › پردازندهٔ گرافیکی را تغییر دهید یا با WGPU_BACKEND تنظیم‌شده شروع کنید
+	The last launch of MID Canvas stopped while the plug-in {name} was loading. It may not be what stopped it.	آخرین اجرای MID Canvas هنگام بارگذاری افزونهٔ {name} متوقف شد. ممکن است این افزونه علت توقف نباشد.
+@msg	The last session of MID Canvas stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	آخرین نشست MID Canvas پیش از بسته شدن از پاسخ دادن بازماند. راهنما › رونوشت اطلاعات عیب‌یابی جزئیات را برای گزارش اشکال رونوشت می‌کند
+@msg	The last start of MID Canvas ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	آخرین راه‌اندازی MID Canvas پیش از ظاهر شدن پنجره‌اش روی {name} پایان یافت، پس روی {summary} شروع شد. برای امتحان دوبارهٔ آن پردازندهٔ گرافیکی، تنظیمات › کارایی › پردازندهٔ گرافیکی را تغییر دهید یا با WGPU_BACKEND تنظیم‌شده شروع کنید
+@msg	The last start of MID Canvas ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	آخرین راه‌اندازی MID Canvas هنگام فهرست کردن پردازنده‌های گرافیکی پایان یافت، پس فقط با OpenGL روی {summary} شروع شد. برای امتحان دوبارهٔ پشتیبان‌های گرافیکی دیگر، تنظیمات › کارایی › پردازندهٔ گرافیکی را تغییر دهید یا با WGPU_BACKEND تنظیم‌شده شروع کنید
 @msg	The link is inside a symbol, graph design, pattern or opacity mask and has no place on the canvas	پیوند درون یک نماد، طرح نمودار، الگو یا ماسک کدری است و جایی روی بوم ندارد
 @msg	The list's items changed before the choice was taken	موارد فهرست پیش از اعمال انتخاب تغییر کردند
 	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.	بیشترین تعداد گام‌های واگرد که هر سند نگه می‌دارد؛ کاهش آن، قدیمی‌ترین گام‌ها را هنگام کلیک روی «تأیید» حذف می‌کند. گام‌ها ممکن است زودتر هم حذف شوند، وقتی حافظهٔ زیادی مصرف کنند.
 	The mouse wheel with Cmd/Ctrl held scrolls the canvas sideways.	چرخ ماوس با نگه داشتن Cmd/Ctrl بوم را به پهلو پیمایش می‌کند.
 	The mouse wheel zooms the canvas instead of scrolling it.	چرخ ماوس به جای پیمایش بوم، آن را بزرگ‌نمایی می‌کند.
-	The name in the save panel was “{typed}”; studioMID Illustration added the file type's extension. Replacing the file overwrites its contents.	نام در پنل ذخیره «{typed}» بود؛ studioMID Illustration پسوند نوع فایل را افزود. جایگزینی فایل محتوای آن را بازنویسی می‌کند.
+	The name in the save panel was “{typed}”; MID Canvas added the file type's extension. Replacing the file overwrites its contents.	نام در پنل ذخیره «{typed}» بود؛ MID Canvas پسوند نوع فایل را افزود. جایگزینی فایل محتوای آن را بازنویسی می‌کند.
 	The page as it prints	صفحه همان‌طور که چاپ می‌شود
 	The pasted colors come from a document whose {model} profile is “{from}”; this document's is “{to}”.	رنگ‌های جای‌گذاری‌شده از سندی می‌آیند که نمایهٔ {model} آن «{from}» است؛ نمایهٔ این سند «{to}» است.
 @msg	The paths overlap, so they have no internal tangents	مسیرها هم‌پوشانی دارند، پس مماس درونی ندارند
@@ -6734,7 +6734,7 @@ file-filter	Templates	الگوها
 @msg	The script's print jobs were not sent	کارهای چاپ اسکریپت ارسال نشدند
 @msg	The scripts waiting to run were not run	اسکریپت‌هایی که در انتظار اجرا بودند اجرا نشدند
 	The search stopped at its limit: search a smaller folder.	جستجو در حد خود متوقف شد: پوشهٔ کوچک‌تری را جستجو کنید.
-	The second scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	گزینهٔ دیسک موقت دوم: دیسک راه‌انداز، هیچ‌کدام یا مسیر یک پوشه؛ studioMID Illustration آن را ذخیره می‌کند اما هنوز از دیسک‌های موقت استفاده نمی‌کند.
+	The second scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	گزینهٔ دیسک موقت دوم: دیسک راه‌انداز، هیچ‌کدام یا مسیر یک پوشه؛ MID Canvas آن را ذخیره می‌کند اما هنوز از دیسک‌های موقت استفاده نمی‌کند.
 @msg	The selected art has no islands to bridge	طرح انتخاب‌شده جزیره‌ای برای پل‌زدن ندارد
 	The selected character's font is not available.	قلم کاراکتر انتخاب‌شده در دسترس نیست.
 	The selected objects have different graphics.	اشیای انتخاب‌شده نگاره‌های متفاوتی دارند.
@@ -6753,7 +6753,7 @@ file-filter	Templates	الگوها
 	The system matches the window to the display's colors.	سیستم پنجره را با رنگ‌های نمایشگر تطبیق می‌دهد.
 	The system's settings of this printer	تنظیمات سیستم برای این چاپگر
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	متن PDFی که باز یا جاسازی می‌کنید به‌صورت متن قابل‌ویرایش وارد می‌شود، یا به‌صورت خطوط دوری که روی رایانه‌ای بدون قلم‌های آن همان‌طور دیده می‌شوند.
-	The tool pointers studioMID Illustration draws grow and shrink with UI Scaling; off, they keep their size.	نشانگرهای ابزاری که studioMID Illustration رسم می‌کند با «مقیاس‌بندی رابط کاربری» بزرگ و کوچک می‌شوند؛ در حالت خاموش، اندازهٔ خود را نگه می‌دارند.
+	The tool pointers MID Canvas draws grow and shrink with UI Scaling; off, they keep their size.	نشانگرهای ابزاری که MID Canvas رسم می‌کند با «مقیاس‌بندی رابط کاربری» بزرگ و کوچک می‌شوند؛ در حالت خاموش، اندازهٔ خود را نگه می‌دارند.
 	The unit for East Asian type measurements, which no field uses yet.	واحد اندازه‌گیری‌های حروف‌نگاری آسیای شرقی، که هنوز هیچ فیلدی از آن استفاده نمی‌کند.
 	The unit for new documents from built-in sizes other than pixel sizes and for opened files that record no unit; choosing one here and clicking OK also sets the active document's units.	واحد سندهای جدیدی که از اندازه‌های داخلی غیر از اندازه‌های پیکسلی ساخته می‌شوند و فایل‌های بازشده‌ای که واحدی ثبت نکرده‌اند؛ انتخاب یک واحد در اینجا و کلیک روی تأیید، واحدهای سند فعال را نیز تعیین می‌کند.
 	The wheel's zoom glides in, and the Zoom tool zooms as you drag sideways or hold it down; off, the Zoom tool zooms to the area you drag across.	بزرگ‌نمایی چرخ به‌نرمی انجام می‌شود، و ابزار بزرگ‌نمایی با کشیدن به پهلو یا نگه داشتن آن بزرگ‌نمایی می‌کند؛ در حالت خاموش، ابزار بزرگ‌نمایی روی ناحیه‌ای که روی آن می‌کشید بزرگ‌نمایی می‌کند.
@@ -6771,7 +6771,7 @@ file-filter	Templates	الگوها
 	Third Point by Dragging	نقطهٔ سوم با کشیدن
 	Third Space	فاصلهٔ یک‌سوم
 	Third Vanishing Point:	نقطهٔ گریز سوم:
-	This desktop draws the window's title bar with this option on or off while studioMID Illustration Title Bar on Every Desktop is off.	وقتی «نوار عنوان studioMID Illustration در هر محیط دسکتاپ» خاموش است، این محیط دسکتاپ نوار عنوان پنجره را چه این گزینه روشن باشد چه خاموش، خودش رسم می‌کند.
+	This desktop draws the window's title bar with this option on or off while MID Canvas Title Bar on Every Desktop is off.	وقتی «نوار عنوان MID Canvas در هر محیط دسکتاپ» خاموش است، این محیط دسکتاپ نوار عنوان پنجره را چه این گزینه روشن باشد چه خاموش، خودش رسم می‌کند.
 	This document already has a swatch named “{name}” with another color.	این سند از قبل نمونه‌رنگی به نام «{name}» با رنگ دیگری دارد.
 	This document uses no available fonts	این سند از هیچ قلم در دسترسی استفاده نمی‌کند
 @msg	This effect	این جلوه
@@ -6781,7 +6781,7 @@ file-filter	Templates	الگوها
 @msg	This name can't be used.	از این نام نمی‌توان استفاده کرد.
 	This panel is on the roadmap (see the parity plan).	این پنل در نقشهٔ راه است (برنامهٔ هم‌ترازی را ببینید).
 	This script has added a great many objects. Continue, or stop it and undo what it did?	این اسکریپت شیءهای بسیار زیادی اضافه کرده است. ادامه می‌دهید، یا آن را متوقف می‌کنید و کارهایش را واگرد می‌کنید؟
-@msg	This shortcut file is in a form studioMID Illustration can't read.	این فایل میان‌بر در قالبی است که studioMID Illustration نمی‌تواند بخواند.
+@msg	This shortcut file is in a form MID Canvas can't read.	این فایل میان‌بر در قالبی است که MID Canvas نمی‌تواند بخواند.
 	This system has no screen color sampler	این سیستم نمونه‌بردار رنگ صفحه‌نمایش ندارد
 	Thread Text	پیوسته‌کردن متن
 	Threaded Text	متن پیوسته
@@ -7184,32 +7184,31 @@ font-technology	Variable	متغیر
 	Vector Halftone…	نیم‌لایهٔ برداری…
 	Vector Packs	بسته‌های برداری
 	Vector illustration — fast, open, scriptable.	تصویرسازی برداری: سریع، باز، اسکریپت‌پذیر.
-	studioMID Illustration	studioMID Illustration
-	studioMID Illustration Coated CMYK (FOGRA51)	studioMID Illustration CMYK روکش‌دار (FOGRA51)
-	studioMID Illustration Default	پیش‌فرض studioMID Illustration
-	studioMID Illustration Defaults	پیش‌فرض‌های studioMID Illustration
-	studioMID Illustration Generic CMYK (SWOP-like)	studioMID Illustration CMYK عمومی (شبیه SWOP)
-	studioMID Illustration Help…	راهنمای studioMID Illustration…
-	studioMID Illustration Swatches (.vcswatches)	نمونه‌رنگ‌های studioMID Illustration (.vcswatches)
-file-filter	studioMID Illustration Template	قالب studioMID Illustration
-	studioMID Illustration Title Bar on Every Desktop	نوار عنوان studioMID Illustration در همهٔ میزکارها
-	studioMID Illustration Uncoated CMYK (FOGRA52)	studioMID Illustration CMYK بدون روکش (FOGRA52)
-	studioMID Illustration Updates	به‌روزرسانی‌های studioMID Illustration
-	studioMID Illustration copies the fonts to {folder}.	studioMID Illustration قلم‌ها را در {folder} رونوشت می‌کند.
-	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	studioMID Illustration دفعهٔ قبل به‌طور عادی بسته نشد. این سندها تغییرات ذخیره‌نشده داشتند:
-	studioMID Illustration documents: one locked object, updated when the file changes.	سندهای studioMID Illustration: یک شیء قفل‌شده که با تغییر فایل به‌روز می‌شود.
-@msg	studioMID Illustration doesn't search other apps' or the system's folders: {path}	studioMID Illustration در پوشه‌های برنامه‌های دیگر یا پوشه‌های سیستم جست‌وجو نمی‌کند: {path}
-@msg	studioMID Illustration doesn't search the Shared or Public folder in Users: {path}	studioMID Illustration در پوشهٔ Shared یا Public درون Users جست‌وجو نمی‌کند: {path}
-@msg	studioMID Illustration failed to start: {e}	studioMID Illustration راه‌اندازی نشد: {e}
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	فایل‌ها و قالب‌های studioMID Illustration به‌صورت فشرده ذخیره می‌شوند تا کوچک‌تر باشند، مگر اینکه ذخیره‌سازی چیز دیگری تعیین کند؛ ذخیره‌ها برای نسخه‌هایی که نمی‌توانند فایل‌های فشرده را باز کنند فشرده‌نشده می‌مانند.
-	studioMID Illustration is in Safe Mode: no plug-ins load or run until it starts normally.	studioMID Illustration در حالت امن است: تا وقتی به‌طور عادی راه‌اندازی نشود، هیچ افزونه‌ای بارگذاری یا اجرا نمی‌شود.
-	Source code	studioMID Illustration در GitHub
-	studioMID Illustration Beta	studioMID Illustration در getartcraft.com
-	studioMID Illustration read this script without running it.	studioMID Illustration این اسکریپت را بدون اجرا کردن آن خواند.
-@msg	studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	studioMID Illustration حداکثر {ASE_MAX_ENTRIES} رنگ و گروه را از یک فایل تبادل نمونه‌رنگ می‌خواند و این کتابخانه {entries} مورد دارد
-	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	studioMID Illustration این انتخاب را نگه می‌دارد، اما «رونوشت» و «برش» هنوز از قالب کلیپ‌بورد برداری قدیمی استفاده نمی‌کنند.
-	studioMID Illustration {release} and later (version {n})	studioMID Illustration {release} و بالاتر (نسخهٔ {n})
-@msg	studioMID Illustration's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	پوشهٔ قلم‌های studioMID Illustration اینجا تنظیم نشده است: برنامهٔ دسکتاپ و vectorcraft-cli آن را تنظیم می‌کنند
+	MID Canvas	MID Canvas
+	MID Canvas Coated CMYK (FOGRA51)	MID Canvas CMYK روکش‌دار (FOGRA51)
+	MID Canvas Default	پیش‌فرض MID Canvas
+	MID Canvas Defaults	پیش‌فرض‌های MID Canvas
+	MID Canvas Generic CMYK (SWOP-like)	MID Canvas CMYK عمومی (شبیه SWOP)
+	MID Canvas Help…	راهنمای MID Canvas…
+	MID Canvas Swatches (.vcswatches)	نمونه‌رنگ‌های MID Canvas (.vcswatches)
+file-filter	MID Canvas Template	قالب MID Canvas
+	MID Canvas Title Bar on Every Desktop	نوار عنوان MID Canvas در همهٔ میزکارها
+	MID Canvas Uncoated CMYK (FOGRA52)	MID Canvas CMYK بدون روکش (FOGRA52)
+	MID Canvas Updates	به‌روزرسانی‌های MID Canvas
+	MID Canvas copies the fonts to {folder}.	MID Canvas قلم‌ها را در {folder} رونوشت می‌کند.
+	MID Canvas didn't quit normally last time. These documents had unsaved changes:	MID Canvas دفعهٔ قبل به‌طور عادی بسته نشد. این سندها تغییرات ذخیره‌نشده داشتند:
+	MID Canvas documents: one locked object, updated when the file changes.	سندهای MID Canvas: یک شیء قفل‌شده که با تغییر فایل به‌روز می‌شود.
+@msg	MID Canvas doesn't search other apps' or the system's folders: {path}	MID Canvas در پوشه‌های برنامه‌های دیگر یا پوشه‌های سیستم جست‌وجو نمی‌کند: {path}
+@msg	MID Canvas doesn't search the Shared or Public folder in Users: {path}	MID Canvas در پوشهٔ Shared یا Public درون Users جست‌وجو نمی‌کند: {path}
+@msg	MID Canvas failed to start: {e}	MID Canvas راه‌اندازی نشد: {e}
+	MID Canvas files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	فایل‌ها و قالب‌های MID Canvas به‌صورت فشرده ذخیره می‌شوند تا کوچک‌تر باشند، مگر اینکه ذخیره‌سازی چیز دیگری تعیین کند؛ ذخیره‌ها برای نسخه‌هایی که نمی‌توانند فایل‌های فشرده را باز کنند فشرده‌نشده می‌مانند.
+	MID Canvas is in Safe Mode: no plug-ins load or run until it starts normally.	MID Canvas در حالت امن است: تا وقتی به‌طور عادی راه‌اندازی نشود، هیچ افزونه‌ای بارگذاری یا اجرا نمی‌شود.
+	Source code	MID Canvas در GitHub
+	MID Canvas read this script without running it.	MID Canvas این اسکریپت را بدون اجرا کردن آن خواند.
+@msg	MID Canvas reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	MID Canvas حداکثر {ASE_MAX_ENTRIES} رنگ و گروه را از یک فایل تبادل نمونه‌رنگ می‌خواند و این کتابخانه {entries} مورد دارد
+	MID Canvas stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	MID Canvas این انتخاب را نگه می‌دارد، اما «رونوشت» و «برش» هنوز از قالب کلیپ‌بورد برداری قدیمی استفاده نمی‌کنند.
+	MID Canvas {release} and later (version {n})	MID Canvas {release} و بالاتر (نسخهٔ {n})
+@msg	MID Canvas's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	پوشهٔ قلم‌های MID Canvas اینجا تنظیم نشده است: برنامهٔ دسکتاپ و vectorcraft-cli آن را تنظیم می‌کنند
 	Vectors	بردارها
 	Version	نسخه
 	Version {version} — open-source vector illustration in pure Rust.	نسخهٔ {version}: تصویرسازی برداری متن‌باز با Rust خالص.
@@ -7325,7 +7324,7 @@ liquify-tool	Warp	کج‌نمایی
 	Weed Box and Lines…	کادر و خطوط زوائدبرداری…
 	Weight	وزن
 	Weight:	وزن:
-	Welcome to studioMID Illustration	به studioMID Illustration خوش آمدید
+	Welcome to MID Canvas	به MID Canvas خوش آمدید
 	Wet Ink	جوهر خیس
 	What edits in the Transform panel transform: the object, its pattern tiles or both; Default follows Transform Pattern Tiles.	آنچه ویرایش‌ها در پنل تبدیل تبدیل می‌کنند: شیء، کاشی‌های الگوی آن یا هر دو؛ «پیش‌فرض» از «تبدیل کاشی‌های الگو» پیروی می‌کند.
 	Wheel View	نمای چرخه
@@ -7369,7 +7368,7 @@ swatch	White, Black	سفید، سیاه
 	With the Direct Selection tool, the anchor under the pointer is highlighted.	با ابزار انتخاب مستقیم، لنگر زیر اشاره‌گر برجسته می‌شود.
 	With the Selection tool, Cmd/Ctrl-click selects the object under the selected one at the pointer; each further click goes one object deeper.	با ابزار انتخاب، Cmd/Ctrl-کلیک شیء زیر شیء انتخاب‌شده را در محل اشاره‌گر انتخاب می‌کند؛ هر کلیک بعدی یک شیء عمیق‌تر می‌رود.
 	With the Type tool, selecting one character shows a row of its alternate glyphs beside it on the canvas to choose from.	با ابزار متن، انتخاب یک کاراکتر ردیفی از گلیف‌های جایگزین آن را در کنارش روی بوم نشان می‌دهد تا از میان آن‌ها انتخاب کنید.
-	With this on, guides are locked when studioMID Illustration starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	با روشن بودن این گزینه، راهنماها هنگام شروع studioMID Illustration قفل هستند؛ تغییر این گزینه آن‌ها را بی‌درنگ قفل یا باز می‌کند، و نما › راهنماها › قفل کردن راهنماها همچنان قفل را تغییر می‌دهد.
+	With this on, guides are locked when MID Canvas starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	با روشن بودن این گزینه، راهنماها هنگام شروع MID Canvas قفل هستند؛ تغییر این گزینه آن‌ها را بی‌درنگ قفل یا باز می‌کند، و نما › راهنماها › قفل کردن راهنماها همچنان قفل را تغییر می‌دهد.
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	با روشن بودن این گزینه، نگه داشتن Cmd/Ctrl هنگام شروع کشیدن از خط‌کش، راهنمایی فقط روی بوم هنری فعال می‌سازد، یا با ابزار بوم هنری یک راهنمای بوم می‌سازد.
 	Wobble	لرزش
 	Word Gap	فاصلهٔ کلمات
@@ -8081,7 +8080,7 @@ swatch	[Registration]	[ثبت]
 @msg	`{file}` has no art to place	`{file}` طرحی برای قرار دادن ندارد
 @msg	`{file}` has no swatches of its own	`{file}` نمونه‌رنگی از خود ندارد
 @msg	`{file}` is over {_1} MB	`{file}` بیش از {_1} مگابایت است
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` سند studioMID Illustration، PDF یا فایل .ai سازگار با PDF نیست
+@msg	`{file}` isn't a MID Canvas document, a PDF or a PDF-compatible .ai file	`{file}` سند MID Canvas، PDF یا فایل .ai سازگار با PDF نیست
 @msg	`{font}`: `{name}`: a character set keeps at most {CUSTOM_CHARS_MAX} characters	`{font}`: `{name}`: هر مجموعهٔ کاراکتر حداکثر {CUSTOM_CHARS_MAX} کاراکتر نگه می‌دارد
 @msg	`{font}`: `{name}`: characters must be a string	`{font}`: `{name}`: characters باید یک string باشد
 @msg	`{font}`: `{name}`: {e}	`{font}`: `{name}`: {e}
@@ -8089,7 +8088,7 @@ swatch	[Registration]	[ثبت]
 @msg	`{font}`: each character set needs a name	`{font}`: هر مجموعهٔ کاراکتر به نام نیاز دارد
 @msg	`{font}`: unknown key `{k}` in a character set	`{font}`: کلید ناشناختهٔ `{k}` در یک مجموعهٔ کاراکتر
 @msg	`{format}` has no color table: use gif or png8	`{format}` جدول رنگ ندارد: از gif یا png8 استفاده کنید
-@msg	`{f}` belongs to a studioMID Illustration that is running	`{f}` متعلق به یک studioMID Illustration در حال اجراست
+@msg	`{f}` belongs to a MID Canvas that is running	`{f}` متعلق به یک MID Canvas در حال اجراست
 @msg	`{f}` is the copy of a document open now	`{f}` رونوشت سندی است که اکنون باز است
 @msg	`{given}` isn't a library panel (see window.swatchLibrary)	`{given}` پنل کتابخانه نیست (window.swatchLibrary را ببینید)
 @msg	`{id}` has no envelope dialog	`{id}` کادر گفتگوی پاکت اعوجاج ندارد
@@ -8652,7 +8651,7 @@ swatch	[Registration]	[ثبت]
 @msg	an entry is not an object	یک مدخل از نوع object نیست
 @msg	an exporter always gets an export's budget: leave `budget` out	برون‌بر همیشه بودجهٔ برون‌بری را می‌گیرد: `budget` را حذف کنید
 @msg	an exporter declares 1 to {MAX_EXTENSIONS} `extensions`	برون‌بر ۱ تا {MAX_EXTENSIONS} `extensions` اعلام می‌کند
-@msg	an image studioMID Illustration can't read was left out	تصویری که studioMID Illustration نمی‌تواند بخواند کنار گذاشته شد
+@msg	an image MID Canvas can't read was left out	تصویری که MID Canvas نمی‌تواند بخواند کنار گذاشته شد
 @msg	an image could not be written: {e}	نوشتن یک تصویر ممکن نشد: {e}
 @msg	an image couldn't be decoded and is missing from the picture	یک تصویر رمزگشایی نشد و در تصویر نیست
 @msg	an image has no pixels and was left out	یک تصویر پیکسلی ندارد و کنار گذاشته شد
@@ -8848,7 +8847,7 @@ liquify-kind	blends	ترکیب‌ها
 @msg	both sides of an XPath | must select nodes	هر دو طرف | در XPath باید گره‌ها را انتخاب کنند
 @msg	brightness must be dark|mediumDark|mediumLight|light	brightness باید dark|mediumDark|mediumLight|light باشد
 @msg	brush must be a name or null	brush باید یک نام یا null باشد
-@msg	brushes studioMID Illustration can't read yet were left out of the Brushes panel ({_1})	قلم‌موهایی که studioMID Illustration هنوز نمی‌تواند بخواند از پنل قلم‌موها کنار گذاشته شدند ({_1})
+@msg	brushes MID Canvas can't read yet were left out of the Brushes panel ({_1})	قلم‌موهایی که MID Canvas هنوز نمی‌تواند بخواند از پنل قلم‌موها کنار گذاشته شدند ({_1})
 @msg	brushes move only within their type	قلم‌موها فقط در نوع خودشان جابه‌جا می‌شوند
 	built in	داخلی
 @msg	by must be a number	by باید یک عدد باشد
@@ -8867,16 +8866,16 @@ liquify-kind	blends	ترکیب‌ها
 @msg	can't open `{_1}`: not a PDF	نمی‌توان `{_1}` را باز کرد: PDF نیست
 @msg	can't open `{_1}`: {_2}	نمی‌توان `{_1}` را باز کرد: {_2}
 @msg	can't open `{_1}`: {e}	نمی‌توان `{_1}` را باز کرد: {e}
-@msg	can't open `{name}`: not a format studioMID Illustration reads (see document.formats)	نمی‌توان `{name}` را باز کرد: قالبی نیست که studioMID Illustration بخواند (document.formats را ببینید)
+@msg	can't open `{name}`: not a format MID Canvas reads (see document.formats)	نمی‌توان `{name}` را باز کرد: قالبی نیست که MID Canvas بخواند (document.formats را ببینید)
 @msg	can't open “{name}”: {e}	نمی‌توان «{name}» را باز کرد: {e}
 @msg	can't parse shortcut `{c}`	نمی‌توان میان‌بر `{c}` را تجزیه کرد
 @msg	can't parse shortcut `{s}` for `{k}`	نمی‌توان میان‌بر `{s}` را برای `{k}` تجزیه کرد
 @msg	can't parse shortcut `{text}`	نمی‌توان میان‌بر `{text}` را تجزیه کرد
 @msg	can't place `{_1}`: {e}	نمی‌توان `{_1}` را قرار داد: {e}
-@msg	can't place `{name}`: not a format studioMID Illustration reads (see document.formats)	نمی‌توان `{name}` را قرار داد: قالبی نیست که studioMID Illustration بخواند (document.formats را ببینید)
+@msg	can't place `{name}`: not a format MID Canvas reads (see document.formats)	نمی‌توان `{name}` را قرار داد: قالبی نیست که MID Canvas بخواند (document.formats را ببینید)
 @msg	can't read back the written PDF: {e}	نمی‌توان PDF نوشته‌شده را دوباره خواند: {e}
 @msg	can't read this Word document: {why}	نمی‌توان این سند Word را خواند: {why}
-@msg	can't save version {0}: studioMID Illustration writes versions {MIN_VERSION} to {VERSION}	نمی‌توان نسخهٔ {0} را ذخیره کرد: studioMID Illustration نسخه‌های {MIN_VERSION} تا {VERSION} را می‌نویسد
+@msg	can't save version {0}: MID Canvas writes versions {MIN_VERSION} to {VERSION}	نمی‌توان نسخهٔ {0} را ذخیره کرد: MID Canvas نسخه‌های {MIN_VERSION} تا {VERSION} را می‌نویسد
 @msg	can't write .{ext} images	نمی‌توان تصاویر .{ext} را نوشت
 @msg	can't write .{e} images: use .png, .jpg, .gif, .webp, .tif or .bmp	نمی‌توان تصاویر .{e} را نوشت: از .png، .jpg، .gif، .webp، .tif یا .bmp استفاده کنید
 @msg	can't write PDF layers, overprint or invisible text: {why}	نمی‌توان لایه‌های PDF، چاپ رویهم یا متن نامرئی را نوشت: {why}
@@ -8963,8 +8962,8 @@ liquify-kind	blends	ترکیب‌ها
 @msg	colorTable.shifted: `{k}` names a color another key names	colorTable.shifted: `{k}` به رنگی اشاره می‌کند که کلید دیگری هم به آن اشاره می‌کند
 @msg	colorTable.{what}: `{h}` is not a colour such as "#ff8800"	colorTable.{what}: `{h}` رنگی مانند "#ff8800" نیست
 @msg	colorTable.{what}: at most {MAX_TABLE} colours	colorTable.{what}: حداکثر {MAX_TABLE} رنگ
-@msg	colors in CDR color models studioMID Illustration doesn't read were opened as black	رنگ‌هایی در مدل‌های رنگ CDR که studioMID Illustration نمی‌خواند به‌صورت سیاه باز شدند
-@msg	colors in CMX color models studioMID Illustration doesn't read were opened as black	رنگ‌هایی در مدل‌های رنگ CMX که studioMID Illustration نمی‌خواند به‌صورت سیاه باز شدند
+@msg	colors in CDR color models MID Canvas doesn't read were opened as black	رنگ‌هایی در مدل‌های رنگ CDR که MID Canvas نمی‌خواند به‌صورت سیاه باز شدند
+@msg	colors in CMX color models MID Canvas doesn't read were opened as black	رنگ‌هایی در مدل‌های رنگ CMX که MID Canvas نمی‌خواند به‌صورت سیاه باز شدند
 @msg	colour groups can't go into colour groups	گروه‌های رنگ نمی‌توانند درون گروه‌های رنگ قرار گیرند
 @msg	colour, mode and spot apply to solid-colour swatches only	colour، mode و spot فقط بر نمونه‌رنگ‌های رنگ یکدست اعمال می‌شوند
 @msg	column docks a set as a dock column, with no anchor or icon	column یک مجموعه را به‌صورت ستون داک، بدون لنگر یا آیکون، داک می‌کند
@@ -9182,7 +9181,7 @@ liquify-kind	envelopes	پاکت‌های اعوجاج
 @msg	field `{field}` takes true or false, got {value}	فیلد `{field}` مقدار true یا false می‌پذیرد، دریافت شد: {value}
 @msg	file name too long to zip: {_1}	نام فایل برای zip کردن بیش از حد طولانی است: {_1}
 @msg	file name too long to zip: {name}	نام فایل برای zip کردن بیش از حد طولانی است: {name}
-@msg	file version {0} is newer than this studioMID Illustration supports ({VERSION})	نسخهٔ فایل {0} از نسخه‌ای که این studioMID Illustration پشتیبانی می‌کند ({VERSION}) جدیدتر است
+@msg	file version {0} is newer than this MID Canvas supports ({VERSION})	نسخهٔ فایل {0} از نسخه‌ای که این MID Canvas پشتیبانی می‌کند ({VERSION}) جدیدتر است
 @id	file.close	بستن
 @msg	file.info gave no fields	file.info هیچ فیلدی نداد
 @msg	files can't be read here	اینجا نمی‌توان فایل‌ها را خواند
@@ -9474,7 +9473,7 @@ liquify-kind	images	تصاویر
 @msg	is an alert's answer, whose `value` must be "ok"	پاسخ یک alert است که `value` آن باید "ok" باشد
 @msg	is listed twice	دو بار فهرست شده است
 @msg	is longer than 16 KiB	بیش از ۱۶ KiB است
-@msg	is not an image studioMID Illustration reads	تصویری نیست که studioMID Illustration بخواند
+@msg	is not an image MID Canvas reads	تصویری نیست که MID Canvas بخواند
 @msg	it changed or went away while it loaded	هنگام بارگذاری تغییر کرد یا از بین رفت
 @msg	it decompresses to more than {_1} MB	پس از واگشایی بیش از {_1} MB می‌شود
 @msg	it didn't install	نصب نشد
@@ -9492,13 +9491,13 @@ liquify-kind	images	تصاویر
 @msg	it has too many text objects	شیءهای متنی بیش از حد دارد
 @msg	it has too many values in a row	در یک ردیف مقدارهای بیش از حد دارد
 @msg	it has too much text	متن بیش از حد دارد
-@msg	it has {_1}, which studioMID Illustration doesn't read from it yet	{_1} دارد که studioMID Illustration هنوز آن را از این فایل نمی‌خواند
+@msg	it has {_1}, which MID Canvas doesn't read from it yet	{_1} دارد که MID Canvas هنوز آن را از این فایل نمی‌خواند
 @msg	it is larger than {MAX_DICTIONARY_FILE_BYTES} bytes	بزرگ‌تر از {MAX_DICTIONARY_FILE_BYTES} بایت است
 @msg	it is read-only	فقط‌خواندنی است
 @msg	it isn't a file	فایل نیست
 @msg	it names {_1} plates, and at most {MAX_PLATES} are read	{_1} پلیت نام می‌برد و حداکثر {MAX_PLATES} پلیت خوانده می‌شود
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know	از `{at}` استفاده می‌کند که خوانندهٔ PostScript در studioMID Illustration آن را نمی‌شناسد
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know, in {procs}	از `{at}` استفاده می‌کند که خوانندهٔ PostScript در studioMID Illustration آن را نمی‌شناسد، در {procs}
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know	از `{at}` استفاده می‌کند که خوانندهٔ PostScript در MID Canvas آن را نمی‌شناسد
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know, in {procs}	از `{at}` استفاده می‌کند که خوانندهٔ PostScript در MID Canvas آن را نمی‌شناسد، در {procs}
 @msg	items: give a list's items as an array	items: موارد فهرست را به‌صورت array بدهید
 @msg	its 3D effect builds no solid	جلوهٔ سه‌بعدی آن هیچ جسم توپری نمی‌سازد
 @msg	its Windows metafile preview was opened instead, which may simplify the art	به‌جای آن، پیش‌نمایش Windows metafile آن باز شد که ممکن است طرح را ساده کند
@@ -9559,7 +9558,7 @@ liquify-kind	images	تصاویر
 @msg	layers can't be intertwined: select the objects in them	لایه‌ها را نمی‌توان درهم‌تنید: شیءهای درون آن‌ها را انتخاب کنید
 @msg	layers can't be wrap objects	لایه‌ها نمی‌توانند شیء دورپیچ متن باشند
 @msg	layers go only at the top level or in layers, objects in layers and groups	لایه‌ها فقط در سطح بالا یا درون لایه‌ها قرار می‌گیرند و شیءها درون لایه‌ها و گروه‌ها
-@msg	layers in blend modes studioMID Illustration doesn't have ({modes}) were merged with the layers below them	لایه‌هایی با حالت‌های ترکیبی که studioMID Illustration ندارد ({modes}) با لایه‌های زیرشان ادغام شدند
+@msg	layers in blend modes MID Canvas doesn't have ({modes}) were merged with the layers below them	لایه‌هایی با حالت‌های ترکیبی که MID Canvas ندارد ({modes}) با لایه‌های زیرشان ادغام شدند
 @msg	layers must be true or false	layers باید true یا false باشد
 @msg	layers: a linked PSD file is placed as its flat image; leave link out or give link: false	layers: فایل PSD پیوندشده به‌صورت تصویر تخت آن قرار داده می‌شود؛ link را حذف کنید یا link: false بدهید
 @msg	layout must be gridByRow, gridByColumn, row or column	layout باید gridByRow، gridByColumn، row یا column باشد
@@ -9600,7 +9599,7 @@ liquify-kind	images	تصاویر
 @msg	linkPages: `{file}` isn't a PDF or a PDF-compatible .ai file	linkPages: `{file}` یک PDF یا فایل .ai سازگار با PDF نیست
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	تصاویر پیوندشده تا پیدا شدن فایل‌هایشان پیش‌نمایش کم‌وضوحِ ذخیره‌شده در فایل را نشان می‌دهند: آن‌ها را در پنل پیوندها دوباره پیوند دهید
 @msg	linked pictures with no preview in the file show a placeholder until their files are found: relink them in the Links panel	تصاویر پیوندشده‌ای که پیش‌نمایشی در فایل ندارند تا پیدا شدن فایل‌هایشان یک جانگهدار نشان می‌دهند: آن‌ها را در پنل پیوندها دوباره پیوند دهید
-@msg	linked type areas past studioMID Illustration's limits were left out	ناحیه‌های متن پیوندشدهٔ فراتر از حدهای studioMID Illustration کنار گذاشته شدند
+@msg	linked type areas past MID Canvas's limits were left out	ناحیه‌های متن پیوندشدهٔ فراتر از حدهای MID Canvas کنار گذاشته شدند
 @msg	loading profiles from disk isn't available in the browser	بارگذاری نمایه‌ها از دیسک در مرورگر در دسترس نیست
 @msg	localize: the first argument must be a localization object or a string	localize: آرگومان اول باید یک شیء بومی‌سازی یا یک رشته باشد
 	lowercase	حروف کوچک
@@ -10122,9 +10121,9 @@ liquify-kind	meshes	مش‌ها
 @msg	not a PICT file	فایل PICT نیست
 @msg	not a PSD file	فایل PSD نیست
 @msg	not a RegExp object	شیء RegExp نیست
-@msg	not a studioMID Illustration file: {0}	فایل studioMID Illustration نیست: {0}
-@msg	not a studioMID Illustration proof setup file	فایل تنظیم نمونهٔ چاپی studioMID Illustration نیست
-@msg	not a studioMID Illustration shortcut set (missing `overrides`)	مجموعهٔ میان‌بر studioMID Illustration نیست (`overrides` وجود ندارد)
+@msg	not a MID Canvas file: {0}	فایل MID Canvas نیست: {0}
+@msg	not a MID Canvas proof setup file	فایل تنظیم نمونهٔ چاپی MID Canvas نیست
+@msg	not a MID Canvas shortcut set (missing `overrides`)	مجموعهٔ میان‌بر MID Canvas نیست (`overrides` وجود ندارد)
 @msg	not a WebAssembly binary (missing \\0asm header)	فایل دودویی WebAssembly نیست (سرآیند \\0asm وجود ندارد)
 @msg	not a Word document: its WordDocument stream doesn't start with a file information block	سند Word نیست: جریان WordDocument آن با بلوک اطلاعات فایل شروع نمی‌شود
 @msg	not a Word document: its compound file has no WordDocument stream	سند Word نیست: فایل مرکب آن جریان WordDocument ندارد
@@ -10177,7 +10176,7 @@ liquify-kind	meshes	مش‌ها
 @msg	not an action set: the text doesn't start with /version and a number	مجموعهٔ کنش نیست: متن با /version و یک عدد شروع نمی‌شود
 @msg	not an export presets file (format `{_1}`)	فایل پیش‌تنظیم‌های برون‌بری نیست (قالب `{_1}`)
 @msg	not an export presets file: {e}	فایل پیش‌تنظیم‌های برون‌بری نیست: {e}
-@msg	not an image studioMID Illustration reads (see document.formats)	تصویری نیست که studioMID Illustration بخواند (document.formats را ببینید)
+@msg	not an image MID Canvas reads (see document.formats)	تصویری نیست که MID Canvas بخواند (document.formats را ببینید)
 @msg	not area type (text in a frame) outside perspective	متن ناحیه‌ای (متن در قاب) بیرون از پرسپکتیو نیست
 @msg	not editing an opacity mask	در حال ویرایش ماسک کدری نیستید
 @msg	not found	یافت نشد
@@ -10868,8 +10867,8 @@ liquify-kind	symbols	نمادها
 @msg	the Word document has too much text to place as type (at most {_1} MB)	سند Word متن بیش از حدی برای قرار دادن به‌صورت متن دارد (حداکثر {_1} MB)
 @msg	the Word document is encrypted or protected with a password; save it without one to place it	سند Word رمزگذاری شده یا با گذرواژه محافظت شده است؛ برای قرار دادن، آن را بدون گذرواژه ذخیره کنید
 @msg	the Word document is too large to place (its {name} stream holds more than {_1} MB)	سند Word برای قرار دادن بیش از حد بزرگ است (جریان {name} آن بیش از {_1} MB دارد)
-@msg	the Word document was last saved with fast save, which studioMID Illustration doesn't read; save it again with fast save turned off	سند Word آخرین بار با ذخیرهٔ سریع ذخیره شده است که studioMID Illustration آن را نمی‌خواند؛ آن را با ذخیرهٔ سریعِ خاموش دوباره ذخیره کنید
-@msg	the Word document was saved by Word 6.0 or Word 95, which studioMID Illustration doesn't read; save it as a Word 97-2003 document	سند Word با Word 6.0 یا Word 95 ذخیره شده است که studioMID Illustration آن را نمی‌خواند؛ آن را به‌صورت سند Word 97-2003 ذخیره کنید
+@msg	the Word document was last saved with fast save, which MID Canvas doesn't read; save it again with fast save turned off	سند Word آخرین بار با ذخیرهٔ سریع ذخیره شده است که MID Canvas آن را نمی‌خواند؛ آن را با ذخیرهٔ سریعِ خاموش دوباره ذخیره کنید
+@msg	the Word document was saved by Word 6.0 or Word 95, which MID Canvas doesn't read; save it as a Word 97-2003 document	سند Word با Word 6.0 یا Word 95 ذخیره شده است که MID Canvas آن را نمی‌خواند؛ آن را به‌صورت سند Word 97-2003 ذخیره کنید
 @msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place	متن سند Word از بیش از {MAX_PIECES} تکه تشکیل شده است که برای قرار دادن بیش از حد است
 @msg	the XML operation needs an XML or XMLList value	عملیات XML به مقدار XML یا XMLList نیاز دارد
 @msg	the XPath expression does not evaluate to a node-set	عبارت XPath به یک node-set ارزیابی نمی‌شود
@@ -10890,7 +10889,7 @@ liquify-kind	symbols	نمادها
 @msg	the action set file can't be read in full	فایل مجموعهٔ کنش را نمی‌توان کامل خواند
 @msg	the action set file holds more than 1,000 actions	فایل مجموعهٔ کنش بیش از ۱٬۰۰۰ کنش دارد
 @msg	the action set file is larger than 8 MiB	فایل مجموعهٔ کنش بزرگ‌تر از ۸ MiB است
-@msg	the action set file needs a later version of studioMID Illustration	فایل مجموعهٔ کنش به نسخهٔ جدیدتری از studioMID Illustration نیاز دارد
+@msg	the action set file needs a later version of MID Canvas	فایل مجموعهٔ کنش به نسخهٔ جدیدتری از MID Canvas نیاز دارد
 @msg	the action set ids are not a list	شناسه‌های مجموعهٔ کنش فهرست نیستند
 @msg	the action set names are not a list	نام‌های مجموعهٔ کنش فهرست نیستند
 @msg	the action set would be larger than 8 MiB	مجموعهٔ کنش بزرگ‌تر از ۸ MiB می‌شد
@@ -10945,7 +10944,7 @@ liquify-kind	symbols	نمادها
 @msg	the command made no object	فرمان هیچ شیئی نساخت
 @msg	the composite fonts make a file larger than 4 MB, which Import can't read; export fewer of them	قلم‌های ترکیبی فایلی بزرگ‌تر از ۴ MB می‌سازند که «درون‌ریزی» نمی‌تواند آن را بخواند؛ تعداد کمتری از آن‌ها را برون‌بری کنید
 @msg	the compound shape is too complex to expand	شکل مرکب برای گسترش بیش از حد پیچیده است
-@msg	the compressed file unpacks to more than studioMID Illustration reads ({_1} MB of document, {_2} MB per image)	فایل فشرده به بیش از آنچه studioMID Illustration می‌خواند باز می‌شود ({_1} MB سند، {_2} MB برای هر تصویر)
+@msg	the compressed file unpacks to more than MID Canvas reads ({_1} MB of document, {_2} MB per image)	فایل فشرده به بیش از آنچه MID Canvas می‌خواند باز می‌شود ({_1} MB سند، {_2} MB برای هر تصویر)
 @msg	the compressed file unpacks to more than {_1} MB	فایل فشرده به بیش از {_1} MB باز می‌شود
 @msg	the container of the listed objects is gone	نگه‌دارندهٔ اشیای فهرست‌شده دیگر وجود ندارد
 @msg	the control {_1} cannot be clicked	روی کنترل {_1} نمی‌توان کلیک کرد
@@ -11027,7 +11026,7 @@ liquify-kind	symbols	نمادها
 @msg	the export region is not finite	ناحیهٔ برون‌بری متناهی نیست
 @msg	the export returned unreadable data	برون‌بری دادهٔ ناخوانا برگرداند
 @msg	the export wrote no file	برون‌بری هیچ فایلی ننوشت
-@msg	the file has no version studioMID Illustration reads	فایل نسخه‌ای ندارد که studioMID Illustration بخواند
+@msg	the file has no version MID Canvas reads	فایل نسخه‌ای ندارد که MID Canvas بخواند
 @msg	the file has {count} slices, more than the {MAX_SLICES} read	فایل {count} برش دارد، بیش از {MAX_SLICES} برشی که خوانده می‌شود
 @msg	the file holds more than {COMPOSITE_FONTS_MAX} composite fonts	فایل بیش از {COMPOSITE_FONTS_MAX} قلم ترکیبی دارد
 @msg	the file holds no `variableSets` element	فایل هیچ عنصر `variableSets` ندارد
@@ -11046,14 +11045,14 @@ liquify-kind	symbols	نمادها
 @msg	the file is no longer loaded	فایل دیگر بارگذاری‌شده نیست
 @msg	the file is not an XMP metadata template	فایل یک قالب فرادادهٔ XMP نیست
 @msg	the file is too large	فایل بیش از حد بزرگ است
-@msg	the file is version {n}, made by a newer studioMID Illustration	فایل نسخهٔ {n} است و با studioMID Illustration جدیدتری ساخته شده است
+@msg	the file is version {n}, made by a newer MID Canvas	فایل نسخهٔ {n} است و با MID Canvas جدیدتری ساخته شده است
 @msg	the file isn't valid SVG: {e}	فایل SVG معتبر نیست: {e}
 @msg	the file names no device to simulate	فایل هیچ دستگاهی را برای شبیه‌سازی نام نمی‌برد
 @msg	the file names no plate	فایل هیچ صفحهٔ تفکیک رنگی را نام نمی‌برد
 @msg	the file names no rendering intent	فایل هیچ هدف رندری را نام نمی‌برد
 @msg	the file stopped being read (please report this bug)	خواندن فایل متوقف شد (لطفاً این اشکال را گزارش دهید)
 @msg	the file was read up to an error ({why}): what follows it was left out	فایل تا یک خطا ({why}) خوانده شد: آنچه پس از آن می‌آید کنار گذاشته شد
-@msg	the file was saved by a newer version of studioMID Illustration (version {v})	فایل با نسخهٔ جدیدتری از studioMID Illustration (نسخهٔ {v}) ذخیره شده است
+@msg	the file was saved by a newer version of MID Canvas (version {v})	فایل با نسخهٔ جدیدتری از MID Canvas (نسخهٔ {v}) ذخیره شده است
 @msg	the file was updated or encrypted already	فایل از قبل به‌روزرسانی یا رمزگذاری شده است
 @msg	the file would be larger than {_1} MiB: export fewer with `names`	فایل بزرگ‌تر از {_1} MiB می‌شود: با `names` موارد کمتری را برون‌بری کنید
 @msg	the file's layers weren't read ({_1}): it comes in as its page, in one layer	لایه‌های فایل خوانده نشدند ({_1}): فایل به‌صورت صفحهٔ خود، در یک لایه وارد می‌شود
@@ -11062,7 +11061,7 @@ liquify-kind	symbols	نمادها
 @msg	the file's variable bindings weren't all read (bindings skipped: {_1}): those objects aren't bound to their variables	همهٔ پیوندهای متغیر فایل خوانده نشدند (پیوندهای ردشده: {_1}): آن اشیا به متغیرهایشان پیوند ندارند
 @msg	the file's variable library couldn't be read: the Variables panel doesn't list it	کتابخانهٔ متغیرهای فایل خوانده نشد: پنل متغیرها آن را فهرست نمی‌کند
 @msg	the file's variable library was partly read (entries skipped: {_1}): the Variables panel lists the rest	کتابخانهٔ متغیرهای فایل تا حدی خوانده شد (ورودی‌های ردشده: {_1}): پنل متغیرها بقیه را فهرست می‌کند
-@msg	the file's version {v} is newer than this version of studioMID Illustration reads ({TRACE_PRESET_VERSION})	نسخهٔ {v} فایل جدیدتر از نسخه‌ای است که این نسخهٔ studioMID Illustration می‌خواند ({TRACE_PRESET_VERSION})
+@msg	the file's version {v} is newer than this version of MID Canvas reads ({TRACE_PRESET_VERSION})	نسخهٔ {v} فایل جدیدتر از نسخه‌ای است که این نسخهٔ MID Canvas می‌خواند ({TRACE_PRESET_VERSION})
 @msg	the file's {added} new presets would make more than {TRACE_PRESET_MAX_COUNT} saved tracing presets: delete some first	{added} پیش‌تنظیم جدید فایل، شمار پیش‌تنظیم‌های ردیابی ذخیره‌شده را به بیش از {TRACE_PRESET_MAX_COUNT} می‌رساند: ابتدا چند پیش‌تنظیم را حذف کنید
 @msg	the files come to more than 1 GB: add fewer at a time	حجم فایل‌ها بیش از ۱ GB می‌شود: هر بار تعداد کمتری اضافه کنید
 @msg	the first argument of DataView must be an ArrayBuffer	آرگومان اول DataView باید یک ArrayBuffer باشد
@@ -11611,7 +11610,7 @@ liquify-kind	type	متن
 diagnostics	ui	رابط کاربری
 @msg	ui.character.set needs value	ui.character.set به value نیاز دارد
 @msg	ui.character.{action} needs {name}	ui.character.{action} به {name} نیاز دارد
-@msg	ui.dock `{operation}` is not available in studioMID Illustration	ui.dock `{operation}` در studioMID Illustration در دسترس نیست
+@msg	ui.dock `{operation}` is not available in MID Canvas	ui.dock `{operation}` در MID Canvas در دسترس نیست
 @msg	ui.glyphs.glyphForm needs a form	ui.glyphs.glyphForm به یک شکل نیاز دارد
 @msg	ui.glyphs.show needs a category	ui.glyphs.show به یک دسته نیاز دارد
 @msg	unexpected host trap	تلهٔ غیرمنتظرهٔ میزبان
@@ -12186,7 +12185,7 @@ variable-list-two	{0}, {1}	{0}، {1}
 @plural	{n} item|{n} items	{n} مورد|{n} مورد
 @msg	{n} layers clipped to fill layers that weren't drawn were left out	{n} لایهٔ بریده‌شده به لایه‌های پُرکننده‌ای که رسم نشدند کنار گذاشته شدند
 @msg	{n} layers clipped to the layer below came in unclipped: the merge needs more memory than allowed	{n} لایهٔ بریده‌شده به لایهٔ زیرین بدون برش وارد شدند: ادغام به حافظهٔ بیشتری از حد مجاز نیاز دارد
-@msg	{n} layers in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	{n} لایه با حالت‌های ترکیبی‌ای که studioMID Illustration ندارد به صورت عادی وارد شدند: ادغام به حافظهٔ بیشتری از حد مجاز نیاز دارد
+@msg	{n} layers in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	{n} لایه با حالت‌های ترکیبی‌ای که MID Canvas ندارد به صورت عادی وارد شدند: ادغام به حافظهٔ بیشتری از حد مجاز نیاز دارد
 @msg	{n} layers were left out (hidden layers and the layers clipped to them)	{n} لایه کنار گذاشته شدند (لایه‌های پنهان و لایه‌های بریده‌شده به آن‌ها)
 @plural	{n} line cut|{n} lines cut	{n} خط برش خورد|{n} خط برش خورد
 @msgplural	{n} linked file can't be read here: its preview shows|{n} linked files can't be read here: their previews show	{n} فایل پیوندشده اینجا خوانده نمی‌شود: پیش‌نمایش آن نشان داده می‌شود|{n} فایل پیوندشده اینجا خوانده نمی‌شوند: پیش‌نمایش آن‌ها نشان داده می‌شود

@@ -7,7 +7,7 @@
 //! (`edit.replaceMatch`), Replace & Find changes it and goes to the next, and Replace All changes
 //! every match (`edit.findReplace`). Each Replace is one undo step, and so is Replace All.
 //!
-//! These rules are studioMID Illustration's own. A match is shown under the fields in its line of text with its
+//! These rules are MID Canvas's own. A match is shown under the fields in its line of text with its
 //! place among the matches, and its type object is selected, unless it is on a hidden or locked
 //! layer. Replace and Replace & Find wait for a match that Find Next reached with the Find text and
 //! the options as they are now. Edit › Find Next goes on from the last search while the dialog is

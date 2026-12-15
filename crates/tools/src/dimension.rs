@@ -146,7 +146,7 @@ pub struct DimensionTool {
 }
 
 /// What a linear dimension between `a` and `b` measures with the pointer at `p` while it is
-/// placed (studioMID Illustration's own rule). Beside the points, where the nearest point of the line
+/// placed (MID Canvas's own rule). Beside the points, where the nearest point of the line
 /// through them lies between them, the dimension is aligned: it measures the distance between
 /// them. Past either point it measures along an axis. The line through the points and the
 /// perpendicular at that point bound a quarter on each side; the pointer's quarter holds either
@@ -184,7 +184,7 @@ fn extent_box([(left, right), (top, bottom)]: [(Point, Point); 2]) -> Rect {
 }
 
 /// What a dimension of a whole path whose outermost points span `b` ([`extent_box`]) measures
-/// with the pointer at `p` while it is placed (studioMID Illustration's own rule): above or below the box,
+/// with the pointer at `p` while it is placed (MID Canvas's own rule): above or below the box,
 /// the path's width (horizontal); to the left or right of it, its height (vertical); past a
 /// corner, the side the pointer is farther out on. Inside the box, or as far out on both sides,
 /// it keeps `current`. A path with no height gives its width, and one with no width its height.
@@ -583,7 +583,7 @@ fn preview_snap(cx: &ToolContext, p: Point, cache: &mut PreviewBoxes) -> Preview
 }
 
 /// The anchor a pick at `p` lands on instead of `corner`, given `anchor`, the nearest anchor
-/// within reach; `None` when the corner takes it (studioMID Illustration's own rule). The corner takes the
+/// within reach; `None` when the corner takes it (MID Canvas's own rule). The corner takes the
 /// pick from the anchors of the path holding it at the same corner of the object's geometric
 /// bounds, which sit on the stroke's centerline. An anchor right on the corner takes it, and so
 /// does the nearest other anchor, of this object or of other art, when it is nearer the pointer

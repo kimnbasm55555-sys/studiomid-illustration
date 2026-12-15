@@ -14,7 +14,7 @@
 # Brazilian Portuguese computing vocabulary (arquivo, camada, caminho, preenchimento, traçado,
 # pincel, amostra, prancheta ...), following common desktop-software conventions (commands
 # in the infinitive, menus as nouns); no proprietary localisation resource, string table or product
-# UI was consulted or copied; add entries the same way. Product and technology names (studioMID Illustration,
+# UI was consulted or copied; add entries the same way. Product and technology names (MID Canvas,
 # ArtCraft, SVG, OpenType, CMYK, Lab ...) stay in Latin letters; the trailing "…" of dialog
 # commands is kept.
 #
@@ -113,7 +113,7 @@
 	A lower value follows the stroke closely; a higher one gives fewer points and smoother curves.	Um valor menor segue o traço de perto; um valor maior gera menos pontos e curvas mais suaves.
 	A new preset starting from the selected one	Um novo predefinido a partir do selecionado
 	A saved copy of the selected preset	Uma cópia salva do predefinido selecionado
-	About studioMID Illustration	Sobre o studioMID Illustration
+	About MID Canvas	Sobre o MID Canvas
 	Absolute Position	Posição Absoluta
 	Accurate	Preciso
 	Abutting	Contíguo
@@ -218,7 +218,7 @@ antiAlias	Sharp	Nítido
 	Appearance Panel	Painel Aparência
 	Appearance of Black	Aparência do Preto
 	Appearance panel	Painel de Aparência
-	Applies the next time studioMID Illustration starts.	Aplica na próxima inicialização do studioMID Illustration.
+	Applies the next time MID Canvas starts.	Aplica na próxima inicialização do MID Canvas.
 	Applies when the linked file is relinked or updated.	Aplica quando o arquivo vinculado é revinculado ou atualizado.
 	Apply Brush	Aplicar Pincel
 	Apply Character Style	Aplicar Estilo de Caractere
@@ -417,7 +417,7 @@ antiAlias	Sharp	Nítido
 	Check Script	Verificar Script
 	Check Script…	Verificar Script…
 	Copy Report	Copiar Relatório
-	studioMID Illustration read this script without running it.	O studioMID Illustration leu este script sem executá-lo.
+	MID Canvas read this script without running it.	O MID Canvas leu este script sem executá-lo.
 	Needs nothing beyond plain JavaScript	Precisa apenas de JavaScript simples
 	Needs the script language's own objects or directives	Precisa de objetos ou diretivas próprios da linguagem do script
 	Needs the document model	Precisa do modelo de documento
@@ -2519,7 +2519,7 @@ digits	Malayalam	Malaiala
 	Quarter Space	Espaço de Quarto
 	Quick Actions	Ações Rápidas
 	Quickly start a new file	Começar rapidamente um novo arquivo
-	Quit studioMID Illustration	Sair do studioMID Illustration
+	Quit MID Canvas	Sair do MID Canvas
 	RECENT	RECENTES
 	RGB Color	Cor RGB
 	Radar Graph Tool	Ferramenta Gráfico de Radar
@@ -2650,7 +2650,7 @@ digits	Malayalam	Malaiala
 @plural	{n} folder or file couldn't be read|{n} folders or files couldn't be read	{n} pasta ou arquivo não pôde ser lido|{n} pastas ou arquivos não puderam ser lidos
 	The search stopped at its limit: search a smaller folder.	A pesquisa parou no limite: pesquise uma pasta menor.
 	Copy only fonts you own or are licensed to install.	Copie apenas fontes que sejam suas ou que você tenha licença para instalar.
-	studioMID Illustration copies the fonts to {folder}.	O studioMID Illustration copia as fontes para {folder}.
+	MID Canvas copies the fonts to {folder}.	O MID Canvas copia as fontes para {folder}.
 	Registered Trademark Symbol	Símbolo de Marca Registrada
 	Registry name:	Nome do registro:
 	Release	Liberar
@@ -2859,11 +2859,11 @@ digits	Malayalam	Malaiala
 	Snaps drawing, moving and scaling to the grid's subdivisions, even while the grid is hidden; while it is on, Snap to Pixel does not apply.	Ajusta o desenho, o movimento e a escala às subdivisões da grade, mesmo com a grade oculta; enquanto está ativado, Ajustar ao Pixel não se aplica.
 	The color of guides that are not selected; an artboard with a Guide Label draws its own guides in the label's color instead.	A cor das guias não selecionadas; uma prancheta com Rótulo das Guias desenha as próprias guias na cor do rótulo.
 	Draws guides as solid lines or as dots, including the guides already in the document.	Desenha as guias como linhas contínuas ou como pontos, inclusive as guias que já estão no documento.
-	With this on, guides are locked when studioMID Illustration starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Com esta opção ativada, as guias ficam bloqueadas quando o studioMID Illustration inicia; mudar a opção as bloqueia ou desbloqueia na hora, e Exibir › Guias › Bloquear Guias continua mudando o bloqueio.
+	With this on, guides are locked when MID Canvas starts; changing this option locks or unlocks them at once, and View › Guides › Lock Guides still changes the lock.	Com esta opção ativada, as guias ficam bloqueadas quando o MID Canvas inicia; mudar a opção as bloqueia ou desbloqueia na hora, e Exibir › Guias › Bloquear Guias continua mudando o bloqueio.
 	With this on, holding Cmd/Ctrl as you start dragging from a ruler makes a guide on the active artboard only, or a canvas guide with the Artboard tool.	Com esta opção ativada, manter Cmd/Ctrl pressionado ao começar a arrastar de uma régua cria uma guia só na prancheta ativa, ou uma guia de toda a tela de pintura com a ferramenta Mesa de Trabalho.
 	The color of the grid; the lines between major gridlines are drawn in a fainter shade of it.	A cor da grade; as linhas entre as linhas principais são desenhadas em um tom mais claro dessa cor.
 	Draws the grid as lines, or as dots along the major gridlines at each subdivision.	Desenha a grade como linhas, ou como pontos ao longo das linhas principais em cada subdivisão.
-	The distance between major gridlines, in every open document and in new ones; a studioMID Illustration document opens with the grid it was saved with.	A distância entre as linhas principais da grade, em todos os documentos abertos e nos novos; um documento do studioMID Illustration abre com a grade com que foi salvo.
+	The distance between major gridlines, in every open document and in new ones; a MID Canvas document opens with the grid it was saved with.	A distância entre as linhas principais da grade, em todos os documentos abertos e nos novos; um documento do MID Canvas abre com a grade com que foi salvo.
 	How many parts each major grid square is divided into; Snap to Grid snaps to these parts, even when the zoom hides their lines.	Em quantas partes cada quadrado principal da grade é dividido; Ajustar à Grade ajusta a essas partes, mesmo quando o zoom esconde as linhas delas.
 	Draws the grid behind the artwork; off, the grid is drawn over it.	Desenha a grade atrás da arte; desativada, a grade é desenhada sobre ela.
 	In Pixel Preview at 600% zoom or more, the active view shows a line at the edge of every document pixel over the artwork.	Na Visualização de Pixels com zoom de 600% ou mais, a exibição ativa mostra sobre a arte uma linha na borda de cada pixel do documento.
@@ -2895,8 +2895,8 @@ digits	Malayalam	Malaiala
 	On the desktop, the .wasm plug-ins in this folder load at startup and when you click OK with a new folder here, except in Safe Mode; the web version does not load them.	Na versão para desktop, os plug-ins .wasm desta pasta são carregados ao iniciar e quando você clica em OK com uma nova pasta aqui, exceto no Modo de Segurança; a versão web não os carrega.
 	Normal keeps each plug-in's own limits; with Large, a plug-in filter or command may run at least 250 million instructions besides those for its input. The time limit stays the same.	Normal mantém os limites próprios de cada plug-in; com Grande, um filtro ou comando de plug-in pode executar pelo menos 250 milhões de instruções além das de sua entrada. O limite de tempo continua o mesmo.
 	How many instructions each run of a plug-in object filter may use; Large allows more than Normal with the same 60-second limit. Heavy filters keep their own budget.	Quantas instruções cada execução de um filtro de objetos de um plug-in pode usar; Grande permite mais que Normal com o mesmo limite de 60 segundos. Filtros pesados mantêm seu próprio orçamento.
-	The first scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	A primeira opção de disco de cópia: Startup, None ou o caminho de uma pasta; o studioMID Illustration a armazena, mas ainda não usa discos de cópia.
-	The second scratch disk choice: Startup, None or a folder path; studioMID Illustration stores it but does not use scratch disks yet.	A segunda opção de disco de cópia: Startup, None ou o caminho de uma pasta; o studioMID Illustration a armazena, mas ainda não usa discos de cópia.
+	The first scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	A primeira opção de disco de cópia: Startup, None ou o caminho de uma pasta; o MID Canvas a armazena, mas ainda não usa discos de cópia.
+	The second scratch disk choice: Startup, None or a folder path; MID Canvas stores it but does not use scratch disks yet.	A segunda opção de disco de cópia: Startup, None ou o caminho de uma pasta; o MID Canvas a armazena, mas ainda não usa discos de cópia.
 	How light or dark the interface is.	O quanto a interface é clara ou escura.
 	The set of colors the interface is drawn in.	O conjunto de cores em que a interface é desenhada.
 	The color of controls that are on, chosen or focused; the menu is dimmed while the Color Scheme has an accent of its own.	A cor dos controles ativados, escolhidos ou com foco; o menu fica esmaecido enquanto o Esquema de cores tiver uma cor de destaque própria.
@@ -2905,10 +2905,10 @@ digits	Malayalam	Malaiala
 	Shows each tool group's name above its tools in the toolbar; off, the groups follow one another with nothing between them.	Mostra o nome de cada grupo de ferramentas acima das ferramentas dele na barra de ferramentas; desativado, os grupos seguem um após o outro sem nada entre eles.
 	From now on, documents you open or create open as tabs; off, each opens in a floating window. Documents already open stay where they are.	De agora em diante, os documentos que você abre ou cria abrem como guias; desativado, cada um abre em uma janela flutuante. Documentos já abertos ficam onde estão.
 	Makes the document tabs taller and their names larger.	Deixa as guias dos documentos mais altas e os nomes delas maiores.
-	From the next start, the system draws the window's title bar where studioMID Illustration would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	A partir da próxima inicialização, o sistema desenha a barra de título da janela onde, de outra forma, o studioMID Illustration desenharia a sua própria; no Linux e nos BSDs, a variável VECTORCRAFT_TITLEBAR tem prioridade.
-	From the next start, studioMID Illustration draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	A partir da próxima inicialização, o studioMID Illustration desenha a barra de título da janela mesmo onde a área de trabalho a desenharia, a menos que Barra de título do sistema esteja ativada ou a variável VECTORCRAFT_TITLEBAR a escolha.
+	From the next start, the system draws the window's title bar where MID Canvas would otherwise draw its own; on Linux and the BSDs, the VECTORCRAFT_TITLEBAR variable takes precedence.	A partir da próxima inicialização, o sistema desenha a barra de título da janela onde, de outra forma, o MID Canvas desenharia a sua própria; no Linux e nos BSDs, a variável VECTORCRAFT_TITLEBAR tem prioridade.
+	From the next start, MID Canvas draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	A partir da próxima inicialização, o MID Canvas desenha a barra de título da janela mesmo onde a área de trabalho a desenharia, a menos que Barra de título do sistema esteja ativada ou a variável VECTORCRAFT_TITLEBAR a escolha.
 	Makes the interface larger or smaller; art on the canvas keeps its size at the same zoom.	Aumenta ou diminui a interface; a arte na tela mantém o tamanho com o mesmo zoom.
-	The tool pointers studioMID Illustration draws grow and shrink with UI Scaling; off, they keep their size.	Os ponteiros de ferramenta que o studioMID Illustration desenha crescem e diminuem com a Escala da Interface; desativado, mantêm o tamanho.
+	The tool pointers MID Canvas draws grow and shrink with UI Scaling; off, they keep their size.	Os ponteiros de ferramenta que o MID Canvas desenha crescem e diminuem com a Escala da Interface; desativado, mantêm o tamanho.
 	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	O idioma da interface; Automático usa o idioma do sistema. A caixa de diálogo troca de idioma assim que você escolhe um.
 	Animated Zoom works only while this is on; off, Animated Zoom is dimmed and zooming does not animate.	O Zoom Animado só funciona enquanto isto está ativado; desativado, o Zoom Animado fica esmaecido e o zoom não é animado.
 	The wheel's zoom glides in, and the Zoom tool zooms as you drag sideways or hold it down; off, the Zoom tool zooms to the area you drag across.	O zoom com a roda desliza suavemente, e a Ferramenta Zoom amplia enquanto você arrasta para o lado ou a mantém pressionada; desativado, a Ferramenta Zoom amplia a área que você arrasta.
@@ -2918,7 +2918,7 @@ digits	Malayalam	Malaiala
 	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.	A partir da próxima inicialização, a janela mostra os quadros sem esperar a tela atualizar, no máximo 240 por segundo; desativado, a tela dita o ritmo. Um modo de apresentação definido na inicialização tem prioridade.
 	The most undo steps each document keeps; lowering it drops the oldest steps when you click OK. Steps can also go sooner when they use too much memory.	O número máximo de etapas de desfazer que cada documento guarda; um número menor remove as etapas mais antigas quando você clica em OK. Etapas também podem sair antes quando usam memória demais.
 	Shows the artwork changing while you drag; off, outlines follow the drag and the artwork changes when you release. A ruler guide always moves as you drag.	Mostra a arte mudando enquanto você arrasta; desativado, contornos seguem o arraste e a arte muda quando você solta. Uma guia de régua sempre se move enquanto você arrasta.
-	How many worker threads draw the artwork; -1 uses one fewer than the cores studioMID Illustration may use, at most 8, and 0 uses none. The web version always uses none.	Quantas threads de trabalho desenham a arte; -1 usa uma a menos que os núcleos que o studioMID Illustration pode usar, no máximo 8, e 0 nenhuma. A versão web nunca usa nenhuma.
+	How many worker threads draw the artwork; -1 uses one fewer than the cores MID Canvas may use, at most 8, and 0 uses none. The web version always uses none.	Quantas threads de trabalho desenham a arte; -1 usa uma a menos que os núcleos que o MID Canvas pode usar, no máximo 8, e 0 nenhuma. A versão web nunca usa nenhuma.
 	From the next start on a Wayland desktop, X11 (XWayland) opens the window through XWayland; the other choices do so only when a pen is attached.	A partir da próxima inicialização em uma área de trabalho Wayland, X11 (XWayland) abre a janela pelo XWayland; as outras opções fazem isso só quando há uma caneta conectada.
 	From the next start, the desktop version shows frames without waiting for the display's refresh, at most 240 a second; off, the display paces them.	A partir da próxima inicialização, a versão para desktop mostra os quadros sem esperar a atualização do monitor, no máximo 240 por segundo; desativado, o monitor dita o ritmo.
 	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	O orçamento maior quintuplica as instruções básicas de cada execução de um filtro de objeto e mantém a mesma cota por byte de entrada; filtros pesados, efeitos dinâmicos, exportadores e importadores mantêm seus próprios limites.
@@ -2927,24 +2927,24 @@ digits	Malayalam	Malaiala
 	On the desktop, exports to files and packages are written in the background while you keep editing, except 3D exports; off, you wait for them.	Na versão para desktop, exportações para arquivos e pacotes são gravados em segundo plano enquanto você continua editando, exceto exportações 3D; desativado, você espera por eles.
 	Every few minutes, keeps a recovery copy of each document with unsaved changes made since its last copy; off, no timed copies are made.	A cada poucos minutos, mantém uma cópia de recuperação de cada documento com alterações não salvas feitas desde sua última cópia; desativado, nenhuma cópia periódica é feita.
 	How many minutes pass between recovery copies while Automatically Save Recovery Data is on.	Quantos minutos passam entre cópias de recuperação enquanto Salvar Dados de Recuperação Automaticamente está ativado.
-	On the desktop, the folder recovery copies are kept in; leave it blank for studioMID Illustration's own folder. The web version keeps them in the browser.	Na versão para desktop, a pasta onde as cópias de recuperação ficam; deixe em branco para a pasta do próprio studioMID Illustration. A versão web as mantém no navegador.
+	On the desktop, the folder recovery copies are kept in; leave it blank for MID Canvas's own folder. The web version keeps them in the browser.	Na versão para desktop, a pasta onde as cópias de recuperação ficam; deixe em branco para a pasta do próprio MID Canvas. A versão web as mantém no navegador.
 	No timed recovery copies are made of documents with more than 20,000 objects.	Nenhuma cópia de recuperação periódica é feita de documentos com mais de 20.000 objetos.
-	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and studioMID Illustration still remembers up to 30.	Abrir Arquivos Recentes e a tela Início listam no máximo este número de arquivos recentes; 0 não lista nenhum, e o studioMID Illustration continua lembrando até 30.
+	Open Recent Files and the Home screen list at most this many recent files; 0 lists none, and MID Canvas still remembers up to 30.	Abrir Arquivos Recentes e a tela Início listam no máximo este número de arquivos recentes; 0 não lista nenhum, e o MID Canvas continua lembrando até 30.
 	When a document opens, a linked EPS image that shows its saved preview keeps it instead of reading the EPS file again; changed files still follow Update Links.	Ao abrir um documento, uma imagem EPS vinculada que mostra sua visualização salva a mantém em vez de ler o arquivo EPS de novo; arquivos alterados continuam seguindo Atualizar Links.
 	In Pixel Preview, images are drawn smoothed; off, their pixels show with hard edges. Outside Pixel Preview, images are always smoothed.	Em Visualização de Pixels, as imagens são desenhadas suavizadas; desativado, seus pixels aparecem com bordas duras. Fora da Visualização de Pixels, as imagens são sempre suavizadas.
 	PDF Text	Texto do PDF
 	The text of a PDF you open or embed comes in as editable type, or as outlines that look the same on a computer without its fonts.	O texto de um PDF que você abre ou incorpora entra como texto editável ou como contornos que aparecem iguais em um computador sem as fontes dele.
 	Linked pages show the file's own text.	Páginas vinculadas mostram o próprio texto do arquivo.
 	When a linked file changes, Automatically reads it again, Ask When Modified asks you first, and Manually leaves it and shows a note in the status bar.	Quando um arquivo vinculado muda, Automaticamente o lê de novo, Perguntar Quando Modificado pergunta antes, e Manualmente o deixa como está e mostra um aviso na barra de status.
-	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for studioMID Illustration Templates in your documents folder.	Na versão para desktop, a pasta em que Novo a partir de Modelo… e Salvar como Modelo… começam; deixe em branco para studioMID Illustration Templates na sua pasta de documentos.
+	On the desktop, the folder New from Template… and Save as Template… start in; leave it blank for MID Canvas Templates in your documents folder.	Na versão para desktop, a pasta em que Novo a partir de Modelo… e Salvar como Modelo… começam; deixe em branco para MID Canvas Templates na sua pasta de documentos.
 	Edit Original opens a linked file in the system's default app for its type.	Editar Original abre um arquivo vinculado no app padrão do sistema para seu tipo; desativado, uma imagem raster vinculada abre no PhotoCraft quando ele está instalado.
-	A file saved by an older studioMID Illustration version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Um arquivo salvo por uma versão anterior do studioMID Illustration abre com [Converted] após o nome, e Salvar pergunta onde salvá-lo; desativado, Salvar substitui o arquivo.
-	studioMID Illustration files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Arquivos e modelos do studioMID Illustration são salvos compactados, ficando menores, a menos que um salvamento diga o contrário; salvamentos para versões que não abrem arquivos compactados ficam sem compactação.
+	A file saved by an older MID Canvas version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.	Um arquivo salvo por uma versão anterior do MID Canvas abre com [Converted] após o nome, e Salvar pergunta onde salvá-lo; desativado, Salvar substitui o arquivo.
+	MID Canvas files and templates are saved compressed, so they are smaller, unless a save says otherwise; saves for versions that cannot open compressed files stay uncompressed.	Arquivos e modelos do MID Canvas são salvos compactados, ficando menores, a menos que um salvamento diga o contrário; salvamentos para versões que não abrem arquivos compactados ficam sem compactação.
 	Copy and Cut also give other apps SVG code of the art; on the desktop, the code is not copied as text when the art embeds more than 1 MiB of images.	Copiar e Recortar também dão a outros apps o código SVG da arte; no desktop, o código não é copiado como texto quando a arte incorpora mais de 1 MiB de imagens.
 	On Windows, Copy and Cut also give other apps a PDF of the art; the other platforms do not copy a PDF yet.	No Windows, Copiar e Recortar também dão a outros apps um PDF da arte; as outras plataformas ainda não copiam PDF.
-	studioMID Illustration stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	O studioMID Illustration salva esta escolha, mas Copiar e Recortar ainda não usam um formato de área de transferência vetorial legada.
-	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; studioMID Illustration stores the choice but does not use it yet.	Preservar Caminhos ou Preservar Aparência e Sobreimpressões para a área de transferência vetorial legada; o studioMID Illustration salva a escolha, mas ainda não a usa.
-	Keep Formatting keeps the styles of text copied from studioMID Illustration type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Manter Formatação mantém os estilos do texto copiado de um objeto de texto do studioMID Illustration ao colá-lo em um objeto de texto; Manter Texto Simples dá a ele o estilo do local onde é colado.
+	MID Canvas stores this choice, but Copy and Cut do not use a legacy vector clipboard format yet.	O MID Canvas salva esta escolha, mas Copiar e Recortar ainda não usam um formato de área de transferência vetorial legada.
+	Preserve Paths or Preserve Appearance and Overprints for the legacy vector clipboard; MID Canvas stores the choice but does not use it yet.	Preservar Caminhos ou Preservar Aparência e Sobreimpressões para a área de transferência vetorial legada; o MID Canvas salva a escolha, mas ainda não a usa.
+	Keep Formatting keeps the styles of text copied from MID Canvas type when it is pasted into type; Keep Plain Text gives it the style where it lands.	Manter Formatação mantém os estilos do texto copiado de um objeto de texto do MID Canvas ao colá-lo em um objeto de texto; Manter Texto Simples dá a ele o estilo do local onde é colado.
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	Exibir Todos os Pretos como Preto Rico mostra o preto CMYK puro (apenas tinta preta a 100%) como preto RGB na tela; Exibir Todos os Pretos com Precisão o converte pelo espaço CMYK de trabalho.
 	Output All Blacks as Rich Black draws pure CMYK black as RGB black in RGB and grayscale raster exports and Print as Bitmap; it does not change vector exports, CMYK JPEG, TIFF and PSD, or other printing.	Gerar Todos os Pretos como Preto Rico desenha o preto CMYK puro como preto RGB nas exportações raster RGB e em escala de cinza e com Imprimir como Bitmap; não altera exportações vetoriais, JPEG, TIFF e PSD CMYK nem outras impressões.
 	On a touch screen, switches to the Touch workspace; turning this off, or losing the touch screen, goes back to the workspace it switched from.	Em uma tela sensível ao toque, muda para o espaço de trabalho de toque; desativar a opção ou perder a tela sensível ao toque volta ao espaço de trabalho anterior.
@@ -2964,9 +2964,9 @@ digits	Malayalam	Malaiala
 	Revert	Reverter
 	Revert to the saved version of “{name}”?	Reverter para a versão salva de “{name}”?
 	Replace “{name}”, the file this document was opened from?	Substituir “{name}”, o arquivo do qual este documento foi aberto?
-	Opening it left out what studioMID Illustration can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Ao abri-lo, ficou de fora o que o studioMID Illustration ainda não consegue ler ({what}), então substituí-lo perde isso para sempre. Salve com outro nome para mantê-lo.
+	Opening it left out what MID Canvas can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Ao abri-lo, ficou de fora o que o MID Canvas ainda não consegue ler ({what}), então substituí-lo perde isso para sempre. Salve com outro nome para mantê-lo.
 	“{name}” already exists. Replace it?	“{name}” já existe. Substituir?
-	The name in the save panel was “{typed}”; studioMID Illustration added the file type's extension. Replacing the file overwrites its contents.	O nome no painel de salvamento era “{typed}”, e o studioMID Illustration adicionou a extensão do tipo de arquivo. Substituir o arquivo sobrescreve o conteúdo.
+	The name in the save panel was “{typed}”; MID Canvas added the file type's extension. Replacing the file overwrites its contents.	O nome no painel de salvamento era “{typed}”, e o MID Canvas adicionou a extensão do tipo de arquivo. Substituir o arquivo sobrescreve o conteúdo.
 	Revolve…	Revolver…
 	Right Grid:	Grade Direita:
 	Right Indent	Recuo Direito
@@ -3769,10 +3769,10 @@ digits	Malayalam	Malaiala
 	Vector Halftone	Meio-tom Vetorial
 	Vector Halftone…	Meio-tom Vetorial…
 	Vector illustration — fast, open, scriptable.	Ilustração vetorial — rápida, aberta, scriptável.
-	studioMID Illustration Help…	Ajuda do studioMID Illustration…
-	studioMID Illustration didn't quit normally last time. These documents had unsaved changes:	O studioMID Illustration não fechou normalmente da última vez. Estes documentos tinham alterações não salvas:
-	Source code	studioMID Illustration no GitHub
-	studioMID Illustration Beta	studioMID Illustration em getartcraft.com
+	MID Canvas Help…	Ajuda do MID Canvas…
+	MID Canvas didn't quit normally last time. These documents had unsaved changes:	O MID Canvas não fechou normalmente da última vez. Estes documentos tinham alterações não salvas:
+	Source code	MID Canvas no GitHub
+	MID Canvas	MID Canvas em getartcraft.com
 	Vectors	Vetores
 	Version {version} — open-source vector illustration in pure Rust.	Versão {version} — ilustração vetorial de código aberto em Rust puro.
 	Version:	Versão:
@@ -3803,7 +3803,7 @@ digits	Malayalam	Malaiala
 	Web Shift	Web Shift
 	Web Snap:	Web Snap:
 	Weight:	Peso:
-	Welcome to studioMID Illustration	Bem-vindo ao studioMID Illustration
+	Welcome to MID Canvas	Bem-vindo ao MID Canvas
 	When pasting text	Ao colar texto
 	White	Branco
 	Widget Position:	Posição do Widget:
@@ -3946,7 +3946,7 @@ imageTrace	Outline	Contorno
 	Dock Control Bar	Encaixar Barra de Controle
 	Float Tool Group	Flutuar Grupo de Ferramentas
 	Services	Serviços
-	Hide studioMID Illustration	Ocultar o studioMID Illustration
+	Hide MID Canvas	Ocultar o MID Canvas
 	Hide Others	Ocultar Outros
 	Zoom	Zoom
 	Bring All to Front	Trazer Todas para a Frente
@@ -3955,7 +3955,7 @@ imageTrace	Outline	Contorno
 	On: one locked object showing the document, updated when it changes.	Ativado: um objeto bloqueado que mostra o documento, atualizado quando ele muda.
 	Off: an editable copy of its art, embedded in this document.	Desativado: uma cópia editável da arte, incorporada neste documento.
 	Images: link to the file instead of only embedding it.	Imagens: vincular ao arquivo em vez de apenas incorporá-lo.
-	studioMID Illustration documents: one locked object, updated when the file changes.	Documentos do studioMID Illustration: um objeto bloqueado, atualizado quando o arquivo muda.
+	MID Canvas documents: one locked object, updated when the file changes.	Documentos do MID Canvas: um objeto bloqueado, atualizado quando o arquivo muda.
 	A file dialog is open: choose there first	Há uma caixa de diálogo de arquivos aberta: escolha nela primeiro
 	The document was closed while its file dialog was open	O documento foi fechado enquanto sua caixa de diálogo de arquivos estava aberta
 	The dialog was closed before its file dialog answered	O diálogo foi fechado antes que sua caixa de diálogo de arquivos respondesse
@@ -4017,10 +4017,10 @@ imageTrace	Outline	Contorno
 	Stained Glass…	Vitral…
 	Texturizer…	Texturizador…
 	System Title Bar	Barra de título do sistema
-	studioMID Illustration Title Bar on Every Desktop	Barra de título do studioMID Illustration em todas as áreas de trabalho
+	MID Canvas Title Bar on Every Desktop	Barra de título do MID Canvas em todas as áreas de trabalho
 	The VECTORCRAFT_TITLEBAR environment variable chooses the title bar while it is set.	Enquanto estiver definida, a variável de ambiente VECTORCRAFT_TITLEBAR escolhe a barra de título.
 	System Title Bar takes precedence over this option while it is on.	Enquanto estiver ativada, Barra de título do sistema tem prioridade sobre esta opção.
-	This desktop draws the window's title bar with this option on or off while studioMID Illustration Title Bar on Every Desktop is off.	Enquanto Barra de título do studioMID Illustration em todas as áreas de trabalho estiver desativada, esta área de trabalho desenha a barra de título da janela com esta opção ativada ou desativada.
+	This desktop draws the window's title bar with this option on or off while MID Canvas Title Bar on Every Desktop is off.	Enquanto Barra de título do MID Canvas em todas as áreas de trabalho estiver desativada, esta área de trabalho desenha a barra de título da janela com esta opção ativada ou desativada.
 	Exit	Sair
 	Distort	Distorcer
 	Diffuse Glow…	Brilho difuso…
@@ -4625,7 +4625,7 @@ axis	Both	Ambos
 @msg	can't encode the document: {0}	não foi possível codificar o documento: {0}
 @msg	can't parse shortcut `{c}`	não foi possível interpretar o atalho `{c}`
 @msg	can't parse shortcut `{s}` for `{k}`	não foi possível interpretar o atalho `{s}` de `{k}`
-@msg	can't save version {0}: studioMID Illustration writes versions {MIN_VERSION} to {VERSION}	não foi possível salvar a versão {0}: o studioMID Illustration grava as versões {MIN_VERSION} a {VERSION}
+@msg	can't save version {0}: MID Canvas writes versions {MIN_VERSION} to {VERSION}	não foi possível salvar a versão {0}: o MID Canvas grava as versões {MIN_VERSION} a {VERSION}
 @msg	can't write .{ext} images	não é possível gravar imagens .{ext}
 @msg	cannot distort a zero-size bounding box	não é possível distorcer uma caixa delimitadora de tamanho zero
 @msg	cannot read PDF: {0}	não foi possível ler o PDF: {0}
@@ -4655,7 +4655,7 @@ axis	Both	Ambos
 @msg	empty brush stroke	traço de pincel vazio
 @msg	empty cutter	cortador vazio
 @msg	empty path	traçado vazio
-@msg	file version {0} is newer than this studioMID Illustration supports ({VERSION})	a versão {0} do arquivo é mais recente do que este studioMID Illustration suporta ({VERSION})
+@msg	file version {0} is newer than this MID Canvas supports ({VERSION})	a versão {0} do arquivo é mais recente do que este MID Canvas suporta ({VERSION})
 @msg	freeform point {i} needs `at` [x, y] and a valid `color`	o ponto {i} de forma livre precisa de `at` [x, y] e de uma `color` válida
 @msg	freeform line {i} must be an array of point indices	a linha {i} de forma livre deve ser uma matriz de índices de pontos
 @msg	give both `start` and `end` [x, y] (or neither)	informe `start` e `end` [x, y] (ou nenhum dos dois)
@@ -4682,9 +4682,9 @@ axis	Both	Ambos
 @msg	{label} files hold real numbers up to {max}, and the page of artboard {n}, {side} pt long, needs larger ones: choose PDF 1.6 or later without a PDF/X standard, or a smaller artboard	os arquivos {label} aceitam números reais de até {max}, e a página da prancheta {n}, com {side} pt, precisa de números maiores: escolha PDF 1.6 ou posterior sem padrão PDF/X, ou uma prancheta menor
 @msg	invalid image data for `{0}`	dados de imagem inválidos para `{0}`
 @msg	invalid parameters for `{cmd}`: {msg}	parâmetros inválidos para `{cmd}`: {msg}
-@msg	is not an image studioMID Illustration reads	não é uma imagem que o studioMID Illustration lê
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know	usa `{at}`, que o leitor de PostScript do studioMID Illustration não conhece
-@msg	it uses `{at}`, which studioMID Illustration's PostScript reader doesn't know, in {procs}	usa `{at}`, que o leitor de PostScript do studioMID Illustration não conhece, em {procs}
+@msg	is not an image MID Canvas reads	não é uma imagem que o MID Canvas lê
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know	usa `{at}`, que o leitor de PostScript do MID Canvas não conhece
+@msg	it uses `{at}`, which MID Canvas's PostScript reader doesn't know, in {procs}	usa `{at}`, que o leitor de PostScript do MID Canvas não conhece, em {procs}
 @msg	its Windows metafile preview was opened instead, which may simplify the art	a visualização em metarquivo do Windows foi aberta no lugar, o que pode simplificar a arte
 @msg	its preview was placed instead, at screen resolution	a visualização foi inserida no lugar, em resolução de tela
 @msg	join needs open paths	unir exige traçados abertos
@@ -4759,7 +4759,7 @@ axis	Both	Ambos
 @msg	no file system here	nenhum sistema de arquivos aqui
 @msg	no file writer	sem gravador de arquivos
 @msg	no files to place	nenhum arquivo para inserir
-@msg	`{file}` isn't a studioMID Illustration document, a PDF or a PDF-compatible .ai file	`{file}` não é um documento do studioMID Illustration, um PDF nem um arquivo .ai compatível com PDF
+@msg	`{file}` isn't a MID Canvas document, a PDF or a PDF-compatible .ai file	`{file}` não é um documento do MID Canvas, um PDF nem um arquivo .ai compatível com PDF
 @msg	no format to export to	nenhum formato para exportar
 @msg	no free recovery area	nenhuma área de recuperação livre
 @msg	no gradient stop or freeform point is selected	nenhuma parada de gradiente ou ponto de forma livre selecionado
@@ -4807,7 +4807,7 @@ axis	Both	Ambos
 @msg	the action set file is larger than 8 MiB	o arquivo de conjunto de ações tem mais de 8 MiB
 @msg	`{ID}`: the reference would be larger than {MAX_BYTES} bytes	`{ID}`: a referência teria mais de {MAX_BYTES} bytes
 @msg	the action set file holds more than 1,000 actions	o arquivo de conjunto de ações contém mais de 1.000 ações
-@msg	the action set file needs a later version of studioMID Illustration	o arquivo de conjunto de ações requer uma versão mais recente do studioMID Illustration
+@msg	the action set file needs a later version of MID Canvas	o arquivo de conjunto de ações requer uma versão mais recente do MID Canvas
 @msg	an action in the action set file has more than 10,000 steps	uma ação do arquivo de conjunto de ações tem mais de 10.000 etapas
 @msg	no such anchor	âncora inexistente
 @msg	no such artboard	prancheta inexistente
@@ -4847,8 +4847,8 @@ axis	Both	Ambos
 @msg	node {_1} is not text	o nó {_1} não é texto
 @msg	node {_1} is on a locked artboard	o nó {_1} está em uma prancheta bloqueada
 @msg	not a DXF drawing	não é um desenho DXF
-@msg	not a studioMID Illustration file: {0}	não é um arquivo do studioMID Illustration: {0}
-@msg	not a studioMID Illustration shortcut set (missing `overrides`)	não é um conjunto de atalhos do studioMID Illustration (falta `overrides`)
+@msg	not a MID Canvas file: {0}	não é um arquivo do MID Canvas: {0}
+@msg	not a MID Canvas shortcut set (missing `overrides`)	não é um conjunto de atalhos do MID Canvas (falta `overrides`)
 @msg	not a blend	não é uma mesclagem
 @msg	not a graphic style library (format `{_1}`)	não é uma biblioteca de estilos gráficos (formato `{_1}`)
 @msg	not a stored central record	não é um registro central armazenado
@@ -5084,7 +5084,7 @@ axis	Both	Ambos
 @msg	not a preferences file: no `format`	não é um arquivo de preferências: falta `format`
 @msg	not a preferences file: no `version`	não é um arquivo de preferências: falta `version`
 @msg	not a preferences file: no `prefs`	não é um arquivo de preferências: falta `prefs`
-@msg	the file was saved by a newer version of studioMID Illustration (version {v})	o arquivo foi salvo por uma versão mais recente do studioMID Illustration (versão {v})
+@msg	the file was saved by a newer version of MID Canvas (version {v})	o arquivo foi salvo por uma versão mais recente do MID Canvas (versão {v})
 @msg	the file holds no preferences	o arquivo não contém preferências
 @msg	`{key}` names a folder, which preferences files leave out	`{key}` indica uma pasta, e os arquivos de preferências não incluem pastas
 @msg	the file is larger than 1 MB	o arquivo tem mais de 1 MB
@@ -5201,11 +5201,11 @@ variable-list-end	{0}, {1}	{0} e {1}
 @msg	Sent to {_1}	Enviado para {_1}
 @msg	{_1} files	{_1} arquivos
 @msg	The graphics were lost and have been restarted	Os gráficos foram perdidos e reiniciados
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary}	O processador gráfico tentado primeiro não conseguiu exibir a janela, então o studioMID Illustration reiniciou em {summary}
-@msg	The last start of studioMID Illustration ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A última inicialização do studioMID Illustration terminou em {name} antes de a janela aparecer, então o studioMID Illustration iniciou em {summary}. Para tentar esse processador gráfico novamente, altere Preferências › Desempenho › Processador Gráfico ou inicie com a variável WGPU_BACKEND definida
-@msg	The last start of studioMID Illustration ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A última inicialização do studioMID Illustration terminou enquanto listava os processadores gráficos, então o studioMID Illustration iniciou em {summary} apenas com OpenGL. Para tentar as outras interfaces gráficas novamente, altere Preferências › Desempenho › Processador Gráfico ou inicie com a variável WGPU_BACKEND definida
-@msg	Loading studioMID Illustration…	Carregando o studioMID Illustration…
-@msg	studioMID Illustration failed to start: {e}	Falha ao iniciar o studioMID Illustration: {e}
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary}	O processador gráfico tentado primeiro não conseguiu exibir a janela, então o MID Canvas reiniciou em {summary}
+@msg	The last start of MID Canvas ended on {name} before its window appeared, so it started on {summary}. To try that graphics processor again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A última inicialização do MID Canvas terminou em {name} antes de a janela aparecer, então o MID Canvas iniciou em {summary}. Para tentar esse processador gráfico novamente, altere Preferências › Desempenho › Processador Gráfico ou inicie com a variável WGPU_BACKEND definida
+@msg	The last start of MID Canvas ended while it listed the graphics processors, so it started on {summary} with OpenGL alone. To try the other graphics backends again, change Preferences › Performance › Graphics Processor or start with WGPU_BACKEND set	A última inicialização do MID Canvas terminou enquanto listava os processadores gráficos, então o MID Canvas iniciou em {summary} apenas com OpenGL. Para tentar as outras interfaces gráficas novamente, altere Preferências › Desempenho › Processador Gráfico ou inicie com a variável WGPU_BACKEND definida
+@msg	Loading MID Canvas…	Carregando o MID Canvas…
+@msg	MID Canvas failed to start: {e}	Falha ao iniciar o MID Canvas: {e}
 @msg	A browser with WebGPU or WebGL2 is required.	É necessário um navegador com WebGPU ou WebGL2.
 @msg	The graphics were lost and couldn't be restarted.	Os gráficos foram perdidos e não puderam ser reiniciados.
 @msg	Your unsaved changes are kept in this browser: reload the page to get them back.	Suas alterações não salvas ficam neste navegador: recarregue a página para recuperá-las.
@@ -5239,16 +5239,16 @@ variable-list-end	{0}, {1}	{0} e {1}
 @msg	it has more than {MAX_NODES} objects	tem mais de {MAX_NODES} objetos
 @msg	it has no layers	não tem camadas
 @msg	it has too many values in a row	tem valores demais em sequência
-@msg	it has {_1}, which studioMID Illustration doesn't read from it yet	tem {_1}, que o studioMID Illustration ainda não lê desse arquivo
+@msg	it has {_1}, which MID Canvas doesn't read from it yet	tem {_1}, que o MID Canvas ainda não lê desse arquivo
 @msg	its objects are nested too deeply	seus objetos estão aninhados com profundidade excessiva
 @msg	its section ending with `%{end}` doesn't end	sua seção que termina com `%{end}` não termina
-@msg	brushes studioMID Illustration can't read yet were left out of the Brushes panel ({_1})	os pincéis que o studioMID Illustration ainda não consegue ler ficaram fora do painel Pincéis ({_1})
+@msg	brushes MID Canvas can't read yet were left out of the Brushes panel ({_1})	os pincéis que o MID Canvas ainda não consegue ler ficaram fora do painel Pincéis ({_1})
 @msg	objects with several fills or strokes, variable-width strokes, effects or brushes came in as their drawn look ({_1}): their appearance isn't editable yet	objetos com vários preenchimentos ou traços, traços de largura variável, efeitos ou pincéis entraram com a aparência desenhada ({_1}): sua aparência ainda não é editável
 @msg	the name `{name}` isn't UTF-8 and was read as {label}: if it looks wrong, open the file with another legacyNameEncoding	o nome `{name}` não está em UTF-8 e foi lido como {label}: se parecer errado, abra o arquivo com outro legacyNameEncoding
 @msg	the name `{name}` isn't UTF-8, and parts of it aren't valid {label} either: open the file with another legacyNameEncoding	o nome `{name}` não está em UTF-8, e partes dele também não são {label} válido: abra o arquivo com outro legacyNameEncoding
 @msg	more names that aren't UTF-8 were read as {label} ({count})	mais nomes que não estão em UTF-8 foram lidos como {label} ({count})
 @msg	gradient “{name}” isn't defined in the file: a plain colour stands in for it	o gradiente “{name}” não está definido no arquivo: uma cor sólida o substitui
-@msg	an image studioMID Illustration can't read was left out	uma imagem que o studioMID Illustration não consegue ler foi omitida
+@msg	an image MID Canvas can't read was left out	uma imagem que o MID Canvas não consegue ler foi omitida
 @msg	graphs come in as plain art, without their data or settings	os gráficos são importados como arte comum, sem seus dados nem configurações
 @msg	an image whose data is cut short was left out	uma imagem com dados incompletos foi omitida
 @msg	an embedded image of {_1} × {_2} pixels was reduced to {_3} × {_4} pixels to keep the layers	uma imagem incorporada de {_1} × {_2} pixels foi reduzida para {_3} × {_4} pixels para manter as camadas
@@ -5256,13 +5256,13 @@ variable-list-end	{0}, {1}	{0} e {1}
 @msg	this file was saved without PDF compatibility, and its editing data can't be read ({why})	este arquivo foi salvo sem compatibilidade com PDF e seus dados de edição não podem ser lidos ({why})
 @msg	the PDF part couldn't be read ({_1}): the file opened from its editing data	não foi possível ler a parte PDF ({_1}): o arquivo foi aberto a partir dos seus dados de edição
 @msg	No fonts are missing in this document	Nenhuma fonte está ausente neste documento
-@msg	studioMID Illustration doesn't search other apps' or the system's folders: {path}	O studioMID Illustration não pesquisa pastas de outros aplicativos nem do sistema: {path}
-@msg	studioMID Illustration doesn't search the Shared or Public folder in Users: {path}	O studioMID Illustration não pesquisa a pasta Compartilhado ou Público em Usuários: {path}
+@msg	MID Canvas doesn't search other apps' or the system's folders: {path}	O MID Canvas não pesquisa pastas de outros aplicativos nem do sistema: {path}
+@msg	MID Canvas doesn't search the Shared or Public folder in Users: {path}	O MID Canvas não pesquisa a pasta Compartilhado ou Público em Usuários: {path}
 @msg	{path} is not a folder	{path} não é uma pasta
 @msg	the search couldn't start: try again in a moment	não foi possível iniciar a pesquisa: tente novamente em instantes
 @msg	searching a folder isn't available on the web	pesquisar em uma pasta não está disponível na web
 @msg	every search thread stopped on an internal error (please report this bug)	todos os processos de pesquisa pararam por um erro interno (relate este bug)
-@msg	studioMID Illustration's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	A pasta Fontes do studioMID Illustration não está definida aqui: o aplicativo para desktop e o vectorcraft-cli a definem
+@msg	MID Canvas's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	A pasta Fontes do MID Canvas não está definida aqui: o aplicativo para desktop e o vectorcraft-cli a definem
 @msg	choose the font files to add	escolha os arquivos de fonte a adicionar
 @msg	not a file	não é um arquivo
 @msg	not a font file	não é um arquivo de fonte
@@ -5317,11 +5317,11 @@ variable-list-end	{0}, {1}	{0} e {1}
 @msg	the HEIC or HEIF file can't be read	não é possível ler o arquivo HEIC ou HEIF
 @msg	the HEIC or HEIF file holds a kind of image that can't be read	o arquivo HEIC ou HEIF contém um tipo de imagem que não pode ser lido
 @msg	HEIC and HEIF images can't be opened in this build	imagens HEIC e HEIF não podem ser abertas nesta versão
-@msg	CDR {version} drawings can't be opened: studioMID Illustration reads versions 1 to 27	não é possível abrir desenhos do CDR {version}: o studioMID Illustration lê as versões 1 a 27
+@msg	CDR {version} drawings can't be opened: MID Canvas reads versions 1 to 27	não é possível abrir desenhos do CDR {version}: o MID Canvas lê as versões 1 a 27
 @msg	this CDR drawing can't be read ({why})	não é possível ler este desenho do CDR ({why})
-@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects studioMID Illustration doesn't read yet were left out	textos, bitmaps, mesclagens, efeitos de contorno, traços de pincel e outros objetos do CDR que o studioMID Illustration ainda não lê foram omitidos
+@msg	CDR text, bitmaps, blends, contours, brush strokes and other objects MID Canvas doesn't read yet were left out	textos, bitmaps, mesclagens, efeitos de contorno, traços de pincel e outros objetos do CDR que o MID Canvas ainda não lê foram omitidos
 @msg	CDR fountain, pattern, texture and PostScript fills were left out	os preenchimentos gradientes, de padrão, de textura e PostScript do CDR foram omitidos
-@msg	colors in CDR color models studioMID Illustration doesn't read were opened as black	cores em modelos de cor do CDR que o studioMID Illustration não lê foram abertas em preto
+@msg	colors in CDR color models MID Canvas doesn't read were opened as black	cores em modelos de cor do CDR que o MID Canvas não lê foram abertas em preto
 @msg	CDR library colors that the drawing stores only by number were opened as black spot colors	cores de biblioteca do CDR que o desenho guarda apenas pelo número foram abertas como cores spot pretas
 @msg	CDR outline arrowheads were left out	as pontas de seta das linhas de contorno do CDR foram omitidas
 @msg	CDR envelopes were not applied, and the shapes under them keep their outlines	os envelopes do CDR não foram aplicados, e as formas sob eles mantêm seus contornos
@@ -5330,9 +5330,9 @@ variable-list-end	{0}, {1}	{0} e {1}
 @msg	damaged parts of the drawing were left out	partes danificadas do desenho foram omitidas
 @msg	CDR pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	páginas do CDR com mais de 163.830 pt foram abertas com esse comprimento, e a arte perto das bordas fica fora da prancheta
 @msg	this CMX file can't be read ({why})	não é possível ler este arquivo CMX ({why})
-@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects studioMID Illustration doesn't read yet were left out	textos, imagens, retângulos, elipses, demarcadores de recorte e outros objetos do CMX que o studioMID Illustration ainda não lê foram omitidos
+@msg	CMX text, images, rectangles, ellipses, clipping paths and other objects MID Canvas doesn't read yet were left out	textos, imagens, retângulos, elipses, demarcadores de recorte e outros objetos do CMX que o MID Canvas ainda não lê foram omitidos
 @msg	CMX fills other than uniform colors were left out	os preenchimentos do CMX que não são cores uniformes foram omitidos
-@msg	colors in CMX color models studioMID Illustration doesn't read were opened as black	cores em modelos de cor do CMX que o studioMID Illustration não lê foram abertas em preto
+@msg	colors in CMX color models MID Canvas doesn't read were opened as black	cores em modelos de cor do CMX que o MID Canvas não lê foram abertas em preto
 @msg	CMX library colors that the file stores only by number were opened as black spot colors	cores de biblioteca do CMX que o arquivo guarda apenas pelo número foram abertas como cores spot pretas
 @msg	CMX outline arrowheads were left out	as pontas de seta das linhas de contorno do CMX foram omitidas
 @msg	CMX lenses were not applied	as lentes do CMX não foram aplicadas
@@ -5362,9 +5362,9 @@ variable-list-end	{0}, {1}	{0} e {1}
 @msg	{n} layers were left out (hidden layers and the layers clipped to them)	{n} camadas foram omitidas (camadas ocultas e as camadas recortadas nelas)
 @msg	1 layer clipped to a fill layer that wasn't drawn was left out	1 camada recortada em uma camada de preenchimento não desenhada foi omitida
 @msg	{n} layers clipped to fill layers that weren't drawn were left out	{n} camadas recortadas em camadas de preenchimento não desenhadas foram omitidas
-@msg	layers in blend modes studioMID Illustration doesn't have ({modes}) were merged with the layers below them	camadas em modos de mesclagem que o studioMID Illustration não tem ({modes}) foram mescladas com as camadas abaixo delas
-@msg	1 layer in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	1 camada em um modo de mesclagem que o studioMID Illustration não tem entrou como Normal: a mesclagem precisa de mais memória do que o permitido
-@msg	{n} layers in blend modes studioMID Illustration doesn't have came in as Normal: the merge needs more memory than allowed	{n} camadas em modos de mesclagem que o studioMID Illustration não tem entraram como Normal: a mesclagem precisa de mais memória do que o permitido
+@msg	layers in blend modes MID Canvas doesn't have ({modes}) were merged with the layers below them	camadas em modos de mesclagem que o MID Canvas não tem ({modes}) foram mescladas com as camadas abaixo delas
+@msg	1 layer in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	1 camada em um modo de mesclagem que o MID Canvas não tem entrou como Normal: a mesclagem precisa de mais memória do que o permitido
+@msg	{n} layers in blend modes MID Canvas doesn't have came in as Normal: the merge needs more memory than allowed	{n} camadas em modos de mesclagem que o MID Canvas não tem entraram como Normal: a mesclagem precisa de mais memória do que o permitido
 @msg	1 layer clipped to the layer below came in unclipped: the merge needs more memory than allowed	1 camada recortada na camada abaixo entrou sem recorte: a mesclagem precisa de mais memória do que o permitido
 @msg	{n} layers clipped to the layer below came in unclipped: the merge needs more memory than allowed	{n} camadas recortadas na camada abaixo entraram sem recorte: a mesclagem precisa de mais memória do que o permitido
 @msg	hiddenLayers applies to a PSD file placed with layers: true	hiddenLayers se aplica a um arquivo PSD colocado com layers: true
@@ -5458,7 +5458,7 @@ variable-list-end	{0}, {1}	{0} e {1}
 	Posterization	Posterização
 	Grain	Grão
 	Highlight Area	Área de realces
-@msg	the compressed file unpacks to more than studioMID Illustration reads ({_1} MB of document, {_2} MB per image)	o arquivo compactado se expande para mais do que o studioMID Illustration lê ({_1} MB de documento, {_2} MB por imagem)
+@msg	the compressed file unpacks to more than MID Canvas reads ({_1} MB of document, {_2} MB per image)	o arquivo compactado se expande para mais do que o MID Canvas lê ({_1} MB de documento, {_2} MB por imagem)
 @msg	the document is too large to save compressed ({0}): save it with Use Compression off	o documento é grande demais para ser salvo compactado ({0}): salve-o com Usar Compressão desativado
 @msg	the file stopped being read (please report this bug)	a leitura do arquivo foi interrompida (informe este erro)
 	Concentric Dividers:	Divisórias concêntricas:
@@ -5481,7 +5481,7 @@ variable-list-end	{0}, {1}	{0} e {1}
 @msg	EPS doesn't take it (see document.formats)	EPS não o aceita (consulte document.formats)
 @msg	DXF doesn't take it (see document.formats)	DXF não o aceita (consulte document.formats)
 @msg	{name} must be {range} (got {v})	{name} deve ser {range} (recebido {v})
-@msg	The graphics processor tried first couldn't show the window, so studioMID Illustration started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	O processador gráfico tentado primeiro não conseguiu exibir a janela, então o studioMID Illustration reiniciou em {summary} (Configurações › Desempenho › Processador Gráfico › Automático usa o que controla sua tela)
+@msg	The graphics processor tried first couldn't show the window, so MID Canvas started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)	O processador gráfico tentado primeiro não conseguiu exibir a janela, então o MID Canvas reiniciou em {summary} (Configurações › Desempenho › Processador Gráfico › Automático usa o que controla sua tela)
 @msg	Sent “{title}” to {to}	“{title}” enviado para {to}
 @msg	Sent “{title}” to {to}. The spooler replied: {note}	“{title}” enviado para {to}. Resposta da fila de impressão: {note}
 @msg	the default printer	a impressora padrão
@@ -5765,7 +5765,7 @@ variable-list-end	{0}, {1}	{0} e {1}
 	Keep:	Manter:
 	Import Shortcut Set	Importar Conjunto de Atalhos
 	Import Shortcut Set…	Importar Conjunto de Atalhos…
-	Each entry of the file is matched to a studioMID Illustration tool, command or panel. Check the matches and answer what is left.	Cada entrada do arquivo é associada a uma ferramenta, comando ou painel do studioMID Illustration. Confira as correspondências e resolva o que sobrar.
+	Each entry of the file is matched to a MID Canvas tool, command or panel. Check the matches and answer what is left.	Cada entrada do arquivo é associada a uma ferramenta, comando ou painel do MID Canvas. Confira as correspondências e resolva o que sobrar.
 	Keys	Teclas
 	The file writes keys and modifiers as codes. Check the proposed meanings and answer the codes that are not known yet.	O arquivo grava teclas e modificadores como códigos. Confira os significados propostos e informe os códigos que ainda não são conhecidos.
 	Click, then press the key this code stands for (Esc cancels)	Clique e depois pressione a tecla que este código representa (Esc cancela)
@@ -5775,7 +5775,7 @@ variable-list-end	{0}, {1}	{0} e {1}
 	not known yet	ainda não conhecido
 	Shortcuts	Atalhos
 	In the File	No Arquivo
-	In studioMID Illustration	No studioMID Illustration
+	In MID Canvas	No MID Canvas
 	Needs Attention Only	Somente os que Precisam de Atenção
 	Ready	Pronto
 	Needs a choice	Precisa de uma escolha
@@ -5784,7 +5784,7 @@ variable-list-end	{0}, {1}	{0} e {1}
 	Tools take a single key (optionally with Shift)	Ferramentas usam uma única tecla (opcionalmente com Shift)
 	A later row takes this shortcut	Uma linha posterior usa este atalho
 	Same item as a later row	Mesmo item de uma linha posterior
-	Start from studioMID Illustration Defaults	Começar com os Padrões do studioMID Illustration
+	Start from MID Canvas Defaults	Começar com os Padrões do MID Canvas
 	Add to the Current Shortcuts	Adicionar aos Atalhos Atuais
 	Remember My Choices	Lembrar Minhas Escolhas
 	{ready} of {total} ready	{ready} de {total} prontos
@@ -5886,7 +5886,7 @@ variable-list-end	{0}, {1}	{0} e {1}
 @plural	Packaged {n} file {note} in {folder}|Packaged {n} files {note} in {folder}	{n} arquivo empacotado em {folder} {note}|{n} arquivos empacotados em {folder} {note}
 	Page information	Informações da página
 	Paragraph Style	Estilo de Parágrafo
-	studioMID Illustration Beta. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Parte do ArtCraft. MIT OR Apache-2.0. Fontes: Source Sans 3, Inter, JetBrains Mono (OFL). Ícones: Lucide (ISC) + studioMID Illustration.
+	MID Canvas. Open-source licenses: MIT OR Apache-2.0; notices in licenses/. Fonts: Source Sans 3, Inter, JetBrains Mono (OFL). Icons: Lucide (ISC).	Parte do ArtCraft. MIT OR Apache-2.0. Fontes: Source Sans 3, Inter, JetBrains Mono (OFL). Ícones: Lucide (ISC) + MID Canvas.
 	Perspective grid presets	Predefinidos de grade de perspectiva
 	Phone 390×844	Celular 390×844
 	Place onto a new locked, dimmed template layer below the current layer	Colocar em uma nova camada de modelo bloqueada e esmaecida abaixo da camada atual
@@ -6314,7 +6314,7 @@ liquify-list-end	{0}, {1}	{0} e {1}
 @msg	Only the person at the keyboard can allow a script's file access	Somente a pessoa ao teclado pode permitir o acesso a arquivos de um script
 @msg	A script is given at most 2,048 files: the files picked after them were left out	Um script recebe no máximo 2.048 arquivos: os arquivos escolhidos depois deles foram deixados de fora
 @msg	Copied the link info	Informações do link copiadas
-@msg	This shortcut file is in a form studioMID Illustration can't read.	Este arquivo de atalhos está em um formato que o studioMID Illustration não consegue ler.
+@msg	This shortcut file is in a form MID Canvas can't read.	Este arquivo de atalhos está em um formato que o MID Canvas não consegue ler.
 @msg	axis must be "vertical", "horizontal" or an angle in degrees, not `{v}`	axis deve ser "vertical", "horizontal" ou um ângulo em graus, não `{v}`
 @msg	give corners of the path: anchors where its sides meet at an angle	informe os cantos do caminho: pontos de ancoragem onde os lados se encontram em ângulo
 @msg	give horizontal or vertical	informe horizontal ou vertical
@@ -6322,7 +6322,7 @@ liquify-list-end	{0}, {1}	{0} e {1}
 @msg	object {id} is not a selected top-level object	o objeto {id} não é um objeto selecionado de nível superior
 @msg	{path}: not a file	{path}: não é um arquivo
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	as imagens vinculadas mostram a visualização de baixa resolução salva no arquivo até que seus arquivos sejam encontrados: revincule-as no painel Links
-@msg	linked type areas past studioMID Illustration's limits were left out	as áreas de texto encadeadas além dos limites do studioMID Illustration foram omitidas
+@msg	linked type areas past MID Canvas's limits were left out	as áreas de texto encadeadas além dos limites do MID Canvas foram omitidas
 @msg	the Line Breaking setting of legacy type was left out	a configuração de quebra de linha do texto no formato antigo foi omitida
 @msg	the Japanese layout rules of legacy type were left out	as regras de composição japonesa do texto no formato antigo foram omitidas
 @msg	type that changes writing direction inside a text object opens in the direction of its first character	o texto que muda de direção de escrita dentro de um objeto de texto abre na direção do primeiro caractere
@@ -6501,7 +6501,7 @@ effect	Regular	Regular
 	All shortcuts reset to defaults.	Todos os atalhos foram redefinidos para os padrões.
 	Imported. Press OK to keep the imported set.	Importado. Pressione OK para manter o conjunto importado.
 	⚠ {chord} was already used by {names} — it has been removed there.	Atenção: {chord} já era usado por {names}; foi removido de lá.
-	studioMID Illustration Defaults	Padrões do studioMID Illustration
+	MID Canvas Defaults	Padrões do MID Canvas
 @plural	{n} shortcut is assigned more than once|{n} shortcuts are assigned more than once	{n} atalho está atribuído mais de uma vez|{n} atalhos estão atribuídos mais de uma vez
 	Simulate prints overprints as Overprint Preview shows them; separations always keep them. A preset flattens transparency before printing (PostScript files always flatten it).	Simular imprime as sobreimpressões como a Visualização de Sobreimpressão as mostra; as separações sempre as mantêm. Um predefinido achata a transparência antes de imprimir (arquivos PostScript sempre a achatam).
 	Preserve	Preservar
@@ -6708,7 +6708,7 @@ file-filter	Preferences	Preferências
 file-filter	Export presets	Predefinições de exportação
 file-filter	SVG Compressed	SVG Compactado
 file-filter	PDF-compatible .ai	.ai compatível com PDF
-file-filter	studioMID Illustration Template	Modelo do studioMID Illustration
+file-filter	MID Canvas Template	Modelo do MID Canvas
 file-filter	Templates	Modelos
 diagnostics	render	renderização
 diagnostics	ui	interface
@@ -6750,7 +6750,7 @@ mark-style	Japanese	Japonesas
 	High Fidelity Photo	Foto de Alta Fidelidade
 	Image Trace (Make and Expand)	Rastreamento de Imagem (Criar e Expandir)
 	Joins:	Junções:
-	Keeps the document editable: studioMID Illustration reopens the PDF with nothing lost. For files you'll edit again.	Mantém o documento editável: o studioMID Illustration reabre o PDF sem perder nada. Para arquivos que você vai editar de novo.
+	Keeps the document editable: MID Canvas reopens the PDF with nothing lost. For files you'll edit again.	Mantém o documento editável: o MID Canvas reabre o PDF sem perder nada. Para arquivos que você vai editar de novo.
 	Lab Spot Colors	Cores Spot Lab
 	Lasso	Laço
 	Length:	Comprimento:
@@ -6789,11 +6789,11 @@ mark-style	Japanese	Japonesas
 	Touch Type	Texto de Toque
 	UTF-16 (Unicode)	UTF-16 (Unicode)
 	Variation	Variação
-	studioMID Illustration Default	Padrão do studioMID Illustration
-	studioMID Illustration Generic CMYK (SWOP-like)	CMYK Genérico do studioMID Illustration (tipo SWOP)
-	studioMID Illustration Coated CMYK (FOGRA51)	CMYK Revestido do studioMID Illustration (FOGRA51)
-	studioMID Illustration Uncoated CMYK (FOGRA52)	CMYK Não Revestido do studioMID Illustration (FOGRA52)
-	studioMID Illustration Swatches (.vcswatches)	Amostras do studioMID Illustration (.vcswatches)
+	MID Canvas Default	Padrão do MID Canvas
+	MID Canvas Generic CMYK (SWOP-like)	CMYK Genérico do MID Canvas (tipo SWOP)
+	MID Canvas Coated CMYK (FOGRA51)	CMYK Revestido do MID Canvas (FOGRA51)
+	MID Canvas Uncoated CMYK (FOGRA52)	CMYK Não Revestido do MID Canvas (FOGRA52)
+	MID Canvas Swatches (.vcswatches)	Amostras do MID Canvas (.vcswatches)
 	Vertical Area Type	Texto de Área Vertical
 	Vertical Type	Texto Vertical
 	Vertical Type on a Path	Texto Vertical em um Caminho
@@ -8410,7 +8410,7 @@ breakText	Glyphs	Glifos
 @msg	The 3D shadow is too complex; turn Shadows off or simplify the art	A sombra 3D é complexa demais; desative Sombras ou simplifique a arte
 @msg	The shape contains invalid coordinates	A forma contém coordenadas inválidas
 @msg	Too many Revolve faces for visibility evaluation	Faces de Revolver demais para avaliar a visibilidade
-@msg	studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	O studioMID Illustration lê no máximo {ASE_MAX_ENTRIES} cores e grupos de um arquivo de intercâmbio de amostras, e esta biblioteca tem {entries}
+@msg	MID Canvas reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}	O MID Canvas lê no máximo {ASE_MAX_ENTRIES} cores e grupos de um arquivo de intercâmbio de amostras, e esta biblioteca tem {entries}
 @msg	WebP encoding failed: {e}	Falha na codificação WebP: {e}
 @msg	WebP encoding failed: the image is too large for lossy WebP: lower the resolution or choose Lossless	Falha na codificação WebP: a imagem é grande demais para WebP com perdas: reduza a resolução ou escolha Sem Perdas
 @msg	[{j}] `{_1}`: {why}	[{j}] `{_1}`: {why}
@@ -8663,7 +8663,7 @@ breakText	Glyphs	Glifos
 	Assamese	Assamês
 	Konkani	Concani
 	Sindhi	Sindi
-	studioMID Illustration {release} and later (version {n})	studioMID Illustration {release} e posteriores (versão {n})
+	MID Canvas {release} and later (version {n})	MID Canvas {release} e posteriores (versão {n})
 # Document Tools add-on: Export All Open Documents (#4920).
 	Export All Open Documents as PDF	Exportar todos os documentos abertos como PDF
 	Export All Open Documents as SVG	Exportar todos os documentos abertos como SVG
@@ -8711,7 +8711,7 @@ swatch	[None]	[Nenhum]
 	[Press Quality]	[Qualidade para gráfica]
 swatch	[Registration]	[Registro]
 	[Smallest File Size]	[Menor tamanho de arquivo]
-	[studioMID Illustration Default]	[Padrão do studioMID Illustration]
+	[MID Canvas Default]	[Padrão do MID Canvas]
 swatch	Amber	Âmbar
 	Angular	Angular
 swatch	Aqua	Água
@@ -8742,7 +8742,7 @@ swatch	Copper	Cobre
 swatch	Cyan	Ciano
 swatch	Cyan Green	Verde-ciano
 	Differences from [Default]:	Diferenças em relação a [Padrão]:
-	Differences from studioMID Illustration Default:	Diferenças em relação ao padrão do studioMID Illustration:
+	Differences from MID Canvas Default:	Diferenças em relação ao padrão do MID Canvas:
 	Dimension Lines	Linhas de cota
 	Dimension Text	Texto da cota
 	Display	Exibição
@@ -8791,7 +8791,7 @@ shape	Open	Aberta
 swatch	Orange	Laranja
 swatch	Orange Red	Vermelho-alaranjado
 	Overlay Edge	Sobreposição de bordas
-	studioMID Illustration Beta, based on studioMID Illustration by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + studioMID Illustration.	Parte do ArtCraft. MIT OR Apache-2.0. Fontes: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ícones: Lucide (ISC) + studioMID Illustration.
+	MID Canvas, based on MID Canvas by the ArtCraft team. MIT OR Apache-2.0. Fonts: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Icons: Lucide (ISC) + MID Canvas.	Parte do ArtCraft. MIT OR Apache-2.0. Fontes: Source Sans 3, Inter, JetBrains Mono, Noto Sans SC (OFL). Ícones: Lucide (ISC) + MID Canvas.
 	Path Length	Comprimento do caminho
 	Grid Size	Tamanho da Grade
 	Grid Colors	Cores da Grade
@@ -8845,7 +8845,7 @@ swatch	Teal	Verde-azulado
 	Units & Scale	Unidades e escala
 @msg	Unknown dimension style	Estilo de cota desconhecido
 @msg	Unknown unit	Unidade desconhecida
-	studioMID Illustration Updates	Atualizações do studioMID Illustration
+	MID Canvas Updates	Atualizações do MID Canvas
 	Video 1920×1080	Vídeo 1920×1080
 	Video 3840×2160	Vídeo 3840×2160
 swatch	Violet	Violeta
@@ -8996,21 +8996,21 @@ swatch	Yellow Green	Verde-amarelado
 # Copy Troubleshooting Info
 	Copy Troubleshooting Info	Copiar informações de solução de problemas
 @msg	Copied the troubleshooting info	Informações de solução de problemas copiadas
-@msg	The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	A última sessão do studioMID Illustration parou de responder antes de fechar. Ajuda › Copiar informações de solução de problemas copia os detalhes para um relatório de bug
+@msg	The last session of MID Canvas stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report	A última sessão do MID Canvas parou de responder antes de fechar. Ajuda › Copiar informações de solução de problemas copia os detalhes para um relatório de bug
 
 # Safe Mode
 	Safe Mode…	Modo de Segurança…
 	Safe Mode	Modo de Segurança
 	Help › Safe Mode…	Ajuda › Modo de Segurança…
 	Enable on Re-launch	Ativar na Próxima Inicialização
-	The last launch of studioMID Illustration stopped while the plug-in {name} was loading. It may not be what stopped it.	A última inicialização do studioMID Illustration parou enquanto o plug-in {name} era carregado. Ele pode não ser a causa.
+	The last launch of MID Canvas stopped while the plug-in {name} was loading. It may not be what stopped it.	A última inicialização do MID Canvas parou enquanto o plug-in {name} era carregado. Ele pode não ser a causa.
 	Disable and Continue	Desativar e Continuar
 	Start Normally	Iniciar Normalmente
 	Start in Safe Mode	Iniciar no Modo de Segurança
-	studioMID Illustration is in Safe Mode: no plug-ins load or run until it starts normally.	O studioMID Illustration está no Modo de Segurança: nenhum plug-in é carregado ou executado até que ele seja iniciado normalmente.
+	MID Canvas is in Safe Mode: no plug-ins load or run until it starts normally.	O MID Canvas está no Modo de Segurança: nenhum plug-in é carregado ou executado até que ele seja iniciado normalmente.
 	Disabled plug-ins	Plug-ins desativados
 	No plug-ins are disabled.	Nenhum plug-in está desativado.
-@msg	Safe Mode is on: plug-ins don't load or run until studioMID Illustration starts normally	O Modo de Segurança está ativado: os plug-ins não são carregados nem executados até que o studioMID Illustration seja iniciado normalmente
+@msg	Safe Mode is on: plug-ins don't load or run until MID Canvas starts normally	O Modo de Segurança está ativado: os plug-ins não são carregados nem executados até que o MID Canvas seja iniciado normalmente
 @msg	give `id` or `file` (see plugin.safeMode)	informe `id` ou `file` (veja plugin.safeMode)
 @msg	that plug-in isn't disabled (see plugin.safeMode)	esse plug-in não está desativado (veja plugin.safeMode)
 @msg	Couldn't save the disabled plug-ins for the next launch	Não foi possível salvar os plug-ins desativados para a próxima inicialização
@@ -9165,7 +9165,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	JSON.stringify cannot write a structure that contains itself	JSON.stringify não pode gravar uma estrutura que contém a si mesma
 @msg	Join: a subpath went missing	Unir: um subcaminho deixou de existir
 @msg	Line Gap must be a number	O Espaço entre Linhas deve ser um número
-@msg	Lock Workspace is not available in studioMID Illustration	Bloquear Espaço de Trabalho não está disponível no studioMID Illustration
+@msg	Lock Workspace is not available in MID Canvas	Bloquear Espaço de Trabalho não está disponível no MID Canvas
 @msg	Move Panel to New Window is not available: floating panels stay in the main window	Mover Painel para Nova Janela não está disponível: os painéis flutuantes ficam na janela principal
 @msg	Namespace.prototype.toString needs a Namespace	Namespace.prototype.toString precisa de um Namespace
 @msg	New Document profiles need the preferences folder, which this run doesn't have	Os perfis de Novo Documento precisam da pasta de preferências, que esta execução não tem
@@ -9447,7 +9447,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	`{base}` is not in the DCS file's folder	`{base}` não está na pasta do arquivo DCS
 @msg	`{file}` has no art to place	`{file}` não tem arte para colocar
 @msg	`{file}` is over {_1} MB	`{file}` tem mais de {_1} MB
-@msg	`{f}` belongs to a studioMID Illustration that is running	`{f}` pertence a um studioMID Illustration em execução
+@msg	`{f}` belongs to a MID Canvas that is running	`{f}` pertence a um MID Canvas em execução
 @msg	`{f}` is the copy of a document open now	`{f}` é a cópia de um documento aberto agora
 @msg	`{id}` is no writable format (see document.formats)	`{id}` não é um formato gravável (veja document.formats)
 @msg	`{id}` isn't a loaded library	`{id}` não é uma biblioteca carregada
@@ -9714,8 +9714,8 @@ swatch	Yellow Green	Verde-amarelado
 @msg	can't linearise the PDF: {why}	não é possível linearizar o PDF: {why}
 @msg	can't open `{_1}`: {_2}	não é possível abrir `{_1}`: {_2}
 @msg	can't open `{_1}`: {e}	não é possível abrir `{_1}`: {e}
-@msg	can't open `{name}`: not a format studioMID Illustration reads (see document.formats)	não é possível abrir `{name}`: não é um formato que o studioMID Illustration lê (veja document.formats)
-@msg	can't place `{name}`: not a format studioMID Illustration reads (see document.formats)	não é possível colocar `{name}`: não é um formato que o studioMID Illustration lê (veja document.formats)
+@msg	can't open `{name}`: not a format MID Canvas reads (see document.formats)	não é possível abrir `{name}`: não é um formato que o MID Canvas lê (veja document.formats)
+@msg	can't place `{name}`: not a format MID Canvas reads (see document.formats)	não é possível colocar `{name}`: não é um formato que o MID Canvas lê (veja document.formats)
 @msg	can't read back the written PDF: {e}	não é possível reler o PDF gravado: {e}
 @msg	can't read this Word document: {why}	não é possível ler este documento do Word: {why}
 @msg	can't write .{e} images: use .png, .jpg, .gif, .webp, .tif or .bmp	não é possível gravar imagens .{e}: use .png, .jpg, .gif, .webp, .tif ou .bmp
@@ -10261,7 +10261,7 @@ swatch	Yellow Green	Verde-amarelado
 @msg	not a stored or deflated central record	não é um registro central armazenado nem compactado com deflate
 @msg	not a valid SVGZ file: {e}	não é um arquivo SVGZ válido: {e}
 @msg	not an action set: the text doesn't start with /version and a number	não é um conjunto de ações: o texto não começa com /version e um número
-@msg	not an image studioMID Illustration reads (see document.formats)	não é uma imagem que o studioMID Illustration lê (veja document.formats)
+@msg	not an image MID Canvas reads (see document.formats)	não é uma imagem que o MID Canvas lê (veja document.formats)
 @msg	not area type (text in a frame) outside perspective	não é texto de área (texto em uma moldura) fora da perspectiva
 @msg	not editing an opacity mask	nenhuma máscara de opacidade está em edição
 @msg	not type on a path outside perspective	não é texto em um caminho fora da perspectiva
@@ -10540,8 +10540,8 @@ swatch	Yellow Green	Verde-amarelado
 @msg	the Word document has too much text to place as type (at most {_1} MB)	o documento do Word tem texto demais para ser colocado como texto (no máximo {_1} MB)
 @msg	the Word document is encrypted or protected with a password; save it without one to place it	o documento do Word está criptografado ou protegido por senha; salve-o sem senha para colocá-lo
 @msg	the Word document is too large to place (its {name} stream holds more than {_1} MB)	o documento do Word é grande demais para colocar (o fluxo {name} dele contém mais de {_1} MB)
-@msg	the Word document was last saved with fast save, which studioMID Illustration doesn't read; save it again with fast save turned off	o documento do Word foi salvo pela última vez com salvamento rápido, que o studioMID Illustration não lê; salve-o novamente com o salvamento rápido desativado
-@msg	the Word document was saved by Word 6.0 or Word 95, which studioMID Illustration doesn't read; save it as a Word 97-2003 document	o documento do Word foi salvo pelo Word 6.0 ou pelo Word 95, que o studioMID Illustration não lê; salve-o como um documento do Word 97-2003
+@msg	the Word document was last saved with fast save, which MID Canvas doesn't read; save it again with fast save turned off	o documento do Word foi salvo pela última vez com salvamento rápido, que o MID Canvas não lê; salve-o novamente com o salvamento rápido desativado
+@msg	the Word document was saved by Word 6.0 or Word 95, which MID Canvas doesn't read; save it as a Word 97-2003 document	o documento do Word foi salvo pelo Word 6.0 ou pelo Word 95, que o MID Canvas não lê; salve-o como um documento do Word 97-2003
 @msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place	o texto do documento do Word é formado por mais de {MAX_PIECES} partes, demais para colocar
 @msg	the XML operation needs an XML or XMLList value	a operação XML precisa de um valor XML ou XMLList
 @msg	the XPath expression does not evaluate to a node-set	a expressão XPath não resulta em um conjunto de nós

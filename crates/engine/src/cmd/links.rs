@@ -17,7 +17,7 @@
 //! (`links.embed`) and Unembed writes an embedded image to a file it then links to
 //! (`links.unembed`).
 //!
-//! Placed documents ([`PlacedDocument`], studioMID Illustration documents and PDF or `.ai` pages placed with
+//! Placed documents ([`PlacedDocument`], MID Canvas documents and PDF or `.ai` pages placed with
 //! Link) link to their files the same way: checking, updating, relinking and finding them on open
 //! work alike, and they are listed. Embed (Break Link) turns one into an editable copy of its art.
 
@@ -124,7 +124,7 @@ pub fn specs() -> Vec<CommandSpec> {
             "Unembed",
             [],
             None,
-            "{id?: an embedded image (default: the one selected), path?, ids?: [image ids] (instead of id; one id is the same as id), folder?} write the image's pixels to the file at path and link the image to it, keeping its bounds (an image changed by Perspective Distort or Free Distort keeps its corners). The image is written as stored (PNG, JPEG, GIF, WebP or TIFF; as PNG when that format is not one of studioMID Illustration's raster file formats) when path has no extension or names the stored format, and converted when path ends in another of .png/.jpg/.jpeg/.gif/.webp/.tif/.tiff/.bmp. Written as stored (here and with folder), an image from a PSD or PSB file keeps the clip group of the clipping path that file names, and the file written keeps the path, so Open, Place, Relink and Update Links read the file with that clip group (drawn through a distorted image's corners); a converted file holds no clipping path, and the clip group becomes a plain group. A clipping mask released, edited or made in the document stays as it is, in either case. One undo step → {id, path}; no path → {name, dataBase64} (nothing changes: there is no file to link to). With folder: write each embedded image of ids or id (default: the selected embedded images) to a new file in folder, as stored (as PNG when that format is not one of studioMID Illustration's raster file formats), named after the image (characters a file name can't hold become _; Image when nothing is left), with Name 2 … Name 99 when the name is taken; a file already there is never replaced. Linked images among ids are left as they are. Each image links to its file and keeps its bounds (a distorted image its corners). One undo step (undo does not remove the files); when a file can't be written, the files this call wrote are removed and nothing changes → {unembedded: [{id, path}], skipped: [ids of linked images]}; id with ids, path with folder, and ids of more or fewer than one image without folder are errors",
+            "{id?: an embedded image (default: the one selected), path?, ids?: [image ids] (instead of id; one id is the same as id), folder?} write the image's pixels to the file at path and link the image to it, keeping its bounds (an image changed by Perspective Distort or Free Distort keeps its corners). The image is written as stored (PNG, JPEG, GIF, WebP or TIFF; as PNG when that format is not one of MID Canvas's raster file formats) when path has no extension or names the stored format, and converted when path ends in another of .png/.jpg/.jpeg/.gif/.webp/.tif/.tiff/.bmp. Written as stored (here and with folder), an image from a PSD or PSB file keeps the clip group of the clipping path that file names, and the file written keeps the path, so Open, Place, Relink and Update Links read the file with that clip group (drawn through a distorted image's corners); a converted file holds no clipping path, and the clip group becomes a plain group. A clipping mask released, edited or made in the document stays as it is, in either case. One undo step → {id, path}; no path → {name, dataBase64} (nothing changes: there is no file to link to). With folder: write each embedded image of ids or id (default: the selected embedded images) to a new file in folder, as stored (as PNG when that format is not one of MID Canvas's raster file formats), named after the image (characters a file name can't hold become _; Image when nothing is left), with Name 2 … Name 99 when the name is taken; a file already there is never replaced. Linked images among ids are left as they are. Each image links to its file and keeps its bounds (a distorted image its corners). One undo step (undo does not remove the files); when a file can't be written, the files this call wrote are removed and nothing changes → {unembedded: [{id, path}], skipped: [ids of linked images]}; id with ids, path with folder, and ids of more or fewer than one image without folder are errors",
             has_doc,
             unembed
         ),
@@ -884,7 +884,7 @@ fn read_image(f: &mut Found, base: &LinkInfo, reads: &mut ImageReads) -> Result<
 /// A linked file read for the objects that show it.
 enum Read {
     Image(FileRead),
-    /// A studioMID Illustration document or a PDF or `.ai` file read for placed documents: the link to it and
+    /// A MID Canvas document or a PDF or `.ai` file read for placed documents: the link to it and
     /// what they show.
     Document(LinkInfo, super::place::document::Source),
 }
@@ -2855,7 +2855,7 @@ fn format_label(d: &Document, im: &ImageObject) -> &'static str {
         .map_or("Image", |f| f.label)
 }
 
-/// A placed document's `links.list` fields (of `d`): `format` (`studioMID Illustration`, the PDF or `.ai`
+/// A placed document's `links.list` fields (of `d`): `format` (`MID Canvas`, the PDF or `.ai`
 /// file's format, or for an EPS or PostScript file `EPS` or `PostScript`), `document: true` and its
 /// artboard's or page's size (`pageWidth`, `pageHeight`, pt) instead of pixels. A PostScript `.ai`
 /// is told by its stored bytes or, when a save kept only its preview, by its key.
@@ -2866,7 +2866,7 @@ fn document_row(d: &Document, p: &PlacedDocument) -> Value {
         Some(f) if matches!(f.id, "eps" | "ps") => f.label,
         _ if postscript => "PostScript",
         Some(f) if matches!(f.id, "pdf" | "ai" | "ait") => f.label,
-        _ => "studioMID Illustration",
+        _ => "MID Canvas",
     };
     json!({ "format": format, "document": true, "pageWidth": p.width, "pageHeight": p.height })
 }
@@ -3248,7 +3248,7 @@ fn unembed(s: &mut Session, p: &Value) -> Result<Value> {
 
 /// `links.unembed {ids?, folder}`: each embedded image of `ids` (`id` as `ids` of one; default: the
 /// selected embedded images) written to a new file in `folder` as stored (as PNG when that format is not one of
-/// studioMID Illustration's raster file formats) and linked to it, in one undo step. Linked images are skipped. When any image fails, the files written before it
+/// MID Canvas's raster file formats) and linked to it, in one undo step. Linked images are skipped. When any image fails, the files written before it
 /// are removed and the document does not change.
 fn unembed_to_folder(s: &mut Session, p: &Value, ids: Option<Vec<NodeId>>) -> Result<Value> {
     const C: &str = "links.unembed";

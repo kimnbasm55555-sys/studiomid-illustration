@@ -38,7 +38,7 @@ pub(super) const AGENTS_KEY: &str = "integrations";
 
 /// Preferences › AI Integrations: the framework's Agents page over the agent settings in the draft. With the suite's
 /// `AI-MCP` flag the ArtCraft Launcher's switch decides and the page shows the link, the folders and the closed-app
-/// choice. Without it, Let AI agents use this window ([`crate::agents::CONNECT_AGENTS`], studioMID Illustration's own consent)
+/// choice. Without it, Let AI agents use this window ([`crate::agents::CONNECT_AGENTS`], MID Canvas's own consent)
 /// comes first, under a line that says what it does, then the page's Allow Agent Control (a veto either way) and
 /// Control Port. A pass driven by the agent link or the control channel (a simulated click or key) changes none of
 /// them: an agent can't grant itself access. Returns whether the draft changed.
@@ -52,7 +52,7 @@ fn agents_page(live: &mut Live<'_>, ui: &mut egui::Ui) -> bool {
     let mut changed = false;
     if !mcp_flag {
         Text::new(tl!(
-            "While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/studioMID Illustration."
+            "While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp. Agents open and save files only in their agent folders, by default Documents/ArtCraft/Agents/MID Canvas."
         ))
         .shade(Shade::Muted)
         .show(ui);
@@ -117,7 +117,7 @@ fn counted(unit: &str) -> Option<UnitKind> {
 
 /// The note under a setting the desktop app reads once, when it starts.
 fn applies_at_start() -> String {
-    tl!("Applies the next time studioMID Illustration starts.").to_string()
+    tl!("Applies the next time MID Canvas starts.").to_string()
 }
 
 /// The groups of a page, one per run of equal sections.
@@ -209,11 +209,11 @@ impl Live<'_> {
                     notes.push(applies_at_start());
                 }
                 // Where the desktop draws the frame, its title bar stays with this option on or off until
-                // studioMID Illustration Title Bar on Every Desktop is turned on.
+                // MID Canvas Title Bar on Every Desktop is turned on.
                 if APP_TITLE_BAR_SHOWN && self.app.desktop_keeps_frame && !from_env && !self.bool_of("appTitleBar") {
                     notes.push(
                         tl!(
-                            "This desktop draws the window's title bar with this option on or off while studioMID Illustration Title Bar on Every Desktop is off."
+                            "This desktop draws the window's title bar with this option on or off while MID Canvas Title Bar on Every Desktop is off."
                         )
                         .to_string(),
                     );

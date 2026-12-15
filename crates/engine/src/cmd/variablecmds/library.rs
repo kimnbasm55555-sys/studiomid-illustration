@@ -199,7 +199,7 @@ pub(crate) struct Library {
 
 /// The kind of a library variable whose `trait` is `t`: `textcontent` is text, `visibility` is
 /// visibility, `fileref` (a linked file) is image and `graphdata` is graph. A variable without a
-/// `trait`, or with one studioMID Illustration doesn't know, is of unknown kind.
+/// `trait`, or with one MID Canvas doesn't know, is of unknown kind.
 fn trait_kind(t: Option<&str>) -> VariableKind {
     match t {
         Some("textcontent") => VariableKind::Text,
@@ -622,7 +622,7 @@ pub(crate) fn give_svg_library(doc: &mut Document, lib: Library, found: &HashMap
 }
 
 /// How the warning about variables that aren't text names the kind of one: Visibility, Linked File
-/// or Graph Data for a `trait` studioMID Illustration reads, Unknown for a variable without a `trait`, and any
+/// or Graph Data for a `trait` MID Canvas reads, Unknown for a variable without a `trait`, and any
 /// other `trait` as the file writes it, in backticks, each backtick in it doubled, so that a `trait`
 /// such as `Unknown` or `a (1), b` reads as one kind the file names.
 fn left_out_kind(kind: VariableKind, trait_name: Option<&str>) -> String {

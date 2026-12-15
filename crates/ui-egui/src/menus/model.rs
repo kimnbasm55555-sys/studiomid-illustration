@@ -24,11 +24,11 @@ use crate::icons::ToolIcons;
 use crate::{UiState, VectorcraftApp};
 
 /// The application's name in the application menu and in the layout's own rows.
-pub(crate) const APP_NAME: &str = "studioMID Illustration";
+pub(crate) const APP_NAME: &str = "MID Canvas";
 
 /// The English labels of the rows a Mac layout writes itself, which the catalogs translate.
 pub(crate) const MAC_LABELS: &[&str] =
-    &["Settings", "Appearance", "Services", "Hide studioMID Illustration", "Hide Others", "Show All", "Minimize", "Zoom", "Bring All to Front"];
+    &["Settings", "Appearance", "Services", "Hide MID Canvas", "Hide Others", "Show All", "Minimize", "Zoom", "Bring All to Front"];
 
 /// The tooltip of a row that is not built yet.
 const TODO_TOOLTIP: &str = "Coming soon — tracked in the parity plan";
@@ -83,7 +83,7 @@ pub(crate) fn home_showing(app: &VectorcraftApp) -> bool {
 }
 
 /// A label the layout writes itself, in the UI language: `{app}` is filled in before the lookup
-/// because the catalog's rows read `Hide studioMID Illustration`, and the layout fills it in only afterwards.
+/// because the catalog's rows read `Hide MID Canvas`, and the layout fills it in only afterwards.
 pub(crate) fn translate_label(english: &'static str) -> String {
     let source = english.replace("{app}", APP_NAME);
     crate::i18n::tr(crate::i18n::current(), &source).to_owned()
@@ -296,7 +296,7 @@ pub(crate) fn gate_lets(app: &VectorcraftApp, command: &CommandRef) -> bool {
 
 fn role(title: &str) -> MenuRole {
     match title {
-        "studioMID Illustration" => MenuRole::App,
+        "MID Canvas" => MenuRole::App,
         "File" => MenuRole::File,
         "Edit" => MenuRole::Edit,
         "Window" => MenuRole::Window,
@@ -338,11 +338,11 @@ fn hash_listed_names(ui: &UiState, h: &mut DefaultHasher) {
     }
 }
 
-/// The prefixes of linked command sets made for other apps, which studioMID Illustration does not route: their keys (Shift+=
+/// The prefixes of linked command sets made for other apps, which MID Canvas does not route: their keys (Shift+=
 /// and Alt+Shift+letters for blend modes, Cmd+[ and Cmd+] for layer order, Cmd+G and F3 for a find bar, Insert for
 /// warp pins, a rich text editor's Cmd+Enter and Cmd+Shift+B, which the Type tool's editor has, digits and Shift+digits
 /// for a painting tool's opacity, the shell's F and Shift+F screen-mode cycle, which `view.screenMode` is) are
-/// studioMID Illustration's own commands' keys, so the catalog drops them.
+/// MID Canvas's own commands' keys, so the catalog drops them.
 const UNROUTED_SETS: [&str; 8] =
     ["blendMode.", "layersPanel.", "find.", "pinWarp.", "perspectiveWarp.", "textEditor.", "toolOpacity.", "screenMode."];
 
@@ -504,10 +504,10 @@ fn build_catalog(app: &VectorcraftApp, listed: &Listed, plays: &[(String, craft:
             // While a text field has the keys no shortcut runs, as in production; the text-editing chords still edit it,
             // and the Type tool's commands run while it types.
             // The document canvas also defaults to Cmd+0, but its Fit on Screen stops at actual size.
-            // Leave that chord to studioMID Illustration's Fit Artboard in Window.
+            // Leave that chord to MID Canvas's Fit Artboard in Window.
             let fit_on_screen = CommandRef::from(craft::ui::canvas::ViewCommands::FitOnScreen);
             let catalog = catalog.typing_rule(TypingRule::AllWait).replace_defaults(fit_on_screen.id, Vec::new());
-            // The canvas's own Zoom In and Zoom Out zoom about its centre. studioMID Illustration's commands bring the selection
+            // The canvas's own Zoom In and Zoom Out zoom about its centre. MID Canvas's commands bring the selection
             // to the middle (Selection & Anchor Display › Zoom to Selection), so they own Cmd+=, Cmd+- and Cmd+Shift+=.
             let canvas_zoom =
                 [craft::ui::canvas::ViewCommands::ZoomIn, craft::ui::canvas::ViewCommands::ZoomOut].map(|command| CommandRef::from(command).id);

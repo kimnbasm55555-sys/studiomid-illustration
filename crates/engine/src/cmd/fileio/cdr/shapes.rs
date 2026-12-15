@@ -1,4 +1,4 @@
-//! A drawing's objects as studioMID Illustration art: paths, live rectangles and ellipses, groups, solid
+//! A drawing's objects as MID Canvas art: paths, live rectangles and ellipses, groups, solid
 //! fills and strokes, and the spot colors they use as swatches.
 
 use std::collections::HashMap;
@@ -223,7 +223,7 @@ impl Builder {
             items.push(AppearanceItem::Stroke(self.stroke(o, &s.matrix)));
         }
         // Without the winding flag, a curve of several subpaths is filled with holes where they
-        // overlap: studioMID Illustration's own choice of rule for it.
+        // overlap: MID Canvas's own choice of rule for it.
         let rule = if s.nonzero { FillRule::NonZero } else { FillRule::EvenOdd };
         let mut n = Node::new(self.doc.alloc_id(), NodeKind::Path { path, rule, live: live.map(Box::new), clipping, guide: false });
         n.appearance = Appearance { items, ..Appearance::default() }.into();
@@ -236,7 +236,7 @@ impl Builder {
     fn stroke(&mut self, o: &cd::Outline, matrix: &cd::Matrix) -> StrokeLayer {
         // The width of an outline scaled with the shape is multiplied by the square root of the
         // matrix's area factor (R50). For a matrix that scales x and y differently, that width is
-        // studioMID Illustration's own value.
+        // MID Canvas's own value.
         let width = if o.scale_with {
             let [a, b, c, d, _, _] = matrix.0;
             o.width * (a * d - b * c).abs().sqrt()

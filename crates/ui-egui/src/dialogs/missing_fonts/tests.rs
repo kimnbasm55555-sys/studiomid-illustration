@@ -189,7 +189,7 @@ fn the_documents_fonts_folder_is_offered_and_searched_off_the_ui_thread() {
     let f = fields(&app).unwrap();
     assert_eq!((f["state"].clone(), &f["found"][0]["files"]), (json!("done"), &json!([font])));
     assert_eq!(f["chosen"], json!([font]), "the font's file is chosen");
-    // Adding needs studioMID Illustration's Fonts folder, which only the apps set.
+    // Adding needs MID Canvas's Fonts folder, which only the apps set.
     assert!(answer_ok(&mut app));
     assert!(app.ui.status.contains("isn't set here"), "{}", app.ui.status);
     assert!(is_open::<MissingFontsDialog>(&app), "a failed add keeps the dialog");

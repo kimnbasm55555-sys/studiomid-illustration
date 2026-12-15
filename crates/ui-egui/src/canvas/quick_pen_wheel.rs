@@ -3,7 +3,7 @@
 //! Public behavior: Ctrl + scroll on a trackpad makes the arc size larger or smaller, on Windows
 //! and on macOS alike
 //! ([Quick Pen tool keyboard shortcuts](https://helpx.adobe.com/illustrator/web/add-and-edit-artwork/draw-and-edit-paths/quick-pen-tool-keyboard-shortcuts.html)).
-//! studioMID Illustration's own rules: a mouse wheel turned with Ctrl does the same; a mouse wheel makes one
+//! MID Canvas's own rules: a mouse wheel turned with Ctrl does the same; a mouse wheel makes one
 //! step of 15°, as `[` and `]` do, for each net whole wheel line (at least one for each nonzero share
 //! of wheel motion the canvas reads), and a touchpad makes one step for each wheel line of its
 //! gesture's motion; up makes the arc larger and down smaller, and sideways motion makes no step

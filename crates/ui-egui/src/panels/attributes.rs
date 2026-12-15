@@ -34,7 +34,7 @@ const NOTE_KEY: &str = "attr-hide-note";
 /// The UI command that opens Panel Options.
 const PANEL_OPTIONS: &str = "ui.attributesPanelOptions";
 
-/// How many recent URLs the URL menu lists by default (studioMID Illustration's own value).
+/// How many recent URLs the URL menu lists by default (MID Canvas's own value).
 pub const DEFAULT_RECENT_URLS: u8 = 10;
 
 /// Attributes panel options (≡ › Panel Options…), kept with the UI state.

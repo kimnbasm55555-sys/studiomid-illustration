@@ -7,7 +7,7 @@ use craft::ui::runtime::commands::{FirePhase, FireSource, Fired};
 use super::VectorcraftApp;
 
 /// A key let go this many seconds or more after the first pass that ran after its press returns to
-/// the tool active before it. studioMID Illustration's own value.
+/// the tool active before it. MID Canvas's own value.
 pub(crate) const HOLD_SECONDS: f64 = 0.25;
 
 /// A tool shortcut's key held down since it chose its tool.

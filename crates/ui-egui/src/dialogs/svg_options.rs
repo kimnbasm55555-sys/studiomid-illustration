@@ -31,7 +31,7 @@ pub const BROWSER: &str = "file.export.svg.browser";
 pub(super) const BROWSER_ACTION: &str = "browser";
 
 /// The folder in the system's temporary folder that Show in Browser's previews go to.
-const PREVIEW_ROOT: &str = "studioMID Illustration SVG Preview";
+const PREVIEW_ROOT: &str = "MID Canvas SVG Preview";
 
 /// The longest code text the code view shows.
 const MAX_CODE: usize = 200_000;
@@ -337,7 +337,7 @@ fn encode_page<'a>(
 
 /// `file.export.svg.browser {svg?, exportSelection?}` (SVG Options' Show in Browser): the SVG file
 /// that the SVG options `svg` write for one page ([`encode_page`]), written with its linked images
-/// to a new folder inside `studioMID Illustration SVG Preview` in the system's temporary folder and opened in
+/// to a new folder inside `MID Canvas SVG Preview` in the system's temporary folder and opened in
 /// the default browser (desktop) → `{path, warnings}`. Nothing is written to the chosen
 /// destination, and the document, its path and the remembered choices are left as they were.
 /// When the export has warnings, the status bar shows them as [`io::report_saved`] shows a save's

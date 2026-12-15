@@ -1,4 +1,4 @@
-# studioMID Illustration Beta: 웹 버전 빌드 → web-dist 브랜치에 올림 (MID 사이트 /illustration/ 에 복사해 씀)
+# MID Canvas: 웹 버전 빌드 → web-dist 브랜치에 올림 (MID 사이트 /illustration/ 에 복사해 씀)
 name: studioMID web build
 on:
   push:

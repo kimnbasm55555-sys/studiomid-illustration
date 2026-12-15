@@ -65,7 +65,7 @@ pub const OPTIONS: &[FormatOption] = &[
         name: "preserveEditing",
         ty: "boolean",
         default: "false",
-        description: "embed the native document in <metadata> so studioMID Illustration reopens the SVG with nothing lost",
+        description: "embed the native document in <metadata> so MID Canvas reopens the SVG with nothing lost",
     },
     FormatOption {
         name: "metadata",

@@ -1,5 +1,5 @@
 //! Placing an RTF file: its text set as area type with the character and paragraph formatting
-//! studioMID Illustration has, read as the Rich Text Format (RTF) Specification 1.9.1 describes the format
+//! MID Canvas has, read as the Rich Text Format (RTF) Specification 1.9.1 describes the format
 //! (<https://www.microsoft.com/en-us/download/details.aspx?id=10725>).
 //!
 //! - Text: `\par`, `\line` and `\sect` start a new paragraph, and so does `\row` (the end of a
@@ -468,7 +468,7 @@ impl Reader {
             self.group.dest = parent.dest;
             return;
         }
-        // An ignorable destination (`\*`): studioMID Illustration reads none of them.
+        // An ignorable destination (`\*`): MID Canvas reads none of them.
         if starred {
             self.group.dest = Dest::Skip;
             return;

@@ -8,7 +8,7 @@
 //! ([Draw with the Quick Pen tool](https://helpx.adobe.com/illustrator/web/add-and-edit-artwork/draw-and-edit-paths/draw-with-quick-pen-tool.html)).
 //! The toolbar follows the drawing, beside the point the path goes on from and away from what was
 //! drawn ([Behind the design: the Quick Pen tool](https://adobe.design/ideas/behind-the-design-adobe-illustrator-s-quick-pen-tool)).
-//! studioMID Illustration's own rules: moving to the drawn side where the other side runs off the canvas, the
+//! MID Canvas's own rules: moving to the drawn side where the other side runs off the canvas, the
 //! place with no path being drawn, and Window › Quick Pen Toolbar to show it again.
 
 use craft::behavior::IconId;

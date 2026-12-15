@@ -392,7 +392,7 @@ fn load_actions_refuses_a_file_that_is_not_an_action_set() {
         (json!(" ".repeat(files::MAX_SET_FILE + 1)), "the action set file is larger than 8 MiB"),
         (
             json!("{\"format\": \"vcactions\", \"version\": 8, \"name\": \"S\", \"actions\": []}"),
-            "the action set file needs a later version of studioMID Illustration",
+            "the action set file needs a later version of MID Canvas",
         ),
     ] {
         assert_eq!(app.run(LOAD_SET, json!({ "data": data })).unwrap_err(), want);
@@ -496,7 +496,7 @@ fn load_actions_reads_a_file_no_further_than_one_byte_past_its_limit() {
 }
 
 /// Load Actions… reads an action set another app saved as text: its actions come in with the
-/// steps with no recorded values whose label is a studioMID Illustration command's that takes no values and
+/// steps with no recorded values whose label is a MID Canvas command's that takes no values and
 /// has no dialog, a step that is off stays excluded from playback, the other steps are left out
 /// and listed, and the status bar says how many. An action plays the steps that are on.
 #[test]
@@ -601,7 +601,7 @@ fn set_selection_values(note: &[u8], whole_word: u8, case_sensitive: u8) -> Vec<
 
 /// Load Actions… reads an `.aia` Set Selection step, found by its internal name whatever its
 /// label, as a Select Object step with its note (trimmed), Case Sensitive and Whole Word, in any
-/// order; a step that is off stays excluded. The set saves to studioMID Illustration's own file and loads
+/// order; a step that is off stays excluded. The set saves to MID Canvas's own file and loads
 /// back the same, and playing it selects the objects with that note.
 #[test]
 fn load_actions_reads_set_selection_steps_as_select_object() {
@@ -762,7 +762,7 @@ fn steps_do_not_stand_for_file_commands_paste_undo_or_add_ons() {
     assert_eq!(set_actions(&app, 3)[0].steps, [ActionStep::new("object.group", json!({}))]);
 }
 
-/// A set loaded from another app's file saves to studioMID Illustration's own file with its excluded steps,
+/// A set loaded from another app's file saves to MID Canvas's own file with its excluded steps,
 /// and loads back the same.
 #[test]
 fn another_apps_set_saves_and_loads_back_with_its_excluded_steps() {
@@ -942,7 +942,7 @@ fn a_saved_stop_survives_and_older_files_still_load() {
         assert_eq!(files::read_set(&old.to_string(), "Test").unwrap().1[0].steps.len(), 1, "version {version}");
     }
     let later = json!({"format": "vcactions", "version": 8, "name": "New", "actions": []});
-    assert_eq!(files::read_set(&later.to_string(), "Test").unwrap_err(), "the action set file needs a later version of studioMID Illustration");
+    assert_eq!(files::read_set(&later.to_string(), "Test").unwrap_err(), "the action set file needs a later version of MID Canvas");
     for params in [json!({"message": 5}), json!({"allowContinue": "yes"}), json!(42)] {
         let stop = json!({"command": "action.stop", "params": params});
         for step in [stop.clone(), json!({"command": "command.batch", "params": {"commands": [stop]}})] {

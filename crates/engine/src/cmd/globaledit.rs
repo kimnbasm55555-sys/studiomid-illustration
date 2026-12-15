@@ -27,7 +27,7 @@
 //!   every copy of it at once. Here a rotated copy is found as a moved or scaled one is, and an
 //!   edit reaches it turned by its own angle: an anchor moved to the right on the selected object
 //!   moves downward on a copy turned a quarter turn clockwise. The rules below for rotated copies
-//!   are studioMID Illustration's own. The angle is the one that lays each anchor and handle of the selected
+//!   are MID Canvas's own. The angle is the one that lays each anchor and handle of the selected
 //!   object on the copy's of the same order, so a square whose anchors were turned a quarter turn
 //!   is a copy turned a quarter turn. A copy is the same shape when, laid so, every anchor and
 //!   handle lies within a millionth of the larger side of the copy's box of its own ([`SAME`]).

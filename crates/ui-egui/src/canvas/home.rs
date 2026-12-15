@@ -50,8 +50,19 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
         links.push(StartLink::url(tl!(label), Some(IconId::new(icon)), url));
     }
     let mut pressed = None;
-    let mut chosen = None;
-    let mut child = ui.new_child(egui::UiBuilder::new().max_rect(rect).layout(egui::Layout::top_down(egui::Align::Min)));
+    // studioMID: the template chosen and the hearts, shared by the sections below (each a closure the start screen
+    // keeps until it shows).
+    let picks = std::cell::RefCell::new((None::<TemplateChoice>, app.ui.mid_favorites.clone()));
+    // studioMID: "My work files" stands right of the page when there is room for both, else at the page's top.
+    let wide = rect.width() >= WORK_BESIDE;
+    let (page_rect, work_rect) = if wide {
+        let side = WORK_WIDTH.min(rect.width() * 0.34);
+        let page = egui::Rect::from_min_max(rect.min, egui::pos2(rect.right() - side, rect.bottom()));
+        (page, Some(egui::Rect::from_min_max(egui::pos2(rect.right() - side, rect.top()), rect.max)))
+    } else {
+        (rect, None)
+    };
+    let mut child = ui.new_child(egui::UiBuilder::new().max_rect(page_rect).layout(egui::Layout::top_down(egui::Align::Min)));
     let words = recent_words(app.ui_language());
     // Production's community links read in the accent alone, with no underline, and the recent files are headed
     // "Recent Files".
@@ -62,9 +73,9 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
         }
     };
     // Learn follows the presets, which stand right under New and Open as in production 0.24.1.
-    let start = StartScreen::new(Bind::bound(&mut app.ui.home_view), Bind::bound(&mut app.ui.home_sort), &recent)
+    let mut start = StartScreen::new(Bind::bound(&mut app.ui.home_view), Bind::bound(&mut app.ui.home_sort), &recent)
         .layout(StartLayout::Column)
-        .title(tl!("Welcome to studioMID Illustration"))
+        .title(tl!("Welcome to MID Canvas"))
         .subtitle(tl!("Vector illustration — fast, open, scriptable."))
         .new_label(tl!("New file"))
         .open_label(tl!("Open"))
@@ -73,9 +84,23 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
         .templates_title(tl!("Quickly start a new file"))
         .links(&links)
         .links_title(tl!("Community"))
-        .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &mut chosen))
         .section(StartPlace::AfterSections, |ui, _| learn(ui, &mut pressed));
+    if !wide {
+        start = start.section(StartPlace::BeforeRecent, |ui, _| work_files(ui, false));
+    }
+    let start = start
+        .section(StartPlace::BeforeRecent, |ui, _| favorite_templates(ui, &picks))
+        .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, tl!("Templates: Korean SCI journals"), KOREAN_CARDS, true))
+        .section(StartPlace::BeforeRecent, |ui, _| abroad_templates(ui))
+        .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, tl!("Templates: figure sizes"), FIGURE_CARDS, false));
     let out = with_env(&mut child, set_env, |ui| start.show(ui));
+    if let Some(work_rect) = work_rect {
+        let mut side =
+            ui.new_child(egui::UiBuilder::new().max_rect(work_rect.shrink2(egui::vec2(0.0, 0.0))).layout(egui::Layout::top_down(egui::Align::Min)));
+        work_files(&mut side, true);
+    }
+    let (chosen, favorites) = picks.into_inner();
+    app.ui.mid_favorites = favorites;
     for action in out.actions {
         run_action(app, action);
     }
@@ -113,18 +138,23 @@ macro_rules! journal_pdf {
     };
 }
 
-/// The Templates section's cards: a title over its templates. The journals' own templates are in
+/// The Templates sections' cards: a title over its templates. The journals' own templates are in
 /// `assets/journal-templates` (its README says where each came from).
-const TEMPLATE_CARDS: &[(&str, &[(&str, TemplateChoice)])] = &[
-    (
-        "Figure sizes",
-        &[
-            ("All three sizes", TemplateChoice::Figure(&[FIGURE_1, FIGURE_15, FIGURE_2])),
-            ("1 column (3.75 in)", TemplateChoice::Figure(&[FIGURE_1])),
-            ("1.5 columns (5.5 in)", TemplateChoice::Figure(&[FIGURE_15])),
-            ("2 columns (7.5 in)", TemplateChoice::Figure(&[FIGURE_2])),
-        ],
-    ),
+type Cards = &'static [(&'static str, &'static [(&'static str, TemplateChoice)])];
+
+/// Figure sizes, which every journal's figures follow.
+const FIGURE_CARDS: Cards = &[(
+    "Figure sizes",
+    &[
+        ("All three sizes", TemplateChoice::Figure(&[FIGURE_1, FIGURE_15, FIGURE_2])),
+        ("1 column (3.75 in)", TemplateChoice::Figure(&[FIGURE_1])),
+        ("1.5 columns (5.5 in)", TemplateChoice::Figure(&[FIGURE_15])),
+        ("2 columns (7.5 in)", TemplateChoice::Figure(&[FIGURE_2])),
+    ],
+)];
+
+/// The Korean SCI journals' graphical abstract templates.
+const KOREAN_CARDS: Cards = &[
     ("Yonsei Medical Journal (YMJ)", &[("Graphical abstract", journal_pdf!("YMJ graphical abstract.pdf", "ymj-ga.pdf"))]),
     (
         "Clinical Endoscopy (CE)",
@@ -137,51 +167,202 @@ const TEMPLATE_CARDS: &[(&str, &[(&str, TemplateChoice)])] = &[
             ("Layout F: 1 panel", journal_pdf!("CE graphical abstract F.pdf", "ce-ga-f.pdf")),
         ],
     ),
-    (
-        "Journal of Korean Medical Science (JKMS)",
-        &[("Blank 16:9 graphical abstract", TemplateChoice::Blank16x9("JKMS graphical abstract"))],
-    ),
+    ("Journal of Korean Medical Science (JKMS)", &[("Blank 16:9 graphical abstract", TemplateChoice::Blank16x9("JKMS graphical abstract"))]),
 ];
 
-/// studioMID: the Templates section right under New and Open: figure sizes and the journals' graphical abstract
-/// templates, a card each, as the Learn section draws its cards. It records the template chosen in `chosen`.
-fn journal_templates(ui: &mut Ui, chosen: &mut Option<TemplateChoice>) {
+/// Every template link, for the favourites row: (card title, link label, what it opens).
+fn all_cards() -> impl Iterator<Item = (&'static str, &'static str, TemplateChoice)> {
+    KOREAN_CARDS.iter().chain(FIGURE_CARDS).flat_map(|(title, items)| items.iter().map(move |(label, choice)| (*title, *label, *choice)))
+}
+
+/// The template chosen and the hearts, shared by the Home sections.
+type Picks = std::cell::RefCell<(Option<TemplateChoice>, Vec<String>)>;
+
+/// "My work files" stands beside the page when the Home screen is at least this wide, and is this wide.
+const WORK_BESIDE: f32 = 980.0;
+const WORK_WIDTH: f32 = 330.0;
+
+/// studioMID: a Templates section: its cards, as the Learn section draws its cards, each link with a heart. It records
+/// the template chosen in `picks`. `note` adds the line on journals changing their templates.
+fn journal_templates(ui: &mut Ui, picks: &Picks, title: &'static str, cards: Cards, note: bool) {
     let across = if ui.available_width() + 0.5 >= Env::of(ui).tokens.size.page.column { FOUR } else { TWO };
-    let section = Section::fixed(tl!("Templates")).quiet_header().header_gap(Gap::PageHeading);
+    let section = Section::fixed(title).quiet_header().header_gap(Gap::PageHeading);
     let _ = section.show(ui, |ui, _| {
         let _ = Stack::new().gap(Gap::Stack).fill_width().show(ui, |ui, _| {
             let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
-                for (title, items) in TEMPLATE_CARDS {
+                for (title, items) in cards {
                     let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
                     let _ = card.show(ui, |ui, _| {
                         let _ = Text::new(tl!(*title)).role(TypeRole::BodyStrong).show(ui);
-                        template_card_body(ui, title, items, chosen);
+                        template_card_body(ui, title, items, picks);
                     });
                 }
             });
-            let _ = Text::new(tl!("JKMS has no official template, so it opens a blank 16:9 page. Journals change their templates: check the journal's instructions for authors before you submit."))
-                .role(TypeRole::Caption)
-                .show(ui);
+            if note {
+                let _ = Text::new(tl!("JKMS has no official template, so it opens a blank 16:9 page. Journals change their templates: check the journal's instructions for authors before you submit."))
+                    .role(TypeRole::Caption)
+                    .show(ui);
+            }
         });
     });
+}
+
+/// studioMID: the international SCI journals' templates, which MID is still gathering.
+fn abroad_templates(ui: &mut Ui) {
+    let section = Section::fixed(tl!("Templates: international SCI journals")).quiet_header().header_gap(Gap::PageHeading);
+    let _ = section.show(ui, |ui, _| {
+        let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
+        let _ = card.show(ui, |ui, _| {
+            let _ = Text::new(tl!("International journals' graphical abstract templates are being gathered and will be added here.")).show(ui);
+        });
+    });
+}
+
+/// studioMID: the templates marked with a heart, first on the Home screen, each a card with its picture; none, no
+/// section.
+fn favorite_templates(ui: &mut Ui, picks: &Picks) {
+    let marked: Vec<(&'static str, &'static str, TemplateChoice)> = {
+        let held = picks.borrow();
+        held.1.iter().filter_map(|k| k.strip_prefix("template:")).filter_map(|label| all_cards().find(|(_, l, _)| *l == label)).collect()
+    };
+    if marked.is_empty() {
+        return;
+    }
+    let across = if ui.available_width() + 0.5 >= Env::of(ui).tokens.size.page.column { FOUR } else { TWO };
+    let section = Section::fixed(tl!("Favorite templates")).quiet_header().header_gap(Gap::PageHeading);
+    let _ = section.show(ui, |ui, _| {
+        let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
+            for (title, label, choice) in &marked {
+                let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
+                let _ = card.show(ui, |ui, _| {
+                    let _ = Text::new(tl!(*title)).role(TypeRole::Caption).show(ui);
+                    let _ = ui.horizontal(|ui| {
+                        let key = crate::mid_host::template_fav_key(label);
+                        if crate::mid_host::heart(ui, true, 16.0, &tl!("Remove from favorites")) {
+                            crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
+                        }
+                        if clicked(&Link::new(tl!(*label)).id_salt(("mid-fav", *label)).show(ui)) {
+                            picks.borrow_mut().0 = Some(*choice);
+                        }
+                    });
+                    let width = ui.available_width();
+                    template_preview(ui, label, width);
+                });
+            }
+        });
+    });
+}
+
+/// studioMID: "My work files": the files of the user's team folders and connected cloud drives that the MID page
+/// lists, newest first, filtered by place; a click opens one (the page opens it, as Open does). `beside` draws it as
+/// a column of its own beside the page, else as a section of the page.
+fn work_files(ui: &mut Ui, beside: bool) {
+    use crate::mid_host;
+    let (hosted, loaded, sources, files, source) =
+        mid_host::with(|h| (h.hosted, h.work_loaded, h.sources.clone(), h.files.clone(), h.source.clone()));
+    let body = |ui: &mut Ui| {
+        let _ = ui.horizontal(|ui| {
+            let _ = Text::new(tl!("My work files")).role(TypeRole::BodyStrong).show(ui);
+            if hosted && clicked(&Link::new(tl!("Refresh")).id_salt("mid-work-refresh").show(ui)) {
+                mid_host::send(json!({ "act": "work-refresh" }));
+            }
+        });
+        let _ = Text::new(tl!("Save to a team folder or your cloud drive, so the people you work with always see the latest file."))
+            .role(TypeRole::Caption)
+            .show(ui);
+        ui.add_space(6.0);
+        if !hosted || !loaded {
+            let _ = Text::new(tl!("Your team folders and cloud drives show here when MID Canvas runs on the studioMID site."))
+                .role(TypeRole::Caption)
+                .show(ui);
+            return;
+        }
+        // The places: all of them, then each team folder and drive; a drive not yet connected offers to connect.
+        let _ = ui.horizontal_wrapped(|ui| {
+            if ui.selectable_label(source.is_none(), tl!("All")).clicked() {
+                mid_host::with(|h| h.source = None);
+            }
+            for s in &sources {
+                if s.connected {
+                    if ui.selectable_label(source.as_deref() == Some(s.id.as_str()), s.label.as_str()).clicked() {
+                        mid_host::with(|h| h.source = Some(s.id.clone()));
+                    }
+                } else if ui
+                    .button(format!("{} {}", s.label, tl!("Connect")))
+                    .on_hover_text(tl!("Connect this drive to list and open its files here"))
+                    .clicked()
+                {
+                    mid_host::send(json!({ "act": "work-connect", "src": s.id }));
+                }
+            }
+        });
+        ui.add_space(6.0);
+        let shown: Vec<&mid_host::WorkFile> = files.iter().filter(|f| source.as_ref().is_none_or(|s| &f.src == s)).collect();
+        if shown.is_empty() {
+            let _ =
+                Text::new(tl!("No files here yet. Files you save to a team folder or a connected drive show here.")).role(TypeRole::Caption).show(ui);
+            return;
+        }
+        let label_of = |src: &str| sources.iter().find(|s| s.id == src).map_or_else(String::new, |s| s.label.clone());
+        let list = |ui: &mut Ui| {
+            for f in &shown {
+                if clicked(&Link::new(f.name.clone()).id_salt(("mid-work", f.src.as_str(), f.id.as_str())).show(ui)) {
+                    mid_host::send(json!({ "act": "work-open", "src": f.src, "id": f.id, "name": f.name }));
+                }
+                let meta = [label_of(&f.src), f.when.clone(), f.by.clone()].into_iter().filter(|t| !t.is_empty()).collect::<Vec<_>>().join(" · ");
+                let _ = Text::new(meta).role(TypeRole::Caption).show(ui);
+                ui.add_space(6.0);
+            }
+        };
+        if beside {
+            egui::ScrollArea::vertical().id_salt("mid-work-list").auto_shrink([false, false]).show(ui, list);
+        } else {
+            list(ui);
+        }
+    };
+    if beside {
+        let rect = ui.max_rect();
+        ui.painter().rect_filled(rect, 0.0, ui.visuals().faint_bg_color);
+        ui.painter().vline(rect.left(), rect.y_range(), ui.visuals().widgets.noninteractive.bg_stroke);
+        let mut inner =
+            ui.new_child(egui::UiBuilder::new().max_rect(rect.shrink2(egui::vec2(16.0, 20.0))).layout(egui::Layout::top_down(egui::Align::Min)));
+        body(&mut inner);
+    } else {
+        let section = Section::fixed(tl!("My work files")).quiet_header().header_gap(Gap::PageHeading);
+        let _ = section.show(ui, |ui, _| {
+            let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
+            let _ = card.show(ui, |ui, _| body(ui));
+        });
+    }
 }
 
 /// studioMID: a template card's links and its preview. More than three links scroll inside the card; the preview
 /// shows the link under the pointer (the first one until then) and sits right of the links when the card is wide
 /// enough, under them otherwise.
-fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'static str, TemplateChoice)], chosen: &mut Option<TemplateChoice>) {
+fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'static str, TemplateChoice)], picks: &Picks) {
     let key = egui::Id::unique(("mid-template-shown", title));
     let mut shown: &'static str = ui.ctx().data(|d| d.get_temp::<&'static str>(key)).unwrap_or(items[0].0);
     let width = ui.available_width();
     // One link's pitch (its height and the gap to the next), measured from the first two links as they draw.
     let pitch_key = egui::Id::unique("mid-template-link-pitch");
     let pitch = ui.ctx().data(|d| d.get_temp::<f32>(pitch_key)).unwrap_or(ui.text_style_height(&egui::TextStyle::Body) + 6.0);
-    let mut links = |ui: &mut Ui, shown: &mut &'static str| {
+    let links = |ui: &mut Ui, shown: &mut &'static str| {
         let mut show_links = |ui: &mut Ui| {
             let _ = Stack::new().gap(Gap::PageLink).show(ui, |ui, _| {
                 let mut tops = Vec::with_capacity(2);
                 for (label, choice) in items {
-                    let response = Link::new(tl!(*label)).id_salt(*label).show(ui);
+                    // studioMID: a heart before each link marks the template a favourite, which then heads the Home screen.
+                    let response = ui
+                        .horizontal(|ui| {
+                            let key = crate::mid_host::template_fav_key(label);
+                            let on = picks.borrow().1.contains(&key);
+                            let hover = if on { tl!("Remove from favorites") } else { tl!("Add to favorites: it moves to the top") };
+                            if crate::mid_host::heart(ui, on, 14.0, &hover) {
+                                crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
+                            }
+                            Link::new(tl!(*label)).id_salt(*label).show(ui)
+                        })
+                        .inner;
                     if tops.len() < 2 {
                         tops.push(response.rect.top());
                         if let [a, b] = tops[..] {
@@ -194,7 +375,7 @@ fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'stat
                         *shown = label;
                     }
                     if clicked(&response) {
-                        *chosen = Some(*choice);
+                        picks.borrow_mut().0 = Some(*choice);
                     }
                 }
             });
@@ -311,7 +492,7 @@ fn use_template(app: &mut VectorcraftApp, choice: TemplateChoice) {
     }
 }
 
-/// studioMID Illustration's heading for the Home screen's recent files, "Recent Files", over the framework's "Recent". Outside
+/// MID Canvas's heading for the Home screen's recent files, "Recent Files", over the framework's "Recent". Outside
 /// English, a language whose catalog does not translate it keeps the framework's translation.
 // Workaround for craft-libs#4890: once the craft-libs pin includes it, the start screen's `recent_title` heads the
 // list, and this word row is removed.

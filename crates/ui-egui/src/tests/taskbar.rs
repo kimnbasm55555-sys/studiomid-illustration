@@ -2000,7 +2000,7 @@ fn more_options_rows_read_as_their_commands() {
     assert!(app.ui.task_bar_place.place.pinned, "Pin Bar Position pins the bar");
 }
 
-/// Outside English, a bar's word takes studioMID Illustration's translation where its catalog has one and the framework's
+/// Outside English, a bar's word takes MID Canvas's translation where its catalog has one and the framework's
 /// otherwise; a command that does not exist leaves its row to the framework.
 #[test]
 fn bar_words_keep_the_framework_translation_without_a_catalog_row() {

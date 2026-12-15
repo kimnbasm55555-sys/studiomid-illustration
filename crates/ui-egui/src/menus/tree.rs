@@ -13,7 +13,7 @@ fn within_group(label: &'static str, id: &'static str) -> Node {
     Node::Item(Item::new(CommandRef::with_params(id, serde_json::Value::Null), label).alternate(group))
 }
 
-/// The in-window and native menu tree. The in-window bar skips the studioMID Illustration menu (see
+/// The in-window and native menu tree. The in-window bar skips the MID Canvas menu (see
 /// `menu_bar`); the native Mac bar is composed from the whole tree (see `native_menu`).
 /// `english_names` is Preferences › Type › Show Font Names in English (the Type → Font labels
 /// follow it; tests use the default `true`).
@@ -31,6 +31,10 @@ pub struct Listed {
     pub toolbars: Vec<String>,
     /// Effect › SVG Filters: the active document's filters that are not a default's.
     pub svg_filters: Vec<String>,
+    /// studioMID: Image: the image bank's groups of categories, (group name, [(category id, name)]).
+    pub image_groups: Vec<(String, Vec<(String, String)>)>,
+    /// studioMID: Image: the categories marked with a heart, by id.
+    pub image_favorites: Vec<String>,
 }
 
 impl Listed {
@@ -40,6 +44,8 @@ impl Listed {
             workspaces: app.ui.workspaces.set.saved.iter().map(|w| w.name.clone()).collect(),
             toolbars: app.ui.custom_toolbars.iter().map(|b| b.name.clone()).collect(),
             svg_filters: app.session.active().map(|st| crate::dialogs::svg_filter::own_names(&st.doc.svg_filters)).unwrap_or_default(),
+            image_groups: crate::mid_host::menu_groups(),
+            image_favorites: app.ui.mid_favorites.iter().filter_map(|k| k.strip_prefix("image:").map(str::to_owned)).collect(),
         }
     }
 }
@@ -58,7 +64,7 @@ fn built_in_tree(english_names: bool, listed: &Listed) -> Vec<(&'static str, Vec
         (
             // The application menu, shown on macOS only: the layout merges it with the items the
             // other menus tag with a role (Settings, Quit). It stays first.
-            "studioMID Illustration",
+            "MID Canvas",
             app_menu(),
         ),
         (
@@ -843,6 +849,7 @@ fn built_in_tree(english_names: bool, listed: &Listed) -> Vec<(&'static str, Vec
             window_items.push(sub("Plug-ins", crate::panels::plugin_panel::window_menu()));
             window_items
         }),
+        ("Image", image_menu(listed)),
         (
             "Help",
             vec![
@@ -850,18 +857,44 @@ fn built_in_tree(english_names: bool, listed: &Listed) -> Vec<(&'static str, Vec
                 Sep,
                 c("Join Our Discord", "help.discord"),
                 c("studioMID Website", "help.website"),
-                c("studioMID Illustration Beta", "help.appPage"),
+                c("MID Canvas", "help.appPage"),
                 c("Source code", "help.github"),
                 Sep,
-                c("studioMID Illustration Help…", "help.discover"),
+                c("MID Canvas Help…", "help.discover"),
                 c("Safe Mode…", "help.safeMode"),
                 c("Copy Troubleshooting Info", "help.copyTroubleshootingInfo"),
                 Sep,
                 c("Check for Updates…", "help.checkForUpdates"),
-                c("About studioMID Illustration", "help.about").role(ItemRole::About).platforms(not_mac()),
+                c("About MID Canvas", "help.about").role(ItemRole::About).platforms(not_mac()),
             ],
         ),
     ]
+}
+
+/// studioMID: the Image menu, between Window and Help: the Images panel, the categories marked with a heart, then each
+/// group of the image bank's categories between lines. A category opens the panel at it (`image.show`).
+fn image_menu(listed: &Listed) -> Vec<Node> {
+    use super::named;
+    let mut items = vec![cp("Images Panel", "image.show", json!({}))];
+    let all: Vec<&(String, String)> = listed.image_groups.iter().flat_map(|(_, cats)| cats).collect();
+    let favorites: Vec<Node> = listed
+        .image_favorites
+        .iter()
+        .filter_map(|id| all.iter().find(|(c, _)| c == id))
+        .map(|(id, name)| named(name.as_str(), "image.show", json!({ "category": id })))
+        .collect();
+    if !favorites.is_empty() {
+        items.push(Sep);
+        items.extend(favorites);
+    }
+    for (_, categories) in &listed.image_groups {
+        if categories.is_empty() {
+            continue;
+        }
+        items.push(Sep);
+        items.extend(categories.iter().map(|(id, name)| named(name.as_str(), "image.show", json!({ "category": id }))));
+    }
+    items
 }
 
 /// Object → Transform (also in the canvas context menu).
@@ -945,7 +978,7 @@ fn app_menu() -> Vec<Node> {
         crate::theme::Brightness::ALL.iter().map(|b| cp(b.label(), "window.brightness", json!({ "brightness": b.id() }))).collect();
     let mac = Platforms::MAC;
     vec![
-        c("About studioMID Illustration", "help.about").role(ItemRole::About).platforms(mac),
+        c("About MID Canvas", "help.about").role(ItemRole::About).platforms(mac),
         c("Join Our Discord", "help.discord").platforms(mac),
         sub("Settings", settings).role(ItemRole::Settings).platforms(mac),
         sub("Language", language).role(ItemRole::Language).platforms(mac),

@@ -83,7 +83,7 @@ pub fn offer(app: &mut VectorcraftApp) -> bool {
         return false;
     }
     let Ok(r) = app.session.execute("file.recovery.list", &json!({})) else { return false };
-    // Neither this app's own nor kept by another studioMID Illustration that is running.
+    // Neither this app's own nor kept by another MID Canvas that is running.
     let left: Vec<Value> = r["copies"].as_array().into_iter().flatten().filter(|c| c["open"] == false && c["running"] == false).cloned().collect();
     if left.is_empty() {
         return false;

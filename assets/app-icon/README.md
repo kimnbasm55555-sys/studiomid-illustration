@@ -1,4 +1,4 @@
-# studioMID Illustration app icon
+# MID Canvas app icon
 
 The Studio MID L-shaped block with the missing piece lifting out of it as a pen nib.
 Colours: MID red `#b81119`, dark red `#7d0b12`, light red `#e3242b`, white tile.

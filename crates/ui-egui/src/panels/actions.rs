@@ -179,7 +179,7 @@ fn apply(app: &mut VectorcraftApp, event: ActionsEvent) {
         ActionsEvent::Duplicate(selection) => duplicate_row(app, selection),
         ActionsEvent::Reorder(mv) => reorder(app, mv),
         ActionsEvent::Toggle(step) => toggle(app, step),
-        // Record Again and Allow Tool Recording are not offered by studioMID Illustration: the panel emits them
+        // Record Again and Allow Tool Recording are not offered by MID Canvas: the panel emits them
         // only from rows its menu leaves out.
         _ => Ok(()),
     };
@@ -331,7 +331,7 @@ fn reorder(app: &mut VectorcraftApp, mv: ActionMove) -> Result<(), String> {
             let before = if action == into && index > step { index + 1 } else { index };
             run(app, MOVE_STEP, json!({ "set": set, "action": at, "step": step, "toSet": to_set, "toAction": to_action, "before": before }))
         }
-        // Every studioMID Illustration action lives in a set (the saved shape has no loose actions).
+        // Every MID Canvas action lives in a set (the saved shape has no loose actions).
         _ => Ok(()),
     }
 }

@@ -4,7 +4,7 @@
 //! Setup lists ([`Session::attach_proof_setups`]). `view.proofSetup.read` reads a file without
 //! applying it, which is how Load… fills the dialog.
 //!
-//! The file format is studioMID Illustration's own: JSON with `format` [`FORMAT`], `version` 1, `target`,
+//! The file format is MID Canvas's own: JSON with `format` [`FORMAT`], `version` 1, `target`,
 //! `intent`, `simulatePaper`, `preserveNumbers` and `simulateBlack`, as `view.proofSetup` names
 //! them, at most [`MAX_FILE`] bytes.
 
@@ -21,7 +21,7 @@ pub const EXT: &str = "vcproof";
 pub const FORMAT: &str = "vectorcraft-proof-setup";
 /// The format version this build writes and reads.
 const VERSION: u64 = 1;
-/// The largest proof setup file `view.proofSetup.load` reads, bytes (studioMID Illustration's own limit).
+/// The largest proof setup file `view.proofSetup.load` reads, bytes (MID Canvas's own limit).
 pub const MAX_FILE: usize = 64 << 10;
 /// The most setups `view.proofSetup.list` lists.
 pub const MAX_LISTED: usize = 100;
@@ -116,12 +116,12 @@ fn setup_json(setup: &ProofSetup) -> serde_json::Map<String, Value> {
 pub fn parse(bytes: &[u8]) -> std::result::Result<ProofSetup, String> {
     let v: Value = serde_json::from_slice(bytes).map_err(|e| format!("not a proof setup file: {e}"))?;
     if v.get("format").and_then(Value::as_str) != Some(FORMAT) {
-        return Err("not a studioMID Illustration proof setup file".into());
+        return Err("not a MID Canvas proof setup file".into());
     }
     match v.get("version").and_then(Value::as_u64) {
         Some(VERSION) => {}
-        Some(n) if n > VERSION => return Err(format!("the file is version {n}, made by a newer studioMID Illustration")),
-        _ => return Err("the file has no version studioMID Illustration reads".into()),
+        Some(n) if n > VERSION => return Err(format!("the file is version {n}, made by a newer MID Canvas")),
+        _ => return Err("the file has no version MID Canvas reads".into()),
     }
     let text = |key: &str| v.get(key).and_then(Value::as_str);
     let target = text("target").ok_or("the file names no device to simulate")?;

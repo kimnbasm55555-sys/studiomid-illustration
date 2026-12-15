@@ -1254,7 +1254,7 @@ fn apply_params(d: &Fields) -> Value {
 }
 
 /// The Find button's field, and the tint of its current color that the art of the rows that
-/// aren't selected shows while it is on (studioMID Illustration's own amount: [`Color::tinted`]).
+/// aren't selected shows while it is on (MID Canvas's own amount: [`Color::tinted`]).
 const FIND: &str = "findColors";
 const FIND_DIM: f32 = 0.25;
 /// The tints tried when a dimmed color is one a selected row lists: [`FIND_DIM`] and each lighter
@@ -1375,7 +1375,7 @@ const STEP_FIELDS: [&str; 11] =
 /// The fields that record which reduction, picks and weights the rows already took, restored with
 /// [`STEP_FIELDS`] so that the restored rows are not reduced, picked or weighed again.
 const STEP_MARKS: [&str; 4] = [REDUCED, THEME_DONE, WEIGHED, PRESERVED];
-/// studioMID Illustration's own limit on the bytes of JSON the steps of Undo Changes keep; the oldest go first.
+/// MID Canvas's own limit on the bytes of JSON the steps of Undo Changes keep; the oldest go first.
 const MAX_STEP_BYTES: usize = 4 << 20;
 
 type Snapshot = serde_json::Map<String, Value>;

@@ -1,10 +1,10 @@
-//! Generated icon table (`assets/icons`). Lucide icons are ISC-licensed; `dc-*` icons are studioMID Illustration's own.
+//! Generated icon table (`assets/icons`). Lucide icons are ISC-licensed; `dc-*` icons are MID Canvas's own.
 //! Regenerate when icons are added: see crates/ui-egui/README.md.
 
 /// The Selection and Direct Selection arrows' fill, painted black or white under their outline.
 pub const DC_ARROW_FILL: &[u8] = include_bytes!("../../../assets/icons/dc-arrow-fill.svg");
 
-/// studioMID Illustration's own `dc-*` icons, drawn with 1.5-unit strokes in a 24-unit view box.
+/// MID Canvas's own `dc-*` icons, drawn with 1.5-unit strokes in a 24-unit view box.
 pub static ICONS: &[(&str, &[u8])] = &[
     ("dc-actions", include_bytes!("../../../assets/icons/dc-actions.svg")),
     ("dc-al-bottom", include_bytes!("../../../assets/icons/dc-al-bottom.svg")),

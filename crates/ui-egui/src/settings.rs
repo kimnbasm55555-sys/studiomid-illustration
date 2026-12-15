@@ -7,7 +7,7 @@ use serde_json::Value;
 
 use crate::{UiState, VectorcraftApp};
 
-/// What studioMID Illustration saves between runs.
+/// What MID Canvas saves between runs.
 #[derive(Clone, Debug, Default, PartialEq, Deserialize)]
 #[serde(default)]
 pub struct AppSettings {
@@ -17,11 +17,11 @@ pub struct AppSettings {
 
 impl Settings for AppSettings {
     const APP_ID: &'static str = "vectorcraft";
-    const FOLDER_NAME: &'static str = "studioMID Illustration";
+    const FOLDER_NAME: &'static str = "studioMID Illustration"; // brand-ok: 저장 폴더 이름은 그대로 (설정 보존)
     const SCHEMA_VERSION: u32 = 1;
 }
 
-/// Reads an old `ui.json` (studioMID Illustration's or DrawCraft's): older layouts converted, what this version
+/// Reads an old `ui.json` (MID Canvas's or DrawCraft's): older layouts converted, what this version
 /// cannot read of the docking data dropped and reported as a reset `docking` value.
 pub fn parse_legacy(bytes: &[u8]) -> Result<(AppSettings, Vec<SectionError>), String> {
     let mut raw: Value = serde_json::from_slice(bytes).map_err(|e| e.to_string())?;

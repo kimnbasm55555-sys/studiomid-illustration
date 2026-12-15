@@ -40,7 +40,7 @@ impl PaletteFormat {
     }
     pub fn label(self) -> &'static str {
         match self {
-            PaletteFormat::Native => "studioMID Illustration Swatches (.vcswatches)",
+            PaletteFormat::Native => "MID Canvas Swatches (.vcswatches)",
             PaletteFormat::Gpl => "GPL Palette (.gpl)",
             PaletteFormat::Ase => "Swatch Exchange (.ase)",
             PaletteFormat::Css => "CSS Custom Properties (.css)",
@@ -156,7 +156,7 @@ fn palette_error(err: PaletteError) -> String {
         PaletteError::TruncatedAse => "the swatch exchange file is cut short".into(),
         PaletteError::TruncatedAcb => "the color book is cut short".into(),
         PaletteError::AseWriteEntryLimit { limit, entries } => format!(
-            "studioMID Illustration reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}",
+            "MID Canvas reads at most {ASE_MAX_ENTRIES} colors and groups from a swatch exchange file, and this library has {entries}",
             ASE_MAX_ENTRIES = limit
         ),
         PaletteError::AseReadEntryLimit { limit } => {

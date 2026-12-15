@@ -651,7 +651,7 @@ fn pdf_rows_warn_about_art_short_of_the_bleed_on_artboard_pages_only() {
 }
 
 /// Each `[x0 y0 x1 y1]` that follows `key` in a PDF's bytes, in the order the file has them, read
-/// as text without studioMID Illustration's PDF reader (PDF 32000-1:2008, 14.11.2, Page Boundaries).
+/// as text without MID Canvas's PDF reader (PDF 32000-1:2008, 14.11.2, Page Boundaries).
 fn raw_boxes(pdf: &[u8], key: &str) -> Vec<[f64; 4]> {
     let text = String::from_utf8_lossy(pdf);
     text.match_indices(key)
@@ -1467,7 +1467,7 @@ fn a_row_option_only_another_format_reads_gets_a_note() {
     assert_eq!(unused(&r), ["`settings.ai.editingData` was not used: legacy .ai (version 7) files don't read it"], "{r}");
     // An export writes one file per row and item: a native row doesn't read `separateArtboards`.
     let r = export(&mut s, json!({"formats": [{"format": "vectorcraft", "separateArtboards": true}]}));
-    assert_eq!(unused(&r), ["`formats[0].separateArtboards` was not used: studioMID Illustration files don't read it"], "{r}");
+    assert_eq!(unused(&r), ["`formats[0].separateArtboards` was not used: MID Canvas files don't read it"], "{r}");
 }
 
 /// The Asset Export panel's export notes the options of its request, not those of the settings

@@ -1,4 +1,4 @@
-//! Pathfinder panel: Shape Modes (+ Expand) and Pathfinders, with icons drawn for studioMID Illustration.
+//! Pathfinder panel: Shape Modes (+ Expand) and Pathfinders, with icons drawn for MID Canvas.
 //! Alt-clicking a Shape Mode makes a compound shape; with members of one selected, a Shape Mode
 //! sets theirs.
 

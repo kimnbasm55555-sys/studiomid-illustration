@@ -29,11 +29,7 @@ pub fn discord_button(app: &mut VectorcraftApp, ui: &mut Ui) {
 pub fn link_urls(app: &mut VectorcraftApp) -> [(&'static str, String); 3] {
     let l = app.session.execute("help.links", &serde_json::json!({})).unwrap_or_default();
     let url = |k: &str| l[k].as_str().unwrap_or("").to_string();
-    [
-        (tl!("studioMID website"), url("website")),
-        (tl!("studioMID Illustration Beta"), url("appPage")),
-        (tl!("Source code on GitHub"), url("github")),
-    ]
+    [(tl!("studioMID website"), url("website")), (tl!("MID Canvas"), url("appPage")), (tl!("Source code on GitHub"), url("github"))]
 }
 
 #[cfg(test)]
@@ -83,7 +79,7 @@ mod tests {
         crate::i18n::set_current(crate::i18n::Lang::EN);
         let mut app = VectorcraftApp::new(vectorcraft_engine::Session::new(), Default::default());
         let links = link_urls(&mut app);
-        assert_eq!(links.each_ref().map(|(label, _)| *label), ["studioMID website", "studioMID Illustration Beta", "Source code on GitHub"]);
+        assert_eq!(links.each_ref().map(|(label, _)| *label), ["studioMID website", "MID Canvas", "Source code on GitHub"]);
         for (label, url) in &links {
             assert!(url.starts_with("https://"), "{label}: {url}");
         }

@@ -6,7 +6,7 @@
 pub(super) const PREVIEW_KEEP: std::time::Duration = std::time::Duration::from_secs(3600);
 
 /// The folder Save for Web's browser previews go to inside the system's temporary folder.
-pub(super) const ROOT: &str = "studioMID Illustration Save for Web";
+pub(super) const ROOT: &str = "MID Canvas Save for Web";
 
 /// The preview page's name from the document's title `stem`: one file name in the preview folder.
 /// `file_stem` gives back a title it can't take a stem of ("../.."), so one with a separator or of

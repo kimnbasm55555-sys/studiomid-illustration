@@ -6,7 +6,7 @@
 //! the glyphs of up to 96 loaded fonts, those of the document's live type first, and of the
 //! installed fonts not loaded yet (`retype_installed.rs`), by the same matching as `type.retype`
 //! (exact matches only). Of two versions of one font, only the version its
-//! family and style name gives is compared. The order is studioMID Illustration's own: a font ranks by how many
+//! family and style name gives is compared. The order is MID Canvas's own: a font ranks by how many
 //! of the shapes it matches, then by how closely, on average, and then by name. The query does not
 //! change the document; the installed fonts that match are loaded.
 

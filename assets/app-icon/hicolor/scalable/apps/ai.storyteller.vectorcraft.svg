@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- studioMID Illustration: MID의 ㄴ자 블록에서 빠져나온 조각이 펜촉이 됨 -->
+  <!-- MID Canvas: MID의 ㄴ자 블록에서 빠져나온 조각이 펜촉이 됨 -->
   <defs><clipPath id="t"><rect width="512" height="512" rx="112"/></clipPath></defs>
   <g clip-path="url(#t)">
     <rect width="512" height="512" fill="#ffffff"/>

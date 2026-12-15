@@ -524,7 +524,7 @@ impl Disk {
             let base = std::env::temp_dir();
             let made = (0..64).find_map(|_| {
                 let n = NEXT_TEMP.fetch_add(1, Ordering::Relaxed);
-                let dir = base.join(format!("studioMID Illustration Script {}-{n}", std::process::id()));
+                let dir = base.join(format!("MID Canvas Script {}-{n}", std::process::id()));
                 crate::file_access::check_write(&dir.to_string_lossy()).ok()?;
                 std::fs::create_dir(&dir).ok().and_then(|()| std::fs::canonicalize(&dir).ok())
             })?;

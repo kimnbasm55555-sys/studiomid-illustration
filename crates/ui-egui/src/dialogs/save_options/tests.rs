@@ -650,14 +650,14 @@ fn a_native_save_options_draft_cannot_redirect_its_path_to_another_drawing() {
     assert!(app.session.documents()[1].path.is_none());
 }
 
-/// #4931: a native file's Version is a menu of the versions studioMID Illustration writes, the current one
+/// #4931: a native file's Version is a menu of the versions MID Canvas writes, the current one
 /// first and chosen, each named by the releases that read it. An older version without
 /// compression saves plain, whatever Use Compression held.
 #[test]
 fn native_version_is_a_menu_of_the_versions_vectorcraft_writes() {
     let listed: Vec<u32> = NATIVE_VERSIONS.iter().map(|(n, _)| *n).collect();
     let writable: Vec<u32> = (vectorcraft_format::MIN_VERSION..=vectorcraft_format::VERSION).rev().collect();
-    assert_eq!(listed, writable, "every version studioMID Illustration writes, newest first");
+    assert_eq!(listed, writable, "every version MID Canvas writes, newest first");
     let (mut app, written, _) = desktop("art.vectorcraft");
     assert_eq!(save_as(&mut app, "file.saveAs").as_deref(), Some(KIND));
     assert_eq!(native_version_of(&dialog(&mut app)), vectorcraft_format::VERSION);

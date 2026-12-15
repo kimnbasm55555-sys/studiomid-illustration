@@ -37,9 +37,9 @@ pub struct Reading {
 pub enum Found {
     /// The display's ICC profile, and where it was read from.
     Profile { icc: Vec<u8>, from: String },
-    /// The system converts the window to the display: studioMID Illustration converts nothing. The reason.
+    /// The system converts the window to the display: MID Canvas converts nothing. The reason.
     System(String),
-    /// The display has no profile studioMID Illustration can read: the canvas stays sRGB. The reason.
+    /// The display has no profile MID Canvas can read: the canvas stays sRGB. The reason.
     NoProfile(String),
 }
 

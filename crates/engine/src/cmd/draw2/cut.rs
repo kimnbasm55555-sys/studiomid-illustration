@@ -580,7 +580,7 @@ fn apply_plan(s: &mut Session, label: &str, plan: Vec<(NodeId, Vec<PathData>)>) 
     Ok(ids_json(&ids))
 }
 
-/// The Path Eraser's band width, in points (studioMID Illustration's own range).
+/// The Path Eraser's band width, in points (MID Canvas's own range).
 const PATH_ERASER_WIDTHS: (f64, f64) = (0.001, 1000.0);
 
 pub(super) fn erase_segments(s: &mut Session, p: &Value) -> Result<Value> {

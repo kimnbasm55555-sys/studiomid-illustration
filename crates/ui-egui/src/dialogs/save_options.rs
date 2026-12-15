@@ -6,14 +6,14 @@
 //! Fields: `__pick` (file name and format editable), `path`, `format`, and one field per option
 //! (agents set them with `ui.dialog.set`); the save command it finishes is the host's
 //! `Export::Save { action }`.
-//! Native and `.ai` files show their save options (studioMID Illustration Options after Save As): each
+//! Native and `.ai` files show their save options (MID Canvas Options after Save As): each
 //! artboard to a separate file, with `all` (true: every artboard) or `range`, Include Linked Files,
 //! Embed ICC Profiles, Create PDF-Compatible File and Use Compression. EPS shows Use Artboards
 //! (`useArtboards`, off by default: the bounding box fits the visible art) with the same `all` or
 //! `range` under it, then the options Export's EPS Options shows: Preview, Overprints, Flattener
 //! preset and PostScript are menus that write the option's value (`previewFormat: "tiffColor"`,
 //! `overprints: "preserve"`, `flattenerPreset: "medium"` or a saved preset's name, `level: 3`).
-//! A native file's Version is a menu of the versions studioMID Illustration writes
+//! A native file's Version is a menu of the versions MID Canvas writes
 //! (`version`, named by the releases that read each). A
 //! `.ai` file's Version comes first: PDF-compatible, or legacy version 7 (`aiVersion: "7"`, a file
 //! per artboard), which takes only Transparent Images (`transparentImages`), Hidden Objects
@@ -158,7 +158,7 @@ fn written_label(o: &FormatOption) -> Option<String> {
 }
 
 /// The values of an option that takes one of a fixed set, each with the name its menu shows. The
-/// first `builtins` names are studioMID Illustration's own (translated where they are shown); the others are
+/// first `builtins` names are MID Canvas's own (translated where they are shown); the others are
 /// names the user gave (saved flattener presets), shown as they are.
 struct Choices {
     values: Vec<Value>,
@@ -287,7 +287,7 @@ fn option_rows(f: &Format, o: &FormatOption, menus: &Arc<Menus>, legacy: bool) -
             let versions = NATIVE_VERSIONS
                 .iter()
                 .map(|(n, release)| {
-                    let name = crate::i18n::fmt(tl!("studioMID Illustration {release} and later (version {n})"), &[("release", release), ("n", &n.to_string())]);
+                    let name = crate::i18n::fmt(tl!("MID Canvas {release} and later (version {n})"), &[("release", release), ("n", &n.to_string())]);
                     (n.to_string(), Label::from(name))
                 })
                 .collect();
@@ -481,7 +481,7 @@ impl craft::behavior::ItemSource<usize> for Boards {
     }
 }
 
-/// The native versions studioMID Illustration writes, newest first, each with the first release that reads
+/// The native versions MID Canvas writes, newest first, each with the first release that reads
 /// it (the format version each release tag writes: 2 in 0.1, 3 from 0.2, 4 from 0.8, 5 from the
 /// release after 0.25.2).
 const NATIVE_VERSIONS: [(u32, &str); 5] = [(5, "0.25.3"), (4, "0.8"), (3, "0.2"), (2, "0.1"), (1, "0.1")];

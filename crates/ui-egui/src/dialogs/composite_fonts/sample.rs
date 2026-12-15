@@ -2,7 +2,7 @@
 //! mark its ICF box, em box, baseline, cap height, highest ascent and lowest descent, highest
 //! ascender and x-height, each shown or hidden by its button, at the size Zoom picks.
 //!
-//! The sample text, the zoom steps, the size at 100% and what each line measures are studioMID Illustration's
+//! The sample text, the zoom steps, the size at 100% and what each line measures are MID Canvas's
 //! own: the em box and ICF box are those of the face of the part that sets the sample's first Kanji
 //! (the Kanji part, or a custom set that holds that character)
 //! ([`vectorcraft_text::FontFace::ideographic_centre`], [`vectorcraft_text::FontFace::icf_margins`]),
@@ -55,7 +55,7 @@ const PICTURE_KEY: u64 = 0;
 
 /// The name the sample lends the font under, so a name that is empty, being typed or shared with
 /// another font still draws.
-const NAME: &str = "studioMID Illustration Composite Sample";
+const NAME: &str = "MID Canvas Composite Sample";
 
 /// A line Show Sample can mark.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

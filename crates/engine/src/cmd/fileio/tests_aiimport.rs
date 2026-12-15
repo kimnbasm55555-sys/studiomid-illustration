@@ -202,7 +202,7 @@ fn an_ai_file_opens_with_its_active_artboard() {
     assert_eq!(d.opened_artboard, Some(d.artboards[1].id), "{r}");
 }
 
-/// A `.ai` or `.ait` file studioMID Illustration wrote reopens, restored from the document it carries, on the
+/// A `.ai` or `.ait` file MID Canvas wrote reopens, restored from the document it carries, on the
 /// artboard its editing copy names as active; without the copy, on the first artboard.
 #[test]
 fn a_restored_ai_file_opens_on_the_artboard_active_when_saved() {
@@ -860,7 +860,7 @@ fn a_copied_ai_file_pastes_from_its_editing_data() {
     // (The page's type comes in as type too now that PDF import keeps it, so only this side is told apart.)
     let (r, pasted) = paste(&mut s, &typed, true);
     assert!(has_type(&pasted), "{r}: {pasted:?}");
-    // A `.ai` studioMID Illustration wrote: the document it carries, its hidden square too.
+    // A `.ai` MID Canvas wrote: the document it carries, its hidden square too.
     let mut other = Session::new();
     other.execute("file.new", &json!({"width": 200, "height": 100})).unwrap();
     for x in [10, 100] {
@@ -2251,8 +2251,8 @@ fn open_rows(s: &Session) -> (Vec<String>, Vec<String>) {
     (rows, open)
 }
 
-/// #1475: a `.ai` another app wrote keeps no open rows studioMID Illustration reads, so it opens with every
-/// row closed, its top-level layers as its groups; a `.ai` studioMID Illustration wrote, and other formats,
+/// #1475: a `.ai` another app wrote keeps no open rows MID Canvas reads, so it opens with every
+/// row closed, its top-level layers as its groups; a `.ai` MID Canvas wrote, and other formats,
 /// open as before (with their top-level layers open unless the file says otherwise).
 #[test]
 fn an_illustrator_ai_file_opens_with_its_layers_closed() {
@@ -2267,7 +2267,7 @@ fn an_illustrator_ai_file_opens_with_its_layers_closed() {
     // The same art as an EPS: its top-level layers open.
     open(&mut s, "art.eps", &ai::eps(&ai::sample_data(), ai::page_ps()), json!({})).unwrap();
     assert_eq!(open_rows(&s).1, ["Art", "Hidden"]);
-    // Saved as .ai by studioMID Illustration, it opens with the rows it was saved with.
+    // Saved as .ai by MID Canvas, it opens with the rows it was saved with.
     let saved = s.execute("document.save", &json!({"format": "ai"})).unwrap();
     let bytes = vectorcraft_format::base64_decode(saved["dataBase64"].as_str().unwrap()).unwrap();
     let r = open(&mut s, "again.ai", &bytes, json!({})).unwrap();

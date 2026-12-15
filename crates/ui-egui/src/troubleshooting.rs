@@ -14,7 +14,7 @@ pub const COPIED: &str = "Copied the troubleshooting info";
 /// The status message at launch when the last session stopped responding and was closed before it
 /// answered again.
 pub const LAST_SESSION_STOPPED: &str =
-    "The last session of studioMID Illustration stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report";
+    "The last session of MID Canvas stopped responding before it closed. Help › Copy Troubleshooting Info copies the details for a bug report";
 
 /// The text the command copies.
 pub fn text(app: &VectorcraftApp) -> String {

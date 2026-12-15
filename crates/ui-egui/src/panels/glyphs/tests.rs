@@ -1175,7 +1175,7 @@ fn right_clicking_an_alternate_cell_offers_apply_alternate() {
     assert!(!panel.shows("Insert Glyph"), "an alternate cell offers Apply Alternate");
     // Registering a different family between the menu's opening and the click
     // must leave its glyph-ID target valid.
-    let unrelated = thai_font("studioMID Illustration Glyph Menu Unrelated Fixture", true).expect("the unrelated test font builds");
+    let unrelated = thai_font("MID Canvas Glyph Menu Unrelated Fixture", true).expect("the unrelated test font builds");
     assert!(FontDb::global().add_font(unrelated) > 0);
     panel.frame();
     assert!(panel.menu_item_enabled("Apply Alternate"));

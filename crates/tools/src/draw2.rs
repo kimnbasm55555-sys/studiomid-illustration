@@ -52,7 +52,7 @@ pub const SMOOTH_MAX_TOLERANCE: f64 = 100.0 / 0.0313;
 
 /// The range (points) of `path.smoothRegion`'s `radius`, `path.joinScrub`'s `tolerance` and
 /// `path.eraseSegments`' `width`, which the tools send as screen pixels divided by the zoom.
-/// studioMID Illustration's own range.
+/// MID Canvas's own range.
 pub const REACH_RANGE: (f64, f64) = (0.001, 1000.0);
 
 /// Whether segment `i` of `sp` is straight, so the Smooth tool leaves it as it is: its handles lie

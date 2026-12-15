@@ -1,4 +1,4 @@
-//! studioMID Illustration in the browser.
+//! MID Canvas in the browser.
 //!
 //! Runs the same [`vectorcraft_ui_egui::VectorcraftApp`] as the desktop app through eframe's web
 //! runner (wgpu: WebGPU where available, WebGL2 otherwise). Build with `trunk build --release`
@@ -34,6 +34,8 @@ mod host;
 mod keys;
 #[cfg(any(target_arch = "wasm32", test))]
 mod locks;
+#[cfg(target_arch = "wasm32")]
+mod mid_page;
 #[cfg(any(target_arch = "wasm32", test))]
 mod pencil;
 #[cfg(target_arch = "wasm32")]

@@ -163,7 +163,7 @@ pub fn root_theme(prefs: &Prefs) -> (ThemeId, ModeChoice, Option<Rgba>) {
 const SIZES: &[u8] = br#"{
     "all": {
         "radius.button": 4,
-        "stroke.icon": 0.0625,
+        "stroke.icon": 0.085,
         "typography.display.size": 24,
         "typography.display.line_height": 29,
         "size.page.action": 36,

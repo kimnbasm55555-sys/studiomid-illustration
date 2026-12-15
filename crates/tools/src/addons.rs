@@ -1,4 +1,4 @@
-//! The tools of studioMID Illustration's built-in add-ons. They aren't in the toolbars as they ship: the All
+//! The tools of MID Canvas's built-in add-ons. They aren't in the toolbars as they ship: the All
 //! Tools drawer lists them (under their add-on's heading) so they can be added, and each add-on's
 //! submenu selects them. Tool gestures emit engine commands. Four tools are the exceptions: the
 //! Trim at Crossings Tool is in the Scissors tool's group, the Enclosing Lasso and Polygonal Lasso

@@ -16,7 +16,7 @@ use serde_json::{Value, json};
 use crate::file_asks::{self, Owner};
 use crate::{VectorcraftApp, shortcut_editor};
 
-/// The files Keyboard Shortcuts' Import… lists: studioMID Illustration's own sets and sets another app saved as
+/// The files Keyboard Shortcuts' Import… lists: MID Canvas's own sets and sets another app saved as
 /// text.
 pub const IMPORT_EXTS: &[&str] = &["json", "kys"];
 

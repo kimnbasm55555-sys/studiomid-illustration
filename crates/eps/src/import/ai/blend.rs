@@ -50,7 +50,7 @@ const PLACE_TOLERANCE: f64 = 0.5;
 /// How far a step's colour (each channel, 0 to 1) may be from the drawn one.
 const COLOR_TOLERANCE: f32 = 0.02;
 /// The note for a blend that keeps its drawn steps.
-pub(super) const DRAWN: &str = "a blend studioMID Illustration couldn't read as a live blend comes in as its drawn steps";
+pub(super) const DRAWN: &str = "a blend MID Canvas couldn't read as a live blend comes in as its drawn steps";
 
 #[cfg(any(test, feature = "work-count"))]
 thread_local! {

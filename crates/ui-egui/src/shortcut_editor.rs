@@ -25,10 +25,11 @@ use crate::shortcut_sheet::PageSize;
 use crate::type_editing::TypeEditorCommand;
 use crate::{VectorcraftApp, menus};
 
-pub const PRESETS: &[&str] = &["studioMID Illustration Defaults", "Classic Defaults"];
+pub const PRESETS: &[&str] = &["MID Canvas Defaults", "Classic Defaults"];
 pub const CUSTOM: &str = "Custom";
 /// Set names earlier versions saved: (old name, current name).
-pub const LEGACY_PRESETS: &[(&str, &str)] = &[("Illustrator Defaults", "Classic Defaults")]; // brand-ok: legacy preference value
+pub const LEGACY_PRESETS: &[(&str, &str)] =
+    &[("Illustrator Defaults", "Classic Defaults"), ("studioMID Illustration Defaults", "MID Canvas Defaults")]; // brand-ok: legacy preference value
 
 /// The built-in sets, [`PRESETS`] by name. Both are the registry defaults.
 pub static BUILTINS: [(&str, Overrides); 2] = [(PRESETS[0], Overrides::new()), (PRESETS[1], Overrides::new())];
@@ -1024,7 +1025,7 @@ pub(crate) fn own_plugin_text_of(key: &str) -> Option<(String, String)> {
 /// Reads a set in the `vectorcraft-shortcuts` form earlier versions wrote: its name (an earlier
 /// name maps to today's; none is [`CUSTOM`]) and its overrides, with its hold shortcuts.
 pub fn import_json(v: &Value) -> Result<(String, Overrides), String> {
-    let o = v.get("overrides").and_then(Value::as_object).ok_or("not a studioMID Illustration shortcut set (missing `overrides`)")?;
+    let o = v.get("overrides").and_then(Value::as_object).ok_or("not a MID Canvas shortcut set (missing `overrides`)")?;
     for (k, v) in o {
         let s = v.as_str().ok_or_else(|| format!("shortcut for `{k}` must be a string"))?;
         if !s.is_empty() && stored::parse_vc(s).is_none() {
@@ -1089,7 +1090,7 @@ impl TextFormat {
     }
 
     fn file_name(self) -> String {
-        format!("studioMID Illustration Shortcuts.{}", self.extension())
+        format!("MID Canvas Shortcuts.{}", self.extension())
     }
 
     /// `path` with `format`'s extension: kept when it has it in any letter case, the extension of
@@ -1250,7 +1251,7 @@ fn options() -> Options {
         o.areas = vec![Area::new("tools", "Tools", is_app_tool), Area::new("menu", MENU_COMMANDS, |def| !is_tool(def))];
         o.summary = false;
         o.accept = Some(Box::new(accept));
-        o.import_formats = vec![Format::new("kys", "Shortcut set", &["kys"]), Format::new("json", "studioMID Illustration shortcut set", &["json"])];
+        o.import_formats = vec![Format::new("kys", "Shortcut set", &["kys"]), Format::new("json", "MID Canvas shortcut set", &["json"])];
         o.export_formats = TextFormat::ALL.map(TextFormat::format).to_vec();
     })
 }
@@ -1514,12 +1515,12 @@ pub(crate) fn use_active_set(app: &mut VectorcraftApp) -> stored::ZoomPin {
     pin
 }
 
-/// A chord in studioMID Illustration's spelling.
+/// A chord in MID Canvas's spelling.
 fn parse_chord(text: &str) -> Result<craft::keymap::Chord, String> {
     stored::parse_vc(text).ok_or_else(|| format!("can't parse shortcut `{text}`"))
 }
 
-/// A shortcut in studioMID Illustration's spelling: a chord `X`, a double press `X X` or a hold `Hold X` (kb.C13b).
+/// A shortcut in MID Canvas's spelling: a chord `X`, a double press `X X` or a hold `Hold X` (kb.C13b).
 fn parse_trigger(text: &str) -> Result<Trigger, String> {
     let text = text.trim();
     if let Some(chord) = text.strip_prefix("Hold ") {
@@ -1734,7 +1735,7 @@ fn export(app: &mut VectorcraftApp, p: &Value) -> Result<Value, String> {
     let sets = &app.ui.shortcut_sets;
     let json = sets.export(sets.active_name(&BUILTINS), &BUILTINS).map_err(|e| e.to_string())?;
     let filters = file_asks::filters(&[("Shortcut sets", &["json"])]);
-    crate::io::save::write_named_as(app, path, "studioMID Illustration Shortcuts.json", filters, json.into_bytes(), |_, path| Ok(json!({ "path": path })))
+    crate::io::save::write_named_as(app, path, "MID Canvas Shortcuts.json", filters, json.into_bytes(), |_, path| Ok(json!({ "path": path })))
 }
 
 /// `shortcuts.exportText {path?, format?, pageSize?}`: the set in use as text, a shortcut sheet or
@@ -1926,7 +1927,7 @@ mod tests {
         Keymap::new(crate::keymap::catalog_defs(p, &snapshot()), Scopes::new(), p).with_overrides(overrides)
     }
 
-    /// Overrides of entry keys, in studioMID Illustration's spelling.
+    /// Overrides of entry keys, in MID Canvas's spelling.
     fn overrides(entries: Value) -> Overrides {
         stored::from_value(entries)
     }
@@ -1937,7 +1938,7 @@ mod tests {
         rows.as_array().and_then(|rows| rows.iter().find(|r| r["id"] == id).cloned())
     }
 
-    /// A chord in studioMID Illustration's spelling, as the commands report it.
+    /// A chord in MID Canvas's spelling, as the commands report it.
     fn spelled(text: &str) -> String {
         parse_chord(text).unwrap().to_string()
     }

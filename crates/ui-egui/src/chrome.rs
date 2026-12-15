@@ -99,11 +99,11 @@ fn leading(ui: &mut Ui, app: &mut VectorcraftApp) {
     // 웹(브라우저)에서도 로고와 이름을 보여 줌 (브라우저는 앱 아이콘을 따로 그려 주지 않으므로)
     if cfg!(target_arch = "wasm32") || !matches!(WindowHost::of(ui.ctx()).frame(), Frame::Native) {
         let image = || (*brand::image()).clone();
-        Picture::new(tl!("studioMID Illustration"), brand::BRAND_KEY, &image).show(ui);
+        Picture::new(tl!("MID Canvas"), brand::BRAND_KEY, &image).show(ui);
         // 로고 옆에 제품 이름 글자
         // 바 높이 가운데에 맞춰 글자를 놓음
         ui.allocate_ui_with_layout(egui::vec2(0.0, ui.available_height()), egui::Layout::left_to_right(egui::Align::Center), |ui| {
-            ui.add(egui::Label::new(egui::RichText::new("studioMID Illustration").strong()).selectable(false));
+            ui.add(egui::Label::new(egui::RichText::new("MID Canvas").strong()).selectable(false));
             ui.add(egui::Label::new(egui::RichText::new("Beta").small().weak()).selectable(false));
         });
     }
@@ -152,7 +152,7 @@ pub fn app_bar(ui: &mut Ui, _cx: &mut BodyCx<'_>, app: &mut VectorcraftApp) {
     let start = |ui: &mut Ui, _: &mut BodyCx<'_>| leading(ui, &mut app.borrow_mut());
     let end = |ui: &mut Ui, _: &mut BodyCx<'_>| trailing(ui, &mut app.borrow_mut());
     // A nightly's window and Dock entry carry its own name, so they never read as the stable app's.
-    let title = if crate::os_window::stable_services_allowed() { tl!("studioMID Illustration") } else { crate::os_window::name() };
+    let title = if crate::os_window::stable_services_allowed() { tl!("MID Canvas") } else { crate::os_window::name() };
     let out = if titled {
         TitleBar::new().surface(SurfaceKind::Background).show_titled(ui, Title::new(title), start, end)
     } else {

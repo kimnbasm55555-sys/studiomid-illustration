@@ -113,7 +113,7 @@ pub enum Error {
     #[error("cancelled")]
     Cancelled,
     /// Safe Mode is on ([`safe_mode`]): no plug-in loads or runs.
-    #[error("Safe Mode is on: plug-ins don't load or run until studioMID Illustration starts normally")]
+    #[error("Safe Mode is on: plug-ins don't load or run until MID Canvas starts normally")]
     SafeMode,
     /// The module lists permissions that no recorded grant gives this very module
     /// ([`registry::approved`]): it names them, comma-separated.

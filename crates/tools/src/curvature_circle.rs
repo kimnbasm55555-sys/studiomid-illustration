@@ -16,7 +16,7 @@
 //! made outside the tool.
 //!
 //! The tool's options (Curvature Circle Tool Options, `tool.setOption`; kept with the
-//! preferences): `snapTolerance` is the 5 screen points above (studioMID Illustration's own range of 1 to 40);
+//! preferences): `snapTolerance` is the 5 screen points above (MID Canvas's own range of 1 to 40);
 //! `snapWithoutGuides` off makes the pointer reach no further than Selection & Anchor Display ›
 //! Tolerance while Smart Guides are off (when that tolerance is as large as the reach, the reach
 //! stays the same); `annotateRadius` off hides the radius label;

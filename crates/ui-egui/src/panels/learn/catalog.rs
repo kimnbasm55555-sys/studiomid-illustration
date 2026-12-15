@@ -1,4 +1,4 @@
-//! The Learn panel's tutorials, studioMID Illustration's own short lessons, grouped by skill. The text is
+//! The Learn panel's tutorials, MID Canvas's own short lessons, grouped by skill. The text is
 //! English data, shown through the interface language's catalog (studioMID added Korean).
 
 /// One step of a tutorial: what to do, and the tool it chooses or the command it runs, if any.
@@ -66,7 +66,7 @@ const fn command(text: &'static str, id: &'static str) -> Step {
 pub const SKILLS: &[Skill] = &[
     Skill {
         id: "essentials",
-        title: "Best of studioMID Illustration",
+        title: "Best of MID Canvas",
         tutorials: &[
             Tutorial {
                 id: "draw-and-color",

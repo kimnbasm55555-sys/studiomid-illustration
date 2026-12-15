@@ -1,6 +1,6 @@
-//! The identity every studioMID Illustration OS window carries: the main window (`main.rs`), the runtime's
+//! The identity every MID Canvas OS window carries: the main window (`main.rs`), the runtime's
 //! windows (`InstallSpec::app_id`) and the extra windows built with [`builder`], so docks show the
-//! studioMID Illustration icon on them and Wayland compositors' window rules can match them. Without one the
+//! MID Canvas icon on them and Wayland compositors' window rules can match them. Without one the
 //! app id is empty.
 //!
 //! The identity and the version are selected once, by the desktop app, before any window or UI
@@ -22,8 +22,8 @@ pub const NIGHTLY_PACKAGE_ID: &str = "ai.storyteller.vectorcraft.nightly";
 pub const NIGHTLY_APP_ID: &str = "ai.storyteller.vectorcraft.nightly-v1";
 
 /// Stable's name; `nightly`'s differs so the two are told apart in the Dock, the taskbar and menus.
-pub const APP_NAME: &str = "studioMID Illustration";
-pub const NIGHTLY_APP_NAME: &str = "studioMID Illustration Nightly";
+pub const APP_NAME: &str = "MID Canvas";
+pub const NIGHTLY_APP_NAME: &str = "MID Canvas Nightly";
 
 /// Immutable startup identity. The desktop selects it before any UI or runtime service is created.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

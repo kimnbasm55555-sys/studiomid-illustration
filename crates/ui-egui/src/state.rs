@@ -271,6 +271,8 @@ pub enum DockTab {
     Properties,
     Layers,
     Libraries,
+    /// studioMID: the MID image bank.
+    Images,
 }
 
 impl DockTab {
@@ -280,10 +282,11 @@ impl DockTab {
             DockTab::Properties => ("properties", "Properties", "dc-options"),
             DockTab::Layers => ("layers", "Layers", "layers"),
             DockTab::Libraries => ("libraries", "Libraries", "library"),
+            DockTab::Images => (crate::mid_host::IMAGES_PANEL, "Images", "image"),
         }
     }
 
-    pub const ALL: [DockTab; 3] = [DockTab::Properties, DockTab::Layers, DockTab::Libraries];
+    pub const ALL: [DockTab; 4] = [DockTab::Properties, DockTab::Layers, DockTab::Libraries, DockTab::Images];
 
     /// The tab whose panel id is `id`.
     pub fn from_id(id: &str) -> Option<DockTab> {
@@ -351,7 +354,7 @@ pub const ICON_PANELS: &[(&str, &str, &str)] = &[
     (crate::panels::variables::ID, "Variables", "chart-column"),
     (crate::panels::script_console::ID, "Script Console", "message-circle"),
     (crate::panels::learn::ID, "Learn", "graduation-cap"),
-    (crate::panels::discover::ID, "studioMID Illustration Help…", "search"),
+    (crate::panels::discover::ID, "MID Canvas Help…", "search"),
     (crate::panels::retype::ID, "Retype", "type"),
     (crate::addons::cleanup::ID, "Artwork Cleanup", "sparkles"),
     (crate::addons::color::ID, "Color Effects", "sun"),
@@ -832,6 +835,9 @@ pub struct UiState {
     /// The Home screen's recent files' order. Not saved.
     #[serde(skip)]
     pub home_sort: RecentSort,
+    /// studioMID: the Home templates and image categories marked with a heart (`template:<label>`, `image:<id>`),
+    /// in the order they were marked.
+    pub mid_favorites: Vec<String>,
     /// Recorded actions (Actions panel), persisted with the UI preferences under their old key.
     #[serde(rename = "action_sets", default = "crate::panels::actions::default_list", with = "crate::panels::actions::prefs")]
     pub actions: craft::automation::actions::ActionList,
@@ -1611,6 +1617,7 @@ impl Default for UiState {
             draw_mode: 0,
             home_view: RecentView::default(),
             home_sort: RecentSort::default(),
+            mid_favorites: Vec::new(),
             actions: crate::panels::actions::default_list(),
             action_set: None,
             actions_panel: Default::default(),

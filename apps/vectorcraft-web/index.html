@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-title" content="studioMID Illustration">
+  <meta name="apple-mobile-web-app-title" content="MID Canvas">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
   <meta name="theme-color" content="#262626">
-  <title>studioMID Illustration Beta</title>
+  <title>MID Canvas</title>
   <script>
     // 프로그램 파일(약 200MB, 받는 양은 압축해서 약 75MB)을 받는 동안 몇 % 받았는지 보여 줌.
     // 크기는 빌드할 때 __WASM_BYTES__ 자리에 들어감. 두 번째부터는 브라우저에 남아 있어서 빨리 열림.
@@ -88,6 +88,15 @@
         addEventListener('message', function (e) {
           if (e.origin !== PARENT || e.source !== window.parent || !e.data || e.data.type !== 'mid-open') return;
           openInApp(String(e.data.name || ''), e.data.bytes);
+        });
+        // 내 작업 파일·이미지 뱅크: 홈페이지 창이 보낸 목록과 그림을 프로그램이 받아 가게 쌓아 두고 깨움.
+        // 프로그램이 묻는 것(파일 열기·그림 넣기 등)은 __midPost로 홈페이지 창에 보냄.
+        window.__midInbox = window.__midInbox || [];
+        window.__midPost = function (text) { try { post({ type: 'mid-ask', msg: JSON.parse(text) }); } catch (err) {} };
+        addEventListener('message', function (e) {
+          if (e.origin !== PARENT || e.source !== window.parent || !e.data || e.data.type !== 'mid-data') return;
+          window.__midInbox.push(JSON.stringify(e.data.data || {}));
+          if (typeof window.__midWake === 'function') window.__midWake();
         });
         // 원격 조작: 화면을 공유한 사람이 '조작 권한'을 준 팀원의 마우스·키보드를 홈페이지 창이 보내 주면,
         // 프로그램 화면에 같은 동작을 넣음. 좌표는 이 창 크기에 대한 비율(0~1)로 옴.
@@ -176,6 +185,6 @@
 </head>
 <body>
   <canvas id="vectorcraft_canvas" data-host="page"></canvas>
-  <div id="vectorcraft_loading"><img src="icons/studiomid-illustration-logo.svg" alt="" width="72" height="72"><div class="wm"><b>studioMID</b> Illustration <span>Beta</span></div><div class="ld" id="vectorcraft_loading_text">불러오는 중&hellip;</div></div>
+  <div id="vectorcraft_loading"><img src="icons/studiomid-illustration-logo.svg" alt="" width="72" height="72"><div class="wm"><b>MID</b> Canvas</div><div class="ld" id="vectorcraft_loading_text">불러오는 중&hellip;</div></div>
 </body>
 </html>

@@ -251,7 +251,7 @@ fn editing_data(name: &str, bytes: &[u8]) -> Option<Document> {
     vectorcraft_format::load(&vectorcraft_eps::native(bytes)?).ok()
 }
 
-/// Collect dependencies depth-first so nested studioMID Illustration files are rewritten before
+/// Collect dependencies depth-first so nested MID Canvas files are rewritten before
 /// their parents: each parent can record the final hash of the rewritten child.
 /// Cycles, excessive nesting, and unreadable children are reported, not fatal.
 struct Collector<'a> {

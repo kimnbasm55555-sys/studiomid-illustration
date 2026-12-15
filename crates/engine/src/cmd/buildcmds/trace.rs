@@ -308,7 +308,7 @@ pub(super) fn trace_presets_import(s: &mut Session, p: &Value) -> Result<Value> 
     }
     match file["version"].as_u64() {
         Some(v) if (1..=TRACE_PRESET_VERSION).contains(&v) => {}
-        Some(v) => return Err(bad(C, format!("the file's version {v} is newer than this version of studioMID Illustration reads ({TRACE_PRESET_VERSION})"))),
+        Some(v) => return Err(bad(C, format!("the file's version {v} is newer than this version of MID Canvas reads ({TRACE_PRESET_VERSION})"))),
         None => return Err(not_file("no `version`".into())),
     }
     let rows = file["presets"].as_array().ok_or_else(|| not_file("no `presets` list".into()))?;

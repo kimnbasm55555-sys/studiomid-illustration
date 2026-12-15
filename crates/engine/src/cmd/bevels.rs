@@ -56,7 +56,7 @@ pub fn specs() -> Vec<CommandSpec> {
             "Reload Bevels",
             [],
             None,
-            "{} read the bevels file again (a save of it from studioMID Illustration does this already) → {count, skipped: [{name, reason}]}",
+            "{} read the bevels file again (a save of it from MID Canvas does this already) → {count, skipped: [{name, reason}]}",
             has_file,
             reload
         ),

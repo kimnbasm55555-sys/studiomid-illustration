@@ -446,7 +446,7 @@ fn more_rows(offer: &Offer) -> Vec<PanelRow> {
     ]
 }
 
-/// studioMID Illustration's words for a canvas bar's More Options button, its grip (`grip`) and the rows the framework puts in
+/// MID Canvas's words for a canvas bar's More Options button, its grip (`grip`) and the rows the framework puts in
 /// More Options (`hide`, and the commands `pin` and `reset`, named by their titles), over the framework's words. Outside
 /// English, a word the language's catalog does not translate keeps the framework's translation.
 pub(crate) fn bar_words(lang: crate::i18n::Lang, grip: &'static str, hide: &'static str, pin: &str, reset: &str) -> WordRows {

@@ -550,7 +550,7 @@ pub(crate) fn copy_info(app: &mut VectorcraftApp, p: &Value) -> Result<Value, St
 
 /// Whether Edit Original may hand `path` to the system's default app: a regular file (after
 /// following links) whose name, and the name it links to, have the extension of a format
-/// studioMID Illustration reads. Anything else (a folder or app bundle, a script, a shortcut) is refused.
+/// MID Canvas reads. Anything else (a folder or app bundle, a script, a shortcut) is refused.
 pub(crate) fn openable_original(path: &str) -> Result<(), String> {
     let readable = |p: &std::path::Path| {
         let ext = p.extension().map(|e| e.to_string_lossy().to_ascii_lowercase()).unwrap_or_default();
