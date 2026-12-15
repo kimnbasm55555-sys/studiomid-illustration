@@ -294,9 +294,9 @@ pub fn heart(ui: &mut egui::Ui, on: bool, size: f32, hover: &str) -> bool {
     let color = if on {
         accent
     } else if response.hovered() {
-        ui.visuals().strong_text_color()
+        accent
     } else {
-        ui.visuals().weak_text_color()
+        ui.visuals().text_color()
     };
     let c = rect.center();
     let r = size * 0.42;

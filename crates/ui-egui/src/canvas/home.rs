@@ -345,7 +345,9 @@ fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'stat
     let width = ui.available_width();
     // One link's pitch (its height and the gap to the next), measured from the first two links as they draw.
     let pitch_key = egui::Id::unique("mid-template-link-pitch");
-    let pitch = ui.ctx().data(|d| d.get_temp::<f32>(pitch_key)).unwrap_or(ui.text_style_height(&egui::TextStyle::Body) + 6.0);
+    // A row holds its heart and its link, so it is never shorter than a line of body text and the gap under it.
+    let floor = ui.text_style_height(&egui::TextStyle::Body) + 10.0;
+    let pitch = ui.ctx().data(|d| d.get_temp::<f32>(pitch_key)).unwrap_or(floor).max(floor);
     let links = |ui: &mut Ui, shown: &mut &'static str| {
         let mut show_links = |ui: &mut Ui| {
             let _ = Stack::new().gap(Gap::PageLink).show(ui, |ui, _| {
@@ -385,7 +387,7 @@ fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'stat
             // The start page scrolls with the app's own scroll regions, which pass the wheel to the innermost region
             // under the pointer; an egui ScrollArea inside one never gets the wheel. So the list is one of those regions
             // too: three links of room, the rest scroll, with its bar (shown at rest) so it reads as a list to scroll.
-            let _ = Stack::new().fill_width().room_height(pitch * 3.0 - 2.0).show(ui, |ui, _| {
+            let _ = Stack::new().fill_width().room_height(pitch * 3.0 + 2.0).show(ui, |ui, _| {
                 let _ = Stack::new().fill_width().scroll(Scroll::vertical()).show(ui, |ui, _| show_links(ui));
             });
         } else {
