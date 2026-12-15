@@ -11394,6 +11394,6 @@ file-filter	Applications	응용 프로그램
 	No files here yet. Files you save to a team folder or a connected drive show here.	아직 파일이 없습니다. 팀 폴더나 연결한 드라이브에 저장한 파일이 여기에 나옵니다.
 	Templates: figure sizes	템플릿 · 피겨 크기
 	Find pictures by name	그림 이름으로 찾기
-	Clear the search	검색 지우기
 	No pictures match. Try another word.	찾는 그림이 없습니다. 다른 낱말로 찾아 보세요.
-	pictures found. Click one to put it in the document.	장을 찾았습니다. 누르면 문서에 들어갑니다.
+	{n} pictures found. Click one to put it in the document.	{n}장을 찾았습니다. 누르면 문서에 들어갑니다.
+	Find in this category	이 분류에서 찾기

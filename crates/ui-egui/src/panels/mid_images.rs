@@ -43,10 +43,7 @@ pub fn show(app: &mut VectorcraftApp, ui: &mut Ui) {
         if found.is_empty() {
             let _ = Text::new(tl!("No pictures match. Try another word.")).shade(Shade::Muted).show(ui);
         } else {
-            let _ = Text::new(format!("{} {}", found.len(), tl!("pictures found. Click one to put it in the document.")))
-                .role(TypeRole::Caption)
-                .shade(Shade::Muted)
-                .show(ui);
+            let _ = Text::new(found_note(found.len())).role(TypeRole::Caption).shade(Shade::Muted).show(ui);
             ui.add_space(4.0);
             picture_grid(ui, &found, "mid-image-search");
         }
@@ -78,7 +75,10 @@ pub fn show(app: &mut VectorcraftApp, ui: &mut Ui) {
     });
     app.ui.mid_favorites = favorites;
     if let Some(id) = chosen {
-        mid_host::with(|h| h.category = Some(id));
+        mid_host::with(|h| {
+            h.category = Some(id);
+            h.category_query.clear();
+        });
     }
 }
 
@@ -119,13 +119,27 @@ fn category_view(app: &mut VectorcraftApp, ui: &mut Ui, c: &ImageCategory) {
     if c.items.is_empty() {
         let _ = Text::new(tl!("This category has no pictures yet.")).shade(Shade::Muted).show(ui);
     } else {
-        let _ = Text::new(tl!("Click a picture to put it in the document.")).role(TypeRole::Caption).shade(Shade::Muted).show(ui);
+        // 이 분류 안에서만 찾기: 전체 검색과 같은 낱말 규칙(이름·영문 이름·찾기 낱말)
+        let mut query = mid_host::with(|h| h.category_query.clone());
+        let _ = TextField::search(tl!("Find in this category"), Bind::bound(&mut query)).placeholder(tl!("Find in this category")).show(ui);
+        mid_host::with(|h| h.category_query = query.clone());
         ui.add_space(4.0);
-        let items: Vec<(String, ImageItem)> = c.items.iter().map(|i| (c.id.clone(), i.clone())).collect();
-        picture_grid(ui, &items, "mid-image-grid");
+        let items: Vec<(String, ImageItem)> =
+            c.items.iter().filter(|i| query.trim().is_empty() || i.matches(&query)).map(|i| (c.id.clone(), i.clone())).collect();
+        if items.is_empty() {
+            let _ = Text::new(tl!("No pictures match. Try another word.")).shade(Shade::Muted).show(ui);
+        } else {
+            let note = if query.trim().is_empty() { tl!("Click a picture to put it in the document.").to_owned() } else { found_note(items.len()) };
+            let _ = Text::new(note).role(TypeRole::Caption).shade(Shade::Muted).show(ui);
+            ui.add_space(4.0);
+            picture_grid(ui, &items, "mid-image-grid");
+        }
     }
     if back {
-        mid_host::with(|h| h.category = None);
+        mid_host::with(|h| {
+            h.category = None;
+            h.category_query.clear();
+        });
     }
 }
 
@@ -172,4 +186,9 @@ fn picture_grid(ui: &mut Ui, items: &[(String, ImageItem)], salt: &str) {
             ui.add_space(6.0);
         }
     });
+}
+
+/// "N장을 찾았습니다" — 숫자는 문구 안에 넣어 말마다 맞는 띄어쓰기로.
+fn found_note(n: usize) -> String {
+    crate::i18n::fmt(tl!("{n} pictures found. Click one to put it in the document."), &[("n", &n.to_string())])
 }

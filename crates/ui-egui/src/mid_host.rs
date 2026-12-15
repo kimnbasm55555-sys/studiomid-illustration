@@ -103,6 +103,8 @@ pub struct MidHost {
     pub category: Option<String>,
     /// The Images panel's search words; empty, the list of categories.
     pub query: String,
+    /// The open category's own search words: they find pictures in that category only.
+    pub category_query: String,
     /// The Home screen's work files filter: a [`WorkSource`] id, or all of them.
     pub source: Option<String>,
 }
@@ -245,7 +247,10 @@ pub(crate) fn command(app: &mut VectorcraftApp, id: &str, p: &Value) -> Option<R
         };
         if let Some(c) = category {
             let c = c.as_str().map(str::to_owned);
-            with(|h| h.category = c);
+            with(|h| {
+                h.category = c;
+                h.category_query.clear();
+            });
         }
         if show && !shown {
             crate::panel_docking::reveal_panel(app, IMAGES_PANEL)?;
