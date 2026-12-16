@@ -11385,7 +11385,6 @@ file-filter	Applications	응용 프로그램
 	The picture could not be read.	그림을 읽지 못했습니다.
 	Templates: Korean SCI journals	템플릿 · 국내 SCI 학회지
 	Templates: international SCI journals	템플릿 · 해외 SCI 학회지
-	International journals' graphical abstract templates are being gathered and will be added here.	해외 학회지 그림초록 템플릿은 정리되는 대로 여기에 추가됩니다.
 	Favorite templates	즐겨찾는 템플릿
 	My work files	내 작업 파일
 	Save to a team folder or your cloud drive, so the people you work with always see the latest file.	팀 폴더나 클라우드 드라이브에 저장하면 함께 작업하는 사람이 늘 최신 파일을 봅니다.
@@ -11402,3 +11401,11 @@ file-filter	Applications	응용 프로그램
 	Template view	템플릿 보기 방식
 	Remove this journal from favorites	이 학회지를 즐겨찾기에서 빼기
 	Add this journal to favorites: it moves to the top	이 학회지를 즐겨찾기에 추가: 맨 위로 올라갑니다
+	Elsevier visual abstract: 3 points	엘스비어 비주얼 초록: 3칸
+	Elsevier graphical abstract: 1328 × 531 px	엘스비어 그림초록: 1328 × 531 px
+	Cell Press graphical abstract: 1200 px square	셀 프레스 그림초록: 1200 px 정사각형
+	STAR Protocols: steps in 2 columns	STAR Protocols: 2열 단계형
+	STAR Protocols: timeline	STAR Protocols: 타임라인형
+	STAR Protocols: drawings to use	STAR Protocols: 함께 주는 그림 모음
+	ACS TOC graphic: 3.25 × 1.75 in	ACS 목차 그림: 3.25 × 1.75 in
+	RSC TOC graphic: 8 × 4 cm	RSC 목차 그림: 8 × 4 cm

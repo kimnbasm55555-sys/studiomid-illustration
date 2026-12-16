@@ -105,7 +105,9 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
     let start = start
         .section(StartPlace::BeforeRecent, |ui, _| favorite_templates(ui, &picks, view.get() == RecentView::Grid))
         .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, &view, tl!("Templates: Korean SCI journals"), KOREAN_CARDS, true))
-        .section(StartPlace::BeforeRecent, |ui, _| abroad_templates(ui))
+        .section(StartPlace::BeforeRecent, |ui, _| {
+            journal_templates(ui, &picks, &view, tl!("Templates: international SCI journals"), INTERNATIONAL_CARDS, false)
+        })
         .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, &view, tl!("Templates: figure sizes"), FIGURE_CARDS, false));
     let out = with_env(&mut child, set_env, |ui| start.show(ui));
     if let Some(work_rect) = work_rect {
@@ -138,6 +140,8 @@ enum TemplateChoice {
     Pdf(&'static str, &'static [u8]),
     /// A blank 16:9 graphical abstract (13.33 × 7.5 in, the journals' PowerPoint slide), named so.
     Blank16x9(&'static str),
+    /// A blank artboard of a journal's stated size: its name, width and height in points, and the units it shows.
+    Sized(&'static str, f64, f64, &'static str),
 }
 
 /// The figure artboards' height: 5 in.
@@ -185,9 +189,40 @@ const KOREAN_CARDS: Cards = &[
     ("Journal of Korean Medical Science (JKMS)", &[("Blank 16:9 graphical abstract", TemplateChoice::Blank16x9("JKMS graphical abstract"))]),
 ];
 
+/// The international journals' graphical abstract templates and sizes: the publishers' own PowerPoint templates
+/// where they offer one, else a blank artboard of the size their instructions for authors state (a pixel size at one
+/// point a pixel, so it exports at that size).
+const INTERNATIONAL_CARDS: Cards = &[
+    (
+        "Elsevier journals",
+        &[
+            ("Elsevier visual abstract: 3 points", journal_pdf!("Elsevier visual abstract.pdf", "elsevier-va.pdf")),
+            ("Elsevier graphical abstract: 1328 × 531 px", TemplateChoice::Sized("Elsevier graphical abstract", 1328.0, 531.0, "Pixels")),
+        ],
+    ),
+    (
+        "Cell Press journals",
+        &[
+            ("Cell Press graphical abstract: 1200 px square", TemplateChoice::Sized("Cell Press graphical abstract", 1200.0, 1200.0, "Pixels")),
+            ("STAR Protocols: steps in 2 columns", journal_pdf!("STAR Protocols graphical abstract 1.pdf", "star-ga-1.pdf")),
+            ("STAR Protocols: timeline", journal_pdf!("STAR Protocols graphical abstract 2.pdf", "star-ga-2.pdf")),
+            ("STAR Protocols: drawings to use", journal_pdf!("STAR Protocols drawings.pdf", "star-ga-3.pdf")),
+        ],
+    ),
+    ("ACS journals", &[("ACS TOC graphic: 3.25 × 1.75 in", TemplateChoice::Sized("ACS TOC graphic", 234.0, 126.0, "Inches"))]),
+    (
+        "Royal Society of Chemistry (RSC)",
+        &[("RSC TOC graphic: 8 × 4 cm", TemplateChoice::Sized("RSC TOC graphic", 226.771_653_5, 113.385_826_8, "Centimeters"))],
+    ),
+];
+
 /// Every template link, for the favourites row: (card title, link label, what it opens).
 fn all_cards() -> impl Iterator<Item = (&'static str, &'static str, TemplateChoice)> {
-    KOREAN_CARDS.iter().chain(FIGURE_CARDS).flat_map(|(title, items)| items.iter().map(move |(label, choice)| (*title, *label, *choice)))
+    KOREAN_CARDS
+        .iter()
+        .chain(INTERNATIONAL_CARDS)
+        .chain(FIGURE_CARDS)
+        .flat_map(|(title, items)| items.iter().map(move |(label, choice)| (*title, *label, *choice)))
 }
 
 /// The template chosen and the hearts, shared by the Home sections.
@@ -289,17 +324,6 @@ fn template_picture(ui: &mut Ui, label: &str, width: f32, height: f32) -> egui::
     response.on_hover_cursor(egui::CursorIcon::PointingHand)
 }
 
-/// studioMID: the international SCI journals' templates, which MID is still gathering.
-fn abroad_templates(ui: &mut Ui) {
-    let section = Section::fixed(tl!("Templates: international SCI journals")).quiet_header().header_gap(Gap::PageHeading);
-    let _ = section.show(ui, |ui, _| {
-        let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
-        let _ = card.show(ui, |ui, _| {
-            let _ = Text::new(tl!("International journals' graphical abstract templates are being gathered and will be added here.")).show(ui);
-        });
-    });
-}
-
 /// studioMID: the templates marked with a heart, first on the Home screen, each a card with its picture; none, no
 /// section.
 fn favorite_templates(ui: &mut Ui, picks: &Picks, grid: bool) {
@@ -314,7 +338,12 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, grid: bool) {
             .iter()
             .filter_map(|k| {
                 if let Some(title) = k.strip_prefix("journal:") {
-                    KOREAN_CARDS.iter().chain(FIGURE_CARDS).find(|(t, _)| *t == title).map(|(t, items)| Fav::Journal(t, items))
+                    KOREAN_CARDS
+                        .iter()
+                        .chain(INTERNATIONAL_CARDS)
+                        .chain(FIGURE_CARDS)
+                        .find(|(t, _)| *t == title)
+                        .map(|(t, items)| Fav::Journal(t, items))
                 } else {
                     let label = k.strip_prefix("template:")?;
                     all_cards().find(|(_, l, _)| *l == label).map(|(t, l, c)| Fav::One(t, l, c))
@@ -603,6 +632,14 @@ fn preview_bytes(label: &str) -> Option<(&'static str, &'static [u8])> {
         "Layout E: 2 panels, arrow" => preview!("ce-ga-e.png"),
         "Layout F: 1 panel" => preview!("ce-ga-f.png"),
         "Blank 16:9 graphical abstract" => preview!("jkms-blank.png"),
+        "Elsevier visual abstract: 3 points" => preview!("elsevier-va.png"),
+        "Elsevier graphical abstract: 1328 × 531 px" => preview!("elsevier-ga-size.png"),
+        "Cell Press graphical abstract: 1200 px square" => preview!("cell-ga-size.png"),
+        "STAR Protocols: steps in 2 columns" => preview!("star-ga-1.png"),
+        "STAR Protocols: timeline" => preview!("star-ga-2.png"),
+        "STAR Protocols: drawings to use" => preview!("star-ga-3.png"),
+        "ACS TOC graphic: 3.25 × 1.75 in" => preview!("acs-toc.png"),
+        "RSC TOC graphic: 8 × 4 cm" => preview!("rsc-toc.png"),
         _ => None,
     }
 }
@@ -613,6 +650,11 @@ fn use_template(app: &mut VectorcraftApp, choice: TemplateChoice) {
         TemplateChoice::Pdf(name, bytes) => crate::io::open_bytes_reporting(app, name, bytes),
         TemplateChoice::Blank16x9(name) => {
             if let Err(e) = app.run("file.new", json!({ "width": 960, "height": 540, "units": "Inches", "name": name })) {
+                app.status(e);
+            }
+        }
+        TemplateChoice::Sized(name, width, height, units) => {
+            if let Err(e) = app.run("file.new", json!({ "width": width, "height": height, "units": units, "name": name })) {
                 app.status(e);
             }
         }
