@@ -26,6 +26,16 @@ const LINK_ICONS: [&str; 3] = ["globe", "external-link", "git-branch"];
 /// The Learn cards across a full-width column, and across a narrower one.
 const FOUR: &[ColumnWidth] = &[ColumnWidth::fill(1.0); 4];
 const TWO: &[ColumnWidth] = &[ColumnWidth::fill(1.0); 2];
+const THREE: &[ColumnWidth] = &[ColumnWidth::fill(1.0); 3];
+
+/// studioMID: the list view's text cards across a width: as many 200-point columns as fit, two to four.
+fn text_columns(width: f32) -> &'static [ColumnWidth] {
+    match (width / 200.0).floor() as usize {
+        0..=2 => TWO,
+        3 => THREE,
+        _ => FOUR,
+    }
+}
 
 /// The Home screen (`app.home`; with no document open, unless its preference is off).
 pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
@@ -93,7 +103,7 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
         start = start.section(StartPlace::BeforeRecent, |ui, _| work_files(ui, false));
     }
     let start = start
-        .section(StartPlace::BeforeRecent, |ui, _| favorite_templates(ui, &picks))
+        .section(StartPlace::BeforeRecent, |ui, _| favorite_templates(ui, &picks, view.get() == RecentView::Grid))
         .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, &view, tl!("Templates: Korean SCI journals"), KOREAN_CARDS, true))
         .section(StartPlace::BeforeRecent, |ui, _| abroad_templates(ui))
         .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, &view, tl!("Templates: figure sizes"), FIGURE_CARDS, false));
@@ -209,13 +219,13 @@ fn journal_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentVi
             if grid {
                 template_grid(ui, picks, cards);
             } else {
-                let across = if ui.available_width() + 0.5 >= Env::of(ui).tokens.size.page.column { FOUR } else { TWO };
-                let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
+                // 목록: 그림 없이 글자만, 좁은 칸에 많이 (학회지 이름과 템플릿 이름 목록)
+                let _ = Grid::new(text_columns(ui.available_width())).gap(Gap::Stack).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
                     for (title, items) in cards {
-                        let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
+                        let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Control).gap(Gap::Tight).fill_width();
                         let _ = card.show(ui, |ui, _| {
                             journal_title(ui, picks, title, TypeRole::BodyStrong);
-                            template_card_body(ui, title, items, picks);
+                            template_text_list(ui, title, items, picks);
                         });
                     }
                 });
@@ -292,7 +302,7 @@ fn abroad_templates(ui: &mut Ui) {
 
 /// studioMID: the templates marked with a heart, first on the Home screen, each a card with its picture; none, no
 /// section.
-fn favorite_templates(ui: &mut Ui, picks: &Picks) {
+fn favorite_templates(ui: &mut Ui, picks: &Picks, grid: bool) {
     // 하트를 누른 순서대로: 학회지 카드(그 학회지 템플릿 전부) 또는 템플릿 하나
     enum Fav {
         Journal(&'static str, &'static [(&'static str, TemplateChoice)]),
@@ -326,7 +336,11 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks) {
                         // 같은 학회지 카드가 아래 칸에도 있으니 이름표(id)를 따로 둠
                         let _ = ui.push_id(("mid-fav-journal", *title), |ui| {
                             journal_title(ui, picks, title, TypeRole::BodyStrong);
-                            template_card_body(ui, title, items, picks);
+                            if grid {
+                                template_card_body(ui, title, items, picks);
+                            } else {
+                                template_text_list(ui, title, items, picks);
+                            }
                         });
                     }
                     Fav::One(title, label, choice) => {
@@ -340,8 +354,10 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks) {
                                 picks.borrow_mut().0 = Some(*choice);
                             }
                         });
-                        let width = ui.available_width();
-                        template_preview(ui, label, width);
+                        if grid {
+                            let width = ui.available_width();
+                            template_preview(ui, label, width);
+                        }
                     }
                 });
             }
@@ -442,6 +458,25 @@ fn work_files(ui: &mut Ui, beside: bool) {
         let _ = section.show(ui, |ui, _| {
             let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
             let _ = card.show(ui, |ui, _| body(ui));
+        });
+    }
+}
+
+/// studioMID: list view: a journal's templates as plain links, each with its heart, all shown (no picture, no scroll),
+/// so many templates fit in little room.
+fn template_text_list(ui: &mut Ui, title: &'static str, items: &'static [(&'static str, TemplateChoice)], picks: &Picks) {
+    for (label, choice) in items {
+        let _ = ui.horizontal(|ui| {
+            ui.add_space(2.0);
+            let key = crate::mid_host::template_fav_key(label);
+            let on = picks.borrow().1.contains(&key);
+            let hover = if on { tl!("Remove from favorites") } else { tl!("Add to favorites: it moves to the top") };
+            if crate::mid_host::heart(ui, on, 13.0, &hover) {
+                crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
+            }
+            if clicked(&Link::new(tl!(*label)).id_salt(("mid-text", title, *label)).show(ui)) {
+                picks.borrow_mut().0 = Some(*choice);
+            }
         });
     }
 }
