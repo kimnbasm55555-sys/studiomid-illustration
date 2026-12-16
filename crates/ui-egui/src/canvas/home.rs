@@ -500,17 +500,22 @@ fn work_files(ui: &mut Ui, beside: bool) {
 /// so many templates fit in little room.
 fn template_text_list(ui: &mut Ui, title: &'static str, items: &'static [(&'static str, TemplateChoice)], picks: &Picks) {
     // 한 덩어리로 그려야 카드가 줄 수만큼 높아짐 (줄마다 따로 두면 줄 사이 간격만큼 카드 아래가 잘림)
+    // 줄 사이 간격(item_spacing)은 카드 높이 계산에 들어가지 않아 줄이 많을수록 카드 아래가 잘렸음: 간격을 0으로 두고
+    // 줄마다 높이를 직접 잡아 카드가 줄 수만큼 정확히 높아지게 함
     let _ = ui.vertical(|ui| {
+        let row = ui.spacing().interact_size.y + ui.spacing().item_spacing.y;
+        ui.spacing_mut().item_spacing.y = 0.0;
         for (label, choice) in items {
-            text_list_row(ui, title, label, choice, picks);
+            text_list_row(ui, title, label, choice, picks, row);
         }
     });
 }
 
 /// One template link of the text list: its heart and its name.
-fn text_list_row(ui: &mut Ui, title: &'static str, label: &'static str, choice: &TemplateChoice, picks: &Picks) {
+fn text_list_row(ui: &mut Ui, title: &'static str, label: &'static str, choice: &TemplateChoice, picks: &Picks, height: f32) {
     {
         let _ = ui.horizontal(|ui| {
+            ui.set_min_height(height);
             ui.add_space(2.0);
             let key = crate::mid_host::template_fav_key(label);
             let on = picks.borrow().1.contains(&key);
