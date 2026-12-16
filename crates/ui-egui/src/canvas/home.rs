@@ -494,7 +494,17 @@ fn work_files(ui: &mut Ui, beside: bool) {
 /// studioMID: list view: a journal's templates as plain links, each with its heart, all shown (no picture, no scroll),
 /// so many templates fit in little room.
 fn template_text_list(ui: &mut Ui, title: &'static str, items: &'static [(&'static str, TemplateChoice)], picks: &Picks) {
-    for (label, choice) in items {
+    // 한 덩어리로 그려야 카드가 줄 수만큼 높아짐 (줄마다 따로 두면 줄 사이 간격만큼 카드 아래가 잘림)
+    let _ = ui.vertical(|ui| {
+        for (label, choice) in items {
+            text_list_row(ui, title, label, choice, picks);
+        }
+    });
+}
+
+/// One template link of the text list: its heart and its name.
+fn text_list_row(ui: &mut Ui, title: &'static str, label: &'static str, choice: &TemplateChoice, picks: &Picks) {
+    {
         let _ = ui.horizontal(|ui| {
             ui.add_space(2.0);
             let key = crate::mid_host::template_fav_key(label);
@@ -503,7 +513,7 @@ fn template_text_list(ui: &mut Ui, title: &'static str, items: &'static [(&'stat
             if crate::mid_host::heart(ui, on, 13.0, &hover) {
                 crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
             }
-            if clicked(&Link::new(tl!(*label)).id_salt(("mid-text", title, *label)).show(ui)) {
+            if clicked(&Link::new(tl!(label)).id_salt(("mid-text", title, label)).show(ui)) {
                 picks.borrow_mut().0 = Some(*choice);
             }
         });
