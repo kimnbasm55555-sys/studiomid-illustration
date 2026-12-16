@@ -214,7 +214,7 @@ fn journal_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentVi
                     for (title, items) in cards {
                         let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
                         let _ = card.show(ui, |ui, _| {
-                            let _ = Text::new(tl!(*title)).role(TypeRole::BodyStrong).show(ui);
+                            journal_title(ui, picks, title, TypeRole::BodyStrong);
                             template_card_body(ui, title, items, picks);
                         });
                     }
@@ -242,7 +242,7 @@ fn template_grid(ui: &mut Ui, picks: &Picks, cards: Cards) {
                     if template_picture(ui, label, width, width * 0.58).clicked() {
                         picks.borrow_mut().0 = Some(*choice);
                     }
-                    let _ = Text::new(tl!(*title)).role(TypeRole::Caption).show(ui);
+                    journal_title(ui, picks, title, TypeRole::Caption);
                     let _ = ui.horizontal(|ui| {
                         let key = crate::mid_host::template_fav_key(label);
                         let on = picks.borrow().1.contains(&key);
@@ -293,9 +293,24 @@ fn abroad_templates(ui: &mut Ui) {
 /// studioMID: the templates marked with a heart, first on the Home screen, each a card with its picture; none, no
 /// section.
 fn favorite_templates(ui: &mut Ui, picks: &Picks) {
-    let marked: Vec<(&'static str, &'static str, TemplateChoice)> = {
+    // 하트를 누른 순서대로: 학회지 카드(그 학회지 템플릿 전부) 또는 템플릿 하나
+    enum Fav {
+        Journal(&'static str, &'static [(&'static str, TemplateChoice)]),
+        One(&'static str, &'static str, TemplateChoice),
+    }
+    let marked: Vec<Fav> = {
         let held = picks.borrow();
-        held.1.iter().filter_map(|k| k.strip_prefix("template:")).filter_map(|label| all_cards().find(|(_, l, _)| *l == label)).collect()
+        held.1
+            .iter()
+            .filter_map(|k| {
+                if let Some(title) = k.strip_prefix("journal:") {
+                    KOREAN_CARDS.iter().chain(FIGURE_CARDS).find(|(t, _)| *t == title).map(|(t, items)| Fav::Journal(t, items))
+                } else {
+                    let label = k.strip_prefix("template:")?;
+                    all_cards().find(|(_, l, _)| *l == label).map(|(t, l, c)| Fav::One(t, l, c))
+                }
+            })
+            .collect()
     };
     if marked.is_empty() {
         return;
@@ -304,24 +319,47 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks) {
     let section = Section::fixed(tl!("Favorite templates")).quiet_header().header_gap(Gap::PageHeading);
     let _ = section.show(ui, |ui, _| {
         let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
-            for (title, label, choice) in &marked {
+            for fav in &marked {
                 let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
-                let _ = card.show(ui, |ui, _| {
-                    let _ = Text::new(tl!(*title)).role(TypeRole::Caption).show(ui);
-                    let _ = ui.horizontal(|ui| {
-                        let key = crate::mid_host::template_fav_key(label);
-                        if crate::mid_host::heart(ui, true, 16.0, &tl!("Remove from favorites")) {
-                            crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
-                        }
-                        if clicked(&Link::new(tl!(*label)).id_salt(("mid-fav", *label)).show(ui)) {
-                            picks.borrow_mut().0 = Some(*choice);
-                        }
-                    });
-                    let width = ui.available_width();
-                    template_preview(ui, label, width);
+                let _ = card.show(ui, |ui, _| match fav {
+                    Fav::Journal(title, items) => {
+                        // 같은 학회지 카드가 아래 칸에도 있으니 이름표(id)를 따로 둠
+                        let _ = ui.push_id(("mid-fav-journal", *title), |ui| {
+                            journal_title(ui, picks, title, TypeRole::BodyStrong);
+                            template_card_body(ui, title, items, picks);
+                        });
+                    }
+                    Fav::One(title, label, choice) => {
+                        let _ = Text::new(tl!(*title)).role(TypeRole::Caption).show(ui);
+                        let _ = ui.horizontal(|ui| {
+                            let key = crate::mid_host::template_fav_key(label);
+                            if crate::mid_host::heart(ui, true, 16.0, &tl!("Remove from favorites")) {
+                                crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
+                            }
+                            if clicked(&Link::new(tl!(*label)).id_salt(("mid-fav", *label)).show(ui)) {
+                                picks.borrow_mut().0 = Some(*choice);
+                            }
+                        });
+                        let width = ui.available_width();
+                        template_preview(ui, label, width);
+                    }
                 });
             }
         });
+    });
+}
+
+/// studioMID: a template card's journal name with a heart before it: the heart puts the whole journal (all its
+/// templates) in Favorite templates at the top of the Home screen.
+fn journal_title(ui: &mut Ui, picks: &Picks, title: &'static str, role: TypeRole) {
+    let _ = ui.horizontal(|ui| {
+        let key = crate::mid_host::journal_fav_key(title);
+        let on = picks.borrow().1.contains(&key);
+        let hover = if on { tl!("Remove this journal from favorites") } else { tl!("Add this journal to favorites: it moves to the top") };
+        if crate::mid_host::heart(ui, on, 16.0, &hover) {
+            crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
+        }
+        let _ = Text::new(tl!(title)).role(role).show(ui);
     });
 }
 

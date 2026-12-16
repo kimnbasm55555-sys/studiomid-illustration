@@ -222,6 +222,11 @@ pub fn template_fav_key(label: &str) -> String {
     format!("template:{label}")
 }
 
+/// The favourite key of a Home template card (a journal, or the figure sizes) in `UiState::mid_favorites`.
+pub fn journal_fav_key(title: &str) -> String {
+    format!("journal:{title}")
+}
+
 /// Adds `key` to the favourites, or takes it out when it is there.
 pub fn toggle_favorite(favorites: &mut Vec<String>, key: &str) {
     if let Some(at) = favorites.iter().position(|k| k == key) {
