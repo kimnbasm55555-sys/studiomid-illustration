@@ -838,6 +838,8 @@ pub struct UiState {
     /// studioMID: the Home templates and image categories marked with a heart (`template:<label>`, `image:<id>`),
     /// in the order they were marked.
     pub mid_favorites: Vec<String>,
+    /// studioMID: the Home templates as pictures in a grid (`true`) or as each journal's card of links (`false`).
+    pub mid_templates_grid: bool,
     /// Recorded actions (Actions panel), persisted with the UI preferences under their old key.
     #[serde(rename = "action_sets", default = "crate::panels::actions::default_list", with = "crate::panels::actions::prefs")]
     pub actions: craft::automation::actions::ActionList,
@@ -1618,6 +1620,7 @@ impl Default for UiState {
             home_view: RecentView::default(),
             home_sort: RecentSort::default(),
             mid_favorites: Vec::new(),
+            mid_templates_grid: false,
             actions: crate::panels::actions::default_list(),
             action_set: None,
             actions_panel: Default::default(),

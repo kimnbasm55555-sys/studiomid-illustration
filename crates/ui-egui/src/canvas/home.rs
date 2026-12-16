@@ -1,13 +1,14 @@
 use craft::behavior::{ColumnWidth, IconId};
 use craft::i18n::WordSet as _;
 use craft::ui::buttons::{Link, LinkLook};
-use craft::ui::contract::{Bind, Gap, Pad, Props as _, Scroll, Show as _, ShowContainer as _, clicked};
+use craft::ui::choice::Segmented;
+use craft::ui::contract::{Bind, Entry, Gap, Pad, Props as _, Scroll, Show as _, ShowContainer as _, clicked};
 use craft::ui::display::Text;
 use craft::ui::layout::CellAlign;
 use craft::ui::layout_components::{Grid, Stack};
 use craft::ui::runtime::env::{Env, Overrides, WordRows, WordsOverride, with_env};
 use craft::ui::sections::Section;
-use craft::ui::shell::{RecentFile, ShellWords, StartAction, StartLayout, StartLink, StartPlace, StartScreen, Template};
+use craft::ui::shell::{RecentFile, RecentView, ShellWords, StartAction, StartLayout, StartLink, StartPlace, StartScreen, Template};
 use craft::ui::style::{SurfaceKind, TypeRole};
 
 use super::{Ui, VectorcraftApp, json};
@@ -53,6 +54,9 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
     // studioMID: the template chosen and the hearts, shared by the sections below (each a closure the start screen
     // keeps until it shows).
     let picks = std::cell::RefCell::new((None::<TemplateChoice>, app.ui.mid_favorites.clone()));
+    // studioMID: the templates as journal cards (list) or as pictures (grid), switched at the top right of the first
+    // template section.
+    let view = std::cell::Cell::new(if app.ui.mid_templates_grid { RecentView::Grid } else { RecentView::List });
     // studioMID: "My work files" stands right of the page when there is room for both, else at the page's top.
     let wide = rect.width() >= WORK_BESIDE;
     let (page_rect, work_rect) = if wide {
@@ -90,9 +94,9 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
     }
     let start = start
         .section(StartPlace::BeforeRecent, |ui, _| favorite_templates(ui, &picks))
-        .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, tl!("Templates: Korean SCI journals"), KOREAN_CARDS, true))
+        .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, &view, tl!("Templates: Korean SCI journals"), KOREAN_CARDS, true))
         .section(StartPlace::BeforeRecent, |ui, _| abroad_templates(ui))
-        .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, tl!("Templates: figure sizes"), FIGURE_CARDS, false));
+        .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, &view, tl!("Templates: figure sizes"), FIGURE_CARDS, false));
     let out = with_env(&mut child, set_env, |ui| start.show(ui));
     if let Some(work_rect) = work_rect {
         let mut side =
@@ -101,6 +105,7 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
     }
     let (chosen, favorites) = picks.into_inner();
     app.ui.mid_favorites = favorites;
+    app.ui.mid_templates_grid = view.get() == RecentView::Grid;
     for action in out.actions {
         run_action(app, action);
     }
@@ -182,22 +187,39 @@ type Picks = std::cell::RefCell<(Option<TemplateChoice>, Vec<String>)>;
 const WORK_BESIDE: f32 = 980.0;
 const WORK_WIDTH: f32 = 330.0;
 
-/// studioMID: a Templates section: its cards, as the Learn section draws its cards, each link with a heart. It records
-/// the template chosen in `picks`. `note` adds the line on journals changing their templates.
-fn journal_templates(ui: &mut Ui, picks: &Picks, title: &'static str, cards: Cards, note: bool) {
-    let across = if ui.available_width() + 0.5 >= Env::of(ui).tokens.size.page.column { FOUR } else { TWO };
-    let section = Section::fixed(title).quiet_header().header_gap(Gap::PageHeading);
+/// studioMID: a Templates section: its cards, as the Learn section draws its cards, each link with a heart, or (grid
+/// view) every template as a picture of its own. It records the template chosen in `picks`. `note` adds the line on
+/// journals changing their templates, and puts the list/grid switch at the section's top right.
+fn journal_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentView>, title: &'static str, cards: Cards, note: bool) {
+    let mut section = Section::fixed(title).quiet_header().header_gap(Gap::PageHeading);
+    if note {
+        section = section.controls(move |ui, _| {
+            let entries = [
+                Entry::new(RecentView::List, tl!("List: each journal's templates")).icon(IconId::new("list")),
+                Entry::new(RecentView::Grid, tl!("Grid: every template as a picture")).icon(IconId::new("layout_grid")),
+            ];
+            let mut v = view.get();
+            let _ = Segmented::new(tl!("Template view"), Bind::bound(&mut v), &entries).show(ui);
+            view.set(v);
+        });
+    }
+    let grid = view.get() == RecentView::Grid;
     let _ = section.show(ui, |ui, _| {
         let _ = Stack::new().gap(Gap::Stack).fill_width().show(ui, |ui, _| {
-            let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
-                for (title, items) in cards {
-                    let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
-                    let _ = card.show(ui, |ui, _| {
-                        let _ = Text::new(tl!(*title)).role(TypeRole::BodyStrong).show(ui);
-                        template_card_body(ui, title, items, picks);
-                    });
-                }
-            });
+            if grid {
+                template_grid(ui, picks, cards);
+            } else {
+                let across = if ui.available_width() + 0.5 >= Env::of(ui).tokens.size.page.column { FOUR } else { TWO };
+                let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
+                    for (title, items) in cards {
+                        let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
+                        let _ = card.show(ui, |ui, _| {
+                            let _ = Text::new(tl!(*title)).role(TypeRole::BodyStrong).show(ui);
+                            template_card_body(ui, title, items, picks);
+                        });
+                    }
+                });
+            }
             if note {
                 let _ = Text::new(tl!("JKMS has no official template, so it opens a blank 16:9 page. Journals change their templates: check the journal's instructions for authors before you submit."))
                     .role(TypeRole::Caption)
@@ -205,6 +227,56 @@ fn journal_templates(ui: &mut Ui, picks: &Picks, title: &'static str, cards: Car
             }
         });
     });
+}
+
+/// studioMID: grid view: every template of `cards` as a card of its own: its picture (a click opens it), its journal,
+/// and its heart and name.
+fn template_grid(ui: &mut Ui, picks: &Picks, cards: Cards) {
+    let across = if ui.available_width() + 0.5 >= Env::of(ui).tokens.size.page.column { FOUR } else { TWO };
+    let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
+        for (title, items) in cards {
+            for (label, choice) in *items {
+                let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
+                let _ = card.show(ui, |ui, _| {
+                    let width = ui.available_width();
+                    if template_picture(ui, label, width, width * 0.58).clicked() {
+                        picks.borrow_mut().0 = Some(*choice);
+                    }
+                    let _ = Text::new(tl!(*title)).role(TypeRole::Caption).show(ui);
+                    let _ = ui.horizontal(|ui| {
+                        let key = crate::mid_host::template_fav_key(label);
+                        let on = picks.borrow().1.contains(&key);
+                        let hover = if on { tl!("Remove from favorites") } else { tl!("Add to favorites: it moves to the top") };
+                        if crate::mid_host::heart(ui, on, 14.0, &hover) {
+                            crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
+                        }
+                        if clicked(&Link::new(tl!(*label)).id_salt(("mid-grid", *label)).show(ui)) {
+                            picks.borrow_mut().0 = Some(*choice);
+                        }
+                    });
+                });
+            }
+        }
+    });
+}
+
+/// A template's picture fitted inside a `width` × `height` box on a white ground, framed; a click on it opens the
+/// template, and the pointer shows it can be clicked.
+fn template_picture(ui: &mut Ui, label: &str, width: f32, height: f32) -> egui::Response {
+    let (rect, response) = ui.allocate_exact_size(egui::vec2(width.max(40.0), height.max(30.0)), egui::Sense::click());
+    let painter = ui.painter();
+    painter.rect_filled(rect, 0.0, egui::Color32::WHITE);
+    if let Some((name, bytes)) = preview_bytes(label)
+        && let Some(texture) = preview_texture(ui, name, bytes)
+    {
+        let [w, h] = texture.size();
+        let scale = ((rect.width() - 8.0) / w.max(1) as f32).min((rect.height() - 8.0) / h.max(1) as f32);
+        let at = egui::Rect::from_center_size(rect.center(), egui::vec2(w as f32 * scale, h as f32 * scale));
+        painter.image(texture.id(), at, egui::Rect::from_min_max(egui::pos2(0.0, 0.0), egui::pos2(1.0, 1.0)), egui::Color32::WHITE);
+    }
+    let stroke = if response.hovered() { ui.visuals().selection.stroke } else { egui::Stroke::new(1.0, egui::Color32::from_gray(110)) };
+    ui.painter().rect_stroke(rect, 0.0, stroke, egui::StrokeKind::Inside);
+    response.on_hover_cursor(egui::CursorIcon::PointingHand)
 }
 
 /// studioMID: the international SCI journals' templates, which MID is still gathering.
