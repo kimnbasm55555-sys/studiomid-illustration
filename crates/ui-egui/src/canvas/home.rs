@@ -254,14 +254,19 @@ fn journal_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentVi
             if grid {
                 template_grid(ui, picks, cards);
             } else {
-                // 목록: 그림 없이 글자만, 좁은 칸에 많이 (학회지 이름과 템플릿 이름 목록)
-                let _ = Grid::new(text_columns(ui.available_width())).gap(Gap::Stack).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
-                    for (title, items) in cards {
+                // 목록: 그림 없이 글자만, 좁은 칸에 많이 (학회지 이름과 템플릿 이름 목록). 칸마다 카드를 차례로 쌓음:
+                // 격자(Grid)는 글자 목록 카드의 높이를 줄 수보다 낮게 잡아 아래가 잘려서, 세로 칸에 바로 쌓음
+                let across = text_columns(ui.available_width()).len().max(1);
+                let gap = ui.spacing().item_spacing.y * 2.0;
+                ui.columns(across, |cols| {
+                    for (k, (title, items)) in cards.iter().enumerate() {
+                        let ui = &mut cols[k % across];
                         let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Control).gap(Gap::Tight).fill_width();
                         let _ = card.show(ui, |ui, _| {
                             journal_title(ui, picks, title, TypeRole::BodyStrong);
                             template_text_list(ui, title, items, picks);
                         });
+                        ui.add_space(gap);
                     }
                 });
             }
