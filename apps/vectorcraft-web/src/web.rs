@@ -170,13 +170,14 @@ async fn run(host: Host, canvas: web_sys::HtmlCanvasElement, moving: Option<Movi
                     // makes the service say it saves to a page.
                     if host.bridge.is_some() { files.page_saves(page_save) } else { files }
                 };
-                // The web saves no preferences: the host keeps its default in-memory sections.
+                // The host keeps its default in-memory sections; studioMID keeps the UI state in the browser's storage (`crate::ui_prefs`).
                 craft::host::Host::builder(AppInfo { id: "vectorcraft", name: "MID Canvas", version: env!("CARGO_PKG_VERSION") })
                     // PLAN: assumed `vectorcraft_ui_egui::i18n::shared() -> Arc<I18n>`
                     .i18n(i18n::shared())
                     .jobs(Arc::new(InlineJobs))
                     .files(Arc::new(files))
                     .install(ctx);
+                let mut prefs_saver = crate::ui_prefs::Saver::default();
                 let mut app = match taken.borrow_mut().take() {
                     Some(mut app) => {
                         // The old services asked the old context for frames.
@@ -192,11 +193,17 @@ async fn run(host: Host, canvas: web_sys::HtmlCanvasElement, moving: Option<Movi
                         if let Err(e) = crate::api::install() {
                             log::error!("studiomid-illustration: couldn't install window.vectorcraft: {}", js_err(e));
                         }
-                        VectorcraftApp::new(Session::new(), services).with_control(control_rx)
+                        let mut app = VectorcraftApp::new(Session::new(), services).with_control(control_rx);
+                        // studioMID: the hearts, workspaces and other UI settings of the last visit.
+                        crate::ui_prefs::load(&mut app, &mut prefs_saver);
+                        app
                     }
                 };
                 app.adopt_context(ctx);
-                Ok(Box::new(WebShell { app: Some(app), host, canvas: page, loss, dropped: FileDrops::default() }))
+                if prefs_saver.is_fresh() {
+                    prefs_saver.loaded(&app);
+                }
+                Ok(Box::new(WebShell { app: Some(app), host, canvas: page, loss, dropped: FileDrops::default(), prefs_saver }))
             }),
         )
         .await;
@@ -422,6 +429,8 @@ struct WebShell {
     canvas: web_sys::HtmlCanvasElement,
     loss: GraphicsLoss,
     dropped: FileDrops,
+    /// studioMID: writes the UI settings to the browser's storage when they change.
+    prefs_saver: crate::ui_prefs::Saver,
 }
 
 impl WebShell {
@@ -455,6 +464,7 @@ impl eframe::App for WebShell {
         // studioMID: what the MID page sent (work files, the image bank, pictures to place) and what the app asks of it.
         crate::mid_page::exchange(ctx, app);
         app.tick(ctx);
+        crate::ui_prefs::tick(app, &mut self.prefs_saver);
         embed::logic(ctx, || app.close_decision());
         // A hidden tab runs no UI pass, but its control requests and the host's files still
         // change the documents here.

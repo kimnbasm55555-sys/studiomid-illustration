@@ -42,6 +42,8 @@ mod pencil;
 mod plugin_workers;
 #[cfg(any(target_arch = "wasm32", test))]
 mod saved_files;
+#[cfg(any(target_arch = "wasm32", test))]
+mod ui_prefs;
 #[cfg(target_arch = "wasm32")]
 mod web;
 
