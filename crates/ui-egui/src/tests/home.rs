@@ -485,3 +485,30 @@ fn a_queued_reopen_keeps_the_roots_it_was_asked_in() {
     assert_eq!(app.session.documents().len(), 1, "the file outside the roots is not opened");
     let _ = std::fs::remove_dir_all(d);
 }
+
+/// studioMID: in the template list, a long template name wraps inside its journal's card instead of being cut at the
+/// card's edge (Cell Press and Elsevier names were cut mid-word).
+#[test]
+fn long_template_names_wrap_inside_their_card() {
+    let mut app = VectorcraftApp::new(vectorcraft_engine::Session::new(), crate::Services::default());
+    let ctx = crate::testing::ui_context();
+    let size = egui::vec2(1440.0, 2400.0);
+    let mut out = None;
+    for _ in 0..4 {
+        let raw = egui::RawInput { screen_rect: Some(egui::Rect::from_min_size(egui::Pos2::ZERO, size)), ..Default::default() };
+        out = Some(crate::testing::app_frame(&mut app, &ctx, raw));
+    }
+    let out = out.unwrap();
+    let long = ["Cell Press graphical abstract: 1200 px square", "Elsevier graphical abstract: 1328 × 531 px", "STAR Protocols: drawings to use"];
+    let mut seen = 0;
+    for (shape, transform, clip) in crate::tests_labels::painted_shapes(&out.shapes) {
+        if let egui::Shape::Text(t) = shape
+            && long.contains(&t.galley.text())
+        {
+            seen += 1;
+            let rect = transform * t.visual_bounding_rect();
+            assert!(rect.right() <= clip.right() + 0.5, "{:?} runs past its card: text ends at {}, card at {}", t.galley.text(), rect.right(), clip.right());
+        }
+    }
+    assert!(seen >= long.len(), "the list shows the long names: saw {seen}");
+}

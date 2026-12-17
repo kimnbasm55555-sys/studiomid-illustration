@@ -310,39 +310,41 @@ pub fn texture(ctx: &egui::Context, key: &str, bytes: &[u8]) -> Option<egui::Tex
     Some(t)
 }
 
-/// A heart button, filled when `on`, `size` points square; returns the click.
+/// studioMID: a template's or a picture category's favourite mark: an orange dot when marked, an empty circle when
+/// not (orange under the pointer). A click toggles it; true when clicked.
 pub fn heart(ui: &mut egui::Ui, on: bool, size: f32, hover: &str) -> bool {
+    fav_mark(ui, on, size, hover, false)
+}
+
+/// studioMID: a journal's favourite mark (the whole journal heads the Home screen): an orange ring around an orange
+/// dot when marked, an empty circle when not, so it reads apart from its templates' dots.
+pub fn journal_heart(ui: &mut egui::Ui, on: bool, size: f32, hover: &str) -> bool {
+    fav_mark(ui, on, size, hover, true)
+}
+
+/// The favourite mark's orange.
+pub const FAV_ORANGE: egui::Color32 = egui::Color32::from_rgb(0xed, 0x76, 0x4f);
+
+/// Draws a favourite mark `size` square: `ring` for a journal, else a dot.
+fn fav_mark(ui: &mut egui::Ui, on: bool, size: f32, hover: &str, ring: bool) -> bool {
     let (rect, response) = ui.allocate_exact_size(egui::vec2(size, size), egui::Sense::click());
-    let accent = egui::Color32::from_rgb(0xd6, 0x2a, 0x32);
-    let color = if on {
-        accent
-    } else if response.hovered() {
-        accent
-    } else {
-        ui.visuals().text_color()
-    };
     let c = rect.center();
     let r = size * 0.42;
-    // Two lobes and a point: the lobes' centres sit a third of the way up, and the point at the bottom.
-    let lobe = r * 0.5;
-    let left = egui::pos2(c.x - lobe * 0.95, c.y - r * 0.25);
-    let right = egui::pos2(c.x + lobe * 0.95, c.y - r * 0.25);
-    let mut points = Vec::with_capacity(40);
-    for i in 0..=16 {
-        let a = std::f32::consts::PI * (1.0 - i as f32 / 16.0) - 0.25;
-        points.push(left + egui::vec2(a.cos(), -a.sin()) * lobe);
-    }
-    for i in 0..=16 {
-        let a = std::f32::consts::PI * (1.0 - i as f32 / 16.0) + 0.25;
-        points.push(right + egui::vec2(a.cos(), -a.sin()) * lobe);
-    }
-    points.push(egui::pos2(c.x, c.y + r * 0.95));
     let painter = ui.painter();
-    if on {
-        painter.add(egui::Shape::convex_polygon(points.clone(), color, egui::Stroke::NONE));
-        painter.add(egui::Shape::closed_line(points, egui::Stroke::new(1.0, color)));
-    } else {
-        painter.add(egui::Shape::closed_line(points, egui::Stroke::new(1.3, color)));
+    match (on, ring) {
+        (true, true) => {
+            let width = (size * 0.12).max(1.5);
+            painter.circle_stroke(c, r - width / 2.0, egui::Stroke::new(width, FAV_ORANGE));
+            painter.circle_filled(c, r * 0.5, FAV_ORANGE);
+        }
+        (true, false) => {
+            painter.circle_filled(c, r * 0.72, FAV_ORANGE);
+        }
+        (false, _) => {
+            let color = if response.hovered() { FAV_ORANGE } else { ui.visuals().text_color() };
+            let radius = if ring { r - 0.65 } else { r * 0.72 };
+            painter.circle_stroke(c, radius, egui::Stroke::new(1.3, color));
+        }
     }
     response.on_hover_text(hover).clicked()
 }

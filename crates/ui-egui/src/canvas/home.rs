@@ -6,6 +6,7 @@ use craft::ui::contract::{Bind, Entry, Gap, Pad, Props as _, Scroll, Show as _, 
 use craft::ui::display::Text;
 use craft::ui::layout::CellAlign;
 use craft::ui::layout_components::{Grid, Stack};
+use craft::ui::primitives::Wrap;
 use craft::ui::runtime::env::{Env, Overrides, WordRows, WordsOverride, with_env};
 use craft::ui::sections::Section;
 use craft::ui::shell::{RecentFile, RecentView, ShellWords, StartAction, StartLayout, StartLink, StartPlace, StartScreen, Template};
@@ -293,14 +294,14 @@ fn template_grid(ui: &mut Ui, picks: &Picks, cards: Cards) {
                         picks.borrow_mut().0 = Some(*choice);
                     }
                     journal_title(ui, picks, title, TypeRole::Caption);
-                    let _ = ui.horizontal(|ui| {
+                    let _ = ui.horizontal_top(|ui| {
                         let key = crate::mid_host::template_fav_key(label);
                         let on = picks.borrow().1.contains(&key);
                         let hover = if on { tl!("Remove from favorites") } else { tl!("Add to favorites: it moves to the top") };
-                        if crate::mid_host::heart(ui, on, 14.0, &hover) {
+                        if top_mark(ui, 14.0, |ui| crate::mid_host::heart(ui, on, 14.0, &hover)) {
                             crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
                         }
-                        if clicked(&Link::new(tl!(*label)).id_salt(("mid-grid", *label)).show(ui)) {
+                        if clicked(&Link::new(tl!(*label)).wrap(Wrap::Wrap).id_salt(("mid-grid", *label)).show(ui)) {
                             picks.borrow_mut().0 = Some(*choice);
                         }
                     });
@@ -379,12 +380,12 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, grid: bool) {
                     }
                     Fav::One(title, label, choice) => {
                         let _ = Text::new(tl!(*title)).role(TypeRole::Caption).show(ui);
-                        let _ = ui.horizontal(|ui| {
+                        let _ = ui.horizontal_top(|ui| {
                             let key = crate::mid_host::template_fav_key(label);
-                            if crate::mid_host::heart(ui, true, 16.0, &tl!("Remove from favorites")) {
+                            if top_mark(ui, 16.0, |ui| crate::mid_host::heart(ui, true, 16.0, &tl!("Remove from favorites"))) {
                                 crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
                             }
-                            if clicked(&Link::new(tl!(*label)).id_salt(("mid-fav", *label)).show(ui)) {
+                            if clicked(&Link::new(tl!(*label)).wrap(Wrap::Wrap).id_salt(("mid-fav", *label)).show(ui)) {
                                 picks.borrow_mut().0 = Some(*choice);
                             }
                         });
@@ -406,7 +407,7 @@ fn journal_title(ui: &mut Ui, picks: &Picks, title: &'static str, role: TypeRole
         let key = crate::mid_host::journal_fav_key(title);
         let on = picks.borrow().1.contains(&key);
         let hover = if on { tl!("Remove this journal from favorites") } else { tl!("Add this journal to favorites: it moves to the top") };
-        if crate::mid_host::heart(ui, on, 16.0, &hover) {
+        if crate::mid_host::journal_heart(ui, on, 16.0, &hover) {
             crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
         }
         let _ = Text::new(tl!(title)).role(role).show(ui);
@@ -496,6 +497,17 @@ fn work_files(ui: &mut Ui, beside: bool) {
     }
 }
 
+/// studioMID: a favourite mark `size` square set down to sit on a link's first line, for rows whose link wraps to more
+/// lines (the row aligns to its top, so the mark stays beside the first line, not between the lines).
+fn top_mark(ui: &mut Ui, size: f32, mark: impl FnOnce(&mut Ui) -> bool) -> bool {
+    let line = ui.text_style_height(&egui::TextStyle::Body);
+    ui.vertical(|ui| {
+        ui.add_space(((line - size) / 2.0).max(0.0) + 1.0);
+        mark(ui)
+    })
+    .inner
+}
+
 /// studioMID: list view: a journal's templates as plain links, each with its heart, all shown (no picture, no scroll),
 /// so many templates fit in little room.
 fn template_text_list(ui: &mut Ui, title: &'static str, items: &'static [(&'static str, TemplateChoice)], picks: &Picks) {
@@ -514,16 +526,17 @@ fn template_text_list(ui: &mut Ui, title: &'static str, items: &'static [(&'stat
 /// One template link of the text list: its heart and its name.
 fn text_list_row(ui: &mut Ui, title: &'static str, label: &'static str, choice: &TemplateChoice, picks: &Picks, height: f32) {
     {
-        let _ = ui.horizontal(|ui| {
+        // 긴 이름은 카드 폭에서 다음 줄로 넘김 (한 줄로 두면 카드 끝에서 잘렸음), 점은 첫 줄 높이에 맞춤
+        let _ = ui.horizontal_top(|ui| {
             ui.set_min_height(height);
             ui.add_space(2.0);
             let key = crate::mid_host::template_fav_key(label);
             let on = picks.borrow().1.contains(&key);
             let hover = if on { tl!("Remove from favorites") } else { tl!("Add to favorites: it moves to the top") };
-            if crate::mid_host::heart(ui, on, 13.0, &hover) {
+            if top_mark(ui, 13.0, |ui| crate::mid_host::heart(ui, on, 13.0, &hover)) {
                 crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
             }
-            if clicked(&Link::new(tl!(label)).id_salt(("mid-text", title, label)).show(ui)) {
+            if clicked(&Link::new(tl!(label)).wrap(Wrap::Wrap).id_salt(("mid-text", title, label)).show(ui)) {
                 picks.borrow_mut().0 = Some(*choice);
             }
         });
@@ -549,14 +562,14 @@ fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'stat
                 for (label, choice) in items {
                     // studioMID: a heart before each link marks the template a favourite, which then heads the Home screen.
                     let response = ui
-                        .horizontal(|ui| {
+                        .horizontal_top(|ui| {
                             let key = crate::mid_host::template_fav_key(label);
                             let on = picks.borrow().1.contains(&key);
                             let hover = if on { tl!("Remove from favorites") } else { tl!("Add to favorites: it moves to the top") };
-                            if crate::mid_host::heart(ui, on, 14.0, &hover) {
+                            if top_mark(ui, 14.0, |ui| crate::mid_host::heart(ui, on, 14.0, &hover)) {
                                 crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
                             }
-                            Link::new(tl!(*label)).id_salt(*label).show(ui)
+                            Link::new(tl!(*label)).wrap(Wrap::Wrap).id_salt(*label).show(ui)
                         })
                         .inner;
                     if tops.len() < 2 {
