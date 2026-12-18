@@ -2,7 +2,7 @@ use craft::behavior::{ColumnWidth, IconId};
 use craft::i18n::WordSet as _;
 use craft::ui::buttons::{Link, LinkLook};
 use craft::ui::choice::Segmented;
-use craft::ui::contract::{Bind, Entry, Gap, Pad, Props as _, Scroll, Show as _, ShowContainer as _, clicked};
+use craft::ui::contract::{Bind, Entry, Gap, Pad, Props as _, Show as _, ShowContainer as _, clicked};
 use craft::ui::display::Text;
 use craft::ui::layout::CellAlign;
 use craft::ui::layout_components::{Grid, Stack};
@@ -28,6 +28,20 @@ const LINK_ICONS: [&str; 3] = ["globe", "external-link", "git-branch"];
 const FOUR: &[ColumnWidth] = &[ColumnWidth::fill(1.0); 4];
 const TWO: &[ColumnWidth] = &[ColumnWidth::fill(1.0); 2];
 const THREE: &[ColumnWidth] = &[ColumnWidth::fill(1.0); 3];
+const FIVE: &[ColumnWidth] = &[ColumnWidth::fill(1.0); 5];
+const SIX: &[ColumnWidth] = &[ColumnWidth::fill(1.0); 6];
+
+/// studioMID: the favourite template cards across a width: as many 240-point cards as fit, two to six, so they sit
+/// close together like a board instead of one big card a row.
+fn favorite_columns(width: f32) -> &'static [ColumnWidth] {
+    match (width / 240.0).floor() as usize {
+        0..=2 => TWO,
+        3 => THREE,
+        4 => FOUR,
+        5 => FIVE,
+        _ => SIX,
+    }
+}
 
 /// studioMID: the list view's text cards across a width: as many 200-point columns as fit, two to four.
 fn text_columns(width: f32) -> &'static [ColumnWidth] {
@@ -366,24 +380,26 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentV
     if marked.is_empty() {
         return;
     }
-    let across = if ui.available_width() + 0.5 >= Env::of(ui).tokens.size.page.column { FOUR } else { TWO };
     let section = Section::fixed(tl!("Favorite templates")).quiet_header().header_gap(Gap::PageHeading).controls(move |ui, _| view_switch(ui, view));
     let _ = section.show(ui, |ui, _| {
+        let across = favorite_columns(ui.available_width());
         let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
             for (key, fav) in &marked {
                 let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
-                // 카드를 잡고 끌어 다른 즐겨찾기 카드 위에 놓으면 그 자리로 옮겨짐 (링크·점 누르기는 그대로)
-                let drag_id = egui::Id::unique(("mid-fav-drag", key.as_str()));
-                let held = ui.dnd_drag_source(drag_id, FavDrag(key.clone()), |ui| {
-                    card.show(ui, |ui, _| match fav {
+                let _ = card.show(ui, |ui, _| {
+                    // 카드 안쪽을 잡고 끌어 다른 즐겨찾기 카드 위에 놓으면 그 자리로 옮겨짐 (링크·점 누르기는 그대로).
+                    // 끌기 영역을 카드 바깥에 두면 바둑판(Grid) 배치가 깨져 카드가 한 줄에 하나씩 커졌음
+                    let drag_id = egui::Id::unique(("mid-fav-drag", key.as_str()));
+                    let held = ui.dnd_drag_source(drag_id, FavDrag(key.clone()), |ui| match fav {
                         Fav::Journal(title, items) => {
-                            // 같은 학회지 카드가 아래 칸에도 있으니 이름표(id)를 따로 둠
+                            // 같은 학회지 카드가 아래 칸에도 있으니 이름표(id)를 따로 둠. 바둑판 칸이 좁아 템플릿은 글자
+                            // 목록으로, 그림 보기에서는 첫 템플릿 그림 하나만
                             let _ = ui.push_id(("mid-fav-journal", *title), |ui| {
                                 journal_title(ui, picks, title, TypeRole::BodyStrong);
-                                if grid {
-                                    template_card_body(ui, title, items, picks);
-                                } else {
-                                    template_text_list(ui, title, items, picks);
+                                template_text_list(ui, title, items, picks);
+                                if grid && let Some((label, _)) = items.first() {
+                                    let width = ui.available_width();
+                                    template_preview(ui, label, width);
                                 }
                             });
                         }
@@ -403,16 +419,16 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentV
                                 template_preview(ui, label, width);
                             }
                         }
-                    })
+                    });
+                    let response = held.response;
+                    if response.dnd_hover_payload::<FavDrag>().is_some_and(|p| p.0 != *key) {
+                        let stroke = egui::Stroke::new(2.0, crate::mid_host::FAV_ORANGE);
+                        ui.painter().rect_stroke(response.rect.expand(6.0), 6.0, stroke, egui::StrokeKind::Outside);
+                    }
+                    if let Some(p) = response.dnd_release_payload::<FavDrag>() {
+                        crate::mid_host::move_favorite(&mut picks.borrow_mut().1, &p.0, key);
+                    }
                 });
-                let response = held.response;
-                if response.dnd_hover_payload::<FavDrag>().is_some_and(|p| p.0 != *key) {
-                    let stroke = egui::Stroke::new(2.0, crate::mid_host::FAV_ORANGE);
-                    ui.painter().rect_stroke(response.rect.expand(3.0), 6.0, stroke, egui::StrokeKind::Outside);
-                }
-                if let Some(p) = response.dnd_release_payload::<FavDrag>() {
-                    crate::mid_host::move_favorite(&mut picks.borrow_mut().1, &p.0, key);
-                }
             }
         });
     });
@@ -559,79 +575,6 @@ fn text_list_row(ui: &mut Ui, title: &'static str, label: &'static str, choice: 
             }
         });
     }
-}
-
-/// studioMID: a template card's links and its preview. More than three links scroll inside the card; the preview
-/// shows the link under the pointer (the first one until then) and sits right of the links when the card is wide
-/// enough, under them otherwise.
-fn template_card_body(ui: &mut Ui, title: &'static str, items: &'static [(&'static str, TemplateChoice)], picks: &Picks) {
-    let key = egui::Id::unique(("mid-template-shown", title));
-    let mut shown: &'static str = ui.ctx().data(|d| d.get_temp::<&'static str>(key)).unwrap_or(items[0].0);
-    let width = ui.available_width();
-    // One link's pitch (its height and the gap to the next), measured from the first two links as they draw.
-    let pitch_key = egui::Id::unique("mid-template-link-pitch");
-    // A row holds its heart and its link, so it is never shorter than a line of body text and the gap under it.
-    let floor = ui.text_style_height(&egui::TextStyle::Body) + 10.0;
-    let pitch = ui.ctx().data(|d| d.get_temp::<f32>(pitch_key)).unwrap_or(floor).max(floor);
-    let links = |ui: &mut Ui, shown: &mut &'static str| {
-        let mut show_links = |ui: &mut Ui| {
-            let _ = Stack::new().gap(Gap::PageLink).show(ui, |ui, _| {
-                let mut tops = Vec::with_capacity(2);
-                for (label, choice) in items {
-                    // studioMID: a heart before each link marks the template a favourite, which then heads the Home screen.
-                    let response = ui
-                        .horizontal_top(|ui| {
-                            let key = crate::mid_host::template_fav_key(label);
-                            let on = picks.borrow().1.contains(&key);
-                            let hover = if on { tl!("Remove from favorites") } else { tl!("Add to favorites: it moves to the top") };
-                            if top_mark(ui, 14.0, |ui| crate::mid_host::heart(ui, on, 14.0, &hover)) {
-                                crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
-                            }
-                            Link::new(tl!(*label)).wrap(Wrap::Wrap).id_salt(*label).show(ui)
-                        })
-                        .inner;
-                    if tops.len() < 2 {
-                        tops.push(response.rect.top());
-                        if let [a, b] = tops[..] {
-                            if b > a {
-                                ui.ctx().data_mut(|d| d.insert_temp(pitch_key, b - a));
-                            }
-                        }
-                    }
-                    if response.hovered() {
-                        *shown = label;
-                    }
-                    if clicked(&response) {
-                        picks.borrow_mut().0 = Some(*choice);
-                    }
-                }
-            });
-        };
-        if items.len() > 3 {
-            // Exactly three links show; the rest scroll, with the scroll bar always shown so it reads as a list to scroll.
-            // The start page scrolls with the app's own scroll regions, which pass the wheel to the innermost region
-            // under the pointer; an egui ScrollArea inside one never gets the wheel. So the list is one of those regions
-            // too: three links of room, the rest scroll, with its bar (shown at rest) so it reads as a list to scroll.
-            let _ = Stack::new().fill_width().room_height(pitch * 3.0 + 2.0).show(ui, |ui, _| {
-                let _ = Stack::new().fill_width().scroll(Scroll::vertical()).show(ui, |ui, _| show_links(ui));
-            });
-        } else {
-            show_links(ui);
-        }
-    };
-    if width >= 300.0 {
-        let list_width = (width * 0.45).clamp(150.0, 260.0);
-        let _ = ui.horizontal_top(|ui| {
-            let _ = ui.allocate_ui_with_layout(egui::vec2(list_width, 0.0), egui::Layout::top_down(egui::Align::Min), |ui| links(ui, &mut shown));
-            ui.add_space(12.0);
-            let rest = ui.available_width();
-            template_preview(ui, shown, rest);
-        });
-    } else {
-        links(ui, &mut shown);
-        template_preview(ui, shown, width);
-    }
-    ui.ctx().data_mut(|d| d.insert_temp(key, shown));
 }
 
 /// The picture of the template a link opens, at most `width` wide (and 170 points high), with a thin frame.
