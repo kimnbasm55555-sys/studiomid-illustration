@@ -107,6 +107,44 @@ pub struct MidHost {
     pub category_query: String,
     /// The Home screen's work files filter: a [`WorkSource`] id, or all of them.
     pub source: Option<String>,
+    /// The favourites kept in the signed-in member's account.
+    favorites: FavSync,
+}
+
+/// studioMID: the favourites (`UiState::mid_favorites`) kept in the member's account, so they follow the member to
+/// any computer. The page sends the saved list when the app is ready (`null` when the account has none yet); from then
+/// on every change goes back to the page to save. Signed out, the page sends nothing and the favourites stay in the
+/// browser only.
+#[derive(Debug, Default)]
+pub struct FavSync {
+    /// What the page sent and the app has not taken yet: the saved list, or `None` when the account has none.
+    incoming: Option<Option<Vec<String>>>,
+    /// The page has sent the account's favourites: changes are saved from now on.
+    synced: bool,
+    /// The list last sent to the page, or taken from it.
+    sent: Vec<String>,
+}
+
+impl FavSync {
+    /// Takes what the page sent into `favorites`, and returns the list to save when it differs from the account's.
+    /// An account with nothing saved yet takes the browser's favourites as they are, so nothing marked is lost.
+    pub fn step(&mut self, favorites: &mut Vec<String>) -> Option<Vec<String>> {
+        if let Some(saved) = self.incoming.take() {
+            self.synced = true;
+            match saved {
+                Some(keys) => {
+                    *favorites = keys.clone();
+                    self.sent = keys;
+                }
+                None => self.sent.clear(),
+            }
+        }
+        if !self.synced || *favorites == self.sent {
+            return None;
+        }
+        self.sent = favorites.clone();
+        Some(favorites.clone())
+    }
 }
 
 thread_local! {
@@ -155,6 +193,10 @@ pub fn receive(text: &str) {
                     }
                 }
             }
+            Some("favorites") => {
+                let keys = v["keys"].as_array().map(|a| a.iter().filter_map(|k| k.as_str().map(str::to_owned)).collect());
+                h.favorites.incoming = Some(keys);
+            }
             Some("place") => {
                 if let (Some(name), Some(b64)) = (v["name"].as_str(), v["b64"].as_str()) {
                     h.places.push((name.to_owned(), b64.to_owned()));
@@ -163,6 +205,14 @@ pub fn receive(text: &str) {
             _ => {}
         }
     });
+}
+
+/// studioMID: keeps the favourites and the member's account the same: takes the saved list the page sent, and sends
+/// the page the list to save after a change. Runs every frame.
+pub fn sync_favorites(app: &mut VectorcraftApp) {
+    if let Some(keys) = with(|h| h.favorites.step(&mut app.ui.mid_favorites)) {
+        send(json!({ "act": "favorites", "keys": keys }));
+    }
 }
 
 /// Whether the page has something for the app to do this frame (a picture to place).
@@ -366,6 +416,27 @@ fn fav_mark(ui: &mut egui::Ui, on: bool, size: f32, hover: &str, ring: bool) -> 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn favorites_follow_the_account_once_the_page_sends_them() {
+        let keys = |v: &[&str]| v.iter().map(|k| (*k).to_owned()).collect::<Vec<String>>();
+        // 로그인 전: 아무것도 보내지 않음 (브라우저에만)
+        let mut sync = FavSync::default();
+        let mut fav = keys(&["template:A"]);
+        assert_eq!(sync.step(&mut fav), None);
+        // 계정에 저장된 것이 없으면 브라우저 즐겨찾기를 그대로 올림
+        sync.incoming = Some(None);
+        assert_eq!(sync.step(&mut fav), Some(keys(&["template:A"])));
+        assert_eq!(sync.step(&mut fav), None, "바뀐 게 없으면 다시 보내지 않음");
+        fav.push("journal:B".to_owned());
+        assert_eq!(sync.step(&mut fav), Some(keys(&["template:A", "journal:B"])));
+        // 다른 컴퓨터: 계정에 저장된 것으로 바뀌고, 그건 다시 보내지 않음
+        let mut other = FavSync::default();
+        let mut fav2 = keys(&["template:Z"]);
+        other.incoming = Some(Some(keys(&["template:A", "journal:B"])));
+        assert_eq!(other.step(&mut fav2), None);
+        assert_eq!(fav2, keys(&["template:A", "journal:B"]));
+    }
 
     #[test]
     fn a_dragged_favorite_takes_the_place_of_the_one_it_is_dropped_on() {

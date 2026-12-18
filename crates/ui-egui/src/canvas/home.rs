@@ -232,6 +232,52 @@ const INTERNATIONAL_CARDS: Cards = &[
     ),
 ];
 
+/// studioMID: a journal card's submission spec, one short line under its name (only what the journal's own
+/// instructions state; `assets/journal-templates/README.md` says where each comes from).
+fn journal_spec(title: &str) -> Option<&'static str> {
+    Some(match title {
+        "Yonsei Medical Journal (YMJ)" | "Clinical Endoscopy (CE)" => "The journal's own PowerPoint template",
+        "Journal of Korean Medical Science (JKMS)" => "No official template: a blank 16:9 page (13.33 × 7.5 in)",
+        "ACS journals" => "At most 3.25 × 1.75 in (8.25 × 4.45 cm)",
+        "Royal Society of Chemistry (RSC)" => "At most 8 cm wide × 4 cm high",
+        "Figure sizes" => "Figure widths for journal pages, 5 in high",
+        _ => return None,
+    })
+}
+
+/// studioMID: a template's own submission spec, where it differs from its journal card's.
+fn template_spec(label: &str) -> Option<&'static str> {
+    Some(match label {
+        "Elsevier graphical abstract: 1328 × 531 px" => "At least 1328 × 531 px, 300 dpi or more, TIFF or EPS",
+        "Elsevier visual abstract: 3 points" => "Elsevier's own PowerPoint template",
+        "Cell Press graphical abstract: 1200 px square" => "1200 × 1200 px at 300 dpi, TIFF, PDF or JPG, Arial type",
+        "STAR Protocols: steps in 2 columns" | "STAR Protocols: timeline" | "STAR Protocols: drawings to use" => {
+            "STAR Protocols' own PowerPoint template"
+        }
+        _ => return None,
+    })
+}
+
+/// studioMID: what the homepage's Journal Guide is opened at for a journal card: a search (`q`) or a list (`c`).
+fn journal_guide(title: &str) -> Option<(&'static str, &'static str)> {
+    Some(match title {
+        "Yonsei Medical Journal (YMJ)" => ("q", "ymj"),
+        "Clinical Endoscopy (CE)" => ("q", "clinical endoscopy"),
+        "Journal of Korean Medical Science (JKMS)" => ("q", "jkms"),
+        "Elsevier journals" => ("q", "elsevier"),
+        "Cell Press journals" => ("q", "cell graphical"),
+        "ACS journals" => ("q", "acs toc"),
+        "Royal Society of Chemistry (RSC)" => ("q", "rsc toc"),
+        "Figure sizes" => ("c", "figure"),
+        _ => return None,
+    })
+}
+
+/// studioMID: a spec line, in small type, wrapping in its card.
+fn spec_line(ui: &mut Ui, spec: &'static str) {
+    let _ = Text::new(tl!(spec)).role(TypeRole::Caption).show(ui);
+}
+
 /// Every template link, for the favourites row: (card title, link label, what it opens).
 fn all_cards() -> impl Iterator<Item = (&'static str, &'static str, TemplateChoice)> {
     KOREAN_CARDS
@@ -272,7 +318,7 @@ fn journal_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentVi
                         let ui = &mut cols[k % across];
                         let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Control).gap(Gap::Tight).fill_width();
                         let _ = card.show(ui, |ui, _| {
-                            journal_title(ui, picks, title, TypeRole::BodyStrong);
+                            journal_title(ui, picks, title, TypeRole::BodyStrong, true);
                             template_text_list(ui, title, items, picks);
                         });
                         ui.add_space(gap);
@@ -301,7 +347,7 @@ fn template_grid(ui: &mut Ui, picks: &Picks, cards: Cards) {
                     if template_picture(ui, label, width, width * 0.58).clicked() {
                         picks.borrow_mut().0 = Some(*choice);
                     }
-                    journal_title(ui, picks, title, TypeRole::Caption);
+                    journal_title(ui, picks, title, TypeRole::Caption, false);
                     let _ = ui.horizontal_top(|ui| {
                         let key = crate::mid_host::template_fav_key(label);
                         let on = picks.borrow().1.contains(&key);
@@ -313,6 +359,9 @@ fn template_grid(ui: &mut Ui, picks: &Picks, cards: Cards) {
                             picks.borrow_mut().0 = Some(*choice);
                         }
                     });
+                    if let Some(spec) = template_spec(label).or_else(|| journal_spec(title)) {
+                        spec_line(ui, spec);
+                    }
                 });
             }
         }
@@ -431,7 +480,7 @@ fn show_favorite(ui: &mut Ui, picks: &Picks, fav: &Fav, grid: bool) {
             // 같은 학회지 카드가 아래 칸에도 있으니 이름표(id)를 따로 둠. 바둑판 칸이 좁아 템플릿은 글자
             // 목록으로, 그림 보기에서는 첫 템플릿 그림 하나만
             let _ = ui.push_id(("mid-fav-journal", *title), |ui| {
-                journal_title(ui, picks, title, TypeRole::BodyStrong);
+                journal_title(ui, picks, title, TypeRole::BodyStrong, true);
                 template_text_list(ui, title, items, picks);
                 if grid && let Some((label, _)) = items.first() {
                     let width = ui.available_width();
@@ -450,6 +499,9 @@ fn show_favorite(ui: &mut Ui, picks: &Picks, fav: &Fav, grid: bool) {
                     picks.borrow_mut().0 = Some(*choice);
                 }
             });
+            if let Some(spec) = template_spec(label).or_else(|| journal_spec(title)) {
+                spec_line(ui, spec);
+            }
             if grid {
                 let width = ui.available_width();
                 template_preview(ui, label, width);
@@ -483,8 +535,8 @@ fn clear_favorite_templates(ui: &mut Ui, picks: &Picks) {
 
 /// studioMID: a template card's journal name with a heart before it: the heart puts the whole journal (all its
 /// templates) in Favorite templates at the top of the Home screen.
-fn journal_title(ui: &mut Ui, picks: &Picks, title: &'static str, role: TypeRole) {
-    let _ = ui.horizontal(|ui| {
+fn journal_title(ui: &mut Ui, picks: &Picks, title: &'static str, role: TypeRole, guide: bool) {
+    let _ = ui.horizontal_wrapped(|ui| {
         let key = crate::mid_host::journal_fav_key(title);
         let on = picks.borrow().1.contains(&key);
         let hover = if on { tl!("Remove this journal from favorites") } else { tl!("Add this journal to favorites: it moves to the top") };
@@ -492,7 +544,23 @@ fn journal_title(ui: &mut Ui, picks: &Picks, title: &'static str, role: TypeRole
             crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
         }
         let _ = Text::new(tl!(title)).role(role).show(ui);
+        // 투고 규정: 홈페이지 Journal Guide를 이 학회지로 찾은 화면으로 엶 (MID 홈페이지 안에서만)
+        if guide
+            && crate::mid_host::with(|h| h.hosted)
+            && let Some((param, value)) = journal_guide(title)
+            && clicked(
+                &Link::new(tl!("Instructions"))
+                    .tooltip(tl!("Open this journal's instructions in the Journal Guide"))
+                    .id_salt(("mid-guide", title))
+                    .show(ui),
+            )
+        {
+            crate::mid_host::send(json!({ "act": "journal-guide", (param): value }));
+        }
     });
+    if guide && let Some(spec) = journal_spec(title) {
+        spec_line(ui, spec);
+    }
 }
 
 /// studioMID: "My work files": the files of the user's team folders and connected cloud drives that the MID page
@@ -617,9 +685,14 @@ fn text_list_row(ui: &mut Ui, title: &'static str, label: &'static str, choice: 
             if top_mark(ui, 13.0, |ui| crate::mid_host::heart(ui, on, 13.0, &hover)) {
                 crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
             }
-            if clicked(&Link::new(tl!(label)).wrap(Wrap::Wrap).id_salt(("mid-text", title, label)).show(ui)) {
-                picks.borrow_mut().0 = Some(*choice);
-            }
+            let _ = ui.vertical(|ui| {
+                if clicked(&Link::new(tl!(label)).wrap(Wrap::Wrap).id_salt(("mid-text", title, label)).show(ui)) {
+                    picks.borrow_mut().0 = Some(*choice);
+                }
+                if let Some(spec) = template_spec(label) {
+                    spec_line(ui, spec);
+                }
+            });
         });
     }
 }

@@ -46,6 +46,7 @@ pub(crate) fn exchange(ctx: &egui::Context, app: &mut VectorcraftApp) {
     if mid_host::has_work() {
         mid_host::pump(app);
     }
+    mid_host::sync_favorites(app);
     let out = mid_host::take_outbox();
     if !out.is_empty()
         && let Ok(post) = Reflect::get(&window, &JsValue::from_str("__midPost"))
