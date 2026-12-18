@@ -507,7 +507,13 @@ fn long_template_names_wrap_inside_their_card() {
         {
             seen += 1;
             let rect = transform * t.visual_bounding_rect();
-            assert!(rect.right() <= clip.right() + 0.5, "{:?} runs past its card: text ends at {}, card at {}", t.galley.text(), rect.right(), clip.right());
+            assert!(
+                rect.right() <= clip.right() + 0.5,
+                "{:?} runs past its card: text ends at {}, card at {}",
+                t.galley.text(),
+                rect.right(),
+                clip.right()
+            );
         }
     }
     assert!(seen >= long.len(), "the list shows the long names: saw {seen}");
