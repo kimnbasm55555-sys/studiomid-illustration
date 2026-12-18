@@ -1,6 +1,6 @@
 use craft::behavior::{ColumnWidth, IconId};
 use craft::i18n::WordSet as _;
-use craft::ui::buttons::{Link, LinkLook};
+use craft::ui::buttons::{Button, Link, LinkLook};
 use craft::ui::choice::Segmented;
 use craft::ui::contract::{Bind, Entry, Gap, Pad, Props as _, Show as _, ShowContainer as _, clicked};
 use craft::ui::display::Text;
@@ -10,6 +10,7 @@ use craft::ui::primitives::Wrap;
 use craft::ui::runtime::env::{Env, Overrides, WordRows, WordsOverride, with_env};
 use craft::ui::sections::Section;
 use craft::ui::shell::{RecentFile, RecentView, ShellWords, StartAction, StartLayout, StartLink, StartPlace, StartScreen, Template};
+use craft::ui::style::StyleCx;
 use craft::ui::style::{SurfaceKind, TypeRole};
 
 use super::{Ui, VectorcraftApp, json};
@@ -380,7 +381,12 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentV
     if marked.is_empty() {
         return;
     }
-    let section = Section::fixed(tl!("Favorite templates")).quiet_header().header_gap(Gap::PageHeading).controls(move |ui, _| view_switch(ui, view));
+    let section = Section::fixed(tl!("Favorite templates")).quiet_header().header_gap(Gap::PageHeading).controls(move |ui, _| {
+        let _ = ui.horizontal(|ui| {
+            clear_favorite_templates(ui, picks);
+            view_switch(ui, view);
+        });
+    });
     let _ = section.show(ui, |ui, _| {
         let across = favorite_columns(ui.available_width());
         let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
@@ -390,34 +396,17 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentV
                     // 카드 안쪽을 잡고 끌어 다른 즐겨찾기 카드 위에 놓으면 그 자리로 옮겨짐 (링크·점 누르기는 그대로).
                     // 끌기 영역을 카드 바깥에 두면 바둑판(Grid) 배치가 깨져 카드가 한 줄에 하나씩 커졌음
                     let drag_id = egui::Id::unique(("mid-fav-drag", key.as_str()));
-                    let held = ui.dnd_drag_source(drag_id, FavDrag(key.clone()), |ui| match fav {
-                        Fav::Journal(title, items) => {
-                            // 같은 학회지 카드가 아래 칸에도 있으니 이름표(id)를 따로 둠. 바둑판 칸이 좁아 템플릿은 글자
-                            // 목록으로, 그림 보기에서는 첫 템플릿 그림 하나만
-                            let _ = ui.push_id(("mid-fav-journal", *title), |ui| {
-                                journal_title(ui, picks, title, TypeRole::BodyStrong);
-                                template_text_list(ui, title, items, picks);
-                                if grid && let Some((label, _)) = items.first() {
-                                    let width = ui.available_width();
-                                    template_preview(ui, label, width);
-                                }
-                            });
-                        }
-                        Fav::One(title, label, choice) => {
-                            let _ = Text::new(tl!(*title)).role(TypeRole::Caption).show(ui);
-                            let _ = ui.horizontal_top(|ui| {
-                                let key = crate::mid_host::template_fav_key(label);
-                                if top_mark(ui, 16.0, |ui| crate::mid_host::heart(ui, true, 16.0, &tl!("Remove from favorites"))) {
-                                    crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
-                                }
-                                if clicked(&Link::new(tl!(*label)).wrap(Wrap::Wrap).id_salt(("mid-fav", *label)).show(ui)) {
-                                    picks.borrow_mut().0 = Some(*choice);
-                                }
-                            });
-                            if grid {
-                                let width = ui.available_width();
-                                template_preview(ui, label, width);
-                            }
+                    let held = ui.dnd_drag_source(drag_id, FavDrag(key.clone()), |ui| {
+                        // 끌 때 카드 상자도 함께 움직이게: 내용 밑에 카드 바탕 자리를 먼저 잡아 두고, 끄는 중이면 채움
+                        let under = ui.painter().add(egui::Shape::Noop);
+                        show_favorite(ui, picks, fav, grid);
+                        if ui.ctx().is_being_dragged(drag_id) {
+                            let env = Env::of(ui);
+                            let raised = StyleCx::of_env(ui.ctx(), &env).surface(SurfaceKind::Raised);
+                            let rect = ui.min_rect().expand(14.0);
+                            ui.painter().set(under, egui::epaint::RectShape::filled(rect, raised.radius, raised.fill));
+                            let edge = egui::Stroke::new(2.0, crate::mid_host::FAV_ORANGE);
+                            ui.painter().rect_stroke(rect, raised.radius, edge, egui::StrokeKind::Outside);
                         }
                     });
                     let response = held.response;
@@ -432,6 +421,64 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentV
             }
         });
     });
+}
+
+/// studioMID: what a favourite card holds: a journal's name and its templates (in the grid view, the first one's
+/// picture too), or one template's journal, link and picture.
+fn show_favorite(ui: &mut Ui, picks: &Picks, fav: &Fav, grid: bool) {
+    match fav {
+        Fav::Journal(title, items) => {
+            // 같은 학회지 카드가 아래 칸에도 있으니 이름표(id)를 따로 둠. 바둑판 칸이 좁아 템플릿은 글자
+            // 목록으로, 그림 보기에서는 첫 템플릿 그림 하나만
+            let _ = ui.push_id(("mid-fav-journal", *title), |ui| {
+                journal_title(ui, picks, title, TypeRole::BodyStrong);
+                template_text_list(ui, title, items, picks);
+                if grid && let Some((label, _)) = items.first() {
+                    let width = ui.available_width();
+                    template_preview(ui, label, width);
+                }
+            });
+        }
+        Fav::One(title, label, choice) => {
+            let _ = Text::new(tl!(*title)).role(TypeRole::Caption).show(ui);
+            let _ = ui.horizontal_top(|ui| {
+                let key = crate::mid_host::template_fav_key(label);
+                if top_mark(ui, 16.0, |ui| crate::mid_host::heart(ui, true, 16.0, &tl!("Remove from favorites"))) {
+                    crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
+                }
+                if clicked(&Link::new(tl!(*label)).wrap(Wrap::Wrap).id_salt(("mid-fav", *label)).show(ui)) {
+                    picks.borrow_mut().0 = Some(*choice);
+                }
+            });
+            if grid {
+                let width = ui.available_width();
+                template_preview(ui, label, width);
+            }
+        }
+    }
+}
+
+/// studioMID: Clear favorites, beside the list/grid switch: takes every template and journal out of the favourites
+/// (the picture favourites stay). The first click asks for a second within four seconds, so one slip clears nothing.
+fn clear_favorite_templates(ui: &mut Ui, picks: &Picks) {
+    let id = egui::Id::unique("mid-fav-clear-armed");
+    let now = ui.input(|i| i.time);
+    let armed = ui.ctx().data(|d| d.get_temp::<f64>(id)).is_some_and(|at| now - at < 4.0);
+    let (label, tip) = if armed {
+        (tl!("Click again to clear"), tl!("Click again to take every template out of favorites"))
+    } else {
+        (tl!("Clear favorites"), tl!("Take every template out of favorites"))
+    };
+    if Button::new(label).tooltip(tip).show(ui).clicked() {
+        if armed {
+            picks.borrow_mut().1.retain(|k| !k.starts_with("journal:") && !k.starts_with("template:"));
+            ui.ctx().data_mut(|d| d.remove::<f64>(id));
+        } else {
+            ui.ctx().data_mut(|d| d.insert_temp(id, now));
+        }
+    } else if armed {
+        ui.ctx().request_repaint_after(std::time::Duration::from_millis(500));
+    }
 }
 
 /// studioMID: a template card's journal name with a heart before it: the heart puts the whole journal (all its
