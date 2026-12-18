@@ -370,7 +370,7 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, grid: bool) {
             for (key, fav) in &marked {
                 let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
                 // 카드를 잡고 끌어 다른 즐겨찾기 카드 위에 놓으면 그 자리로 옮겨짐 (링크·점 누르기는 그대로)
-                let drag_id = egui::Id::new(("mid-fav-drag", key.as_str()));
+                let drag_id = egui::Id::unique(("mid-fav-drag", key.as_str()));
                 let held = ui.dnd_drag_source(drag_id, FavDrag(key.clone()), |ui| {
                     card.show(ui, |ui, _| match fav {
                         Fav::Journal(title, items) => {
