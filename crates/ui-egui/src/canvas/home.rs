@@ -104,7 +104,7 @@ pub(super) fn home(app: &mut VectorcraftApp, ui: &mut Ui, rect: egui::Rect) {
         start = start.section(StartPlace::BeforeRecent, |ui, _| work_files(ui, false));
     }
     let start = start
-        .section(StartPlace::BeforeRecent, |ui, _| favorite_templates(ui, &picks, view.get() == RecentView::Grid))
+        .section(StartPlace::BeforeRecent, |ui, _| favorite_templates(ui, &picks, &view))
         .section(StartPlace::BeforeRecent, |ui, _| journal_templates(ui, &picks, &view, tl!("Templates: Korean SCI journals"), KOREAN_CARDS, true))
         .section(StartPlace::BeforeRecent, |ui, _| {
             journal_templates(ui, &picks, &view, tl!("Templates: international SCI journals"), INTERNATIONAL_CARDS, false)
@@ -235,19 +235,12 @@ const WORK_WIDTH: f32 = 330.0;
 
 /// studioMID: a Templates section: its cards, as the Learn section draws its cards, each link with a heart, or (grid
 /// view) every template as a picture of its own. It records the template chosen in `picks`. `note` adds the line on
-/// journals changing their templates, and puts the list/grid switch at the section's top right.
+/// journals changing their templates, and puts the list/grid switch at the section's top right when no template is a favourite.
 fn journal_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentView>, title: &'static str, cards: Cards, note: bool) {
     let mut section = Section::fixed(title).quiet_header().header_gap(Gap::PageHeading);
-    if note {
-        section = section.controls(move |ui, _| {
-            let entries = [
-                Entry::new(RecentView::List, tl!("List: each journal's templates")).icon(IconId::new("list")),
-                Entry::new(RecentView::Grid, tl!("Grid: every template as a picture")).icon(IconId::new("layout_grid")),
-            ];
-            let mut v = view.get();
-            let _ = Segmented::new(tl!("Template view"), Bind::bound(&mut v), &entries).show(ui);
-            view.set(v);
-        });
+    // 즐겨찾기가 있으면 목록·그리드 단추는 맨 위 즐겨찾기 칸에, 없으면 이 칸 오른쪽 위에
+    if note && marked_favorites(&picks.borrow().1).is_empty() {
+        section = section.controls(move |ui, _| view_switch(ui, view));
     }
     let grid = view.get() == RecentView::Grid;
     let _ = section.show(ui, |ui, _| {
@@ -330,41 +323,51 @@ fn template_picture(ui: &mut Ui, label: &str, width: f32, height: f32) -> egui::
     response.on_hover_cursor(egui::CursorIcon::PointingHand)
 }
 
+/// studioMID: a favourite on the Home screen: a journal card (all its templates) or one template.
+enum Fav {
+    Journal(&'static str, &'static [(&'static str, TemplateChoice)]),
+    One(&'static str, &'static str, TemplateChoice),
+}
+
+/// studioMID: the favourite templates in the order the user keeps them (marked order, then dragged), each with its key.
+fn marked_favorites(keys: &[String]) -> Vec<(String, Fav)> {
+    keys.iter()
+        .filter_map(|k| {
+            let fav = if let Some(title) = k.strip_prefix("journal:") {
+                KOREAN_CARDS.iter().chain(INTERNATIONAL_CARDS).chain(FIGURE_CARDS).find(|(t, _)| *t == title).map(|(t, items)| Fav::Journal(t, items))
+            } else {
+                let label = k.strip_prefix("template:")?;
+                all_cards().find(|(_, l, _)| *l == label).map(|(t, l, c)| Fav::One(t, l, c))
+            };
+            fav.map(|f| (k.clone(), f))
+        })
+        .collect()
+}
+
+/// studioMID: the list/grid switch of the Home screen's templates, at the top right of the first templates section
+/// shown (Favorite templates when there are any, else the Korean journals), so it stays at the top.
+fn view_switch(ui: &mut Ui, view: &std::cell::Cell<RecentView>) {
+    let entries = [
+        Entry::new(RecentView::List, tl!("List: each journal's templates")).icon(IconId::new("list")),
+        Entry::new(RecentView::Grid, tl!("Grid: every template as a picture")).icon(IconId::new("layout_grid")),
+    ];
+    let mut v = view.get();
+    let _ = Segmented::new(tl!("Template view"), Bind::bound(&mut v), &entries).show(ui);
+    view.set(v);
+}
+
 /// studioMID: the templates marked with a heart, first on the Home screen, each a card with its picture; none, no
 /// section.
-fn favorite_templates(ui: &mut Ui, picks: &Picks, grid: bool) {
-    // 하트를 누른 순서대로: 학회지 카드(그 학회지 템플릿 전부) 또는 템플릿 하나
-    enum Fav {
-        Journal(&'static str, &'static [(&'static str, TemplateChoice)]),
-        One(&'static str, &'static str, TemplateChoice),
-    }
+fn favorite_templates(ui: &mut Ui, picks: &Picks, view: &std::cell::Cell<RecentView>) {
+    let grid = view.get() == RecentView::Grid;
     // 끌어서 놓기로 순서를 바꿀 때 들고 다니는 즐겨찾기 이름
     struct FavDrag(String);
-    let marked: Vec<(String, Fav)> = {
-        let held = picks.borrow();
-        held.1
-            .iter()
-            .filter_map(|k| {
-                let fav = if let Some(title) = k.strip_prefix("journal:") {
-                    KOREAN_CARDS
-                        .iter()
-                        .chain(INTERNATIONAL_CARDS)
-                        .chain(FIGURE_CARDS)
-                        .find(|(t, _)| *t == title)
-                        .map(|(t, items)| Fav::Journal(t, items))
-                } else {
-                    let label = k.strip_prefix("template:")?;
-                    all_cards().find(|(_, l, _)| *l == label).map(|(t, l, c)| Fav::One(t, l, c))
-                };
-                fav.map(|f| (k.clone(), f))
-            })
-            .collect()
-    };
+    let marked = marked_favorites(&picks.borrow().1);
     if marked.is_empty() {
         return;
     }
     let across = if ui.available_width() + 0.5 >= Env::of(ui).tokens.size.page.column { FOUR } else { TWO };
-    let section = Section::fixed(tl!("Favorite templates")).quiet_header().header_gap(Gap::PageHeading);
+    let section = Section::fixed(tl!("Favorite templates")).quiet_header().header_gap(Gap::PageHeading).controls(move |ui, _| view_switch(ui, view));
     let _ = section.show(ui, |ui, _| {
         let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
             for (key, fav) in &marked {
