@@ -236,6 +236,20 @@ pub fn toggle_favorite(favorites: &mut Vec<String>, key: &str) {
     }
 }
 
+/// studioMID: moves favourite `from` to where favourite `to` stands (the Home screen's favourite templates are
+/// dragged into the order the user wants): dropped on a card before it, it goes before that card; dropped on a card
+/// after it, it goes after. Nothing changes when either key is not a favourite or both are the same.
+pub fn move_favorite(favorites: &mut Vec<String>, from: &str, to: &str) {
+    if from == to {
+        return;
+    }
+    let (Some(at), Some(target)) = (favorites.iter().position(|k| k == from), favorites.iter().position(|k| k == to)) else {
+        return;
+    };
+    let key = favorites.remove(at);
+    favorites.insert(target, key);
+}
+
 /// `image.show {category?: id, show?: bool}`: shows the Images panel (toggles it with no category and no `show`), at
 /// that category, or at the list of categories with `category: null`.
 pub(crate) fn command(app: &mut VectorcraftApp, id: &str, p: &Value) -> Option<Result<Value, String>> {
@@ -352,6 +366,23 @@ fn fav_mark(ui: &mut egui::Ui, on: bool, size: f32, hover: &str, ring: bool) -> 
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_dragged_favorite_takes_the_place_of_the_one_it_is_dropped_on() {
+        let keys = |v: &[&str]| v.iter().map(|k| (*k).to_owned()).collect::<Vec<String>>();
+        // 뒤에서 앞으로: 놓은 카드 자리에 들어가고 그 카드는 한 칸 뒤로
+        let mut f = keys(&["template:A", "image:x", "journal:B", "template:C"]);
+        move_favorite(&mut f, "template:C", "template:A");
+        assert_eq!(f, keys(&["template:C", "template:A", "image:x", "journal:B"]));
+        // 앞에서 뒤로: 놓은 카드 뒤로
+        move_favorite(&mut f, "template:C", "journal:B");
+        assert_eq!(f, keys(&["template:A", "image:x", "journal:B", "template:C"]));
+        // 그림 즐겨찾기(image:)는 자리를 지킴, 없는 이름이나 제자리는 그대로
+        move_favorite(&mut f, "template:A", "template:A");
+        move_favorite(&mut f, "template:Z", "template:A");
+        move_favorite(&mut f, "template:A", "template:Z");
+        assert_eq!(f, keys(&["template:A", "image:x", "journal:B", "template:C"]));
+    }
 
     #[test]
     fn base64_reads_padded_unpadded_and_data_urls() {

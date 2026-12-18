@@ -338,12 +338,14 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, grid: bool) {
         Journal(&'static str, &'static [(&'static str, TemplateChoice)]),
         One(&'static str, &'static str, TemplateChoice),
     }
-    let marked: Vec<Fav> = {
+    // 끌어서 놓기로 순서를 바꿀 때 들고 다니는 즐겨찾기 이름
+    struct FavDrag(String);
+    let marked: Vec<(String, Fav)> = {
         let held = picks.borrow();
         held.1
             .iter()
             .filter_map(|k| {
-                if let Some(title) = k.strip_prefix("journal:") {
+                let fav = if let Some(title) = k.strip_prefix("journal:") {
                     KOREAN_CARDS
                         .iter()
                         .chain(INTERNATIONAL_CARDS)
@@ -353,7 +355,8 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, grid: bool) {
                 } else {
                     let label = k.strip_prefix("template:")?;
                     all_cards().find(|(_, l, _)| *l == label).map(|(t, l, c)| Fav::One(t, l, c))
-                }
+                };
+                fav.map(|f| (k.clone(), f))
             })
             .collect()
     };
@@ -364,37 +367,49 @@ fn favorite_templates(ui: &mut Ui, picks: &Picks, grid: bool) {
     let section = Section::fixed(tl!("Favorite templates")).quiet_header().header_gap(Gap::PageHeading);
     let _ = section.show(ui, |ui, _| {
         let _ = Grid::new(across).gap(Gap::Section).cells(CellAlign::Top).fill_width().show(ui, |ui, _| {
-            for fav in &marked {
+            for (key, fav) in &marked {
                 let card = Stack::new().surface(SurfaceKind::Raised).pad(Pad::Regular).gap(Gap::Stack).fill_width();
-                let _ = card.show(ui, |ui, _| match fav {
-                    Fav::Journal(title, items) => {
-                        // 같은 학회지 카드가 아래 칸에도 있으니 이름표(id)를 따로 둠
-                        let _ = ui.push_id(("mid-fav-journal", *title), |ui| {
-                            journal_title(ui, picks, title, TypeRole::BodyStrong);
-                            if grid {
-                                template_card_body(ui, title, items, picks);
-                            } else {
-                                template_text_list(ui, title, items, picks);
-                            }
-                        });
-                    }
-                    Fav::One(title, label, choice) => {
-                        let _ = Text::new(tl!(*title)).role(TypeRole::Caption).show(ui);
-                        let _ = ui.horizontal_top(|ui| {
-                            let key = crate::mid_host::template_fav_key(label);
-                            if top_mark(ui, 16.0, |ui| crate::mid_host::heart(ui, true, 16.0, &tl!("Remove from favorites"))) {
-                                crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
-                            }
-                            if clicked(&Link::new(tl!(*label)).wrap(Wrap::Wrap).id_salt(("mid-fav", *label)).show(ui)) {
-                                picks.borrow_mut().0 = Some(*choice);
-                            }
-                        });
-                        if grid {
-                            let width = ui.available_width();
-                            template_preview(ui, label, width);
+                // 카드를 잡고 끌어 다른 즐겨찾기 카드 위에 놓으면 그 자리로 옮겨짐 (링크·점 누르기는 그대로)
+                let drag_id = egui::Id::new(("mid-fav-drag", key.as_str()));
+                let held = ui.dnd_drag_source(drag_id, FavDrag(key.clone()), |ui| {
+                    card.show(ui, |ui, _| match fav {
+                        Fav::Journal(title, items) => {
+                            // 같은 학회지 카드가 아래 칸에도 있으니 이름표(id)를 따로 둠
+                            let _ = ui.push_id(("mid-fav-journal", *title), |ui| {
+                                journal_title(ui, picks, title, TypeRole::BodyStrong);
+                                if grid {
+                                    template_card_body(ui, title, items, picks);
+                                } else {
+                                    template_text_list(ui, title, items, picks);
+                                }
+                            });
                         }
-                    }
+                        Fav::One(title, label, choice) => {
+                            let _ = Text::new(tl!(*title)).role(TypeRole::Caption).show(ui);
+                            let _ = ui.horizontal_top(|ui| {
+                                let key = crate::mid_host::template_fav_key(label);
+                                if top_mark(ui, 16.0, |ui| crate::mid_host::heart(ui, true, 16.0, &tl!("Remove from favorites"))) {
+                                    crate::mid_host::toggle_favorite(&mut picks.borrow_mut().1, &key);
+                                }
+                                if clicked(&Link::new(tl!(*label)).wrap(Wrap::Wrap).id_salt(("mid-fav", *label)).show(ui)) {
+                                    picks.borrow_mut().0 = Some(*choice);
+                                }
+                            });
+                            if grid {
+                                let width = ui.available_width();
+                                template_preview(ui, label, width);
+                            }
+                        }
+                    })
                 });
+                let response = held.response;
+                if response.dnd_hover_payload::<FavDrag>().is_some_and(|p| p.0 != *key) {
+                    let stroke = egui::Stroke::new(2.0, crate::mid_host::FAV_ORANGE);
+                    ui.painter().rect_stroke(response.rect.expand(3.0), 6.0, stroke, egui::StrokeKind::Outside);
+                }
+                if let Some(p) = response.dnd_release_payload::<FavDrag>() {
+                    crate::mid_host::move_favorite(&mut picks.borrow_mut().1, &p.0, key);
+                }
             }
         });
     });
